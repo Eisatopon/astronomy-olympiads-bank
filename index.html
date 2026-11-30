@@ -3198,9 +3198,9 @@ try {
 } catch (e) { /* no paint timing: the timer below starts the page */ }
 setTimeout(start, document.hidden ? 0 : 1000);
 })();
-</script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f84347c142bb43349f335c0c55d8bf4b", "spa": false}'>// installable app: register the service worker after the page has loaded (sw.js)
+// installable app: register the service worker after the page has loaded (sw.js)
 if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', () => setTimeout(() => navigator.serviceWorker.register('sw.js').catch(() => {}), 3000));
 </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f84347c142bb43349f335c0c55d8bf4b", "spa": false}'></script>
 </body>
 </html>
