@@ -1,0 +1,806 @@
+{
+ "competition": "British Astronomy and Astrophysics Olympiad (BAAO) — Astro Challenge",
+ "years": [
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Why do hurricanes rotate anti-clockwise in the northern hemisphere and clockwise in the southern hemisphere?\n\n(A) Due to the Earth rotating from East to West\n(B) Due to the different ratios of land to water area between the two hemispheres\n(C) Due to the Moon's orbit being inclined by $5^\\circ$ above the ecliptic giving it more influence on the northern hemisphere\n(D) Due to the Coriolis Effect causing paths of particles to curve as they travel over the Earth's surface",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Why are there two tides every day?\n\n(A) The Moon causes the one at night and the Sun causes the one during the day\n(B) The Earth and Moon orbit a common centre of mass\n(C) The Moon is tidally locked to the Earth\n(D) Water waves can only travel around the Earth in 12 hours",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "A typical cheap handheld telescope has a diameter of $10\\,\\mathrm{cm}$, whilst ones for keen amateurs can have diameters of $40\\,\\mathrm{cm}$. How much greater light gathering power does the larger telescope have?\n\n(A) 2\n(B) 4\n(C) 8\n(D) 16",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Which of the following is not a zodiacal constellation, according to the astronomical definition?\n\n(A) Aquila\n(B) Aquarius\n(C) Ophiucus\n(D) Pisces\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2016-d1-q4-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "When observing from the UK, during which season is the Full Moon visible highest in the sky?\n\n(A) Spring\n(B) Summer\n(C) Autumn\n(D) Winter",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Given an overwhelmingly large piece of paper, with a thickness of $10\\,\\mu\\mathrm{m}$, approximately how many times do you need to fold it in half (theoretically!) for the thickness of the final stack to reach from Earth to the Sun ($1\\,\\mathrm{AU}$)?\n\n(A) 40\n(B) 50\n(C) 60\n(D) 70",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "At a latitude of $52^\\circ\\,\\mathrm{N}$ what is the altitude of Polaris above the horizon?\n\n(A) $38^\\circ$\n(B) $48^\\circ$\n(C) $52^\\circ$\n(D) $90^\\circ$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "\"Manhattanhenge\" is the name given to when, just before sunset or just after sunrise 4 times a year (twice for setting, and twice for rising), the Sun aligns with the east-west streets of the New York grid system. One of the setting dates this year was on 11th July. Which of these is another date you are likely to see the \"Manhattanhenge\" sunset?\n\n(A) 30th May\n(B) 30th June\n(C) 11th December\n(D) 11th January",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "You travel 100 miles South, 100 miles East and 100 miles North and arrive back where you started. Where are you? You are NOT at the North Pole.\n\n(A) South Pole\n(B) 100 Miles from the North Pole\n(C) 116 Miles from the South Pole\n(D) 200 Miles from the South Pole",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "On 5th September 2016, the Rosetta mission has finally found the Philae lander on Comet 67P/Churyumov–Gerasimenko. Considering that Philae ($1\\times1\\times1\\,\\mathrm{m}$) appeared in an image from the high-resolution camera (with $2048 \\times 2048$ pixels and field of view $2.2^\\circ \\times 2.2^\\circ$) as $25 \\times 25$ pixels, from what distance did Rosetta manage to image Philae?\n\n(A) $1.1\\,\\mathrm{km}$\n(B) $2.1\\,\\mathrm{km}$\n(C) $12.2\\,\\mathrm{km}$\n(D) $26.8\\,\\mathrm{km}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Question 11 Forces of Nature\n\nIn the BBC programme Forces of Nature, Brian Cox uses a Eurofighter Typhoon to try and overtake the spin of the Earth such that the setting Sun appears to rise instead.\n\n[The photograph is not reproduced here (its author is not credited in the paper). It is on page 6 of the official paper: https://www.bpho.org.uk/baao/Papers/AC/Astro_Challenge_2016.pdf]\n\na. By considering the circumference of the Earth at each point, and the length of a day, what speed in the air would the Eurofighter need to achieve for the Sun to appear stationary if it took off from:\n\ni. The equator\n\nii. Oxford (which has a latitude of about $52^\\circ$)\n\n[You can ignore the altitude of the fighter jet] [2 marks]\n\nb. A Eurofighter sets off from the equator just as the top edge of the Sun has gone below the horizon, and rapidly accelerates due west up to a speed of $500\\,\\mathrm{m\\,s^{-1}}$. Given that the Sun has an angular diameter of $0.5^\\circ$ as viewed from Earth, what is the minimum amount of time the fighter jet needs to fly for in order to see the whole of the Sun above the horizon? [3 marks]",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Question 12 Star Wars Rogue One\n\nThe new Star Wars film Rogue One concentrates on the creation of the first Death Star, which in one scene causes a total eclipse on the planet Scarif, where it is being built.\n\n[The film stills is not reproduced here (its author is not credited in the paper). It is on page 7 of the official paper: https://www.bpho.org.uk/baao/Papers/AC/Astro_Challenge_2016.pdf]\n\na. Assume the Death Star is being built in orbit around the Earth instead, but still causes a very brief total solar eclipse when it passes in front of the Sun. The Death Star has a diameter of $120\\,\\mathrm{km}$, and so by comparing it to the size and distance to the Sun, calculate the altitude it is being built at. How does that compare to the altitude of the International Space Station ($400\\,\\mathrm{km}$)? [3 marks]\n\nb. What will be its orbital period, assuming it moves in a circular orbit? [2 marks]",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Question 13 Saturn's Rings\n\nOne possible theory for why the gas giants have ring systems is that a small moon got too close to the parent planet. When the gravitational tidal forces (due to the difference between the strength of the planet's pull on the near and far sides of the moon) became greater than the gravitational forces holding the moon together, it was ripped apart. This minimum distance is called the \"Roche limit\", named after the French astronomer Edouard Roche who first calculated it. It is defined as when the gravitational force generated by the moon at its surface is equal to the tidal forces it experiences at that distance.\n\nConsider a spherical planet with mass $M$ and radius $R$, and a perfectly rigid spherical moon with mass $m$ and radius $r$, orbiting the planet in a circular orbit of radius $d$. For a small particle of mass $u$ on the surface of the moon, the gravitational and tidal forces it experiences will be\n\n$$F_{grav} = \\frac{Gmu}{r^2} \\qquad\\qquad F_{tidal} = \\frac{2GMur}{d^3}$$\n\na. By making these two expressions equal, derive an expression for the Roche limit, $d_{RL}$, purely in terms of $R$ and the uniform densities of the planet and the moon ($\\rho_P$ and $\\rho_m$ respectively) [4 marks]\n\nb. Use your formula to calculate the Roche limit of Saturn for a moon made of water ice ($\\rho_m = 930\\,\\mathrm{kg\\,m^{-3}}$), given that $M_{Saturn} = 5.68 \\times 10^{26}\\,\\mathrm{kg}$ and $R_{Saturn} = 60\\,270\\,\\mathrm{km}$ [2 marks]\n\nc. In practice, as a moon approaches the Roche limit it will start to deform and become more of an ellipsoid than a sphere, causing the tidal forces to increase, and so the Roche limit from our simple model is really a minimum radius. The opposite extreme would be to assume that both the planet and moon are made of a fluid, and so can deform without resistance (this works well when looking at things like stars in close binary systems). In that situation it can be shown that the equivalent formula for the Roche limit becomes\n\n$$d_{RL} \\approx 2.44\\,R \\left(\\frac{\\rho_M}{\\rho_m}\\right)^{\\frac{1}{3}}$$\n\nWork out this new maximum value for the Roche limit for water ice around Saturn. [1 mark]\n\nd. The inner edge of Saturn's rings (D ring) occurs at $1.11\\,R_{Saturn}$, and the outer edge of the A ring (the last main visible ring) is at $2.27\\,R_{Saturn}$. Do the rings of Saturn fall (roughly) between the two Roche limits calculated for the extreme cases of a perfectly rigid and a fluid moon made of water ice? [1 mark]\n\ne. Edouard Roche was one of the first scientists to suggest the destruction of a moon (which he named Veritas) as a source of Saturn's rings. Assume that it used to orbit in what is now the Cassini Division (an apparent gap in the rings at around $2\\,R_{Saturn}$), and that the fluid Roche limit was most relevant in this case. Given that the mass of the rings is $3.0 \\times 10^{19}\\,\\mathrm{kg}$, estimate the radius of Veritas. [2 marks]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2016-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Question 14 Nearest exoplanet discovered\n\nOn 24th August 2016, astronomers discovered a planet orbiting the closest star to the Sun, Proxima Centauri, situated $4.22$ light years away, which fulfils a long-standing dream of science-fiction writers: a world that is close enough for humans to send their first interstellar spacecraft.\n\nAstronomers have noted how the motion of Proxima Centauri changed in the first months of 2016, with the star moving towards and away from the Earth, as seen in the figure below. Sometimes Proxima Centauri is approaching Earth at $5\\,\\mathrm{km\\,hour^{-1}}$ – normal human walking pace - and at times receding at the same speed. This regular pattern of changing radial velocities caused by an unseen planet, which they named Proxima Centauri B, repeats and results in tiny Doppler shifts in the star's light, making the light appear slightly redder, then bluer.\n\na. From the radial velocity curve above, determine the period of the planet around Proxima Centauri. [1 mark]\n\nb. Proxima Centauri is a red dwarf star, unlike our Sun, with a mass of only $0.12\\,M_\\odot$. What is the semi-major axis of the planet's orbit in AU? [1 mark]\n\nc. Assuming that the orbit of Proxima Centauri B is circular, what is the planet's orbital velocity? [1 mark]\n\nd. By considering that the total linear momentum of the star-planet system in the centre of mass frame is zero, estimate the minimum mass of the planet in terms of Earth masses. Why is this a minimum for the mass of the planet? [3 marks]\n\ne. Using a simple approximation, the equilibrium temperature of a planet can be calculated as\n\n$$T_{Planet} = T_{Star}\\sqrt{\\frac{R_{Star}}{2d}}$$\n\nwhere $d$ is the distance between the star and the planet. Given that the astronomers discovered that the orbit of the planet is in fact an ellipse with an eccentricity of $0.35$, and that the star has a surface temperature of $3000\\,\\mathrm{K}$ and a radius of $0.14\\,R_\\odot$, what are the minimum and maximum equilibrium temperatures of Proxima Centauri B?\n\nComment on whether or not the planet is in the habitable zone of Proxima Centauri.\n\n[The habitable zone is the band around a star where a planet can have water on its surface in liquid form, at normal pressure.] [3 marks]\n\nf. Comment on the prospects of studying the planet directly, during your lifetime, using robotic space probes. [1 mark]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2016-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "In 2015, physicists at the Laser Interferometer Gravitational-Wave Observatory (LIGO) announced the first-ever observation of gravitational waves. What triggered the pulse?\n\n(A) Two neutron stars colliding\n(B) Two black holes colliding\n(C) A star going supernova\n(D) A gamma ray burst",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "In which constellation would you find the centre of the Milky Way?\n\n(A) Ophiucus\n(B) Coma Berenices\n(C) Sagittarius\n(D) Scorpius",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "What is the approximate average thickness of Saturn's rings?\n\n(A) $10\\,\\mu\\mathrm{m}$\n(B) $10\\,\\mathrm{mm}$\n(C) $10\\,\\mathrm{m}$\n(D) $10\\,\\mathrm{km}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Pluto has roughly the same surface area as which country?\n\n(A) Australia\n(B) China\n(C) USA\n(D) Russia",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "In the video game Halo, players are able to move around on the inner edge of a ring structure, which has a radius of $5000\\,\\mathrm{km}$. Roughly how many rotations per (Earth) day would the ring need to achieve in order for the players' characters to experience Earth-like gravity whilst walking around?\n\n(A) 15\n(B) 17\n(C) 19\n(D) 21",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "What is the declination of the Sun on the Winter solstice?\n\n(A) $+45^\\circ$\n(B) $+23.5^\\circ$\n(C) $0^\\circ$\n(D) $-23.5^\\circ$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which of the following cities will experience the longest day during June?\n\n(A) Edinburgh (longitude = $3.2^\\circ$ W, latitude = $56.0^\\circ$ N)\n(B) Rome (longitude = $12.5^\\circ$ E, latitude = $41.9^\\circ$ N)\n(C) Nairobi (longitude = $36.8^\\circ$ E, latitude = $1.3^\\circ$ S)\n(D) Sydney (longitude = $58.4^\\circ$ W, latitude = $34.6^\\circ$ S)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "If a planet orbits the Sun with a semi-major axis of $4\\,\\mathrm{AU}$, what is the period of its orbit?\n\n(A) 4 years\n(B) 8 years\n(C) 12 years\n(D) 64 years",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Two light sources, A and B, emitting their light isotropically (i.e. equally in all directions) are placed at distance $r$ and $2r$ respectively from a detector, which shows they have the same apparent brightness (i.e. $b_A/b_B = 1$). If A is moved to $2r$ and B is moved to $3r$, what is the new ratio of apparent brightness $b'_A/b'_B$?\n\n(A) $2/3$\n(B) $4/9$\n(C) $3/4$\n(D) $9/16$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Light source A from the previous question is returned to a distance of $r$ from the detector. How far away should it now be moved to appear 5 magnitudes fainter?\n\n(A) $5r$\n(B) $10r$\n(C) $50r$\n(D) $100r$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Day of the Equinox\n\nThe word 'equinox' comes from the Latin for \"equal night\", and typically people assume it's the time of year when day and night are equal in length (i.e. 12 hours each), but that's not strictly true - in fact the centre of the solar disc spends 12 hours above the horizon (see Fig 1), but sunrise and sunset times are measured from when the very top of the Sun first appears, and when it finally disappears respectively.\n\nFigure 1: The motion of the Sun during the 12 hours of an equinox.\n\n(a) By working out the angular radius of the Sun as seen from the Earth, work out how many extra minutes of daylight you get from this effect. [3]\n\n(b) Since the atmosphere has a refractive index just slightly greater than 1, this has an influence too, meaning that when the centre of the solar disc appears to be just at the horizon, it is in fact $0.6^\\circ$ below the horizon. Combining this with the previous effect, calculate the total number of minutes longer than 12 hours a day is on an equinox. [2]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2017-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Stellar Collapse\n\nStar formation begins when dense clumps within giant molecular clouds, called diffuse nebulae, begin to collapse as their gravity exceeds the pressure from the temperature of the gas. For much of the collapse the clump remains transparent and so can radiate away the energy of the collapse. Consequently the clump stays at a very constant temperature (until a protostar begins to form at the core, when the temperature does rise rapidly as the gas becomes opaque), and so this part of the collapse happens essentially in freefall. This means it can happen rather fast (by astronomical timescales!).\n\nFigure 2: Left: Orion in visible light. Right: With radio detections of giant molecular clouds superimposed.\n\nConsider one of the very dense clumps within a nebula. Assume it is spherical with an initial radius of $r_0$, and begins to collapse at time $t = 0$, until it has shrunk to radius $r$ by some time $t$ later. If the initial density of this clump, $\\rho_0$, is uniform everywhere in the sphere (called a homologous collapse) then we can describe its collapse with the following formulae:\n\n$$\\theta + \\frac{1}{2}\\sin 2\\theta = \\left(\\frac{8\\pi G\\rho_0}{3}\\right)^{1/2} t \\quad\\text{where}\\quad \\frac{r}{r_0} = \\cos^2\\theta$$\n\n(a) The duration of the freefall is $t_{\\mathrm{ff}}$, and by the end of that part of the collapse $r \\ll r_0$. Using the above equations derive an expression for $t_{\\mathrm{ff}}$ in its simplest form. What do you notice about your formula? [Note: $\\theta$ is in radians] [3]\n\n(b) If the density of the clump is $5.0 \\times 10^{-16}\\,\\mathrm{kg\\,m^{-3}}$, calculate a value for $t_{\\mathrm{ff}}$. Give you answer in years. [1]\n\n(c) Draw what you expect a graph of $r$ against $t$ to look like. [1]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2017-d2-q2-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Solar Wind\n\nFrom the upper parts of the Sun's corona comes a stream of charged particles called the solar wind, meaning the Sun is slowly losing some of its mass (although the effect is negligible compared to the mass loss in nuclear fusion). The particles travel at supersonic speeds until the pressure from interstellar space causes their speed to drop to subsonic speeds instead - this transition is called the termination shock, and has been explored by the two Voyager probes as they leave the solar system.\n\nFigure 3: Left: A demonstration of a termination shock formed with water flowing from a tap into a sink. Right: The Voyager spacecraft crossing the termination shock of the Solar System.\n\n(a) By considering the solar wind to be radiated equally in all directions as a spherical shell, derive a formula for the rate of mass lost by the Sun, $\\Delta M/\\Delta t$, given the density, $\\rho$, and speed, $v$, of the solar wind at a given distance $r$. [2]\n\n(b) At the orbit of the Earth, the solar wind is measured to have a density of $7\\ \\mathrm{protons\\ cm^{-3}}$ and to be travelling at $500\\,\\mathrm{km\\,s^{-1}}$. Calculate $\\Delta M/\\Delta t$, giving your answer in units of $\\mathrm{M_\\odot\\,year^{-1}}$. [2]\n\n(c) As the solar wind moves further from the Sun its speed increases (at an ever decreasing rate), until it asymptotes at a speed, $u_\\infty$, equal to the escape velocity, $v_{\\mathrm{esc}}$, of the Sun. Given that $v_{\\mathrm{esc}} = \\sqrt{2GM/R}$ for an object with radius $R$ and mass $M$, calculate the escape velocity of the Sun. Give your answer in $\\mathrm{km\\,s^{-1}}$. [1]\n\n(d) At the termination shock boundary the particles slow down from their (supersonic) $u_\\infty$ to a much slower (subsonic) speed. Another way of defining this boundary is that it is where the pressure of the interstellar medium, $P_{\\mathrm{ISM}}$, is equal to the kinetic energy density (i.e. KE per unit volume) of the gas. If $P_{\\mathrm{ISM}}$ is estimated to be $10^{-13}\\,\\mathrm{Pa}$, use your values of $u_\\infty$ and $\\Delta M/\\Delta t$ to calculate an estimate for the distance to the termination shock. Give your answer in AU. [4]\n\n(e) Voyager 1 detected the termination shock at a distance of $94\\,\\mathrm{AU}$, whilst Voyager 2 detected it at a distance of $84\\,\\mathrm{AU}$. What does this tell us about the shape of the boundary? [1]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2017-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Double Planet\n\nWhen two objects of unequal mass orbit around each other, they both orbit around a barycentre - this is the name given to the location of the centre of mass of the system. The masses of both objects, and the distance between their centres, affects the position of their barycentre. Imagine two objects, Object 1 and Object 2, with masses $m_1$ and $m_2$ respectively, and the average distance between the centre of both objects is $a$, then the average distance from the centre of Object 1 to the barycentre, $r$, is given by the formula:\n\n$$r = a\\,\\frac{m_2}{m_1 + m_2}$$\n\n(a) Verify that the barycentre of the Sun-Jupiter system lies outside the Sun (i.e. $r > \\mathrm{R}_\\odot$), given that the mass of Jupiter is $1.90 \\times 10^{27}\\,\\mathrm{kg}$ and it is on average $5.20\\,\\mathrm{AU}$ from the Sun. [2]\n\nFigure 4: The relative positions of Pluto, Charon and the system's barycentre.\n\n(b) One of the most famous examples of a system with the barycentre lying outside the larger object is the Pluto-Charon system (see Fig 4), which is why many considered it to be a double-planet long before it was reclassified as a dwarf planet. Given the barycentre of the system is at $1.83\\,\\mathrm{R_{Pluto}}$ (where $\\mathrm{R_{Pluto}} = 1187\\,\\mathrm{km}$) and the average separation between Pluto and Charon (as measured from centre to centre) is $19\\,570\\,\\mathrm{km}$, calculate the ratio of their masses (i.e. $m_{\\mathrm{Pluto}}/m_{\\mathrm{Charon}}$). [3]\n\n(c) Some have claimed that a double planet should be distinguished from a planet and large moon when a system fulfils the criterion $r > R_1$. The Earth-Moon system does not currently satisfy that condition for a double planet despite the Moon being rather large relative to the Earth, but the Moon is slowly moving away from the Earth at roughly $4\\,\\mathrm{cm}$ per year. Assuming this rate stays constant, calculate the number of years until $r = \\mathrm{R_E}$. [Average distance between centres of Earth and Moon = $384\\,400\\,\\mathrm{km}$, and the Earth has $83.1$ times the mass of the Moon.] [3]\n\n(d) The Moon's orbit is not quite circular - it is in fact an ellipse with an eccentricity of $0.055$. Will this mean your answer to part (c) is an overestimate or an underestimate? Explain your reasoning. [2]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2017-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "For a satellite in a circular orbit around the Earth, which of the arrows in the figure below describe the direction of the velocity and the resultant force?\n\n(A) Velocity = 1, Resultant force = 1\n(B) Velocity = 1, Resultant force = 2\n(C) Velocity = 2, Resultant force = 1\n(D) Velocity = 3, Resultant force = 4\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d1-q1-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The tail of a comet\n\n(A) is gas and dust pulled off the comet by the Sun's gravity\n(B) always points towards the Sun\n(C) is a trail behind the comet, pointing away from the Sun as the comet approaches it, and toward the Sun as the comet moves out of the inner Solar System\n(D) is gas and dust expelled from the comet's nucleus and blown outward by radiation pressure and solar wind",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Meteor showers are caused by\n\n(A) the breakup of asteroids that hit our atmosphere at predictable times\n(B) the Earth passing through the debris left behind by a comet as it moves through the inner Solar System\n(C) passing asteroids triggering auroral displays\n(D) nuclear reactions triggered by an abnormally large meteoritic particle entering the upper atmosphere",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Looking up into the UK sky at 10pm in late September, which of the following bright stars is NOT visible?\n\n(A) Deneb (Right ascension = $20^{\\mathrm{h}}\\,41^{\\mathrm{m}}$, declination = $+45.28^\\circ$)\n(B) Vega (Right ascension = $18^{\\mathrm{h}}\\,37^{\\mathrm{m}}$, declination = $+38.78^\\circ$)\n(C) Capella (Right ascension = $05^{\\mathrm{h}}\\,17^{\\mathrm{m}}$, declination = $+46.00^\\circ$)\n(D) Sirius (Right ascension = $06^{\\mathrm{h}}\\,45^{\\mathrm{m}}$, declination = $-16.72^\\circ$)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The three stars that make up Orion's belt are Alnitak, Alnilam and Mintaka, with apparent magnitudes, $m$, of $1.77$, $1.69$ and $2.23$ respectively. What is the ratio of the apparent brightnesses of the two brightest stars?\n\n(A) 0.655\n(B) 1.076\n(C) 1.528\n(D) 1.644\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d1-q5-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A comet is orbiting the Sun in an orbit with a semi-major axis of $5.0\\,\\mathrm{au}$ and an eccentricity, $e = 0.80$. Calculate its semi-minor axis, $b$.\n\n(A) $1.0\\,\\mathrm{au}$\n(B) $2.0\\,\\mathrm{au}$\n(C) $3.0\\,\\mathrm{au}$\n(D) $4.0\\,\\mathrm{au}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "What is the period of the comet from the previous question?\n\n(A) 2.1 years\n(B) 2.9 years\n(C) 5.2 years\n(D) 11.2 years",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "On the evening of 27th July 2018, there was a total lunar eclipse (where the Moon passes into the Earth's shadow). As viewed from Oxford, totality began whilst the Moon was below the horizon. Interestingly, moonrise was at 8:55pm, yet sunset was only at 9:01pm, so for 6 minutes both the fully eclipsed Moon and setting Sun were visible above the horizon. This very rare event is known as a selenelion. What is the explanation behind this seemingly impossible observation?\n\n(A) The Moon is in an orbit with a non-zero eccentricity\n(B) Prominences on the Sun at the time of the eclipse\n(C) The non-zero light travel time to cover the large distance between the Moon and the Earth\n(D) The effect of atmospheric refraction meaning the Sun and Moon only appear to be above the horizon",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Light from a star is split into a line spectrum of different colours. The line spectrum from the star is shown, along with the line spectra of some individual elements. Identify the elements present in the star.\n\n(A) Helium and hydrogen\n(B) Potassium and sodium and hydrogen\n(C) Hydrogen and sodium\n(D) Sodium and potassium\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d1-q9-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "'Oumuamua is an elongated interstellar comet. During an observation with a ground-based telescope whilst close to the Sun, the light curve displayed a sinusoidal variation in magnitude as shown below. If the comet is modelled as an ellipsoid with a shortest visible axis of $30\\,\\mathrm{m}$, use the light curve to determine the approximate size of the longest visible axis. Assume that the major axis lies in the plane along the line of sight.\n\n(A) $\\sim 60\\,\\mathrm{m}$\n(B) $\\sim 240\\,\\mathrm{m}$\n(C) $\\sim 960\\,\\mathrm{m}$\n(D) $\\sim 3840\\,\\mathrm{m}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d1-q10-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Neso and Mercury\n\nNeso is the outermost moon of Neptune, and is notable for being the moon with the greatest known orbital distance from its planet, corresponding to a period of over 26 Earth years. At its furthest point (apoapsis), it is further from Neptune than Mercury gets from the Sun, meaning it is close to the limit of being held by Neptune's gravity (see Figure 1).\n\nFigure 1: Plan view of Neptune's outermost satellite orbits. Neptune is represented by the black dot at the centre. The green orbit corresponds to Nereid, the two in blue are the prograde orbits of Sao and Laomedeia, and the red are the retrograde orbits of Halimede, Psamathe and Neso (bottom right). The dotted circle shows the theoretical outer limit of stability for Neptune satellites. Taken from Shepperd et al. (2006).\n\nOrbital data about Neso and Mercury are summarised below:\n\n$$\\begin{array}{l|cc} & \\text{Mercury} & \\text{Neso} \\\\ \\hline \\text{Semi-major axis, } a\\ (\\times 10^9\\,\\mathrm{m}) & 57.909 & 49.285 \\\\ \\text{Eccentricity, } e & 0.2056 & 0.5714 \\\\ \\text{Orbital period, } T\\ (\\text{Earth days}) & 87.97 & 9740.73 \\end{array}$$\n\n(a) Given that the apoapsis of an elliptical orbit can be calculated as $r_{\\mathrm{ap}} = a(1+e)$, verify that the apoapsis of Neso's orbit is greater than that of Mercury's. [1]\n\n(b) Use the orbital data to work out the ratio of Neptune's mass to the Sun's, $M_{\\mathrm{Nep}}/M_\\odot$. [3]\n\n(c) Hence work out the mass of Neptune, $M_{\\mathrm{Nep}}$. [1]\nImage credit: Shepperd et al. (2006)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Cosmic Microwave Background\n\nThe cosmic microwave background (CMB) is measured today to have an almost perfectly uniform temperature of $T_0 = 2.725\\,\\mathrm{K}$. The temperature of the CMB at any redshift can be calculated using $T = T_0(1+z)$ where $z$ is the redshift. During the early expansion of the Universe, the temperature was high enough to ionize the hydrogen atoms filling the universe and make the universe opaque. Once the temperature dropped below $3000\\,\\mathrm{K}$ the universe became transparent and the CMB was emitted in a process known as photon decoupling.\n\nFigure 2: Left: The CMB has been measured to have an almost perfect black-body spectrum. Right: The Planck satellite was launched to measure the tiny deviations from a perfect black-body. This is the map of the sky from their final data release from July 2018.\n\nThe relative size of the Universe, called the scale factor $a$, varies with redshift as $a = a_0(1+z)^{-1}$, whilst in a matter dominated universe (a valid assumption after the CMB was emitted) the scale factor varies with time $t$ as $a \\propto t^{2/3}$.\n\n(a) If the scale factor today is defined to be $a_0 \\equiv 1$, calculate the age of the Universe when the CMB was emitted. [Current age of the Universe $t_0 = 13.8\\,\\mathrm{Gyr}$.] [3]\n\n(b) What was the temperature of the CMB when the Earth formed $4.5\\,\\mathrm{Gyr}$ ago? [2]\nImage credit: NASA/WMAP Science Team (left); ESA/Planck Collaboration (right)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d2-q2-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Iron Planet\n\nGiven the mass and radius of an exoplanet we can determine its likely composition, since the denser the material the smaller the planet will be for a given mass (see Figure 3). At a minimum orbital distance, called the Roche limit, tidal forces will cause a planet to break up, so very short period exoplanets place meaningful constraints on their composition as they must be very dense to survive in that orbit. The most extreme variant is called an 'iron planet', as it is made of iron with little or no rocky mantle ($\\gtrsim 80\\%$ iron by mass). The exoplanet KOI 1843.03 has the shortest known orbital period of a little over 4 hours, so is a potential candidate to be an iron planet.\n\nFigure 3: Left: Comparisons of sizes of planets with different compositions [Marc Kuchner / NASA GSFC]. Right: An artist's impression of what an extreme iron planet (almost $\\sim 100\\%$ iron) might look like.\n\nThe Roche limiting distance, $a_{\\min}$, for a body comprised of an incompressible fluid with negligible bulk tensile strength in a circular orbit about its parent star is\n\n$$a_{\\min} = 2.44\\,R_\\star \\left(\\frac{\\rho_\\star}{\\rho_p}\\right)^{1/3},$$\n\nwhere $R_\\star$ is the radius of the star, $\\rho_\\star$ is the density of the star and $\\rho_p$ is the density of the planet. Over the mass range $0.1\\,M_E - 1.0\\,M_E$ the mass-radius relation for pure silicate and pure iron planets is approximately a power law and can be described as\n\n$$\\log_{10}\\left(\\frac{R}{R_E}\\right) = 0.295\\,\\log_{10}\\left(\\frac{M}{M_E}\\right) + \\alpha\\,,$$\n\nwhere $\\alpha = 0.0286$ in the pure silicate case and $\\alpha = -0.1090$ in the pure iron case.\n\n(a) Derive a formula for the period of an exoplanet orbiting at the Roche limit, and hence show it is dependent only on the variable $\\rho_p$ (i.e. independent of the properties of the parent star). [2]\n\n(b) The exoplanet KOI 1843.03 is measured (from transit lightcurves) to have a radius of $0.61\\,R_E$. Calculate the minimum period for the exoplanet in the pure silicate and pure iron cases. Give your answer in hours. [6]\n\n(c) The measured period is $0.1768913$ days. If it is only made of iron and silicate, estimate the minimum percentage of iron, and hence conclude if it is an example of an iron planet. [2]\nImage credit: Marc Kuchner / NASA GSFC (left panel)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "GPS and Relativity\n\nSpecial Relativity (SR) tells us that two observers will disagree about the duration of a time interval measured by each one's clock if one is moving at speed $v$ relative to the other, a phenomenon called time dilation. General Relativity (GR) tells us that gravitational fields dilate time too. This has an impact on satellites, since they travel at high orbital speeds (slowing down their clocks relative to the surface) but due to their altitude they are in a weaker gravitational field (speeding up their clocks relative to the surface). Which effect is dominant varies with orbital radius. Global Positioning System (GPS) satellites must compensate for this effect, since the satellites rely on accurate measurements of the time between sending and receiving a radio signal.\n\nFigure 4: A scale diagram of the positions of the orbits for the International Space Station (ISS), GPS satellites and geostationary satellites, along with their orbital periods\n\nIn SR, time dilation can be calculated with\n\n$$t' = \\gamma t_0 \\quad\\text{where}\\quad \\gamma = \\frac{1}{\\sqrt{1 - \\frac{v^2}{c^2}}} \\quad\\text{so}\\quad \\Delta t_{\\mathrm{SR}} = t_0 - t' = (1-\\gamma)t_0\\,,$$\n\nwhere $t_0$ is the time measured by the moving clock, $t'$ is the time measured by the observer, $c$ is the speed of light and $v$ is the speed of the object. A negative $\\Delta t$ indicates that the clocks are passing time slower relative to the observer, whilst a positive indicates they are passing quicker.\n\n(a) GPS satellites have a period of exactly half a day. Use this to determine their orbital speed and hence show that for them $\\Delta t_{\\mathrm{SR}} \\approx -7\\,\\mu\\mathrm{s}$ when $t_0 = 1$ day. [3]\n\nIn GR, the overall effect (taking into account both the orbital motion and changing gravitational field strength) can be calculated by considering the measurements of time passing on the surface of the Earth and on the satellite as taken by an observer infinitely far away from Earth (so outside the gravitational field). It can be shown that\n\n$$\\Delta t_{\\mathrm{overall}} = (\\Gamma_{\\mathrm{GPS}} - \\Gamma_{\\mathrm{E}})\\,t_0 \\quad\\text{where}\\quad \\Gamma_{\\mathrm{GPS}} = \\sqrt{1 - \\frac{3GM_E}{a_{\\mathrm{GPS}}c^2}} \\quad\\text{and}\\quad \\Gamma_{\\mathrm{E}} = \\sqrt{1 - \\frac{2GM_E}{R_Ec^2}}\\,.$$\n\n(b) Given $a_{\\mathrm{GPS}}$ is the radius of the GPS satellite's orbit, calculate $\\Delta t_{\\mathrm{overall}}$ when $t_0 = 1$ day. Give your answer in $\\mu\\mathrm{s}$ and state the significance of the sign. [3]\n\n(c) Hence calculate the daily offset in GPS positions if relativity was not taken into account. [1]\n\n(d) Sketch how $\\Delta t_{\\mathrm{overall}}$ varies with orbital radius, $r$, from $r = R_E$ (near the ISS) to $r = 7R_E$ (near geostationary satellites), clearly indicating any important points. [3]\n\n[Hint: You may find the binomial approximation useful: $(1+x)^n \\approx 1 + nx$ when $|x| \\ll 1$]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2018-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The image below was released in April 2019 by the Event Horizon Telescope collaboration and is considered to be one of the most significant astronomical images ever made. What is it of?\n\n(A) A supernova\n(B) A planetary nebula\n(C) A black hole\n(D) A quasar\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2019-d1-q1-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Where on the Moon did astronauts walk in July 1969?\n\n(A) Mare Serenitatis\n(B) Mare Tranquillitatis\n(C) Mare Imbrium\n(D) Mare Nubium",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The Chandra X-ray Observatory celebrates 20 years of operation this year, and was 100 times more sensitive than previous X-ray telescopes when it was launched. All X-ray telescopes have either been space-borne or operate in near-space environments. This is because:\n\n(A) X-rays cannot penetrate the Earth's atmosphere all the way to the ground\n(B) on the ground there is too much interference from medical X-rays\n(C) it is dangerous to be close to an X-ray telescope so it must be highly remote from human life\n(D) the resolution of the telescope would be too poor for astronomical observations from the ground",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Looking up into the UK night sky in late September, which of the following bright stars rises first?\n\n(A) Aldebaran (Right ascension = $04^{\\mathrm{h}}\\,36^{\\mathrm{m}}$, declination = $+16.51^\\circ$)\n(B) Rigel (Right ascension = $05^{\\mathrm{h}}\\,15^{\\mathrm{m}}$, declination = $-8.20^\\circ$)\n(C) Procyon (Right ascension = $07^{\\mathrm{h}}\\,39^{\\mathrm{m}}$, declination = $+5.23^\\circ$)\n(D) Sirius (Right ascension = $06^{\\mathrm{h}}\\,45^{\\mathrm{m}}$, declination = $-16.72^\\circ$)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "In May 1919 the British astronomers Frank Watson Dyson and Arthur Stanley Eddington organised for two teams to photograph a total solar eclipse, one from the West African island of Principe and the other from the Brazilian town of Sobral. Which aspect of a new scientific theory were their observations seen as decisive evidence for?\n\n(A) The bending of light close to an object as predicted by Einstein's general relativity\n(B) The existence of quantised electron energy levels as predicted by Bohr's model of the atom\n(C) The Sun is undergoing nuclear fusion in its core as predicted by Eddington\n(D) The solar corona has a strong magnetic field as predicted by Maxwell's equations",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "An observer in the UK sees a full moon in the constellation of Capricorn. What time of year is it?\n\n(A) Spring\n(B) Summer\n(C) Autumn\n(D) Winter",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Earth's moon has a radius of $1737\\,\\mathrm{km}$ and Titan (one of Saturn's moons) has a radius of $2576\\,\\mathrm{km}$. At the surface, their gravitational field strengths, $g$, are $1.63\\,\\mathrm{N\\,kg^{-1}}$ and $1.35\\,\\mathrm{N\\,kg^{-1}}$ respectively. Determine the ratio of masses, $M_{\\mathrm{Titan}}/M_{\\mathrm{Moon}}$, given $g \\propto M/R^2$.\n\n(A) 1.23\n(B) 1.79\n(C) 1.82\n(D) 2.66",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "The One-Mile Telescope is a radio telescope just outside Cambridge that has three dishes that can be spread out up to one mile ($= 1.6\\,\\mathrm{km}$) apart. Two of the dishes are fixed, whilst one can move along an $800\\text{-m}$ set of former railway tracks. In order for the tracks to be perfectly flat, how much did they need to raise one end to compensate for the curvature of the Earth?\n\n(A) $5\\,\\mathrm{cm}$\n(B) $10\\,\\mathrm{cm}$\n(C) $15\\,\\mathrm{cm}$\n(D) $20\\,\\mathrm{cm}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "There are approximately 450 geostationary satellites currently in orbit. They have an orbital period of 1 day and orbit in the plane of the equator, so are therefore always directly above the same spot. Assuming circular orbits and an equidistant arrangement, what is the distance between two geostationary satellites?\n\n(A) $560\\,\\mathrm{km}$\n(B) $570\\,\\mathrm{km}$\n(C) $580\\,\\mathrm{km}$\n(D) $590\\,\\mathrm{km}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "On the 1st January 2019 the New Horizons probe (having successfully flown by Pluto in 2015) had an encounter with the Kuiper belt object Ultima Thule, making it the most distant object ever visited by a spacecraft. At the time it was $43.4\\,\\mathrm{au}$ from the Sun. Given the apparent magnitude of the Sun from the Earth is $-26.74$, what is the apparent magnitude of the Sun from Ultima Thule?\n\n(A) $-18.25$\n(B) $-18.35$\n(C) $-18.45$\n(D) $-18.55$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Mercurian Days\n\nMercury is the innermost of the Solar System's planets and so is most influenced by gravitational interactions with the Sun, tying its rotational period to its orbital period in a similar way to the tidal locking between the Moon and the Earth. It orbits the Sun in a $3:2$ resonance, meaning that it rotates on its axis three times for every two orbits of the Sun.\n\nFigure 1: True colour image of Mercury taken by the probe MESSENGER after its closest approach in 2008.\n\nMercury has an orbital period of 88 Earth days and a radius of $2440\\,\\mathrm{km}$, and spins in the same direction as it orbits (both are anti-clockwise as viewed from high above the Sun).\n\n(a) Thinking carefully about the geometry of the situation, calculate the length of a solar day as observed on Mercury (i.e. the length of time from one noon to the next). Hint: you should find it is longer than a Mercurian year. [2]\n\n(b) Hence calculate the speed an astronaut would need to move at whilst travelling along its equator in order to keep the Sun in the same position in the sky. Assume Mercury has no axial tilt, and give your answer in $\\mathrm{km\\,h^{-1}}$. [3]\nImage credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2019-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Age of the Universe\n\nA consequence of the expansion of the Universe is that galaxies appear to be moving away from us, and the further they are away the quicker they seem to be moving. Edwin Hubble showed that if the expansion was uniform in all directions then the relationship can be expressed as $v = H_0 d$ where $v$ is the recessional velocity, $d$ is the distance to the galaxy, and $H_0$ is called the Hubble constant. His original compilation of this data from his 1929 paper is shown in Figure 2.\n\nFigure 2: The original plot of recessional velocity (based upon redshifts) given in $\\mathrm{km\\,s^{-1}}$ (despite the incorrect axes labels) and distances given in Mpc ($= 10^6\\,\\mathrm{pc}$) to 32 nearby galaxies. The solid line shows the best fit to the individual data points.\n\nWhilst the measured redshifts used to derive the values of $v$ are largely consistent with the modern values, the distances are considerably different from the ones we accept today. Even so, we can repeat the analysis he did to get a rough value for the age of the Universe, despite it being rather different from our current estimates.\n\n(a) Making full use of the graph, calculate the value of $H_0$, giving your answer in units of $\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$. [2]\n\n(b) The age of the Universe, $t$, is related to $H_0$ by $t = kH_0^n$ where $k$ is a unitless numerical factor. By considering the dimensions of $H_0$ in SI units, find a value for $n$ and, given $k = 1$, calculate $t$ from your value of $H_0$. Give your answer in Gyr ($= 10^9$ years). [3]\nImage credit: Hubble (1929)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2019-d2-q2-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Stellar Nuclear Fusion\n\nMain sequence stars fuse hydrogen atoms to form helium in their cores. About $90\\%$ of the stars in the Universe, including the Sun, are main sequence stars. These stars can range from about a tenth of the mass of the Sun to up to 200 times as massive. The main source of energy in main sequence stars is from nuclear fusion. The mass of one hydrogen nucleus is $m_{\\mathrm{H}} = 1.674 \\times 10^{-27}\\,\\mathrm{kg}$, and the mass of one helium nucleus is $m_{\\mathrm{He}} = 6.649 \\times 10^{-27}\\,\\mathrm{kg}$.\n\nFigure 3: Left: The proton–proton chain reaction is one of two known sets of nuclear fusion reactions by which stars convert hydrogen to helium. It dominates in stars with masses less than or equal to that of the Sun's, and involves a net change of four hydrogen nuclei becoming one helium nucleus. Right: Only the core of a main sequence star will undergo nuclear fusion due to the higher temperature than the surrounding hydrogen shell.\n\n(a) By considering the difference in mass between the net inputs and outputs in the proton-proton chain, how much energy is produced in this reaction? Hint: you will need to use Einstein's most famous equation. [1]\n\n(b) Calculate the number of hydrogen nuclei that must fuse to form helium every second to provide the measured solar luminosity, and the percentage of hydrogen mass per reaction that is converted into energy via fusion. [2]\n\n(c) The Sun is composed of about $71\\%$ hydrogen, $27\\%$ helium and some heavier elements. However, only $13\\%$ of the hydrogen is available for hydrogen fusion in the core. The rest remains in layers of the Sun where the temperature is too low for fusion to occur. Use these figures and the answers to previous questions to calculate the lifetime in years of hydrogen fusion in the Sun (called its main sequence lifetime), assuming the Sun's luminosity remains constant. [3]\n\n(d) For main sequence stars the luminosity scales with the mass as $L \\propto M^{3.5}$. Consider a binary star system with two stars separated by $9.1\\,\\mathrm{au}$ and an orbital period of $3.83$ years. If the stars are unequal in mass, with one being three times heavier than the other, and assuming similar structures to the Sun, estimate the main sequence lifetime of the larger star. [4]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2019-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Life in the TRAPPIST-1 System\n\nIn February 2017 the astronomical world was very excited by the announcement of the discovery of seven exoplanets similar in size to Earth orbiting around the ultra-cool red dwarf star TRAPPIST-1, found only $12.14\\,\\mathrm{pc}$ away. Whilst they are much closer to their star than Mercury is to the Sun, since the star is considerably cooler it means that three of them (planets d, e and f) are in the habitable zone of the star (defined as where liquid water could exist on the surface).\n\nFigure 4: A size comparison of the planets of the TRAPPIST-1 system, lined up in order of increasing distance from their host star. The planetary surfaces are portrayed with an artist's impression of their potential surface features, including water, ice, and atmospheres.\n\nData about the system is below:\n\n$$\\begin{array}{l|c|c|c} & \\text{Mass} / M_E & \\text{Radius} / R_E & \\text{Orbital Period / Earth days} \\\\ \\hline \\text{TRAPPIST-1b} & 1.02 & 1.127 & 1.511 \\\\ \\text{TRAPPIST-1c} & 1.16 & 1.100 & 2.422 \\\\ \\text{TRAPPIST-1d} & 0.30 & 0.788 & 4.050 \\\\ \\text{TRAPPIST-1e} & 0.77 & 0.915 & 6.099 \\\\ \\text{TRAPPIST-1f} & 0.93 & 1.052 & 9.206 \\\\ \\text{TRAPPIST-1g} & 1.15 & 1.154 & 12.354 \\\\ \\text{TRAPPIST-1h} & 0.33 & 0.777 & 18.768 \\end{array}$$\n\nThe star has a mass of $0.089\\,M_\\odot$, radius $0.121\\,R_\\odot$, luminosity $5.22 \\times 10^{-4}\\,L_\\odot$ and effective surface temperature of $2511\\,\\mathrm{K}$. Assume the planets orbit in circular, coplanar orbits.\n\nFor black-body radiation (which is a good approximation for a stellar spectrum), the modal wavelength in the spectrum (in terms of intensity), $\\lambda_{\\max}$, is related to the effective temperature, $T$, through Wien's displacement law,\n\n$$\\lambda_{\\max} T = 2.90 \\times 10^{-3}\\,\\mathrm{m\\,K}\\,.$$\n\nThe smallest angular width, $\\theta_{\\min}$, in radians that a telescope can resolve is limited by diffraction (ignoring the effects of the atmosphere). For a telescope of aperture diameter $D$, operating at wavelength $\\lambda$, it can be shown that\n\n$$\\theta_{\\min} = \\frac{1.22\\lambda}{D}\\,.$$\n\n(a) Verify that the central star, as viewed from planet d, is of comparable brightness (i.e. intensity, measured in $\\mathrm{W\\,m^{-2}}$) to the Sun as viewed from Earth, and hence determine the apparent magnitude of the star. [The apparent magnitude of the Sun as viewed from Earth is $-26.74$] [5]\n\n(b) Assuming life developed on both planets d and f, calculate the size of telescope an alien on planet f would need to be able to resolve a city $20\\,\\mathrm{km}$ across on planet d when they are at their closest in their orbits. Is such a telescope feasible? [Assume their eyes have evolved to operate around the modal wavelength of the star.] [5]\n\n[Hint: You may find the small angle approximation useful: $\\tan x \\approx x$ when $|x| \\ll 1$ and in radians. A radian is a measure of angle, and there are $2\\pi$ radians in a circle (i.e. $2\\pi$ radians $= 360^\\circ$).]\nImage credit: NASA/R. Hurt/T. Pyle\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2019-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The year 1990 held many exciting events in astronomy. Which of the following did not celebrate its 30th anniversary this year?\n\n(A) The launch of the Hubble Space Telescope, part of NASA's 'Great Observatories' programme\n(B) The most distant photo ever taken of the Earth by the probe Voyager 1 from $40.5\\,\\mathrm{au}$, nicknamed the 'Pale Blue Dot' by Carl Sagan\n(C) The arrival at Venus of the Magellan probe, where it used radar to create the highest resolution maps we have of the surface of the planet\n(D) ESA's Giotto probe passing within $600\\,\\mathrm{km}$ of the nucleus of Halley's Comet, taking our best photos of this famous object",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Which well-known star dropped in brightness by $40\\%$ between October 2019 and April 2020, leading to speculation it may be about to go supernova?\n\n(A) Aldebaran\n(B) Antares\n(C) Arcturus\n(D) Betelgeuse",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "A very strong argument for the existence of dark matter is:\n\n(A) the existence of a supermassive black hole at the centre of most large galaxies\n(B) the shape of the rotation curve of spiral galaxies\n(C) the detection of neutrino emission from Type II supernovae\n(D) that almost all galactic spectra are redshifted",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "The Ring Nebula, M57, is surrounded by thin shells of out-flowing material, the outermost (and faintest) of which is measured to have an angular diameter of 230 arcseconds (where 1 arcsecond = 1/3600th of a degree). Given the nebula is $787\\,\\mathrm{pc}$ from Earth, estimate its radius.\n\n(A) $0.44\\,\\mathrm{pc}$\n(B) $0.88\\,\\mathrm{pc}$\n(C) $25\\,\\mathrm{pc}$\n(D) $50\\,\\mathrm{pc}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Which of these constellations is entirely south of the ecliptic?\n\n(A) Orion\n(B) Andromeda\n(C) Aquila\n(D) Ophiuchus",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "For an observer at a latitude of $52^\\circ$, which of these stars culminates with the highest altitude?\n\n(A) Kochab (declination = $74^\\circ$)\n(B) Capella (declination = $46^\\circ$)\n(C) Vega (declination = $38^\\circ$)\n(D) Pollux (declination = $28^\\circ$)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "On 21st March the Sun is in the constellation of Pisces. In which of these constellations would it be possible to find Venus? You are given that Venus has a circular orbit of radius $0.723\\,\\mathrm{au}$.\n\n(A) Aries\n(B) Leo\n(C) Libra\n(D) Gemini",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "When an exoplanet transits a star, the brightness of the star dims by $0.0557$ magnitudes. Let $R_P$ be the radius of the planet and $R_S$ be the radius of the star. What is the ratio $R_P/R_S$?\n\n(A) 0.00250\n(B) 0.224\n(C) 0.776\n(D) 0.998",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "The event horizon of a non-spinning, uncharged black hole can be thought of as a sphere with a radius equal to the Schwarzschild radius, $r_S = 2GM/c^2$ where $M$ is the mass of the black hole and $c$ is the speed of light. If the black hole at the centre of the Milky Way has a mass of $4.15 \\times 10^6\\,M_\\odot$, what is the approximate average density within the event horizon?\n\n(A) $\\sim 1\\,\\mathrm{kg\\,m^{-3}}$\n(B) $\\sim 10^3\\,\\mathrm{kg\\,m^{-3}}$\n(C) $\\sim 10^6\\,\\mathrm{kg\\,m^{-3}}$\n(D) $\\sim 10^9\\,\\mathrm{kg\\,m^{-3}}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "On 19th July 2020 the first Arab interplanetary mission was launched on its way to Mars, consisting of the Hope probe designed by the United Arab Emirates Space Agency. When it reaches Mars in February 2021 it will do a short burn at a distance of $49\\,400\\,\\mathrm{km}$ away from the surface to slow it down and put it into an elliptical capture orbit which will bring it as close as only $1000\\,\\mathrm{km}$ above the planet. Given the mass of Mars is $6.39 \\times 10^{23}\\,\\mathrm{kg}$ and its radius is $3390\\,\\mathrm{km}$, what will be the period of this orbit?\n\n(A) 37.3 hours\n(B) 40.9 hours\n(C) 105 hours\n(D) 116 hours",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Temperature on an Exoplanet\n\nIn January 2020, NASA's Transiting Exoplanet Survey Satellite (TESS) discovered an Earth-sized exoplanet, called TOI 700 d, in its star's habitable zone. This is the range of distances a planet can orbit a star so that liquid water can exist on the surface, given sufficient atmospheric pressure. It was discovered using the transit method, where the planet passes directly between the observer and the star, causing a drop in brightness.\n\nFigure 1: The three planets of the TOI 700 system, illustrated here, orbit a small, cool M dwarf star. TOI 700 d is the first Earth-size habitable-zone world discovered by TESS.\n\nTOI 700 d has radius $R_P = 1.19\\,R_E$ orbiting a star with luminosity $0.0233\\,L_\\odot$ at a distance of $0.163\\,\\mathrm{au}$. Assume that the planet absorbs all the light that hits the surface, and that the orbit is circular.\n\n(a) Determine the total power incident on the surface of the planet, $L_{\\mathrm{incident}}$. [2]\n\nAssuming the planet is in thermal equilibrium and a perfect blackbody emitter with temperature $T_P$, the total amount of energy emitted is given by the Stefan-Boltzmann Law,\n\n$$L_{\\mathrm{emitted}} = 4\\pi R_P^2 \\sigma T_P^4\\,,$$\n\nwhere $\\sigma = 5.67 \\times 10^{-8}\\,\\mathrm{W\\,m^{-2}\\,K^{-4}}$.\n\n(b) Find the value of $T_P$. Give your answer in $^\\circ\\mathrm{C}$. [Hint: you may find it is colder than expected.] [2]\n\n(c) Suggest one reason to still justify the claim that the exoplanet is in the habitable zone. [1]\nImage credit: NASA's Goddard Space Flight Center\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2020-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Helicopter Drone on Mars\n\nNASA's Mars 2020 mission involves a large rover called Perseverance, and an audacious experiment to see if motor driven flight is possible on the red planet. The helicopter drone is called Ingenuity, shown in Figure 2, and is the first attempt to fly on another world.\n\nFigure 2: The Ingenuity drone with its helicopter rotors ready to take off, with the solar panel used to charge its battery on the very top. In the background you can see a part of the Perseverance rover.\n\nAlthough gravity is weaker on Mars, the Martian atmosphere is only about $1\\%$ the density of that on Earth, which makes it very hard to get lift. To overcome this, the probe has two counter-rotating blades (directly above each other) with a tip-to-tip length of $1.2\\,\\mathrm{m}$ that will spin at $2400\\,\\mathrm{rpm}$ (about 5 times faster than helicopters on Earth), and is incredibly light with a mass of $1.8\\,\\mathrm{kg}$. A consequence of the weight restriction is that the battery is small (and charged by a solar panel on top of the drone, above the blades). Since flying in such a thin atmosphere is a very high power activity the maximum flight duration is therefore short, and given the time needed to recharge, they will be limited to only one flight per day.\n\n(a) The energy stored in the battery available for flight is $10\\,\\mathrm{Wh}$ out of a $35\\,\\mathrm{Wh}$ capacity (the rest is mainly used to keep the drone warm on the cold Martian surface). During flight the drone uses an average of $390\\,\\mathrm{W}$. Determine the maximum duration (in seconds) of one flight. [1]\n\n(b) If the active region of the solar panel has an area of $544\\,\\mathrm{cm^2}$ and Mars takes 687 days to orbit the Sun, determine the minimum amount of time (in minutes) the battery needs to charge for between flights. Assume the panel is $30\\%$ efficient and the Sun is directly overhead throughout. [4]\nImage credit: NASA/JPL-Caltech\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2020-d2-q2-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "History of the Universe\n\nThe Universe consists of three main components: radiation (including neutrinos), matter (both atoms and dark matter), and dark energy. The overall density of the universe has been dominated by the density of each of those in turn at different times in its history, leading to three different epochs (shown in Fig 3).\n\nFigure 3: A outline of the three main epochs in the history of the Universe. You do not need to read any data off this graph to answer this question.\n\nThe scale factor, $a$, describes how the Universe has expanded (i.e. a measure of the relative radius of the Universe), and the current value is defined as $a_0 \\equiv 1$ where the subscript '0' indicates it is as measured today. At earlier times $a < 1$ and at the Big Bang $a = 0$.\n\nThe redshift of an object, $z$, is related to the scale factor as $a = (1+z)^{-1}$ and so the redshift corresponding to now is $z = 0$, and far away objects have higher redshift ($z > 0$) since we observe them as they were long ago when the scale factor was smaller.\n\nFor a Universe to be flat (i.e. zero curvature), its average density must be equal to the critical density,\n\n$$\\rho_{\\mathrm{crit},0} = \\frac{3H_0^2}{8\\pi G}\\,,$$\n\nwhere $H_0$ is the Hubble constant, measured in 2018 from the cosmic microwave background by the Planck spacecraft to be $67.36\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$.\n\nThe density of the $i^{\\mathrm{th}}$ component of the Universe can be expressed relative to the critical density as the density parameter,\n\n$$\\Omega_i = \\frac{\\rho_i}{\\rho_{\\mathrm{crit}}}\\,.$$\n\nPlanck measured the current density parameters of dark energy and matter as $\\Omega_{\\Lambda,0} = 0.6847$ and $\\Omega_{m,0} = 0.3153$ respectively.\n\nIn each epoch, the scale factor increases at a different rate with time, $t$, as the density also varies differently with scale factor.\n\n• Radiation-dominated epoch: The Universe's early history, where $\\rho \\propto a^{-4}$ and so $a \\propto t^{1/2}$\n\n• Matter-dominated epoch: This represents much of the history of the Universe, where $\\rho \\propto a^{-3}$ and so $a \\propto t^{2/3}$\n\n• Dark-energy-dominated epoch: This is an era we have recently entered and will remain in for the rest of time, where $\\rho$ doesn't vary with scale factor (i.e. is a constant) and so $a \\propto e^{H_0 t}$\n\n(a) Assuming our Universe is flat, calculate the current average density of the Universe. [1]\n\n(b) Find the time, $t_{DE}$, when the current epoch began (i.e. when the densities of dark energy and matter were equal), given that the age of the Universe today is $t_0 = 13.80\\,\\mathrm{Gyr}$ (where $1\\,\\mathrm{Gyr} = 10^9$ years). Give you answer in Gyr. You do not need to read anything off the graph. [4]\n\n(c) Assuming the Universe has always been flat, find the time $t_{eq}$, corresponding to when the densities of matter and radiation were equal, given that data from Planck has allowed us to calculate the redshift of this to be $z_{eq} = 3402$, and find the average density of the Universe at $t_{eq}$. Again, do not try and read any data off the graph. [5]\nImage credit: Pearson Education, Inc.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2020-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Comet NEOWISE\n\nThe NEOWISE telescope discovered a new comet on 27th March 2020, later given the official designation C/2020 F3 NEOWISE. Although when first discovered it only had an apparent magnitude of 18.0, it would become sufficiently bright that it could be seen with the naked eye by observers throughout the northern hemisphere, and was one of the brightest comets since Hale-Bopp in 1997.\n\nFigure 4: The comet C/2020 F3 NEOWISE as seen from the UK in late July.\n\nOn its discovery date the comet was $1.702\\,\\mathrm{au}$ from the Earth and $2.089\\,\\mathrm{au}$ from the Sun, and at perihelion (when it was closest to the Sun) on 3rd July 2020 it was only $0.294649\\,\\mathrm{au}$ from the Sun.\n\n(a) Given the comet's orbit has an eccentricity of $0.999188$, estimate the year of its next perihelion. [3]\n\nFor a spherical object, the luminosity of the reflected light is a function of how much of the lit surface of the object we can see, known as the phase (for example crescent and gibbous phases of the moon).\n\nThis correction is known as the phase factor, $p(\\theta)$, such that the total power reflected is related to the total power incident as $P_{\\mathrm{ref}} = P_{\\mathrm{inc}} \\times p(\\theta)$. You are given that\n\n$$p(\\theta) = B\\left[\\left(1 - \\frac{\\theta}{\\pi}\\right)\\cos\\theta + \\frac{1}{\\pi}\\sin\\theta\\right],$$\n\nwhere $B$ is a constant and $\\theta$ is the phase angle, as defined in Fig 5, and is measured in radians (a measure of angle such that $2\\pi$ radians $= 360^\\circ$).\n\nFigure 5: The phase angle is defined as the angle between the Earth and Sun as viewed from the object.\n\n(b) Treating the comet nucleus as a sphere of fixed radius as it orbits, estimate the comet's apparent magnitude when it is at aphelion (when it is furthest from the Sun), assuming the phase angle is zero when it is observed from the Earth. Comment on whether the Hubble Space Telescope (limiting magnitude $\\sim 30$) would be able to see it. [7]\nImage credit: Alex Calverley (Figure 4); Wikipedia (Figure 5)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2020-d3-q2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2020-d3-q2-2.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "As of September 2021, which of the following billionaires has not been into space (defined as at least $80\\,\\mathrm{km}$ above the surface of the Earth)?\n\n(A) Jeff Bezos with the company Blue Origin\n(B) Richard Branson with the company Virgin Galactic\n(C) Elon Musk with the company SpaceX\n(D) Dennis Tito with the company Space Adventures",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The website what3words splits up the Earth's surface into $3\\,\\mathrm{m} \\times 3\\,\\mathrm{m}$ squares and gives a co-ordinate of three randomly chosen words (for example the entrance to the Oxford University Physics Department is engage.proud.police). If each of the words is taken from the same list of $n$ words, what value of $n$ is needed?\n\n(A) $\\sim 10\\,000$\n(B) $\\sim 20\\,000$\n(C) $\\sim 30\\,000$\n(D) $\\sim 40\\,000$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "After many delays, the James Webb Space Telescope (JWST) is due to be launched in December 2021. This will be the successor to the Hubble Space Telescope (HST) and has a much bigger primary mirror ($6.5\\,\\mathrm{m}$ in diameter against $2.4\\,\\mathrm{m}$ for the HST) so will be able to study the Universe in unprecedented detail. Given the faintest objects the HST can see have a magnitude of $\\sim 31$ (known as the limiting magnitude), what limiting magnitude might we expect for JWST?\n\n(A) $\\sim 29$\n(B) $\\sim 31$\n(C) $\\sim 33$\n(D) $\\sim 36$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "For which of these lines of latitude will a vertical stick in the ground have no shadow at local midday on 21st December 2021?\n\n(A) Tropic of Cancer\n(B) Equator\n(C) Tropic of Capricorn\n(D) Antarctic Circle",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "When Mars has its opposition in 2022, an observer in the UK will see it in Taurus. In roughly which month will this opposition take place? [Mars' opposition corresponds to when it is closest in its orbit to the Earth.]\n\n(A) March\n(B) June\n(C) September\n(D) December",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "In which constellation is Saturn visible during Autumn 2021? [Hint: it is close to Jupiter, which spent most of Summer 2021 in Aquarius]\n\n(A) Capricorn\n(B) Gemini\n(C) Leo\n(D) Libra",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which of these stars are closest to the Sun in October 2021?\n\n(A) Rigel (Right ascension = $05^{\\mathrm{h}}\\,15^{\\mathrm{m}}$, declination = $-8.20^\\circ$)\n(B) Regulus (Right ascension = $10^{\\mathrm{h}}\\,08^{\\mathrm{m}}$, declination = $+11.97^\\circ$)\n(C) Spica (Right ascension = $13^{\\mathrm{h}}\\,25^{\\mathrm{m}}$, declination = $-11.16^\\circ$)\n(D) Vega (Right ascension = $18^{\\mathrm{h}}\\,37^{\\mathrm{m}}$, declination = $+38.78^\\circ$)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Estimate the number of photons incident on a human pupil (of radius $2\\,\\mathrm{mm}$) from the Sun per second when it is at the zenith on a clear day.\n\n(A) $\\sim 10^{10}$\n(B) $\\sim 10^{13}$\n(C) $\\sim 10^{16}$\n(D) $\\sim 10^{19}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "A comet orbits the Sun with a period of 172 years and eccentricity 0.94. It is currently at a distance of $60\\,\\mathrm{au}$ away from the Sun. After which of these times will the comet be moving the fastest?\n\n(A) 43 years\n(B) 86 years\n(C) 129 years\n(D) 172 years",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "In the rotating reference frame where the Earth is stationary, an asteroid orbits the Sun in 3.5 years. What is the distance between the asteroid and the Sun?\n\n(A) $1.25\\,\\mathrm{au}$\n(B) $2.08\\,\\mathrm{au}$\n(C) $3.95\\,\\mathrm{au}$\n(D) $6.54\\,\\mathrm{au}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Distance to a Cepheid Variable\n\nIn the early 1900s, Henrietta Leavitt made several observations of variable stars from the Harvard College Observatory that led her to propose that the period of variation was related to the intrinsic brightness of the star. In particular, for a class of variable stars known as Cepheids, there was a strong power law relating luminosity to period, and hence a straight line on a log-log graph. Since magnitudes are $\\propto \\log L$, this can be described by the empirical relation\n\n$$\\langle \\mathcal{M} \\rangle = -2.43(\\log P - 1) - 4.05$$\n\nwhere $P$ is the period measured in days and $\\langle \\mathcal{M} \\rangle$ is the mean absolute magnitude of the star, defined as the apparent magnitude measured from a distance of $10\\,\\mathrm{pc}$. The apparent and absolute magnitudes are related as\n\n$$m - \\mathcal{M} = 5\\log d - 5$$\n\nwhere $d$ is the distance measured in pc.\n\nFigure 1: Left: Colour composite view of the circumstellar nebula around RS Puppis assembled from HST images. Right: The light curve of RS Puppis. Phase 0 corresponds to the when the star is at its brightest, and the data has been folded over a known period of 41.5 days.\n\nIn the past, distances to stars could only be determined using something called the parallax method, where the angular shift of a star relative to the background stars was measured at two points in the Earth's orbit six months apart. The parallax angle is the same as the angle subtended by $1\\,\\mathrm{au}$ at the distance of the star. In Henrietta's time, parallax measurements only reached about $100\\,\\mathrm{pc}$, however her method with Cepheid variables extended this range to more than $10^6\\,\\mathrm{pc}$, enabling much better determination of distances across the Milky Way and into nearby galaxies.\n\nThe variable star RS Puppis (see Figure 1) is one of the biggest and brightest known Cepheids in the Milky Way galaxy and has one of the longest periods for this class of star at 41.5 days.\n\n(a) Measure the mean apparent magnitude from Figure 1, and find the distance to the star, given that absorption of the light by interstellar dust means the star appears $1.42$ magnitudes fainter. [3]\n\n(b) In 2018 the Gaia satellite measured a parallax angle of $0.5844$ milliarcseconds (where there are 3600 arcseconds in a degree). What does this suggest is the distance to the star? [2]\nImage credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-Hubble/Europe Collaboration (left); AAVSO / P. Kervella et al. (2017) (right)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2021-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Precession of the Earth\n\nCurrently, Polaris is very close to the north celestial pole (the projection of the Earth's rotational axis on the sky) and so all other stars appear to rotate around it. However, this axis is drawing out a large circle in the sky with an angular radius of $23.44^\\circ$ so Polaris will only temporarily be the pole star (see Figure 2). This precession of the rotational axis is mainly driven by the gravitational pull of the Moon and the Sun.\n\nFigure 2: Top left: The Earth's rotational axis itself rotates slowly (white circle), in what is known as axial precession. Top right: Due to precession, the pole star has changed over time. About 5000 years ago, the star Thuban in the constellation of Draco was the pole star. Bottom: The position of the Sun at the spring equinox (where the celestial equator meets the ecliptic) has also changed over the same period, moving from Aries to Pisces.\n\nAnother consequence is that the position of the Sun at the equinoxes varies slightly, moving slowly westwards. This gives rise to two definitions of a year:\n\n• a sidereal year (the time taken for the Earth to orbit the Sun once with respect to the background stars) $= 365.256363$ days\n\n• a tropical year (the time taken for the Sun to return to the same position in the cycle of the seasons) $= 365.242190$ days\n\nThe Gregorian calendar is a 400-year cycle with a system of leap years. The rule is: \"every year that is exactly divisible by four is a leap year, except for years that are exactly divisible by 100, but these centurial years are leap years if they are exactly divisible by 400.\"\n\n(a) By working out the average length of a year in the Gregorian calendar, is it closer to the sidereal or the tropical year? [2]\n\n(b) Taking one day to be exactly 24 hours, what is the difference (in minutes and seconds) between a sidereal year and a tropical year? [1]\n\n(c) Assuming the rate of axial precession remains constant, work out the time (in sidereal years) to complete a whole precessional cycle. [2]\nImage credit: David Battisti / University of Washington (top left); Richard W. Pogge / Ohio State University (top right); Guy Ottewell / Universal Workshop (bottom)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2021-d2-q2-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Islamic Lunar Calendar\n\nIn the UK we use the Gregorian calendar; it is a solar calendar so that a year corresponds to the time to orbit the Sun once, where 1 solar year is $\\approx 365.25$ days. Several cultures use a lunar calendar, where each month is determined by the time it takes to go from New Moon to New Moon, and have a lunar year that is exactly 12 lunar months. An example of this is the Islamic calendar. Since the length of a lunar month ($29.53$ days) is a little shorter than the average month length in our solar calendar (see Figure 3), it means the start date of each month in the Islamic calendar is not tied to the seasons and gradually moves earlier in the solar year.\n\nFigure 3: All the moon phases in May 2022, showing that the time measured from New Moon to New Moon (a lunar month) is shorter than a month in the Gregorian calendar.\n\n(a) Calculate (to the nearest day) how much earlier in the Gregorian calendar (on average) a given month in the Islamic calendar will start compared to the previous year. [1]\n\n(b) Given that the Islamic year 1429 AH fell completely within the Gregorian year 2008 CE, calculate the Gregorian year in which the Islamic calendar started, and predict the Gregorian year when (at least in part of it) they will both have the same numerical value of year. [3]\n\n(c) In some Islamic countries, odd-numbered months have 30 days and even-numbered months have 29 days. How often will leap years be in this system (where the twelfth month is also 30 days)? [This is analogous to the Gregorian system where there is a leap year roughly once every 4 years.] [1]\n\n(d) In other Islamic countries, the start of a new month is determined through direct telescopic observations of the Moon, looking for a very thin crescent. This is a very hard measurement to make and the human eye struggles to recognise the presence of a crescent until about $0.6\\%$ of the lunar disc is illuminated. Calculate how many hours this is after the end of the astronomical New Moon. Assume the lunar orbit is circular. [5]\nImage credit: MoonConnection.com\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2021-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Radio Emission from the Crab Nebula\n\nThe Crab Nebula is the expanding remnant of a supernova that was observed by Chinese astronomers about 1000 years ago. Although faint in the visible, it is one of the brightest objects in the sky both in the radio and in X-ray. Figure 4 shows it as observed with the Very Large Array (a radio telescope) operating at a frequency of $3.0\\,\\mathrm{GHz}$. The whole image has an angular size of 530 by 530 arcseconds (where there are 3600 arcseconds in a degree).\n\nFigure 4: The Crab Nebula as seen at the radio frequency of $3.0\\,\\mathrm{GHz}$, imaged by the Very Large Array in 2017.\n\nFor long wavelengths (such as those found in the radio), Planck's Law for black-body radiation simplifies to the Rayleigh-Jeans Law,\n\n$$B_\\nu = \\frac{2\\nu^2 k_B T}{c^2}\\,,$$\n\nwhere $B$ is the emitted intensity at frequency $\\nu$ per unit frequency per steradian (a unit of solid angle, for which there are $4\\pi$ steradians in a sphere), $k_B$ is the Boltzmann constant, $T$ is the temperature of the source, and $c$ is the speed of light. Typically what is measured is the emitted intensity per unit frequency, $I_\\nu$, which is related to $B_\\nu$ as\n\n$$I_\\nu = B_\\nu \\Omega\\,,$$\n\nwhere $\\Omega$ is the solid angle in steradians subtended by the emitting source as seen by the detector. A small angular ellipse subtends approximately $\\Omega = \\pi ab$ steradians, where $a$ is the semi-major axis and $b$ is the semi-minor axis of the ellipse, both specified in radians.\n\n(a) The total measured intensity in Figure 4 is $I_\\nu = 7.43 \\times 10^{-24}\\,\\mathrm{W\\,m^{-2}\\,Hz^{-1}}$. By taking suitable measurements from Figure 4, calculate the temperature of the nebula. [6]\n\n(b) The speed of the expansion of the nebula along its longest axis is about $1500\\,\\mathrm{km\\,s^{-1}}$, although it was ejected at a higher speed during the supernova. Assuming an average deceleration of $15\\,\\mu\\mathrm{m\\,s^{-2}}$, taking the distance to the nebula as $2.0\\,\\mathrm{kpc}$, and given the image was taken in 2017, estimate the year of the supernova. [4]\nImage credit: NRAO/AUI/NSF\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2021-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Below is one of the first images taken with the James Webb Space Telescope (JWST) released to the public on 12th July 2022. Which object is it from?\n\n(A) Carina Nebula\n(B) Stephan's Quintet\n(C) Southern Ring Nebula\n(D) WASP-96 b\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2022-d1-q1-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "In Autumn 2022, NASA plans to launch a practice mission in preparation for sending humans back to the Moon. What is the name of the programme this is part of?\n\n(A) Artemis\n(B) Athena\n(C) Diana\n(D) Orion",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "A telescope with a focal length of $750\\,\\mathrm{mm}$ is used with an eyepiece. Which eyepiece focal length would give the greatest overall magnification?\n\n(A) $25\\,\\mathrm{mm}$\n(B) $20\\,\\mathrm{mm}$\n(C) $15\\,\\mathrm{mm}$\n(D) $10\\,\\mathrm{mm}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "The Gaia spacecraft, launched in 2013, is designed to map the sky with unprecedented precision. Its third data release (from June 2022) had $1.8 \\times 10^9$ objects detected of which $1.9 \\times 10^6$ were highly likely to be quasars (distant galaxies with an actively feeding black hole responsible for their light output). Assuming the quasars are evenly distributed across the whole sky, what is the approximate average angular separation between them?\n\n(A) $\\sim 0.001^\\circ$\n(B) $\\sim 0.01^\\circ$\n(C) $\\sim 0.1^\\circ$\n(D) $\\sim 1.0^\\circ$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "In September 2022, Jupiter reached opposition a few days after the autumnal equinox. Which constellation was it in at the time? [Jupiter's opposition corresponds to when it is closest in its orbit to the Earth.]\n\n(A) Cancer\n(B) Pisces\n(C) Scorpio\n(D) Virgo",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "An observer on the equator sees the Moon rise at 22:00. Ignoring the inclination and eccentricity of the Moon's orbit, when will it rise the next night? The Moon's orbital period is 27.3 days.\n\n(A) 21:07\n(B) 21:47\n(C) 22:13\n(D) 22:53",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which of these stars will culminate at the highest altitude as seen by an observer in Oxford (latitude $51.75^\\circ$ N, longitude $1.26^\\circ$ W)?\n\n(A) Aldebaran (Right ascension = $04^{\\mathrm{h}}\\,36^{\\mathrm{m}}$, declination = $+16.51^\\circ$)\n(B) Altair (Right ascension = $19^{\\mathrm{h}}\\,51^{\\mathrm{m}}$, declination = $+8.87^\\circ$)\n(C) Capella (Right ascension = $05^{\\mathrm{h}}\\,17^{\\mathrm{m}}$, declination = $+46.00^\\circ$)\n(D) Procyon (Right ascension = $07^{\\mathrm{h}}\\,39^{\\mathrm{m}}$, declination = $+5.22^\\circ$)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "The cubesat CAPSTONE will enter a near-rectilinear halo orbit (NRHO) of the Moon on 13th November 2022 as a direct test of the orbit planned for the Lunar Gateway - a space station due to be built in orbit around the Moon by the end of the decade. It is a polar orbit, going from $1500\\,\\mathrm{km}$ above the North pole to $70\\,000\\,\\mathrm{km}$ above the South pole. Treating it as an ellipse, what is the eccentricity of the orbit? The Moon has a radius of $1740\\,\\mathrm{km}$.\n\n(A) 0.83\n(B) 0.88\n(C) 0.91\n(D) 0.96",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "An asteroid in a circular orbit around the Sun is at its closest to Earth every 300 days. What is its orbital speed? Assume the Earth's orbit is also circular and that both orbit in the same direction.\n\n(A) $21\\,\\mathrm{km\\,s^{-1}}$\n(B) $28\\,\\mathrm{km\\,s^{-1}}$\n(C) $32\\,\\mathrm{km\\,s^{-1}}$\n(D) $39\\,\\mathrm{km\\,s^{-1}}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Jupiter's apparent magnitude at opposition in 2022 of $m = -2.94$ is the brightest for $\\sim 70$ years due to it happening close to Jupiter's perihelion. What is the difference in apparent magnitude between Jupiter's brightest and faintest possible oppositions? Jupiter has a semi-major axis of $5.20\\,\\mathrm{au}$ and an eccentricity of $0.0489$. Assume the Earth's orbit is circular.\n\n(A) 0.38\n(B) 0.43\n(C) 0.48\n(D) 0.53",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Shepherd Moon of Neptune\n\nAlthough Saturn is famous for its rings, all of the gas giants in the Solar System have ring systems. The outer ring is known as the Adams ring and is very thin. Normally such a thin structure would widen over time so there needs to be a process keeping it constrained. One hypothesis is that the Neptunian moon Galatea, with an orbit just slightly smaller than the ring, acts as a 'shepherd moon' by having a $42 : 43$ orbital resonance with particles in the ring, in terms of the period of their orbits. The ring and the moon are shown in Figure 1.\n\nFigure 1: Left: Neptune as seen by the Voyager 2 mission in August 1989, a few days before its flyby. Right: Neptune and its ring system as imaged in the infrared by the NIRCam instrument on the James Webb Space Telescope in July 2022. Multiple moons and rings are visible, with Galatea and the Adams ring labelled.\n\nThe semi-major axis of Galatea is $61953\\,\\mathrm{km}$. Assume the moon and the ring particles travel in circular orbits.\n\n(a) Calculate the semi-major axis of a particle in the centre of the ring. [3]\n\n(b) Measurements of the amplitude of ripples in the ring caused by gravitational attraction towards the moon indicate the ring particles closest to the moon have a radial acceleration of $0.15\\,\\mathrm{mm\\,s^{-1}}$. Estimate the mass of the moon. [2]\nImage credit: NASA / JPL / Voyager-ISS / Justin Cowart (left); NASA / ESA / CSA / STScI / Joseph DePasquale (right)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2022-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Distance to an Ancient Galaxy\n\nThe very first image released by the James Webb Space Telescope (JWST) was of a galaxy cluster called SMACS 0723. The image is considered to be Webb's first deep field, since a long exposure time of 12.5 hours was used to allow the light from very faint and distant galaxies to be seen. The spectrum of one such galaxy is shown in Figure 2.\n\nFigure 2: Highly redshifted emission lines in the spectrum of a galaxy that is 13.1 billion years old, captured using the JWST's near-infrared spectrometer (NIRSpec).\n\nThe spectrum shows four bright hydrogen lines, which are part of the Balmer series (some of which are normally seen in the visible). The rest frame wavelengths of the longest four lines in the series are $410\\,\\mathrm{nm}$, $434\\,\\mathrm{nm}$, $486\\,\\mathrm{nm}$ and $656\\,\\mathrm{nm}$ (not all of which are visible in the spectrum).\n\nOnce a redshift is known, its recessional velocity can be calculated. At very high redshifts, such as these, General Relativity must be used. A conversion from redshift to recessional velocity is shown in Figure 3.\n\n(a) Taking measurements from the spectrum, estimate the redshift of the galaxy. [Hint: you should measure more than one line to ensure you correctly identify which rest frame wavelength corresponds to which line.] [3]\n\n(b) Taking the value of the Hubble constant to be $H_0 = 70\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$, what is the distance to the galaxy? Give your answer in Mpc. [2]\n\nFigure 3: Conversion from redshift to recessional velocity for a linear approximation ($v = zc$), using Special Relativity $\\left(v = c\\,\\frac{(1+z)^2 - 1}{(1+z)^2 + 1}\\right)$, and using General Relativity $\\left(v = \\dot{a}(z)\\int_0^z \\frac{c\\,dz'}{H(z')}\\right)$. The grey area corresponds to a variety of values for cosmological parameters. The solid line corresponds to values approximately the same as the current measured cosmological parameters.\nImage credit: NASA, ESA, CSA, STScI (Figure 2); Davis & Lineweaver (2001) (Figure 3)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2022-d2-q2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2022-d2-q2-2.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Transit by the ISS\n\nFigure 4 below is a composite image which depicts a transit of the International Space Station (ISS) across the disc of the Sun. The image comprises 26 individual photographs which were taken at regular time intervals during the transit. The total duration of the transit was less than one second. In this question we will ignore any effects caused by the rotation of the Earth.\n\nFigure 4: A composite of a selection of the frames taken with a high-speed camera of a transit of the ISS in front of the Sun, taken from Northamptonshire at 10:22 BST on 17th June 2022.\n\n(a) During the transit, the angular diameter of the Sun as viewed from the position of the camera was $31'29''$. Use the image to calculate the angle $\\theta_1$ subtended by the ISS between the first and last photographs, as viewed from the position of the camera. Note that the centre of the solar disc is NOT in the field of view of the photograph. [You are given that $1^\\circ = 60' = 3600''$.] [4]\n\n(b) The ISS maintained a mean height of $415\\,\\mathrm{km}$ above the surface of the Earth during the transit. What is the angle $\\theta_2$ subtended by the ISS between the first and last photographs, as viewed from the centre of the Earth? [Assume that the Sun was at the zenith (directly overhead) during the transit.] [3]\n\n(c) The orbital period of the ISS is approximately 93 min. Estimate the frame rate of the camera used to photograph the transit. [3]\nImage credit: Jamie Cooper Photography\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2022-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Seeing the JWST\n\nThe James Webb Space Telescope (JWST) is an exciting new space-based observatory which is capable of detecting incredibly faint objects that have never been seen before, but it is also possible to be seen from Earth if you have a large enough telescope. It has now entered a halo orbit around the second Lagrangian point, $L_2$, of the Sun-Earth system at a distance of about $1.5$ million km from Earth, directly along the Sun-Earth line.\n\nFigure 5: Left: An image of NASA's James Webb Space Telescope reaching its final distance from Earth. It is a tiny speck among a sea of background stars. The stars appear smudged because the telescope was tracking the motion of JWST, which appears as a small white speck. Right: The position of the second Lagrangian point, $L_2$, relative to the Earth.\n\nThe rectangular sunshield is rather large (measuring $21\\,\\mathrm{m}$ by $14\\,\\mathrm{m}$, roughly the same as a tennis court), very reflective (reflecting $\\sim 90\\%$ of the incident light), and always points directly towards the Sun to protect the other parts of the telescope, especially to keep it cool enough to do infrared astronomy.\n\n(a) Calculate the apparent magnitude of the JWST at $L_2$ due to the light reflected off its sunshield, given the apparent magnitude of the Sun is $m_\\odot = -26.832$ as viewed from Earth. [Hint: you may wish to calculate the intensity of light that corresponds to an apparent magnitude of zero.] [7]\n\n(b) On a very dark night, your eye's pupil opens up to about $6\\,\\mathrm{mm}$ in diameter and you are able to see stars as faint as $m = +6$. Estimate what diameter of telescope you would need to look through in order to see the JWST in similarly dark conditions. [3]\nImage credit: Gianluca Masi / The Virtual Telescope Project (left); ESA (right)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2022-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "SaxaVord is due to be one of the UK's newest spaceports, with first launches planned in late 2023. Where is it based?\n\n(A) Cornwall, England\n(B) Llanbedr, Wales\n(C) Sutherland, Scotland\n(D) Unst, Shetland Islands",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "In a given system, for all circular orbits of period $T$ and orbital speed $v$, which of the following quantities is the same for each orbit?\n\n(A) $Tv$\n(B) $Tv^{3/2}$\n(C) $Tv^2$\n(D) $Tv^3$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The recent supernova SN 2023ixf was one of the closest to Earth of the past decade, reaching an apparent magnitude of $10.8$ despite being in the galaxy M101, about 21 million light years away. What was the absolute magnitude of this supernova?\nImage credit: Craig Stocks\n\n(A) $-18.2$\n(B) $-19.5$\n(C) $-20.8$\n(D) $-101$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2023-d1-q3-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "In August 2023, India became the fourth country to successfully land a spacecraft on the Moon. The Chandrayaan 3 mission also involved the Pragyan rover, which was fully dependent on its small solar panel to provide it with the $50\\,\\mathrm{W}$ necessary to move around the lunar surface and do experiments. Assuming it was pointing at the Sun the whole time, what was the minimum solar panel area needed?\n\n(A) $29\\,\\mathrm{cm^2}$\n(B) $370\\,\\mathrm{cm^2}$\n(C) $1160\\,\\mathrm{cm^2}$\n(D) $4640\\,\\mathrm{cm^2}$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "From which of these settlements can a geostationary satellite not be seen?\n\n(A) Longyearbyen, Svalbard, Norway (latitude = $78.20^\\circ$ N)\n(B) Nagurskoye, Franz Josef Land, Russia (latitude = $80.80^\\circ$ N)\n(C) Alert, Ellesmere Island, Canada (latitude = $82.47^\\circ$ N)\n(D) Geostationary satellites are visible from all of these latitudes",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "What is the Messier number of this object?\n\n(A) M42\n(B) M43\n(C) M44\n(D) M45\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2023-d1-q6-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which of the following stars is in the constellation Taurus?\n\n(A) Aldebaran\n(B) Castor\n(C) Rigel\n(D) Sirius",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Which of these constellations contains the nearest (comparable size) galaxy to the Milky Way.\n\nChoices (A), (B), (C) and (D) are the four constellation figures labelled A to D in the picture.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2023-d1-q8-1.png",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "An observer in the UK sees a third quarter moon in the constellation Capricornus. What is the month?\n\n(A) January\n(B) April\n(C) July\n(D) October",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "On the $21^{\\mathrm{st}}$ June the Sun sets in Guernsey ($49.45^\\circ$ N, $2.59^\\circ$ W) at 21:00 BST (British Summer Time, BST = UT+1). At what time UT (approximately) did the Sun set as observed from Antananarivo, Madagascar ($18.88^\\circ$ S, $47.51^\\circ$ E) on the same day?\n\n(A) 12:40\n(B) 14:20\n(C) 14:40\n(D) 16:40",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "SpinLaunch\n\nSpinLaunch is an engineering project that aims to build a new type of rocket launching system that will allow satellites up to $200\\,\\mathrm{kg}$ to be put into orbit far more cost effectively than with current chemical fuel rockets. The payload is accelerated in a $45\\,\\mathrm{m}$ radius circle, using an electric motor system in a vacuum chamber, until it reaches about $1/5$th escape velocity and is released, firing its onboard rocket once it reaches $60\\,\\mathrm{km}$ altitude to accelerate it further and ending up in orbit.\n\nAlthough only sub-orbital test flights have successfully taken place so far from the Spaceport America site in New Mexico (with a chamber roughly a third of the size), planning for the full scale orbital launch facility is well underway (see Figure 2).\n\nFigure 2: Left: The $16.5\\,\\mathrm{m}$ radius sub-orbital launcher in Spaceport America, New Mexico. Right: An artists impression of the $45\\,\\mathrm{m}$ radius orbital launcher at a proposed coastal site.\n\n(a) Show that the satellites launched in the orbital launcher must be able to endure centripetal accelerations of up to $\\sim 10^4\\,g$. [3]\n\n(b) Calculate the minimum number of revolutions per second required to release the rocket. [2]\nImage credit: SpinLaunch\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2023-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Super Blue Moon\n\nOn the evening of $30^{\\mathrm{th}}$ August 2023, the UK experienced a 'Blue Moon', which refers (in the modern definition) to the second full moon in a calendar month. It was also around the time of perigee and so is considered a 'supermoon' as it appears larger than normal, so was overall a 'super blue moon'. The view of it from the UK is shown in Figure 3.\n\nFigure 3: Left: The August 2023 super blue moon, as viewed from Guildford, Surrey, UK. Right: Side-by-side comparison of a supermoon and a micromoon, showing the angular diameter of the supermoon is $\\sim 14\\%$ larger than the micromoon. Although the difference is pretty clear here, it is very hard for the naked eye to notice the difference when you see the supermoon on its own in the sky as you're having to compare it to a memory of what a previous full moon looked like from at least a month ago.\n\nThere is no formal definition of how close a full moon needs to be to the perigee to count as a supermoon, but by most definitions $\\sim 25\\%$ of all full moons are supermoons. Considering a supermoon that happens exactly at perigee then, relative to one that happens exactly at apogee (known as a 'micromoon'), the angular diameter of the supermoon is $14.1\\%$ larger than the micromoon (see Figure 3).\n\n(a) Given the time between full moons is $29.53$ days, how long (on average) would we have to wait for the next super blue moon? [Hint: Consider that during a year with a blue moon there will have been a total of 13 full moons in those 365 days.] [3]\n\n(b) Based upon the difference in angular diameter of a supermoon and micromoon, what does this suggest for the eccentricity of the Moon's orbit? [2]\nImage credit: Alex Calverley (left); NASA/JPL-Caltech (right)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2023-d2-q2-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Age of a Young Galaxy\n\nThe high-redshift galaxy GN-z11 was discovered in images from the Hubble Space Telescope (HST) in 2015 and announced in Oesch et al. (2016) as having a redshift of $z = 11.09$, making it the most distant galaxy known at the time and only overtaken recently by those discovered by the James Webb Space Telescope (JWST). Due to its extreme distance it was close to the limit of HST detectability and so it was very hard to get a good spectrum, however the superior optics of JWST has allowed Bunker et al. (2023) to get a very detailed spectrum with excellent signal-to-noise allowing a considerable number of properties of the galaxy to be measured for the first time, including a precise redshift of $z = 10.6034$, which corresponds to a luminosity distance of $d_L = 113\\,150\\,\\mathrm{Mpc}$ in their chosen cosmology. This spectrum is shown below in Figure 4.\n\nFigure 4: 2D (top) and 1D (bottom) spectra of GN-z11 using JWST. Prominent emission lines present in the spectra are marked and are are clearly seen in both the 1D and 2D spectra. A micron is $10^{-6}\\,\\mathrm{m}$.\n\nOne of the advantages of a detailed spectrum is to try and determine the properties of the ultraviolet (UV) continuum (that is, the underlying shape of the spectrum, ignoring absorption and emission lines) which can be used to work out the star formation rate (SFR) and hence get an estimate for the age of the galaxy, since UV photons are mostly emitted by large, hot stars that have short lives so indicative of recent bursts of star formation.\n\n(a) Astronomers are normally interested in the continuum UV flux at around $150\\,\\mathrm{nm}$ in the emitted (rest) frame to work out the SFR. By considering the shape of the continuum from rest frame $140$ to $160\\,\\mathrm{nm}$, measure the spectral flux density from the graph at $\\lambda_{\\mathrm{emit}} = 150\\,\\mathrm{nm}$, and hence show that the absolute magnitude of this galaxy at that wavelength is $-22 < \\mathcal{M} < -21$. [5]\n\n(b) Given the Sun has an absolute magnitude of $4.74$ and assuming that all of the photons being emitted are monochromatic with $\\lambda_{\\mathrm{emit}} = 150\\,\\mathrm{nm}$, determine the SFR of the galaxy. (Use $\\mathcal{M} = -21$ if you were unable to get a value in the previous part.) [4]\n\n(c) The mass of the galaxy is $\\sim 10^9\\,M_\\odot$. Assuming a constant SFR, estimate an age for the galaxy. Given the Universe is 430 million years old at this redshift, is this age possible? [1]\n\nHelpful formulae:\n\nAt high redshifts, the relationship between apparent and absolute magnitudes is modified to\n\n$$m - \\mathcal{M} = 5\\log\\left(\\frac{d_L}{10}\\right) - 2.5\\log(1+z)\\,,$$\n\nwhere $d_L$ is the luminosity distance determined by the value of cosmological parameters used.\n\nThe apparent magnitude is related to the spectral flux density, $F_\\nu$, in units of jansky (Jy) as\n\n$$m = -2.5\\log\\left(\\frac{F_\\nu}{3631}\\right).$$\n\nSpectral flux densities in $\\mathrm{erg\\,s^{-1}\\,cm^{-2}\\,\\unicode{x212B}^{-1}}$ (the units given in Figure 4) can be converted into Jy using the unit conversion\n\n$$F_\\nu = 3.34 \\times 10^6\\,\\lambda^2 F_\\lambda\\,,$$\n\nwhere $\\lambda$ is the observed wavelength in nm.\n\nKennicut (1998) showed that the SFR, in units of $M_\\odot\\,\\mathrm{year^{-1}}$, can be calculated as\n\n$$SFR = 1.08 \\times 10^{-53}\\,N_{\\mathrm{ion}}\\,,$$\n\nwhere $N_{\\mathrm{ion}}$ is the number of ionising photons emitted per second by the galaxy.\nImage credit: Bunker et al. (2023)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2023-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Rings of Quaoar\n\nQuaoar is a trans-Neptunian object (TNO), one of the largest members of the Kuiper belt, and likely to be recognised as a dwarf planet in the near future. Despite its small size, in 2023 it was discovered to be one of only three minor planets that has a ring system. The discovery data is shown in Figure 5.\n\nRings have always been associated with the Roche limit of an object, which is the distance from an object where the difference in gravitational forces on the near and far side of any orbiting satellite would exceed the internal forces of the material, tearing it apart and generating the material for the ring. The rings of Quaoar break this convention as they are much further out; simulations show that such a ring would coalesce into a satellite within a century, so they must be being constrained by some other process. The most likely explanations are that these rings are kept from coalescing due to resonances with the period of the particles in the ring and either the period of rotation of Quaoar or the period of its largest moon, Weywot.\n\nFigure 5: Top: The discovery of Quaoar's two rings, Q1R and Q2R, in data taken from Quaoar's occultation of a distant star (where it passed in front of the star, blocking the light). By knowing the orientation of the system and the precise times the light was blocked, the orbital parameters of the system can be determined with great accuracy. Bottom left: The central Quaoar system as derived by Pereira et al. (2023). All the slices of their observing campaign from many telescopes across the surface of the Earth during the occultation are shown as faint grey diagonal lines. The telescope slice shown in the upper panel corresponds to the bottom line. Red points show detections of the features in the spectra. The outer ring is Q1R, and is between the two resonances shown in yellow and purple. The inner ring is Q2R and is co-incident with another resonance in teal. The green ellipse represents the classical Roche limit, showing that both rings are well outside it. The orbital radius of Weywot is about three times larger than that of Q1R, and so is not in this image. Bottom right: A zoomed-out version of the Quaoar system, sufficient to show the orbit of its moon Weywot (in red) as well as the ring Q1R (dark grey). The ring Q2R is very faintly present too (but likely only visible in the electronic version of this figure).\n\nThe two types of resonance involved are spin-orbit resonance (SOR), where the particles in a ring complete an integer number of orbits in the same time as an integer number of rotations of Quaoar, and mean-motion resonance (MMR), where the particles in a ring complete an integer number of orbits in the same time as an integer number of orbits of Weywot.\n\nThe Q1R ring is found at an orbital radius of $4057\\,\\mathrm{km}$ from the centre of Quaoar, shepherded between the $1:3$ SOR at $4200\\,\\mathrm{km}$ (meaning Quaoar spins 3 times in every orbit by a particle at that distance) and the $6:1$ MMR at $4020\\,\\mathrm{km}$ (meaning particles at that distance orbit 6 times whilst Weywot orbits once), as shown in Figure 5.\n\n(a) Given Weywot has a period of $12.4311$ days, calculate the rotational period of Quaoar, giving your answer in hours. [3]\n\n(b) Q2R has a radius of $2520\\,\\mathrm{km}$, which is very close to another SOR of the form $a : b$. Determine $a$ and $b$, given that they are single digit integers with $a < b$. [3]\n\nClassically, the Roche limit of this system is given by the formula\n\n$$d = \\alpha R_Q \\left(\\frac{\\rho_Q}{\\rho_{\\mathrm{ring}}}\\right)^{1/3},$$\n\nwhere $R_Q$ is the radius of Quaoar, $\\rho_Q$ is the density of Quaoar, and $\\rho_{\\mathrm{ring}}$ is the density of the material that makes up the ring. The parameter $\\alpha$ can vary from $2^{1/3} \\approx 1.26$ for very rigid solids up to $2.44$ for fluids. Tiscareno et al. (2013) found that for rings around minor planets they are best modelled as\n\n$$\\alpha = \\left(\\frac{4\\pi}{\\gamma}\\right)^{1/3},$$\n\nwhere $\\gamma$ is a factor describing particle shape, and that for rings like these $\\gamma = 1.6$ is most appropriate (so $\\alpha \\approx 2.0$).\n\n(c) Taking the density of the ring material to be $\\rho_{\\mathrm{ring}} = 0.40\\,\\mathrm{g\\,cm^{-3}}$, similar to the smallest inner Saturnian moons, calculate the Roche limit for the Quaoar system and hence verify that Q1R and Q2R are outside it. Note: you do not need to take any measurements from Figure 5. [4]\nImage credit: Pereira et al. (2023) (top and bottom left); Wikipedia (bottom right)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2023-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The year 2024 marks the $10^{\\mathrm{th}}$ anniversary of the landing by which of the following spacecraft?\n[The four photographs of the spacecraft, labelled A to D, is not reproduced here (its author is not credited in the paper). It is on page 4 of the official paper: https://www.bpho.org.uk/baao/Papers/AC/Astro_Challenge_2024.pdf]\n\n(A) Chang'e 4 (landed on the Moon)\n(B) Curiosity (landed on Mars)\n(C) Huygens (landed on Titan)\n(D) Philae (landed on comet 67P/Churyumov-Gerasimenko)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "If the Moon appears to be exactly half illuminated by the Sun, what is the Sun-Earth-Moon angle, assuming the Earth and Moon travel in circular orbits? The (centre-to-centre) average distance between the Earth and the Moon is $384\\,400\\,\\mathrm{km}$.\n\n(A) $87^\\circ$\n(B) $89.85^\\circ$\n(C) $90.00^\\circ$\n(D) $90.15^\\circ$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Using Hubble's law for recessional velocities of distant objects, find a possible expression to estimate the recessional acceleration, $a$, of an object as a function of distance, $d$, and the Hubble constant, $H_0$.\n\n(A) $a = H_0^2 d$\n(B) $a = H_0 d^2$\n(C) $a = (H_0 d)^2$\n(D) $a = H_0 d$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "T Coronae Borealis (T CrB), nicknamed the Blaze Star, is a binary star system about $920\\,\\mathrm{pc}$ away in the constellation Corona Borealis. It is famous for being a 'recurrent nova' - that is, an object whose brightness suddenly increases and then dims again periodically. The last eruption was in 1946, and there are signs the next one will happen either at the end of 2024 or the beginning of 2025. When it does, its apparent magnitude will increase from $10.8$ to around $2.5$. By approximately what factor will its brightness change?\n\n(A) 4\n(B) 50\n(C) $2 \\times 10^3$\n(D) $2 \\times 10^8$",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The Euclid space mission, launched in 2023, will image $36\\%$ of the sky in extremely high resolution to investigate the nature of dark energy and dark matter by looking at the shapes of huge numbers of distant galaxies. The visible instrument (VIS) consists of a $6 \\times 6$ matrix of $4096 \\times 4132$ pixel CCDs. If the scale of the image on the CCD is $0.101''\\ \\mathrm{pixel^{-1}}$ in each axis, estimate the minimum number of photos the instrument needs to take to get the planned coverage (ignoring any gaps between the CCDs)?\n\n(A) 31 000\n(B) 49 000\n(C) 86 000\n(D) 135 000",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "An observer is lost at sea and sees that Polaris is $33^\\circ$ above the horizon. What is their latitude?\n\n(A) $57^\\circ$ N\n(B) $33^\\circ$ N\n(C) $33^\\circ$ S\n(D) $57^\\circ$ S",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which of the following constellations is south of the celestial equator?\n\n(A) Andromeda\n(B) Canis Major\n(C) Gemini\n(D) Perseus",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Which of the following Messier objects is a nebula that can be found in the same constellation as the star Aldebaran?\n\n(A) M1\n(B) M31\n(C) M42\n(D) M45",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Which of these stars will culminate at the highest altitude, as seen by an observer in Rio de Janeiro ($22.91^\\circ$ S, $43.17^\\circ$ W)?\n\n(A) Castor (RA: $07^{\\mathrm{h}}\\,35^{\\mathrm{m}}$, Dec: $+31.89^\\circ$)\n(B) Rigel (RA: $05^{\\mathrm{h}}\\,15^{\\mathrm{m}}$, Dec: $-8.20^\\circ$)\n(C) Nunki (RA: $18^{\\mathrm{h}}\\,55^{\\mathrm{m}}$, Dec: $-26.30^\\circ$)\n(D) Hadar (RA: $14^{\\mathrm{h}}\\,04^{\\mathrm{m}}$, Dec: $-60.37^\\circ$)",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Between September 2024 and January 2025, Mars, Saturn, Uranus, and Neptune will all be in opposition: Mars in Gemini, Saturn in Aquarius, Uranus in Taurus, and Neptune in Pisces. In what order will their oppositions occur?\n\n(A) Mars, Uranus, Neptune, Saturn\n(B) Neptune, Uranus, Mars, Saturn\n(C) Saturn, Neptune, Uranus, Mars\n(D) Saturn, Uranus, Neptune, Mars",
+     "paper_label": "Astro Challenge – Section A"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Light Pollution\n\nA study by Kyba et al. (2023) found that between 2011-2022 the night sky has brightened by a global average of $9.60\\%$ per year, brightening the limiting apparent magnitude and hence greatly reducing the number of stars that people can see (with much of this change attributed to a vast uptake in LED lighting over that period). Figure 1 shows the effect of changing the naked eye limiting magnitude from $5.50$ to $2.50$ looking in the direction of the constellation of Orion.\n\nFigure 1: Four panels showing how the night sky near Orion looks for four different values of naked eye limiting magnitude, going from magnitude $2.50$ (top left, very few stars) to magnitude $5.50$ (bottom right, many stars). The change in limiting magnitude makes a vast difference to the number of stars visible at a site, and the increase in light pollution means this is happening well within human lifetimes.\n\n(a) Assuming you were in a place with a limiting apparent magnitude of $m = 5.0$ in 2011 and an increasing sky brightness equal to the global average, what would it now be in 2024? [2]\n\n(b) If the trend continues, in what year will even the brightest star in the sky, Sirius ($m = -1.46$), no longer be visible at your location? [3]\nImage credit: Kyba et al. (2023)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2024-d2-q1-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Bright Comet\n\nOn 12 October 2024, comet C/2023 A3 (Tsuchinshan-ATLAS) is expected to have its closest approach with the Earth. When it does, the angular distance between it and the sun will be around $14.3^\\circ$ and it has the possibility to be one of the brightest comets for over a decade, easily visible to the naked eye even in towns and cities just before sunrise in the constellation of Virgo (see Figure 2).\n\nFigure 2: Left: C/2023 A3 (Tsuchinshan-ATLAS) from the Southern Hemisphere, captured 1 August 2024. Right: Chart showing the location of Comet C/2023 A3 (Tsuchinshan-ATLAS) in October 2024. It will be best observed just before dawn.\n\nBecause the luminosity of a comet is affected by its distance from the sun, an extra factor is added to the conversion between cometary apparent and absolute magnitudes as shown in the formula below:\n\n$$m = \\mathcal{M} + \\frac{5}{2}K\\log_{10}\\left(\\frac{d_{\\mathrm{Comet-Sun}}}{1\\,\\mathrm{au}}\\right) + 5\\log_{10}\\left(\\frac{d_{\\mathrm{Comet-Earth}}}{1\\,\\mathrm{au}}\\right).$$\n\n$K$ is a parameter relating to the activity of the comet and in this case can be taken to be $4.0$ for the remainder of the question. The absolute magnitude of C/2023 A3 is $4.3$.\n\nAstronomers have also predicted that the comet may be ejected from the solar system after its perihelion. This is due to the very high eccentricity of its orbit, which means that interactions with the planets may significantly affect its orbit. The acceleration experienced by the comet due to the Earth's gravity, however, will not exceed $8.0 \\times 10^{-8}\\,\\mathrm{m\\,s^{-2}}$.\n\n(a) What will be the apparent magnitude of the comet at closest approach to Earth? [3]\n\n(b) The comet was first reported by the Purple Mountain Observatory, and then later reported by the Asteroid Terrestrial-impact Last Alert System (ATLAS), with an apparent magnitude of $18.1$. Given that at the time of its discovery the comet was a long distance from the Sun, estimate $d_{\\mathrm{Comet-Sun}}$ when it was first announced. Give your answer in au. [2]\nImage credit: José J. Chambó (www.cometografia.es) (left); Pete Lawrence / BBC Sky at Night Magazine (right)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2024-d2-q2-1.png",
+     "paper_label": "Astro Challenge – Section B"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "SpaceX Starship\n\nIn June 2024, the upper stage of SpaceX's experimental Starship rocket successfully performed a controlled re-entry into the earth's atmosphere for the first time during a test flight. This is a significant milestone, as Starship is intended to be the world's first fully reusable rocket, and successfully recovering the upper stage is an essential part of this. At a mass of 85 tonnes, the Starship upper stage is one of the largest and heaviest man-made objects ever to re-enter the atmosphere.\n\nDue to the extremely high speeds involved, the vehicle experiences extreme heating effects during its re-entry, which must be appropriately managed to prevent destruction of the vehicle. For this reason, the forwards-facing side of Starship is covered in a thermal protection system comprised of thousands of hexagonal silica tiles.\n\nFigure 3: Left: Plasma build-up on Starship during re-entry, as captured by an onboard camera. The black silica tiles for the thermal protection system are visible on the bottom right of the spacecraft. Right: A computer rendering of starship entering the atmosphere. The direction of travel is down and to the right.\n\n(a) Before entering the atmosphere, Starship is on a sub-orbital trajectory which reaches a maximum altitude above the Earth's surface of $213\\,\\mathrm{km}$. Since the test is designed to simulate re-entering from orbit, at this point Starship is travelling at $94\\%$ of the circular orbit velocity for that height - just slow enough to re-enter the atmosphere instead of orbiting the Earth. Determine the the total energy of Starship at this point. [4]\n\n(b) Starship is decelerated by atmospheric drag forces until it reaches negligible speed and altitude. Determine the work done by the atmosphere during re-entry. [2]\n\nStarship is $50\\,\\mathrm{m}$ tall, has a diameter of $9\\,\\mathrm{m}$, and the nose cone takes up the top $14\\,\\mathrm{m}$. Its outer skin is made of $4\\,\\mathrm{mm}$ thick stainless steel, which has a specific heat capacity of $500\\,\\mathrm{J\\,kg^{-1}\\,K^{-1}}$, a density of $8000\\,\\mathrm{kg\\,m^{-3}}$ and a maximum operational temperature of $900\\,^\\circ\\mathrm{C}$. To maximise the amount it is slowed down by atmospheric forces, Starship travels through the atmosphere pointing perpendicular to its direction of travel, as shown in Figure 3.\n\n(c) Given that it initially has a temperature of approximately $0\\,^\\circ\\mathrm{C}$, calculate the maximum thermal energy which can be safely transferred to the steel during re-entry. Assume all heating occurs uniformly on the forwards facing side of the spacecraft body, and that conduction to the rest of the spacecraft is negligible. [3]\n\n(d) Show that this means the thermal protection system has to be good enough that $< 1\\%$ of the thermal energy generated by the deceleration of the Starship by the atmosphere is transferred to the steel body of the spacecraft. [1]\nImage credit: SpaceX\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2024-d3-q1-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Speed of Sound on Mars\n\nThe atmosphere of Mars is carbon dioxide rich, very low pressure and rather cold – this makes it an interesting place to consider the acoustics should any future humans live on Mars as sound waves behave rather differently than what we are used to on Earth.\n\nThe conditions of the Martian atmosphere mean that it is well modelled as an ideal gas, and so the speed of sound is given as\n\n$$c = \\sqrt{\\frac{\\gamma R T}{M}}$$\n\nwhere $\\gamma$ is the adiabatic index (derived from thermodynamics), $R = 8.314\\,\\mathrm{J\\,K^{-1}\\,mol^{-1}}$ is known as the molar gas constant, $T$ is the absolute temperature, and $M$ is the molar mass in $\\mathrm{kg\\,mol^{-1}}$.\n\nFor a stiff molecule like $\\mathrm{CO_2}$, the value of $\\gamma$ changes with frequency, as at low frequencies any vibrational excitation (alongside rotational excitation) can relax again before the next wave hits, whilst at high frequencies only the rotational excitation is able to relax, and so there are fewer degrees of freedom. The relaxation frequency when this transition occurs is called $f_R$. This means that for sound waves travelling through $\\mathrm{CO_2}$, there are two regimes with separate speeds:\n\n$$f < f_R \\quad\\text{then}\\quad \\gamma = \\frac{9}{7}$$\n\n$$f > f_R \\quad\\text{then}\\quad \\gamma = \\frac{7}{5}$$\n\nFor $\\mathrm{CO_2}$ on Earth, $f_R \\approx 40\\,\\mathrm{kHz}$ so is outside the range of human hearing, but in the low-pressure environment on Mars that is no longer true, and humans would experience the effect of high and low frequencies travelling at different speeds when listening to everyday sounds.\n\n(a) Given that $f_R$ is directly proportional to atmospheric pressure and Mars has a surface atmospheric pressure of about $0.6\\,\\mathrm{kPa}$, show that $f_R$ is within the human hearing range. [1]\n\n(b) Taking a typical temperature on the surface of Mars to be $230\\,\\mathrm{K}$ and the molar mass of the Martian atmosphere to be $43.34\\,\\mathrm{g\\,mol^{-1}}$, show that high frequencies travel about $10\\,\\mathrm{m\\,s^{-1}}$ quicker than low frequencies. [2]\n\nAs well as having a much lower pressure than on Earth, the Martian atmosphere is also much less dense, with a density of only $\\rho = 0.02\\,\\mathrm{kg\\,m^{-3}}$ and so has a much smaller acoustic impedance, given by the formula $Z = \\rho c$. The consequence of this is that a given source of sound will be much quieter on Mars than on Earth, with the difference measured in decibels as\n\n$$10\\log_{10}\\left(\\frac{Z_{Earth}}{Z_{Mars}}\\right).$$\n\n(c) Given the density of Earth's atmosphere (at sea level) is $1.217\\,\\mathrm{kg\\,m^{-3}}$ with a typical sound speed of $340\\,\\mathrm{m\\,s^{-1}}$ (at room temperature) whilst in the $f < f_R$ regime, calculate how much quieter a sound on Mars will be to human ears compared to Earth, giving your answer in decibels. [2]\n\nThe speed of sound on Mars has long been derived from temperature measurements. However, the Perseverance rover, which landed on Mars in 2021, had a microphone on board that was able to make in-situ recordings and test some of these models.\n\nOne experiment involved laser-induced sparks (with $3 < f < 15\\,\\mathrm{kHz}$ and so $f > f_R$) used as the sound source, but perhaps the most creative was to use the small helicopter the probe had brought with it (called Ingenuity) as a low frequency source (and so $f < f_R$) where they could use the Doppler effect on the recorded frequency of the noise made by its blades (with emitted sound frequency of $84.44\\,\\mathrm{Hz}$) as it flew past Perseverance in order to calculate the speed of sound directly.\n\nData from the fourth flight of Ingenuity is shown in Figure 4, where it takes off $76\\,\\mathrm{m}$ from Perseverance, and travels in a straight line coming as close as $69\\,\\mathrm{m}$ and ending its flight $123\\,\\mathrm{m}$ from the microphone before stopping and coming back the way it came. Data for the first $60\\,\\mathrm{s}$ was not reliable due to interference from wind and gusts, but from $60\\,\\mathrm{s}$ onwards the recording was clean and allowed a good determination of the speed of sound in this regime.\n\nFigure 4: Top: Variations of the received frequency along the trajectory of the flight (diamond symbol) along with the best fitting model (solid line). During the first $60\\,\\mathrm{s}$, the recording is perturbed by high winds so the data is less reliable. Bottom: Range between the rover and Ingenuity (solid line, left $y$-axis) and the speed of Ingenuity at the time (dotted line, right $y$-axis).\n\n(d) Take measurements from Figure 4 to determine the speed of sound on Mars. Compare your value to the low frequency sound speed calculated in part (b) and comment on your answer. [5]\nImage credit: Maurice et al. (2022)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ac-2024-d3-q2-1.png",
+     "paper_label": "Astro Challenge – Section C"
+    }
+   ]
+  }
+ ]
+}
