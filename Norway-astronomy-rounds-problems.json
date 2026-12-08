@@ -2,6 +2,752 @@
  "competition": "Norwegian Olympiad on Astronomy and Astrophysics — rounds 1 and 2 (multiple choice)",
  "years": [
   {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which of these planets is not surrounded by rings?\n\n(A) Mars\n(B) Jupiter\n(C) Uranus\n(D) Neptune",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilken av disse planetene er ikke omgitt av ringer?\n\n(A) Mars\n(B) Jupiter\n(C) Uranus\n(D) Neptun",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Which of these objects is farthest away from us?\n\n(A) Pluto\n(B) The Orion Nebula\n(C) The Pleiades\n(D) The Andromeda Galaxy",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilket av disse objektene ligger lengst unna oss?\n\n(A) Pluto\n(B) Oriontåken\n(C) Pleiadene\n(D) Andromedagalaksen",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "What is the name of this constellation?\n\n(A) The Big Dipper (Karlsvogna)\n(B) Cassiopeia\n(C) Hercules\n(D) Orion\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d1-q3-1.png",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva heter dette stjernebildet?\n\n(A) Karlsvogna\n(B) Kassiopeia\n(C) Herkules\n(D) Orion\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d1-q3-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "How long is a day on the Moon? (for example from sunrise to sunrise)\n\n(A) 29 Earth days\n(B) About 18 years\n(C) 24 hours\n(D) One year",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvor lang er et døgn på månen? (for eksempel fra soloppgang til soloppgang)\n\n(A) 29 jorddøgn\n(B) Omtrent 18 år\n(C) 24 timer\n(D) Ett år",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "What is not electromagnetic radiation?\n\n(A) Thermal radiation\n(B) Neutrinos\n(C) Moonlight\n(D) Microwave radiation",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva er ikke elektromagnetisk stråling?\n\n(A) Varmestråling\n(B) Nøytrinoer\n(C) Månelys\n(D) Mikrobølgestråling",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "What is the most important reason why the Earth's crust has many fewer meteor craters than the surface of the Moon?\n\n(A) The Moon was formed elsewhere in the solar system, with more meteoroids, and was later captured by the Earth.\n(B) The Moon stopped being geologically active billions of years ago, and therefore has not had plate tectonics to renew the surface.\n(C) The Earth is mainly covered by oceans, which prevent craters from forming.\n(D) The Moon captures many of the meteoroids that would otherwise have hit the Earth.",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva er den viktigste grunnen til at jordskorpa har mange færre meteorkratre enn månens overflate?\n\n(A) Månen ble dannet et annet sted i solsystemet med flere meteorider, og ble senere fanget opp av jorda.\n(B) Månen sluttet å være geologisk aktiv for milliarder av år siden, og har derfor ikke hatt platetektonikk til å fornye overflaten.\n(C) Jorda er hovedsakelig dekket av hav, som hindrer kratre i å dannes.\n(D) Månen fanger opp mange av meteoridene som ellers ville truffet jorda.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which lunar phase(s) lead to the strongest high and low tide?\n\n(A) Both full moon and new moon\n(B) Only full moon\n(C) Only new moon\n(D) Only waning half moon",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilke(n) månefase(r) fører til kraftigst flo og fjære?\n\n(A) Både fullmåne og nymåne\n(B) Bare fullmåne\n(C) Bare nymåne\n(D) Bare minkende halvmåne",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Which of the following alternatives is not a general difference between a planet and a star?\n\n(A) Stars shine because of fusion, planets reflect light from stars\n(B) Planets are fainter than stars\n(C) All planets are made of rock and stars are made of gas\n(D) Planets orbit stars, while stars orbit the center of the galaxy",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilken av de følgende alternativene er ikke generelle forskjeller på en planet og en stjerne?\n\n(A) Stjerner lyser på grunn av fusjon, planeter reflekterer lys fra stjerner\n(B) Planeter er mer lyssvake enn stjerner\n(C) Alle planeter er laget av stein og stjerner er laget av gass\n(D) Planeter går i bane rundt stjerner, mens stjerner går i bane rundt galaksesenteret",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "What is the correct order sorted by increasing wavelength?\n\n(A) Microwave, gamma, X-ray, infrared, visible light, ultraviolet, radio\n(B) Visible light, gamma, ultraviolet, infrared, X-ray, microwave, radio\n(C) Gamma, X-ray, ultraviolet, visible light, infrared, microwave, radio\n(D) Radio, microwave, infrared, visible light, ultraviolet, X-ray, gamma",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva er rett rekkefølge sortert etter stigende bølgelengde?\n\n(A) Mikrobølge, gamma, røntgen, infrarødt, synlig lys, ultrafiolett, radio\n(B) Synlig lys, gamma, ultrafiolett, infrarødt, røntgen, mikrobølge, radio\n(C) Gamma, røntgen, ultrafiolett, synlig lys, infrarød, mikrobølge, radio\n(D) Radio, mikrobølge, infrarødt, synlig lys, ultrafiolett, røntgen, gamma",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Galileo made all of the following four observations. Which of them gave direct evidence that a planet orbits the Sun?\n\n(A) The Milky Way consists of many individual stars\n(B) Jupiter's four large moons\n(C) Shadow patterns in the transition between the night side and day side of the Moon\n(D) The phases of Venus",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Galileo gjorde alle de følgende fire observasjoner. Hvilken av dem ga direkte bevis for at en planet går i bane rundt sola?\n\n(A) Melkeveien består av mange individuelle stjerner\n(B) Jupiters fire store måner\n(C) Skyggemønstre i overgangen mellom månens nattside og dagside\n(D) Fasene til Venus",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "What is the cosmic background radiation?\n\n(A) What causes the universe to expand at an increasing rate\n(B) Electromagnetic radiation originating 380,000 years after the Big Bang, when the universe became cool enough to form neutral atoms\n(C) High-energy electromagnetic radiation from the inflation phase of the Big Bang\n(D) An image of the universe seen from telescopes in orbit around the Earth",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva er den kosmiske bakgrunnsstrålingen?\n\n(A) Det som får universet til å utvide seg i økende tempo\n(B) Elektromagnetisk stråling som stammer fra 380.000 år etter Big Bang, da universet fikk lav nok temperatur til å danne nøytrale atomer\n(C) Elektromagnetisk stråling med høy energi fra inflasjonsfasen i Big Bang\n(D) Et bilde av universet sett fra teleskoper i bane rundt jorda",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "What are the names of the indicated regions of the Hertzsprung-Russell diagram below?\n\n(A) a: main sequence, b: red giants, c: supergiants, d: white dwarfs\n(B) a: main sequence, b: brown dwarfs, c: red giants, d: white dwarfs\n(C) a: protostars, b: main sequence, c: supernovae, d: black holes\n(D) a: main sequence, b: red giants, c: white giants, d: variable stars\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d1-q12-1.png",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva er navnene på de indikerte områdene av Hertzsprung-Russell-diagrammet nedenfor?\n\n(A) a: hovedserien, b: røde kjemper, c: superkjemper, d: hvite dverger\n(B) a: hovedserien, b: brune dverger, c: røde kjemper, d: hvite dverger\n(C) a: protostjerner, b: hovedserien, c: supernovaer, d: sorte hull\n(D) a: hovedserien, b: røde kjemper, c: hvite kjemper, d: variable stjerner\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d1-q12-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "How will the Sun develop further when it ends its life on the main sequence?\n\n(A) It explodes in a supernova explosion\n(B) It becomes a red supergiant and then a black hole\n(C) It becomes a red giant and then a white dwarf\n(D) It becomes a neutron star",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvordan vil sola utvikle seg videre når den ender livet på hovedserien?\n\n(A) Den eksploderer i en supernovaeksplosjon\n(B) Den blir til en rød superkjempe og så til et sort hull\n(C) Den blir til en rød kjempe og så til en hvit dverg\n(D) Den blir til en nøytronstjerne",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "Is it O stars or G stars that use the shortest time to fuse all the hydrogen in the core into helium?\n\n(A) O stars, because they have less mass and thus less hydrogen available.\n(B) O stars, because they have a higher core temperature and thus more efficient fusion.\n(C) G stars, because they have less mass and thus less hydrogen available.\n(D) G stars, because they have a higher core temperature and thus more efficient fusion.",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Er det O-stjerner eller G-stjerner som bruker kortest tid på å fusjonere all hydrogen i kjernen til helium?\n\n(A) O-stjerner, fordi de har mindre masse og dermed mindre hydrogen tilgjengelig.\n(B) O-stjerner, fordi de har høyere temperatur i kjernen og dermed mer effektiv fusjon.\n(C) G-stjerner, fordi de har mindre masse og dermed mindre hydrogen tilgjengelig.\n(D) G-stjerner, fordi de har høyere temperatur i kjernen og dermed mer effektiv fusjon.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "The apparent magnitude $m$ of a star depends on the ratio between the flux (irradiance) $F$ we receive from the star and a reference flux $F_0$ (see the list of formulas). The observed flux from Vega was previously used as the reference flux $F_0$, so that Vega by definition had $m = 0$. What is the apparent magnitude of a star that is 10 times as far away from us as Vega but has 1000 times as large a luminosity?\n\n(A) 2.5\n(B) 1\n(C) 0\n(D) -2.5",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Den tilsynelatende størrelsesorden $m$ til en stjerne er avhengig av forholdet mellom fluksen (innstrålingstettheten) $F$ vi mottar fra stjerna og en referansefluks $F_0$ (se formeloversikt). Den observerte fluksen fra Vega ble tidligere brukt som referansefluks $F_0$, slik at Vega per definisjon hadde $m = 0$. Hva blir den tilsynelatende størrelsesordenen til en stjerne som er 10 ganger så langt unna oss som Vega men med 1000 ganger så stor luminositet?\n\n(A) 2.5\n(B) 1\n(C) 0\n(D) -2.5",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "The absolute magnitude $M$ of a star is defined as the apparent magnitude $m$ seen from a distance of 10 parsec. What is the distance to a star that has $m = 2.85$ and $M = -2.15$? (Hint: Use the definition of apparent magnitude)\n\n(A) 5 parsec\n(B) 10 parsec\n(C) 50 parsec\n(D) 100 parsec",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Den absolutte størrelsesklassen $M$ til en stjerne er definert som den tilsynelatende størrelsesklassen $m$ sett fra en avstand på 10 parsec. Hva er avstanden til en stjerne som har $m = 2.85$ og $M = -2.15$? (Hint: Benytt definisjonen av tilsynelatende størrelsesklasse)\n\n(A) 5 parsec\n(B) 10 parsec\n(C) 50 parsec\n(D) 100 parsec",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "The Sun has a surface temperature of about 5800 K, and has its highest emission at wavelengths around 500 nm. The star Alnitak in Orion's Belt has its highest emission at wavelengths around 100 nm. What is the surface temperature of Alnitak?\n\n(A) 29000 K\n(B) 11600 K\n(C) 2900 K\n(D) 1160 K",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Sola har en overflatetemperatur på ca. 5800 K, og har høyest utstråling for bølgelengder rundt ca. 500 nm. Stjernen Alnitak i Orions belte har høyest utstråling for bølgelengder rundt ca. 100 nm. Hva er overflatetemperaturen til Alnitak?\n\n(A) 29000 K\n(B) 11600 K\n(C) 2900 K\n(D) 1160 K",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "If a star with a parallax angle of 1/3600 degree is 1 parsec away, how far away is a star with a parallax angle of 1/7200 degree?\n\n(A) 0.5 parsec\n(B) 1 parsec\n(C) 2 parsec\n(D) 5 parsec",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Dersom en stjerne med en parallaksevinkel på 1/3600 grad er 1 parsec unna, hvor langt unna er en stjerne med en parallaksevinkel på 1/7200 grad?\n\n(A) 0.5 parsec\n(B) 1 parsec\n(C) 2 parsec\n(D) 5 parsec",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "If we shrink the Sun while its mass is unchanged, what will happen to the Sun's rotation?\n\n(A) The rotation rate will not change\n(B) The Sun will rotate more slowly\n(C) The angular size of the Sun in the sky would be constant\n(D) The Sun will rotate faster than it does now",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Dersom vi krymper sola mens massen er uendret, hva vil skje med solas rotasjon?\n\n(A) Rotasjonshastigheten vil ikke endres\n(B) Solas vil rotere saktere\n(C) Solas vinkelutstrekning på himmelen ville vært konstant\n(D) Sola vil rotere raskere enn den gjør nå",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "Rank the following four objects by their radius, from smallest to largest:\n\n- The Sun\n- A white dwarf star with 1.4 times the mass of the Sun\n- A neutron star with twice the mass of the Sun\n- A black hole with 10 times the mass of the Sun\n\n(A) Sun - neutron star - white dwarf - black hole\n(B) black hole - Sun - white dwarf - neutron star\n(C) black hole - neutron star - white dwarf - Sun\n(D) Sun - white dwarf - neutron star - black hole",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Ranger følgende fire objekter etter deres radius, fra minst til størst:\n\n- Sola\n- En hvit dvergstjerne med 1,4 ganger solas masse\n- En nøytronstjerne med to ganger solas masse\n- Et sort hull med 10 ganger solas masse\n\n(A) Sola - nøytronstjerne - hvit dvergstjerne - sort hull\n(B) sort hull - Sola - hvit dvergstjerne - nøytronstjerne\n(C) sort hull - nøytronstjerne - hvit dvergstjerne - Sola\n(D) Sola - hvit dvergstjerne - nøytronstjerne - sort hull",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Two light sources, A and B, emit equal amounts of light in all directions. They are placed at distances $r$ and $2r$, respectively, from a detector that measures the same brightness from both light sources ($F_A/F_B = 1$). If A is moved to the distance $2r$ and B is moved to the distance $3r$, what will the new ratio between $F_A$ and $F_B$ be? ($F_A/F_B$)\n\n(A) 2/3\n(B) 9/16\n(C) 4/9\n(D) 3/4",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "To lyskilder, A og B, sender ut like mye lys i alle retninger. De er plassert i henholdsvis avstand $r$ og $2r$ fra en detektor som måler samme lysstyrke fra begge lyskildene ($F_A/F_B = 1$). Hvis A flyttes til avstanden $2r$ og B flyttes til avstanden $3r$, hva blir det nye forholdet mellom $F_A$ og $F_B$? ($F_A/F_B$)\n\n(A) 2/3\n(B) 9/16\n(C) 4/9\n(D) 3/4",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "An arbitrary place in the universe will probably receive an amount of light that is\n\n(A) Much greater than daylight on Earth\n(B) About the same as daylight on Earth\n(C) About the same as moonlight on Earth\n(D) Much less than the light from the starry sky on Earth",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Et vilkårlig sted i universet vil sannsynligvis motta en mengde lys som er\n\n(A) Mye større enn dagslys på jorda\n(B) Omtrent likt som dagslys på jorda\n(C) Omtrent likt som måneskinn på jorda\n(D) Mye mindre enn lyset fra stjernehimmelen på jorda",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "A star with a temperature of 10000 K emits most radiation at the wavelength\n\n(A) $3 \\cdot 10^{2}$ nm\n(B) $3 \\cdot 10^{4}$ nm\n(C) $3 \\cdot 10^{6}$ nm\n(D) $3 \\cdot 10^{10}$ nm",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "En stjerne med temperatur 10000 K sender ut mest stråling med bølgelengde\n\n(A) $3 \\cdot 10^{2}$ nm\n(B) $3 \\cdot 10^{4}$ nm\n(C) $3 \\cdot 10^{6}$ nm\n(D) $3 \\cdot 10^{10}$ nm",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "A galaxy is moving away from us at a speed of 3000 km/s. How far away is the galaxy? (Mpc = megaparsec)\n\n(A) 7 Mpc\n(B) 22 Mpc\n(C) 41 Mpc\n(D) 730 Mpc",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "En galakse beveger seg med en hastighet på 3000 km/s vekk fra oss. Hvor langt unna ligger galaksen? (Mpc = Megaparsec)\n\n(A) 7 Mpc\n(B) 22 Mpc\n(C) 41 Mpc\n(D) 730 Mpc",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "On the way from Jupiter to Pluto the New Horizon probe had a speed of 23 km/s. What would the acceleration of New Horizon have had to be if it were to have stopped when it reached Pluto? Assume New Horizon would have used 10 days for the deceleration. You can disregard gravitational forces on the probe.\n\nImage credit: NASA/APL/SwRI (picture of Pluto taken by New Horizon).\n\n(A) $-2.66 \\cdot 10^{-2}$ m/s$^2$\n(B) $-2.66 \\cdot 10^{-5}$ m/s$^2$\n(C) $-37.6$ m/s$^2$\n(D) $-3.76 \\cdot 10^{4}$ m/s$^2$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d1-q25-1.png",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "På vei fra Jupiter til Pluto hadde New Horizon-sonden en hastighet på 23 km/s. Hva måtte akselerasjonen til New Horizon vært hvis den skulle ha stoppet da den nådde Pluto? Anta at New Horizon skulle brukt 10 døgn på nedbremsingen. Du kan se bort ifra gravitasjonskrefter på sonden.\n\nBildekreditt: NASA/APL/SwRI (bilde av Pluto tatt av New Horizon).\n\n(A) $-2.66 \\cdot 10^{-2}$ m/s$^2$\n(B) $-2.66 \\cdot 10^{-5}$ m/s$^2$\n(C) $-37.6$ m/s$^2$\n(D) $-3.76 \\cdot 10^{4}$ m/s$^2$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d1-q25-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Which of the following is not a reason why astronomical observatories are often built on mountain tops?\n\n(A) By getting above parts of the Earth's atmosphere it is possible to observe light with wavelengths that would otherwise be blocked by the atmosphere\n(B) Depending on the weather conditions, mountain tops can sometimes be above fog and low clouds that in the lowlands block the light from space.\n(C) Turbulence in the atmosphere gives blurred images (poor \"seeing\"), and on some mountain tops there can be less turbulence than in the lowlands.\n(D) On mountain tops one is noticeably closer to some astronomical objects such as the Moon.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvilken av følgende er ikke en grunn til at astronomiske observatorier ofte blir bygget på fjelltopper?\n\n(A) Ved å komme over deler av jordens atmosfære er det mulig å observere lys med bølgelengder som ellers ville blitt blokkert av atmosfæren\n(B) Avhengig av værforholdene kan fjelltopper av og til befinne seg over tåke og lave skyer som i lavlandet blokkerer lyset fra verdensrommet.\n(C) Turbulens i atmosfæren gir uskarpe bilder (dårlig “seeing”), og på noen fjelltopper kan det være mindre turbulens enn i lavlandet.\n(D) På fjelltopper befinner man seg merkbart nærmere noen astronomiske objekter som f.eks. månen.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Which planet has the highest average surface temperature, and why?\n\n(A) Venus, because it has a dense atmosphere that consists largely of carbon dioxide\n(B) Mars, because of the red color\n(C) Earth, because of global warming\n(D) Mercury, because it is closest to the Sun",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvilken planet har høyest gjennomsnittlig overflatetemperatur, og hvorfor?\n\n(A) Venus, fordi den har en tett atmosfære som for en stor del består av karbondioksid\n(B) Mars, på grunn av den røde fargen\n(C) Jorden, på grunn av global oppvarming\n(D) Merkur, fordi den ligger nærmest solen",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "Which of the following properties is necessary for aurora (polar lights) to occur on a planet?\n\n(A) The planet must be located close to the Sun\n(B) It must have extensive cloud cover\n(C) It must have a magnetic field\n(D) It must have polar caps containing ice",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvilken av følgende egenskaper er nødvendig for at det skal forekomme nordlys (polarlys) på en planet?\n\n(A) Planeten må befinne seg nær solen\n(B) Den må ha et omfattende skydekke\n(C) Den må ha et magnetfelt\n(D) Den må ha polkalotter som inneholder is",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "The escape velocity from a planet depends on\n\n(A) Your mass and the mass of the planet\n(B) Your mass and the radius of the planet\n(C) The mass and radius of the planet\n(D) Your mass and the orbital period of the planet",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Unnslipningshastigheten fra en planet er avhengig av\n\n(A) Din masse og massen til planeten\n(B) Din masse og radien til planeten\n(C) Planetens masse og radius\n(D) Din masse og planetens omløpstid",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Newton's law of gravitation states that when the distance increases, the gravitational force will\n\n(A) Decrease inversely proportionally to the distance\n(B) Decrease inversely proportionally to the square of the distance\n(C) Increase proportionally to the square of the distance\n(D) Remain constant",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Newtons gravitasjonslov sier at når avstanden øker, vil gravitasjonskraften\n\n(A) Minke omvendt proporsjonalt med avstanden\n(B) Minke omvendt proporsjonalt med kvadratet av avstanden\n(C) Øke proporsjonalt med kvadratet av avstanden\n(D) Holde seg konstant",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "By measuring the angular altitude above the horizon of the North Star (Polaris) we can find out\n\n(A) The distance to Polaris\n(B) The rotational speed of the Earth\n(C) Which longitude we are at\n(D) Which latitude we are at",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Ved å måle vinkelhøyden over horisonten til nordstjerna (Polaris) kan vi finne ut\n\n(A) Avstanden til Polaris\n(B) Jordas rotasjonshastighet\n(C) Hvilken lengdegrad vi befinner oss på\n(D) Hvilken breddegrad vi befinner oss på",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Pluto has an orbital period of 247.7 years around the Sun. What is the semi-major axis of Pluto's orbit?\n\n(A) 39.4 AU\n(B) 79.4 AU\n(C) 129.4 AU\n(D) 219.4 AU",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Pluto har en omløpstid på 247,7 år rundt Sola. Hva er den store halvaksen for Plutos bane?\n\n(A) 39,4 AU\n(B) 79,4 AU\n(C) 129,4 AU\n(D) 219,4 AU",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "The molecule CO emits a spectral line with a frequency of 230538.0 MHz, measured in the laboratory where the source of radiation and the observer are at rest relative to each other. The same spectral line is observed from a star-forming molecular cloud with a frequency of 230498.0 MHz. At what speed is the cloud moving relative to the observatory?\n\n(A) 150 m/s\n(B) 2 km/s\n(C) 10 km/s\n(D) 52 km/s",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Molekylet CO sender ut en spektrallinje med frekvens på 230538,0 MHz, målt i laboratoriet hvor strålekilden og observatøren står i ro i forhold til hverandre. Den samme spektrallinjen observeres fra en stjernedannende molekylsky hvor den har frekvens 230498,0 MHz. Med hvilken hastighet beveger skyen seg i forhold til observatoriet?\n\n(A) 150 m/s\n(B) 2 km/s\n(C) 10 km/s\n(D) 52 km/s",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "Between the Earth and the Moon there is a point where the gravitational forces from the Earth and from the Moon are equally strong but oppositely directed. The mass of the Earth is a little over 81 times the mass of the Moon. Where is this point?\n\n(A) 1/10 of the way from the Earth towards the Moon\n(B) 1/9 of the way from the Earth towards the Moon\n(C) 1/9 of the way from the Moon towards the Earth\n(D) 1/10 of the way from the Moon towards the Earth.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Mellom jorda og månen er det et punkt hvor gravitasjonskreftene fra jorda og fra månen er like sterke men motsatt rettet. Massen til jorda er litt over 81 ganger så stor som massen til månen. Hvor er dette punktet?\n\n(A) 1/10 fra jorda mot månen\n(B) 1/9 fra jorda mot månen\n(C) 1/9 fra månen mot jorda\n(D) 1/10 fra månen mot jorda.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "A space probe of mass $m$ is dropped from a height $h$ above Mars (Mars has an atmosphere, but a very much thinner one than on Earth, so we can disregard it). What will the speed of the probe be just before it hits the surface? ($g$ is the gravitational acceleration on Mars)\n\n(A) $0.5\\, mgh$\n(B) $mgh$\n(C) $\\sqrt{2gh}$\n(D) $2mgh$",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "En romsonde med masse $m$ blir sluppet fra en høyde $h$ over Mars (Mars har atmosfære, men veldig mye tynnere enn på jorda, så vi kan se bort fra den). Hva blir hastigheten til sonden rett før den treffer overflaten? ($g$ er tyngdeakselerasjonen på Mars)\n\n(A) $0.5\\, mgh$\n(B) $mgh$\n(C) $\\sqrt{2gh}$\n(D) $2mgh$",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "What is not true about the cosmological background radiation?\n\n(A) The picture shows a baby picture of the universe\n(B) The picture shows radiation that was emitted from the point where the Big Bang happened\n(C) The picture shows temperature differences created by quantum fluctuations\n(D) The radiation was emitted when the universe became cool enough for neutral atoms to form\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d2-q11-1.png",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hva stemmer ikke om den kosmologiske bakgrunnsstrålinga?\n\n(A) Bildet viser et babybilde av universet\n(B) Bildet viser stråling som ble sendt fra punktet hvor Big Bang skjedde\n(C) Bildet viser temperaturforskjeller laget av kvantefluktuasjoner\n(D) Strålingen ble sendt ut i det universet fikk lav nok temperatur til at det kunne dannes nøytrale atomer\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d2-q11-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "One reason why we believe that a significant part of the universe consists of dark matter is\n\n(A) That the direction of Mercury's elliptical orbit around the Sun changes gradually over time.\n(B) That the orbital speed of the stars in other galaxies does not decrease as quickly with distance from the center as we would expect.\n(C) That our neighboring galaxy Andromeda is on its way towards us.\n(D) That the universe is expanding faster and faster.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "En grunn til at vi tror at en betydelig andel av universet består av mørk materie er\n\n(A) At retningen til Merkurs elliptiske bane rundt sola endrer seg gradvis over tid.\n(B) At banehastigheten til stjernene i andre galakser ikke avtar like raskt med avstand ut fra sentrum som vi ville forvente.\n(C) At vår nabogalakse Andromeda er på vei mot oss.\n(D) At universet utvider seg raskere og raskere.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "Betelgeuse has been in the media recently because the brightness of the star has decreased. What is the most likely explanation for this?\n\n(A) That the star is about to burn out\n(B) The brightness of the star varies periodically, and it is now going through an unusually faint minimum\n(C) That the star has certainly already exploded in a supernova explosion\n(D) Changes in our atmosphere disturb the measurements",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Betelgeuse har vært i media i det siste fordi lysstyrken fra stjernen har sunket. Hva er den mest sannsynlige forklaringen til dette?\n\n(A) At stjernen holder på å slukne\n(B) Lysstyrken til stjernen varierer periodisk, og nå gjennomgår den et uvanlig lyssvakt minimum\n(C) At stjernen helt sikkert allerede har eksplodert i en supernovaeksplosjon.\n(D) Forandringer i atmosfæren vår forstyrrer målingene",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "The figure shows a cross-section through the middle of the Sun. The middle graph shows the density of the Sun and the bottom one shows the temperature of the Sun, both as a function of the distance from the center of the Sun (according to the current model of the Sun). By analyzing the graphs, which statement is wrong?\n\n(A) The radiation zone is the thickest and therefore contains 90 percent of the Sun's mass.\n(B) At 300,000 km from the center of the Sun the plasma has the same density as water.\n(C) The temperature in the Sun's interior decreases by about 5 million Kelvin in the interval from 200,000 km to 500,000 km from the center of the Sun.\n(D) The current model of the Sun says that the temperature at the center of the Sun exceeds 12 million Kelvin.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d2-q14-1.png",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Figuren til høyre representerer et tverrsnitt gjennom midten av sola. Den midterste grafen viser tettheten til sola og den nederste viser solas temperatur, begge som en funksjon av avstanden fra solas sentrum (i henhold til den gjeldende modellen av sola). Ved å analysere grafene, hvilken påstand er feil?\n\n(A) Strålingssonen er tykkest og inneholder derfor 90 prosent av solas masse.\n(B) Ved 300.000 km fra solas sentrum har plasmaet samme tetthet som vann.\n(C) Temperaturen i solas indre synker med omkring 5 millioner Kelvin i intervallet fra 200.000 km til 500.000 km fra solas sentrum.\n(D) Den gjeldende modellen av sola sier at temperaturen i solas sentrum overstiger 12 millioner Kelvin.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d2-q14-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "A space telescope with a main mirror with a diameter of 5 m observes light with a wavelength of 800 nm. The smallest details this telescope can study have an angular extent of $4 \\times 10^{-2}$ arcseconds (one arcsecond = 1/60 arcminutes = 1/3600 degrees). How large are the smallest details one can observe with a parabolic dish antenna with a diameter of 9 meters observing radio waves with a wavelength of 21 cm?\n\n(A) 2.9 degrees\n(B) 10 degrees\n(C) 1.3 arcminutes\n(D) $6.7 \\times 10^{-9}$ arcseconds",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Et romteleskop som har et hovedspeil med diameter 5 m observerer lys med bølgelengde 800 nm. De minste detaljene dette teleskopet kan studere har en vinkelutstrekning på $4 \\times 10^{-2}$ buesekunder (ett buesekund = 1/60 bueminutter = 1/3600 grader). Hvor store er de minste detaljene man kan observere med en parabolantenne med diameter 9 meter som observerer radiobølger med bølgelengde 21 cm?\n\n(A) 2.9 grader\n(B) 10 grader\n(C) 1{,}3 bueminutter\n(D) $6{,}7 \\times 10^{-9}$ buesekunder",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "(2 points) \"When we make astronomical observations we look back in time\" - explain briefly what is meant by this statement",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(2 poeng) “Når vi gjør astronomiske observasjoner ser vi tilbake i tid” - forklar kort hva som menes med denne påstanden",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "problem": "(2 points) Saturn's moon Europa has a radius and mass that are approximately 1/4 and 1/125 times the radius and mass of the Earth, respectively. What is the gravitational acceleration $g_{\\text{Europa}}$ on Europa relative to the gravitational acceleration $g_{\\text{Earth}}$ on Earth? Show how you arrive at the answer.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(2 poeng) Saturns måne Europa har en radius og masse som er henholdsvis ca. 1/4 og 1/125 ganger jordas radius og masse. Hva er tyngdeakselerasjonen $g_{\\text{Europa}}$ på Europa i forhold til tyngdeakselerasjonen $g_{\\text{jord}}$ på jorda? Vis hvordan du kommer frem til svaret.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "problem": "(2 points) The temperature in the parts of the cloud layer on Saturn that we can see is about 95 K. Given that the cosmic background radiation has a temperature of 2.7 K and radiates most strongly at the wavelength 1.1 mm, at which wavelength does Saturn emit most radiation?",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(2 poeng) Temperaturen i delene av skylaget på Saturn som vi kan se er omtrent 95 K. Gitt at den kosmiske bakgrunnsstrålingen har en temperatur på 2,7 K og stråler mest ved bølgelengden 1,1 mm, ved hvilken bølgelengde sender Saturn ut mest stråling?",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "problem": "(2 points) Comets have two or more tails: an ion tail of charged particles and tails of electrically neutral gas or neutral dust particles. The tails always point away from the Sun, even when the comet is on its way outwards in the solar system, see the figure below. How do we explain this for a) the ion tail and b) the tails consisting of neutral particles?\n\nImage credit: Public domain / Wikimedia Commons (as printed on the image).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d2-q19-1.png",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(2 poeng) Kometer har to eller flere haler: en ionehale av ladede partikler og haler av elektrisk nøytral gass eller nøytrale støvpartikler. Halene peker alltid bort fra sola selv når kometen er på vei utover i solsystemet, se figuren under. Hvordan forklarer vi dette for a) ionehalen og b) de halene som består av nøytrale partikler?\n\nBildekreditt: Public domain / Wikimedia Commons (som trykt på bildet).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2020-d2-q19-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "problem": "(5 points) Ragnar discovered a binary star consisting of a very light star A moving in a circular orbit around a massive star B ($m_A \\ll m_B$). He measured the velocity component of star A along the line of sight using the Doppler shift. You will find his measurements in the table below. All the measurements were made on 17 July 2009, and the times are given in universal time (UT).\n\na) Make a plot of the data, and measure the orbital period of star A from the plot. (2 points)\n\nb) Use the information from a) to calculate the mass of star B in number of solar masses. (2 points)\n\nc) Are the variations symmetric about the time axis? If yes: what does that mean? If no: what is the reason? (1 point)\n\n$$\\begin{array}{|c|c|c|c|} \\hline \\text{Time (UT)} & \\text{Velocity (km/s)} & \\text{Time (UT)} & \\text{Velocity (km/s)} \\\\ \\hline 01{:}35{:}18 & -60 & 02{:}37{:}21 & 98 \\\\ \\hline 01{:}41{:}31 & -180 & 02{:}43{:}34 & 186 \\\\ \\hline 01{:}47{:}44 & -292 & 02{:}49{:}51 & 290 \\\\ \\hline 01{:}53{:}57 & -421 & 02{:}56{:}04 & 336 \\\\ \\hline 01{:}59{:}45 & -438 & 03{:}02{:}22 & 344 \\\\ \\hline 02{:}06{:}13 & -417 & 03{:}08{:}35 & 350 \\\\ \\hline 02{:}12{:}26 & -361 & 03{:}14{:}48 & 294 \\\\ \\hline 02{:}18{:}41 & -266 & 03{:}21{:}01 & 186 \\\\ \\hline 02{:}24{:}54 & -163 & 03{:}27{:}15 & 130 \\\\ \\hline 02{:}31{:}07 & -32 & 03{:}33{:}28 & -40 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(5 poeng) Ragnar oppdaget en dobbeltstjerne som består av en veldig lett stjerne A som går i en sirkulær bane rundt en massiv stjerne B ($m_A \\ll m_B$). Han målte hastighetskomponenten til stjerne A langs synslinja ved hjelp av Dopplerforskyvning. Målingene hans finner du i tabellen under. Alle målingene ble gjort 17. Juli 2009, og tidene er gitt i universaltid (UT).\n\na) Lag et plott med dataene, og mål omløpsperioden til stjerne A ut fra plottet. (2 poeng)\n\nb) Bruk informasjonen fra a) til å regne ut massen til stjerne B i antall solmasser. (2 poeng)\n\nc) Er variasjonene symmetriske om tidsaksen? Hvis ja; hva betyr det? Hvis nei; hva er grunnen? (1 poeng)\n\n$$\\begin{array}{|c|c|c|c|} \\hline \\text{Tid (UT)} & \\text{Hastighet (km/s)} & \\text{Tid (UT)} & \\text{Hastighet (km/s)} \\\\ \\hline 01{:}35{:}18 & -60 & 02{:}37{:}21 & 98 \\\\ \\hline 01{:}41{:}31 & -180 & 02{:}43{:}34 & 186 \\\\ \\hline 01{:}47{:}44 & -292 & 02{:}49{:}51 & 290 \\\\ \\hline 01{:}53{:}57 & -421 & 02{:}56{:}04 & 336 \\\\ \\hline 01{:}59{:}45 & -438 & 03{:}02{:}22 & 344 \\\\ \\hline 02{:}06{:}13 & -417 & 03{:}08{:}35 & 350 \\\\ \\hline 02{:}12{:}26 & -361 & 03{:}14{:}48 & 294 \\\\ \\hline 02{:}18{:}41 & -266 & 03{:}21{:}01 & 186 \\\\ \\hline 02{:}24{:}54 & -163 & 03{:}27{:}15 & 130 \\\\ \\hline 02{:}31{:}07 & -32 & 03{:}33{:}28 & -40 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "no"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which of the planets in the solar system causes the \"Kirkwood gaps\" found in the asteroid belt?\n\n(A) Mars\n(B) Jupiter\n(C) Earth\n(D) Saturn",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilken av planetene i solsystemet forårsaker \"Kirkwood-hullene\" (Kirkwood-gaps) som finnes i asteroidebeltet?\n\n(A) Mars\n(B) Jupiter\n(C) Jorda\n(D) Saturn",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Which three stars make up the \"Summer Triangle\"?\n\n(A) Capella, Castor, Pollux\n(B) Regulus, Sirius, Vega\n(C) Arcturus, Antares, Altair\n(D) Deneb, Vega, Altair",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilke tre stjerner utgjør “Sommertriangelet” (the Summer Triangle)?\n\n(A) Capella, Castor, Pollux\n(B) Regulus, Sirius, Vega\n(C) Arcturus, Antares, Altair\n(D) Deneb, Vega, Altair",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "What is the name of this constellation?\n\n(A) The Dragon\n(B) The Lion\n(C) The Big Dipper (Karlsvogna)\n(D) The Fishes\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d1-q3-1.png",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva heter dette stjernebildet?\n\n(A) Dragen\n(B) Løven\n(C) Karlsvogna\n(D) Fiskene\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d1-q3-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "You see the Moon rise fifteen minutes after sunset. Which phase of the Moon is it?\n\n(A) Full\n(B) First quarter\n(C) New\n(D) Last quarter",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Du ser at månen kommer opp femten minutter etter solnedgang. Hvilken månefase er det?\n\n(A) Full\n(B) Første kvarter\n(C) Ny\n(D) Siste kvarter",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Which of the following types of light has the shortest wavelength?\n\n(A) UV radiation\n(B) Radio radiation\n(C) Gamma radiation\n(D) Green light",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilken av de følgende typene lys har den korteste bølgelengden?\n\n(A) UV-stråling\n(B) Radiostråling\n(C) Gammastråling\n(D) Grønt lys",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "What is M57?\n\n(A) Globular cluster\n(B) Spiral galaxy\n(C) Planetary nebula\n(D) Open star cluster",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva er M57?\n\n(A) Kulehop\n(B) Spiralgalakse\n(C) Planetarisk tåke\n(D) Åpen stjernehop",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "The Sun is divided into six main zones. What are these called, from the center and outwards?\n\n(A) Core, convection zone, chromosphere, photosphere, radiation zone, corona\n(B) Core, radiation zone, convection zone, photosphere, chromosphere, corona\n(C) Core, convection zone, radiation zone, corona, chromosphere, photosphere\n(D) Corona, chromosphere, photosphere, convection zone, radiation zone, core",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Sola er delt inn i seks hovedsoner. Hva kalles disse, fra sentrum og ut?\n\n(A) Kjerne, konveksjonssone, kromosfære, fotosfære, strålingssone, korona\n(B) Kjerne, strålingssone, konveksjonssone, fotosfære, kromosfære, korona\n(C) Kjerne, konveksjonssone, strålingssone, korona, kromosfære, fotosfære\n(D) Korona, kromosfære, fotosfære, konveksjonssone, strålingssone, kjerne",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Light from distant galaxies appears to have:\n\n(A) Been shifted to longer wavelengths\n(B) Been shifted to shorter wavelengths\n(C) Increased energy\n(D) Increased intensity",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Lys fra fjerne galakser ser ut til å ha:\n\n(A) Blitt forskjøvet til lengre bølgelengder\n(B) Blitt forskjøvet til kortere bølgelengder\n(C) Økt energi\n(D) Økt intensitet",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Your escape velocity from the surface of a planet depends on:\n\n(A) Your mass and the planet's mass\n(B) Your mass and the planet's radius\n(C) The planet's mass and radius\n(D) Your mass and the orbital period of the planets",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Unnslipningshastigheten din fra en planets overflate avhenger av:\n\n(A) Massen din og planetens masse\n(B) Massen din og planetens radius\n(C) Planetens masse og radius\n(D) Massen din og planetenes omløpstid",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "When the radius ($R$) increases, how does the force change according to Newton's law of universal gravitation?\n\n(A) It decreases inversely proportionally to the radius\n(B) It decreases inversely proportionally to the square of the radius\n(C) It increases proportionally to the square of the radius\n(D) It remains constant",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Når radiusen ($R$) øker, hvordan endres kraften i følge Newtons universelle gravitasjonslov?\n\n(A) Den avtar omvendt proporsjonalt med radiusen\n(B) Den avtar omvendt proposjonalt med kvadratet av radiusen\n(C) Den øker proporsjonalt med kvadratet av radiusen\n(D) Den forblir konstant",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Measuring the angular altitude of the North Star, Polaris, tells you:\n\n(A) The distance to the North Star\n(B) The Earth's rotational speed\n(C) The longitude of your position on Earth\n(D) The latitude of your position on Earth",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Å måle vinkelhøyden til nordstjernen, Polaris, forteller deg:\n\n(A) Avstanden til nordstjernen\n(B) Jordas rotasjonshastighet\n(C) Lengdegraden til posisjonen din på jorda\n(D) Breddegraden til posisjonen din på jorda",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Where does one find supergiants in a Hertzsprung-Russell diagram?\n\n(A) Upper right\n(B) Lower right\n(C) Lower left\n(D) In the middle",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvor finner man superkjemper i et Hertzsprung-Russell-diagram?\n\n(A) Oppe til høyre\n(B) Nede til høyre\n(C) Nede til venstre\n(D) I midten",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "Where is the Sun located in the Hertzsprung-Russell diagram? (See figure)\n\n(A) A\n(B) b\n(C) c\n(D) d\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d1-q13-1.png",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvor ligger sola i Hertzsprung-Russell-diagrammet? (Se figur)\n\n(A) A\n(B) b\n(C) c\n(D) d\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d1-q13-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "What else does the Hertzsprung-Russell diagram tell us about the stars besides the brightness and the temperature?\n\n(A) Size and color\n(B) Position and distance from Earth\n(C) The constellation they belong to\n(D) The names of the stars",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva mer forteller Hertzsprung-Russell-diagrammet om stjernene foruten lysstyrken og temperaturen?\n\n(A) Størrelse og farge\n(B) Plassering og avstand fra jorda\n(C) Stjernebildet de tilhører\n(D) Navnene til stjernene",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "The number of stars in the Milky Way galaxy is approximately:\n\n(A) A few hundred thousand\n(B) A few hundred million\n(C) A few hundred billion\n(D) A few hundred",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Antall stjerner i Melkeveigalaksen er omtrent:\n\n(A) Noen få hundre tusen\n(B) Noen få hundre millioner\n(C) Noen få hundre milliarder\n(D) Noen få hundre",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "Which type of planet was the first to be discovered in another solar system around a star of the same class as the Sun?\n\n(A) Hot Earth\n(B) Earth-like\n(C) Hot Jupiter\n(D) Super-Earth",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvilken type planet var den første som ble oppdaget i et annet solsystem rundt en stjerne av samme klasse som sola?\n\n(A) Varm jord (“Hot Earth”)\n(B) Jordlignende (“Earth-like”)\n(C) Varm Jupiter (“Hot Jupiter”)\n(D) Superjord (“Super-Earth”)",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "What happens to the core of a star after a planetary nebula forms?\n\n(A) It becomes a neutron star\n(B) It becomes a white dwarf\n(C) It becomes a planet\n(D) It explodes",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva skjer med kjernen til en stjerne etter at en planetarisk tåke oppstår?\n\n(A) Den blir en nøytronstjerne\n(B) Den blir en hvit dverg\n(C) Den blir en planet\n(D) Den eksploderer",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "Astronomers can generally measure a star's mass if it is part of a binary star system. Which characteristics of the stars do we need to know in order to measure the masses of the stars in a binary system?\n\n(A) Spectral types and distance from Earth\n(B) Orbital period and average distance between the stars\n(C) Brightness and distance from Earth\n(D) Absolute magnitude and brightness",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Astronomer kan generelt måle en stjernes masse hvis den er en del av et binært stjernesystem. Hvilke kjennetegn ved stjernene trenger vi å vite for å måle massene til stjernene i et binært system?\n\n(A) Spektraltyper og avstand fra jorda\n(B) Omløpsperiode og gjennomsnittlig avstand mellom stjernene\n(C) Lysstyrke og avstand fra jorda\n(D) Absolutt størrelseklasse og lysstyrke",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "What is the gravitational acceleration $g_{\\text{Europa}}$ on Saturn's moon Europa relative to the gravitational acceleration $g_{\\text{Earth}}$ on Earth? The radius and mass of the Earth are approximately 4 and 125 times the radius and mass of Europa, respectively.\n\n(A) $g_{\\text{Europa}} \\approx 0.03\\, g_{\\text{Earth}}$\n(B) $g_{\\text{Europa}} \\approx 7.81\\, g_{\\text{Earth}}$\n(C) $g_{\\text{Europa}} \\approx 0.13\\, g_{\\text{Earth}}$\n(D) $g_{\\text{Europa}} \\approx 0.36\\, g_{\\text{Earth}}$",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hva er tyngdeakselerasjonen $g_{\\text{Europa}}$ på Saturns måne Europa i forhold til tyngdeakselerasjonen $g_{\\text{gjorg}}$ på jorda? Jordas radius og masse er henholdsvis ca. 4 og 125 ganger Europas radius og masse.\n\n(A) $g_{\\text{Europa}} \\approx 0.03\\, g_{\\text{gjorg}}$\n(B) $g_{\\text{Europa}} \\approx 7.81\\, g_{\\text{gjorg}}$\n(C) $g_{\\text{Europa}} \\approx 0.13\\, g_{\\text{gjorg}}$\n(D) $g_{\\text{Europa}} \\approx 0.36\\, g_{\\text{gjorg}}$",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "Neptune's orbit around the Sun has a radius of about 30 astronomical units (AU). Approximately how long does Neptune take to go once around the Sun? (Hint: Kepler's third law.)\n\n(A) 16.4 years\n(B) 9.6 years\n(C) 300 years\n(D) 164 years",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Neptuns bane rundt sola har en radius på ca. 30 astronomiske enheter (AU). Omtrent hvor lang tid bruker Neptun på en runde rundt sola? (Hint: Keplers tredje lov.)\n\n(A) 16.4 år\n(B) 9.6 år\n(C) 300 år\n(D) 164 år",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Saturn's surface temperature is about 95 K. Given that the cosmic background radiation with a temperature of 2.7 K has a wavelength of 1.1 mm, what is the wavelength of the radiation from Saturn?\n\n(A) $2.9 \\cdot 10^{-3}$ m\n(B) $3.1 \\cdot 10^{-5}$ m\n(C) $2.7 \\cdot 10^{-3}$ m\n(D) $3.8 \\cdot 10^{-2}$ m",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Saturns overflatetemperatur er omtrent 95 K. Gitt at den kosmiske bakgrunnsstrålingen med en temperatur på 2.7 K har en bølgelengde på 1.1 mm, hva er bølgelengden til strålingen fra Saturn?\n\n(A) $2.9 \\cdot 10^{-3}$ m\n(B) $3.1 \\cdot 10^{-5}$ m\n(C) $2.7 \\cdot 10^{-3}$ m\n(D) $3.8 \\cdot 10^{-2}$ m",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "The molecular line CO (2-1) has a laboratory frequency (where the emitter is stationary relative to the observer) of 230538.0 MHz. It is used to study a star-forming molecular cloud where it is observed with a frequency of 230498.0 MHz. At what speed is the molecular cloud moving relative to the observatory?\n\n(A) 150 m/s\n(B) 2 km/s\n(C) 10 km/s\n(D) 52 km/s",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Molekyllinjen CO (2-1) har en laboratoriefrekvens (hvor senderen er stasjonær i forhold til observatøren) på 230538.0 MHz. Den brukes til å studere en stjernedannende molekylsky der den observeres med en frekvens på 230498.0 MHz. I hvilken hastighet beveger molekylskyen seg i forhold til observatoriet?\n\n(A) 150 m/s\n(B) 2 km/s\n(C) 10 km/s\n(D) 52 km/s",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "Pluto has an orbital period of 247.7 years around the Sun. What is the semi-major axis of Pluto's orbit? (AU = astronomical unit)\n\n(A) 39.4 AU\n(B) 79.4 AU\n(C) 129.4 AU\n(D) 219.4 AU",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Pluto har en omløpstid på 247.7 år rundt sola. Hva er store halvakse i Plutos bane? (AU = astronomisk enhet)\n\n(A) 39.4 AU\n(B) 79.4 AU\n(C) 129.4 AU\n(D) 219.4 AU",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "A space telescope with a diameter of 5 m observes light with a wavelength of 800 nm. What is the angular resolution?\n\n(A) $1.9 \\cdot 10^{-7}$ arcseconds\n(B) $4.3 \\cdot 10^{-2}$ arcseconds\n(C) $1.95 \\cdot 10^{-1}$ arcseconds\n(D) 1.6 arcseconds",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Et romteleskop med en diameter på 5 m observerer lys med en bølgelengde på 800 nm. Hva er vinkeloppløsningen?\n\n(A) $1.9 \\cdot 10^{-7}$ buesekunder\n(B) $4.3 \\cdot 10^{-2}$ buesekunder\n(C) $1.95 \\cdot 10^{-1}$ buesekunder\n(D) 1.6 buesekunder",
+     "orig_lang": "no"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "Why do sunspots look dark in pictures of the Sun?\n\nImage credit: University of Oslo (sunspot observed with the Swedish 1 m Solar Telescope, SST).\n\n(A) They are too cold to emit any visible light\n(B) They are actually quite bright, but appear dark against the even brighter surrounding photosphere\n(C) They are extremely hot and emit all radiation as X-rays instead of visible light\n(D) They are holes in the surface of the Sun that we can see through to deeper, darker layers of the Sun\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d1-q25-1.png",
+     "paper_label": "Round 1 (multiple choice)",
+     "problem_orig": "Hvorfor ser solflekker mørke ut på bilder av sola?\n\nBildekreditt: Universitetet i Oslo (solflekk observert med det svenske 1 m solteleskopet, SST).\n\n(A) De er for kalde til å avgi noe synlig lys\n(B) De er faktisk ganske lyse, men virker mørke mot den enda lysere omkringliggende fotosfæren\n(C) De er ekstremt varme og avgir all stråling som røntgenstråling i stedet for synlig lys\n(D) De er hull i solas overflate som vi kan se gjennom til dypere, mørkere lag av sola\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d1-q25-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Which of these things did Galileo Galilei not observe?\n\n(A) Sunspots\n(B) The phases of Venus\n(C) The moons of Mars\n(D) The craters on the Moon",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvilke av disse tingene observerte ikke Galileo Galilei?\n\n(A) Solflekker\n(B) Fasene til Venus\n(C) Månene til Mars\n(D) Kraterne på månen",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "How many constellations does the Sun pass in front of during a year (while the Earth moves around the Sun)?\n\n(A) 10\n(B) 12\n(C) 88\n(D) 13",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvor mange konstellasjoner (stjernebilder) passerer sola foran i løpet av et år (mens jorda passerer rundt sola)?\n\n(A) 10\n(B) 12\n(C) 88\n(D) 13",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "Assume you are in Northern Norway in January and see the Moon in half phase (half the Moon is lit) in the south. What is the most accurate time of day?\n\n(A) 12:00 (midday)\n(B) 24:00 (midnight)\n(C) 18:00\n(D) 14:00",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Anta at du er i Nord-Norge i Januar og ser månen i halv-fase (halve månen lyser) i sør. Hva er det mest nøyaktige klokkeslettet?\n\n(A) 12:00 (Midt på dagen)\n(B) 24:00 (Midnatt)\n(C) 18:00\n(D) 14:00",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "Which of these objects have orbits with eccentricities of 1) $0 < e < 0.5$ and 2) $e > 0.5$?\n\n(A) 1) Venus, 2) Mercury\n(B) 1) Mercury, 2) Halley's comet\n(C) 1) Pluto, 2) Saturn\n(D) 1) Earth, 2) Pluto",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvilke av disse objektene har baner med eksentrisiteter på 1) $0 < e < 0.5$ og 2) $e > 0.5$?\n\n(A) 1) Venus, 2) Merkur\n(B) 1) Merkur, 2) Halley's komet\n(C) 1) Pluto, 2) Saturn\n(D) 1) Jorda, 2) Pluto",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Which of the following temperatures show the approximate average temperatures (in Kelvin) of the photosphere, the chromosphere and the corona (in that order)?\n\n(A) 5600, 4500, 2000\n(B) 5600, 10000, 1000000\n(C) 1500000, 20000, 6000\n(D) 1500000, 6000, 20000\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q5-1.png",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvilke av følgende temperaturer viser de omtrentlige gjennomsnittstemperaturene (i Kelvin) til fotosfæren, kromosfæren og koronaen (i rekkefølge)?\n\n(A) 5600, 4500, 2000\n(B) 5600, 10000, 1000000\n(C) 1500000, 20000, 6000\n(D) 1500000, 6000, 20000\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q5-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "State Hubble's law. How can we use it to find the age of the universe, $t_0$?\n\n(A) $t_0 = 1/H_0$\n(B) $t_0 = 2H_0$\n(C) $t_0 = 2d/H_0$\n(D) $t_0 = H_0$",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Formuler Hubbles lov. Hvordan kan vi bruke den til å finne universets alder, $t_0$?\n\n(A) $t_0 = 1/H_0$\n(B) $t_0 = 2H_0$\n(C) $t_0 = 2d/H_0$\n(D) $t_0 = H_0$",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "What best describes the energy distribution (the spectrum) of the cosmic background radiation (CMB)?\n\n(A) Chemical energy released when hydrogen burns\n(B) Thermal radiation corresponding to a temperature of 2.7 K\n(C) Radiation energy of electromagnetic radiation and gravitational radiation\n(D) Kinetic energy from stars\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q7-1.png",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hva beskriver best energifordelingen (spekteret) til den kosmiske bakgrunnsstrålingen (CMB)?\n\n(A) Kjemisk energi som frigjøres når hydrogen brenner\n(B) Termisk stråling tilsvarende en temperatur på 2,7 K\n(C) Strålingsenergi av elektromagnetisk stråling og gravitasjonsstråling\n(D) Kinetisk energi fra stjerner\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q7-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "What is wrong about the atmospheres of Venus, the Earth and Mars?\n\n(A) The Earth's atmosphere consists primarily of nitrogen (78%) and oxygen (21%), as well as small amounts of other gases.\n(B) The atmosphere of Venus consists mostly of CO$_2$ (96.5%) and the rest is mostly nitrogen.\n(C) The Martian atmosphere consists mostly of nitrogen (96%), the rest is mostly argon (2%) and oxygen (1.9%).\n(D) The air pressure at the surface of Venus is about 90 times greater than the air pressure at the surface of the Earth",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hva er feil om atmosfærene til Venus, jorda og Mars?\n\n(A) Jordatmosfæren består først og fremst av nitrogen (78%) og oksygen (21%), samt små mengder andre gasser.\n(B) Atmosfæren til Venus består for det meste av CO$_2$ (96{,}5%) og resten er for det meste nitrogen.\n(C) Marsatmosfæren består av størstedelen nitrogen (96%), resten er for det meste argon (2%) og oksygen (1,9%).\n(D) Lufttrykket ved overflaten av Venus er ca. 90 ganger større enn lufttrykket ved jordoverflaten",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "What are Cepheids?\n\n(A) Cepheids are the second brightest star in the constellation Centaurus (Centauri).\n(B) The Cepheids are a triple star system closest to our solar system, at a distance of 4.3 light years.\n(C) Cepheids are a group of stars in the constellation Cepheus (Kefeus).\n(D) Cepheids are pulsating stars with luminosities up to about 10,000 times the luminosity of the Sun.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hva er Cepheider?\n\n(A) Cepheider er den nest lyssterkeste stjernen i stjernebildet Kentauren (Centauri).\n(B) Cepheidene er et trippelstjernesystem som ligger nærmest vår solsystem, med en avstand på 4,3 lysår.\n(C) Cepheider er en gruppe stjerner i Stjernebildet Cepheus (Kefeus).\n(D) Cepheider er pulserende stjerner med lysstyrker opptil ca. 10,000 ganger solens lysstyrke.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "Fusion in the interior of the Sun and other stars creates enormous amounts of energy that they radiate. What do we mean by fusion here?\n\n(A) The fusing of helium into carbon and oxygen.\n(B) That four hydrogen nuclei are fused into one helium nucleus.\n(C) That two elements fuse into a lighter element.\n(D) A process where one helium nucleus is split into two hydrogen nuclei.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Fusjon i det indre av sola og andre stjerner lager enorme mengdene energi som de stråler ut. Hva mener vi med fusjon her?\n\n(A) Sammensmelting av helium til karbon og oksygen.\n(B) At fire hydrogenkjerner slås sammen til en heliumkjerne.\n(C) At to grunnstoff slår seg sammen til et lettere grunnstoff.\n(D) En prosess hvor én heliumkjerne spaltes i to hydrogenkjerner.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "A star is located at the outer edge of a galaxy with a radius of 10 kpc and rotates around the center of the galaxy at a speed of 250 km/s. Approximately how large is the mass of the galaxy?\n\n(A) $10^{50}$ kg\n(B) $10^{25}$ kg\n(C) $10^{36}$ kg\n(D) $10^{41}$ kg",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "En stjerne befinner seg ytterst i en galakse med radie 10 kPc og roterer rundt galaksens sentrum med en hastighet på 250 km/s. Omtrent hvor stor er massen til galksen?\n\n(A) $10^{50}$ kg\n(B) $10^{25}$ kg\n(C) $10^{36}$ kg\n(D) $10^{41}$ kg",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "How is the Sun's \"surface\" defined?\n\n(A) Where one can stand (regardless of the high temperature)\n(B) Where most of the visible light is emitted from\n(C) Where the solar wind occurs\n(D) The chromosphere of the Sun",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvordan defineres solens «overflate»?\n\n(A) Der hvor man kan stå (uavhengig av den høye temperaturen)\n(B) Der hvor mesteparten av det synlige lyset sendes ut fra\n(C) Der hvor solvinden forekommer\n(D) Kromosfæren på sola",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "The hydrogen-alpha line has a laboratory frequency of 656.3 nm. A star is observed where the same hydrogen line has a wavelength of 657.3 nm. What is approximately the radial velocity of the star? And is it moving towards us or away from us?\n\n(A) 230 km/s, towards the observatory\n(B) 460 km/s, towards the observatory\n(C) 460 km/s, away from the observatory\n(D) 230 km/s, away from the observatory",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hydrogen-alpha-linjen har en laboratoriefrekvens på 656.3 nm. En stjerne blir observert hvor den samme hydrogenlinjen har en bølgelende på 657.3 nm. Ca hva er den radielle hastigheten til stjerna? Og beveger den seg mot oss eller fra oss?\n\n(A) 230 km/s, mot observatoriet\n(B) 460 km/s, mot observatoriet\n(C) 460 km/s, vekk fra observatoriet\n(D) 230 km/s, vekk fra observatoriet",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "Albireo ($\\beta$ Cygni) is a binary star in the constellation Cygnus. The magnitudes of the two stars Albireo A and Albireo B are given as 3.18 and 5.82, respectively. What is the apparent magnitude of Albireo?\n\n(A) 2.96\n(B) 3.49\n(C) 3.09\n(D) 4.75",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Albireo (β Cygni) er en dobbelstjerne i stjernebildet Cygnus. Magnitudene til de to stjernene Albireo A og Albireo B er gitt ved henholdsvis 3.18 og 5.82. Hva blir den tilsynelatende magnituden til Albireo?\n\n(A) 2.96\n(B) 3.49\n(C) 3.09\n(D) 4.75",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "The surface of a star radiates as a black body with a temperature of 6000 K. If the temperature increased by 250 K, how many times larger would the energy emitted from $1\\ \\mathrm{m}^2$ of the star become?\n\n(A) 1.18\n(B) 2.28\n(C) 24\n(D) 1.04",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Overflaten til en stjerne stråler som et sort legeme med temperatur 6000 K. Hvis temperaturen økte med 250 K, hvor mange ganger større ville energien sendt ut fra $1\\ \\mathrm{m}^2$ av stjerna blitt?\n\n(A) 1.18\n(B) 2.28\n(C) 24\n(D) 1.04",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "If the square of your age measured in seconds gives the age of the Universe measured in seconds, approximately how old are you?\n\n(A) 50 years\n(B) 70 years\n(C) 100 years\n(D) 20 years",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Hvis kvadratet av alderen din målt i sekunder gir alderen på Universet målt i sekunder, ca hvor gammel er du?\n\n(A) 50 år\n(B) 70 år\n(C) 100 år\n(D) 20 år",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "problem": "Mars is right now 1.52 A.U. away from the Earth. How long does it take for the radio signals sent from the Earth to reach the Perseverance rover on Mars?\n\nImage credit: NASA/JPL-Caltech (as printed on the image).\n\n(A) 760 seconds\n(B) 3600 seconds\n(C) 550 seconds\n(D) 1520 seconds\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q17-1.png",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "Mars er akkurat nå 1.52 A.U. unna jorda. Hvor lang tid tar det for radiosignalene som sendes fra jorda å nå Perseverance roveren på mars?\n\nBildekreditt: NASA/JPL-Caltech (som trykt på bildet).\n\n(A) 760 sekunder\n(B) 3600 sekunder\n(C) 550 sekunder\n(D) 1520 sekunder\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q17-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "problem": "A comet of mass $m$ starts at rest very far from the Earth and hits the Earth (which has mass $M$ and radius $R$). How much energy is released in the collision?\n\n(A) $GMm/R^2$\n(B) $mv$\n(C) $0.6\\, GM^2/R$\n(D) $0.5\\, m \\cdot 2GM/R$",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "En komet med masse $m$ starter i ro veldig langt unna jorda og treffer jorda (som har masse $M$ og radius $R$). Hvor mye energi frigis i kollisjonen?\n\n(A) $GMm/R^2$\n(B) $mv$\n(C) $0.6\\, GM^2/R$\n(D) $0.5\\, m \\cdot 2GM/R$",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "problem": "A galaxy cluster typically contains a mixture of spiral galaxies and elliptical galaxies. Important information: The spiral galaxies have active star formation, while in elliptical galaxies star formation stopped long ago. In the figure you see 4 HR diagrams. State which of these diagrams (A, B, C or D) corresponds to a spiral galaxy and which corresponds to an elliptical galaxy.\n\n(A) (A) spiral galaxy & (B) elliptical galaxy\n(B) (D) spiral galaxy & (B) elliptical galaxy\n(C) (A) spiral galaxy & (C) elliptical galaxy\n(D) (D) spiral galaxy & (C) elliptical galaxy\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q19-1.png",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "En galaksehop inneholder typisk en blanding av spiralgalakser og elliptiske galakser. Viktig informasjon: Spiralgalaksene har aktiv stjernedannelse mens i elliptiske galakser har stjernedannelsen stoppet opp for lenge siden. I figuren ser du 4 HR-diagram. Angi hvilket av disse diagrammene (A, B, C eller D) som tilsvarer en spiralgalakse og hvilket tilsvarer en elliptisk galakse.\n\n(A) (A) spiralgalakse & (B) elliptisk galakse\n(B) (D) spiralgalakse & (B) elliptisk galakse\n(C) (A) spiralgalakse & (C) elliptisk galakse\n(D) (D) spiralgalakse & (C) elliptisk galakse\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2021-d2-q19-1.png",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "problem": "(2 points) A day on Mars is 24 hours and 37 minutes long. If you want to place a geostationary satellite in orbit around Mars, i.e. a Mars-stationary satellite, at what height above the Mars surface must the satellite be placed?\n\nData from the list of constants of the paper: radius of Mars 3390 km, mass of Mars $6.4171\\times10^{23}$ kg, $G \\approx 6.67\\times10^{-11}\\ \\mathrm{m^3\\,kg^{-1}\\,s^{-2}}$.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(2 poeng) En dag på Mars er 24 timer og 37 minutter lang. Hvis du ønsker å plassere en geostasjonær satellitt i bane rundt Mars, altså en Mars-stasjonær satellitt, i hvilken høyde over Mars-overflaten må satellitten plasseres?\n\nData fra listen over konstanter i oppgavesettet: radius av Mars 3390 km, masse til Mars $6{,}4171\\times10^{23}$ kg, $G \\approx 6{,}67\\times10^{-11}\\ \\mathrm{m^3\\,kg^{-1}\\,s^{-2}}$.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "problem": "(2 points) Astronomers have discovered an exoplanet with a ring located in a plane of negligible thickness. The radius of the ring is between 6 and 10 times the radius of Jupiter. The ring consists of rocks of different sizes that rotate around the planet in 4 Earth days. Estimate the mass of the exoplanet and give it in number of Jupiter masses ($M_j$).\n\nData from the list of constants of the paper: radius of Jupiter 70000 km, $G \\approx 6.67\\times10^{-11}\\ \\mathrm{m^3\\,kg^{-1}\\,s^{-2}}$.",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(2 poeng) Astronomer har oppdaget en eksoplanet med en ring plassert i et plan med neglisjerbar tykkelse. Radiusen til ringen er mellom 6 og 10 ganger Jupiters radius. Ringene består av steiner av ulike størrelser som roterer rundt planeten på 4 jord-dager. Estimer massen til eksoplaneten og oppgi den i antall Jupiter-masser ($M_j$).\n\nData fra listen over konstanter i oppgavesettet: radius av Jupiter 70000 km, $G \\approx 6{,}67\\times10^{-11}\\ \\mathrm{m^3\\,kg^{-1}\\,s^{-2}}$.",
+     "orig_lang": "no"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "problem": "(2 points) Using interferometry with the VLA (abbreviation for \"the Very Large Array\" in English), an observatory consisting of 27 radio telescopes with a diameter of 25 m each, the Orion Nebula is observed at a wavelength of 10 cm. The longest distance between two telescopes is 36 km. In this problem you can disregard disturbances from the Earth's atmosphere.\n\na) What is the best angular resolution that can be achieved with the VLA at this wavelength? That is, what is the best image resolution we can get?\n\nb) What is the diameter of the mirror or lens an optical telescope must have to achieve the same resolution? An optical telescope measures visible light.\n\n[The picture is not reproduced here (its author is not credited in the paper). It is on page 7 of the official paper: https://www.mn.uio.no/astro/tjenester/publikum/ol-astronomi-og-astrofysikk/2020-2021/documents/astronomiolympiaden_oppgaver_og_losning_r2_2020-2021.pdf]",
+     "paper_label": "Round 2 (multiple choice and short answer)",
+     "problem_orig": "(2 poeng) Ved å bruke inferometri med VLA (Forkortelse for “the Very Large Array” på engelsk), et observatorium som består av 27 radioteleskop med diameter på 25 m hver, observers Oriontåken ved en bølgelengde på 10 cm. Den lengste avstanden mellom to teleskop er 36 km. I denne oppgaven kan du se bort fra forstyrrelser fra jordas atmosfære.\n\na) Hva er den beste vinkeloppløsningen som kan oppnås med VLA ved denne bølgelengde? Altså hva er den beste bildeoppløsningen vi kan få?\n\nb) Hva er diameteren til speilet eller linsa et optisk teleskop må ha for å oppnå samme oppløsning? Optisk teleskop måler synlig lys.\n\n[Bildet er ikke gjengitt her (opphavspersonen er ikke oppgitt i oppgavesettet). Det står på side 7 i den offisielle oppgaveteksten: https://www.mn.uio.no/astro/tjenester/publikum/ol-astronomi-og-astrofysikk/2020-2021/documents/astronomiolympiaden_oppgaver_og_losning_r2_2020-2021.pdf]",
+     "orig_lang": "no"
+    }
+   ]
+  },
+  {
    "year": 2022,
    "problems": [
     {
