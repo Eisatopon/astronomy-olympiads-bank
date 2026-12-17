@@ -211,6 +211,53 @@
      "paper_label": "Open competition – senior group"
     }
    ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Short questions (10 points)\n\nBelow are 5 statements; mark whether each statement is true or false, using \"TRUE\" or \"+\" for a true statement and \"FALSE\" or \"-\" for a false one. You do not have to justify the answers.\n\n1. All galaxies are moving away from us because of the expansion of the Universe.\n\n2. If a star is twice as far from the Earth, its apparent brightness is four times smaller.\n\n3. When the Moon is in the full-moon phase, it is always at the farthest point of its orbit from the Earth (apogee).\n\n4. The stars in a constellation are, as a rule, also close to one another in space.\n\n5. The colour of stars depends on their surface temperature.",
+     "paper_label": "Open competition – senior group"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Exoplanet transit (10 points)\n\nAstronomers are observing the star HD 209458 and notice that its brightness periodically decreases for a short time.\n\nSuch a drop in brightness occurs when a planet passes in front of the star and covers part of the stellar surface. This phenomenon is called a transit, and it is one of the main methods by which astronomers discover planets around other stars, i.e. exoplanets.\n\nThe figure shows the relative brightness of the star, obtained by photometry, as a function of time.\n\nIn addition, it is known that:\n\n- the orbital period is $P = 3.52$ days;\n- the radius of the star is $R_* = 1.16\\,R_\\odot$.\n\nWe assume that:\n\n- the orbit is circular;\n- the planet passes across the central part of the star;\n- the path travelled during the transit is approximately $2R_*$.\n\n(a) Find the radius of the planet $R_p$ in units of Jupiter's radius.\n\n(b) Find the distance $a$ of the planet from the star in astronomical units.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ee-2026-q2-1.png",
+     "paper_label": "Open competition – senior group"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Cepheids (15 points)\n\nAt the beginning of the 20th century it was an open question in astronomy whether spiral nebulae, such as the Andromeda nebula, are located inside the Milky Way galaxy or are separate galaxies. Edwin Hubble used observations of Cepheids to determine the distance to Andromeda.\n\nCepheids are variable stars whose period of brightness variation is related to their absolute magnitude: the longer the period, the brighter the star actually is. By measuring the period of a Cepheid and comparing its absolute magnitude with the magnitude seen from the Earth, it is possible to determine the distance to the star.\n\nIn this problem we consider two Cepheids. One of them is in the Andromeda galaxy, the other in the Small Magellanic Cloud.\n\nThe relation between the period $P$ (in days) of a Cepheid and its absolute magnitude $M$ is\n$$M = -2.8\\log_{10}P - 1.4.$$\n\nThe relation between apparent and absolute magnitude (distance modulus) is\n$$m - M = 5\\log_{10}d - 5,$$\nwhere $d$ is the distance in parsecs.\n\nThe figures show the variation of the apparent magnitude of the two Cepheids with time. A smaller magnitude means a brighter star.\n\n1. Find the period of each Cepheid from the figure. (2 p)\n\n2. Find the apparent magnitude of each Cepheid from the figure. (2 p)\n\n3. Find the absolute magnitude $M$ of each Cepheid. (4 p)\n\n4. Find the distance of each Cepheid in parsecs. (4 p)\n\n5. Decide which star is in the Andromeda galaxy and which in the Small Magellanic Cloud. Justify. (2 p)\n\n6. Estimate the distance of the Andromeda galaxy in light years. (1 p)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ee-2026-q3-1.png",
+     "paper_label": "Open competition – senior group"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Star chart (15 points)\n\nFigure 1: Star chart\n\n1. Mark the ecliptic, the meridian and the celestial pole on the star chart of Appendix 1. The exact position of the lines need not be perfect; what matters is their correct direction and placement.\n\n2. Name which of the constellations visible on the chart are circumpolar (never set) in Estonia.\n\n3. Estimate the latitude of the observer using the star chart. Justify your answer.\n\n4. Through which constellations does the ecliptic you have drawn pass on this star chart? Name at least two.\n\n5. Name the stars marked with the letters A–E. You may use either the commonly known names of the stars or their Bayer designations.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ee-2026-q4-1.png",
+     "paper_label": "Open competition – senior group"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Ave Maria (20 points)\n\nIn Andy Weir's book \"Ave Maria\" (Project Hail Mary), a scientist from Earth flies to the Tau Ceti star system to save the Earth's Sun from the \"Sun-eating\" astrophages. Tau Ceti is 11.9 light years from the Earth. To fly there, the scientists build a spaceship that flies at $0.92$ times the speed of light. Near Tau Ceti the Earth scientist meets an alien from Eridanus, to whose planet he finally goes to live. The book says that 16 years after the probe sent from Tau Ceti reached the Earth, it was measured from Eridanus that the brightness of the Sun is starting to recover, i.e. the Earth has been saved. You may assume that all activities not described took a negligible amount of time.\n\n1. By how many years did the Earth scientist age during the flight to Tau Ceti?\n\n2. How far is the planet of the Eridanians from the Earth, given that the angle between the Earth and Eridanus, as seen from Tau Ceti, is $120^\\circ$?\n\n3. How many years have passed on the Earth by the time the Earth scientist learns that the Sun is starting to recover?\n\n4. Assuming that the Earth is farther from the centre of the Galaxy and that at the moment of the return flight the Earth, Tau Ceti and Eridanus are best aligned, what is the minimum time the return flight from Eridanus to the Earth would take, using Tau Ceti for a slingshot (gravity-assist) effect? The mass of Tau Ceti may be taken as $10$ times the mass of the Sun and the initial speed as $0.92c$.\n\n5. Flying this way, did the spaceship arrive back earlier compared with flying directly, i.e. was the route chosen only to save fuel, or was time also gained?",
+     "paper_label": "Open competition – senior group"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Visibility of stars and observing geometry (20 points)\n\nIn the 19th century Friedrich Wilhelm Bessel measured the parallax of the star 61 Cygni in the northern hemisphere, while Thomas Henderson was observing the star Alpha Centauri in Cape Town.\n\nConsider two stars:\n\n- 61 Cygni (declination $\\delta = +38^\\circ$)\n- Alpha Centauri (declination $\\delta = -60^\\circ$)\n\nObserving sites:\n\n- Tartu (latitude $\\varphi = +58^\\circ$)\n- Cape Town (latitude $\\varphi = -34^\\circ$)\n\nIt is known that the bright star Vega (declination about $+39^\\circ$), measured by Friedrich Wilhelm Struve, appears very high in the sky in Tartu.\n\n(a) Find the maximum altitude of the star 61 Cygni in Tartu. Explain your reasoning. (3 p)\n\n(b) Estimate the maximum altitude of the star 61 Cygni in Cape Town. Is this star visible from Cape Town? Justify. (3 p)\n\n(c) Estimate the maximum altitude of the star Alpha Centauri in Cape Town. (3 p)\n\n(d) Is Alpha Centauri visible from Tartu? Justify geometrically. (3 p)\n\n(e) How much higher does 61 Cygni culminate in Tartu compared with Cape Town? Give the answer in degrees. (3 p)\n\n(f) Explain briefly why measuring the parallax of 61 Cygni was easier in the northern hemisphere than in Cape Town, even though the star is visible from both places. (3 p)\n\n(g) Derive the condition for the visibility of a star: what relation must the observer's latitude $\\varphi$ and the star's declination $\\delta$ satisfy for the star to rise above the horizon? (2 p)",
+     "paper_label": "Open competition – senior group"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Dreaming of Proxima (30 points)\n\nAs is well known, the local planning authority of our Galaxy is located on Alpha Centauri (see the footnote).\n\nAlpha Centauri itself is in fact a triple star, consisting of the bright Alpha Centauri A (Rigil Kentaurus, spectral class G2V) and Alpha Centauri B (Toliman, spectral class K1V) and the much fainter Alpha Centauri C (Proxima Centauri, spectral class M5.5Ve). The red dwarf Proxima Centauri is currently the closest star to the Earth.\n\nHow bright would Proxima Centauri appear to a human observer from the window of the planning authority?\n\nTable 1: Data of the stars of the Alpha Centauri system measured from the Earth. The unit mas means milliarcsecond.\n\n$$\\begin{array}{|l|c|c|c|c|} \\hline \\text{Star} & \\text{Right ascension} & \\text{Declination} & \\text{Parallax} & V\\text{ magnitude} \\\\ & (\\mathrm{h\\ m\\ s.ssss}) & (\\mathrm{d\\ m\\ s.ssss}) & (\\mathrm{mas}) & (\\mathrm{mag}) \\\\ \\hline \\alpha\\ \\text{Centauri A} & 14\\ 39\\ 36.4940 & -60\\ 50\\ 02.3737 & 742.12 & 0.01 \\\\ \\alpha\\ \\text{Centauri B} & 14\\ 39\\ 35.0631 & -60\\ 50\\ 15.0992 & 742.12 & 1.33 \\\\ \\alpha\\ \\text{Centauri C} & 14\\ 29\\ 42.9461 & -62\\ 40\\ 46.1647 & 768.0665 & 11.13 \\\\ \\hline \\end{array}$$\n\nFootnote: At the beginning of the book \"The Hitchhiker's Guide to the Galaxy\", the Vogon spaceships destroy the Earth, having first expressed surprise at the humans' protest: \"There's no point in acting surprised about it. All the planning charts and demolition orders have been on display at your local planning department in Alpha Centauri for fifty of your Earth years, so you've had plenty of time to lodge any formal complaint and it's far too late to start making a fuss about it now. … What do you mean you've never been to Alpha Centauri? Oh, for heaven's sake, mankind, it's only four light years away, you know. I'm sorry, but if you can't be bothered to take an interest in local affairs, that's your own lookout.\"",
+     "paper_label": "Open competition – senior group"
+    }
+   ]
   }
  ]
 }
