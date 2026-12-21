@@ -1,0 +1,139 @@
+{
+ "competition": "Estonian Astronomy Open Competition (Astronoomia lahtine võistlus), junior group",
+ "years": [
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Motion of the Moon\n\nWhat is the difference between the minimum and maximum angular speed of the Moon in the sky (with respect to the stars)? Assume that the Moon's orbit is an ellipse with the Earth at one focus. The eccentricity of the orbit is $e = \\sqrt{1 - b^2/a^2} = 0.055$ and the semi-major axis of the orbit (and, within the errors, also the mean distance) is $a = 385\\,000$ km; $b$ denotes the semi-minor axis of the orbit. The sidereal period of the Moon's orbit may be taken as $P = 27.322$ days.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The value of the gravitational constant\n\nNewton, the discoverer of the law of gravitation, did not know the actual value of the gravitational constant (although he did know the value of $GM_{\\rm Earth}$). If he had assumed that the Earth and the Sun have about the same density, what value would he have obtained for the gravitational constant? What information would he have needed for this (and which could he have had)?",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Comparing brightnesses\n\nWhich appears brighter: Venus in the Earth's sky, or Jupiter in the sky of Mars, and by how many times, assuming the most favourable time of observation? Is there a time when this ratio does not hold? If so, when? You must also state which observing conditions and positions of the planets you used for the calculation (make a drawing showing at least the Sun, the Earth, Venus and Jupiter). Make a drawing! Since for Venus the phase of the planet must also be taken into account, a figure is attached with the theoretical brightness of Venus as a function of its position.\n\nFigure 1: Apparent magnitude of Venus as a function of its position.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/eej-2016-q3-1.png",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Mass of Abell 3827\n\nFigure 2: Abell 3827, image: Massey et al.\n\nWe know that objects of large mass affect even the path of light. When light, travelling around some large object, changes its trajectory, this phenomenon is called the gravitational lens effect. Under ideal observing conditions, if the light-emitting object lies exactly twice as far away as the heavy galaxy or galaxy cluster acting as a lens, the observer sees a ring-shaped image of the distant object. This image is also called an Einstein ring. If the object acting as the lens is not perfectly spherical, the ring is also lopsided.\n\nThe radius of the Einstein ring can be found from the relation\n$$\\theta_e = 0.5''\\sqrt{\\frac{M}{10^{14}\\,M_\\odot}}\\cdot\\sqrt{\\frac{d}{1000\\ \\mathrm{Mpc}}},$$\nwhere $\\theta_e$ is the radius of the ring in arcseconds, $M$ is the mass of the lensing object (in solar masses $M_\\odot$) and $d$ its distance in megaparsecs (Mpc).\n\nFigure 3: A closer view of the Einstein ring. Massey et al.\n\nLet us look at an interesting galaxy cluster with a partial Einstein ring, named Abell 3827. This cluster lies about 1.4 billion light years from us. Please estimate the mass of Abell 3827. To help you, there is also the image of the Einstein ring of Abell 3827 made by Massey et al.\n\nFigure 4: Abell 3827 data: column names (name, right ascension, declination, and of the ellipse through the given point and the centre of the cluster: semi-major axis, semi-minor axis, angle measured from the west direction and moving anticlockwise).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/eej-2016-q4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/eej-2016-q4-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/eej-2016-q4-3.png",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Approaching the zodiac from the point of view of horoscopes\n\nAccording to horoscopes there are 12 constellations in the zodiac. In reality there are 13 (in addition there is Ophiuchus), and these constellations are moreover of different sizes. Let us assume for a moment that the zodiac has 12 constellations and that their extents along the ecliptic are equal. In which zodiac constellation does the Sun stay for the longest time? In which season?",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Sea of Crises\n\nThe diameter of the Sea of Crises (Latin Mare Crisium), a circular formation on the Moon produced by a collision with an asteroid, is 520 kilometres. Is it possible to distinguish the Sea of Crises with the naked eye when looking from the Earth? Justify!",
+     "paper_label": "Open competition – junior group"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Black body (10 points)\n\nEstimate roughly how much energy you would radiate if you were an idealised black body. Write down the quantities used in the calculations (areas, temperatures, etc.) and also find at which wavelength you would radiate most. Write clearly YES/NO whether people could see your radiation.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Measuring the Earth (10 points)\n\nMeasuring the size of the Earth was a great challenge for a long time. In the first century BC the Greek philosopher Posidonius worked on this problem. For this he observed the star called Canopus. At Rhodes, Canopus rose to the horizon but never above it. At Alexandria, however, Canopus rose $7.5^\\circ$ above the horizon. Posidonius wrongly thought that the distance between these two places is about 3500 stadia ($1$ stadion $= 180$ m), so he did not obtain the most accurate result. Assuming (in both cases) that Rhodes and Alexandria lie exactly on the same longitude and that the distance between them is about 800 km, find the radius of the Earth and compare your result with Posidonius's result. Find the percentage errors.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Eclipse (30 points)\n\nTomorrow, 8 April, a total solar eclipse will be visible in North America; its path is shown on the map. Estimate the total duration of the solar eclipse on the Earth in hours and minutes (i.e. the time during which the Moon's umbra exists at some point of the Earth). Also estimate how fast (m/s) the umbra moves for an observer on the Earth's surface at the point of greatest eclipse. As a simplification you may assume that at the point of greatest eclipse the Sun is at the zenith, that the eclipse takes place along the Earth's equator (the tilt of the Earth's rotation axis need not be taken into account) and that the inclination of the Moon's orbit to the Earth's orbit is negligible.\n\nFigure 2: Paths of the total solar eclipses of 2017 and 2024 (NASA).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/eej-2024-q3-1.png",
+     "paper_label": "Open competition – junior group"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Radiation of the human body (10 points)\n\nThe surface area of an average human body is about 1.5 square metres and the body temperature is $36^\\circ$C. Suppose that the person is in a room whose temperature is $20^\\circ$C, and that both the person and the walls of the room may be approximated as black bodies. Hint: convert the temperatures to kelvins and round to whole numbers.\n\n1. How much energy does the person radiate? (2p)\n\n2. Find the wavelength of maximum emission corresponding to the radiation of the human body. In which spectral region does a person radiate? (2p)\n\n3. How much energy does the person absorb? (3p)\n\n4. How much energy does the person lose? (3p)\n\nAlso describe your reasoning and explain why you chose these formulae.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Eriksson's equator (15 points)\n\nThe flashy billionaire Elmar Muusik, head of the Purgatorial Astronomical Efficiency League (PAEL) of the overseas United States of Eriksson, persuaded the President of the United States of Eriksson, Toomas Tulp, that the celestial equator ought to be visible to the naked eye. For this the government of the United States of Eriksson funded the space programme of Muusik's company, so that it would send 100 000 Tähelinik satellites into the plane of the celestial equator. Since mathematics was not Muusik's strong side and he did not trust his engineers, the satellites were by mistake launched instead into the plane of the Earth's equator, at a distance of 4 Earth radii from the Earth's surface.\n\n1. How many Tähelinik satellites are seen flying over from the Earth's equator during 1 hour?\n\n2. Since \"wise men\" cannot admit their mistakes, Muusik decided to name the new celestial equator Eriksson's equator, and the astronomers of the land of Eriksson had to adopt it as the new celestial equator. Find the largest possible difference in the numerical value of the declination of stars in the new system of the United States of Eriksson.\n\n3. If the satellites were taken farther from the Earth, would the possible difference in declination grow or decrease? Justify.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Kepler's comets (20 points)\n\nKepler's laws describe the motion of celestial bodies in space. The relation between the semi-major axis of the orbit of the lighter body and its orbital period takes a particularly simple form when the mass of the more massive body is much larger, and we use the solar mass as the unit of mass, measure the semi-major axis in astronomical units and the orbital period in years.\n\nWarm-up\n\n1. Write the formula of Kepler's laws in the units mentioned above.\n\n2. Express the length of the semi-major axis using the distances of the smaller body from the larger one at aphelion ($Q$) and at perihelion ($q$).\n\n3. Express the values of aphelion and perihelion using the length of the semi-major axis and the eccentricity ($e$).\n\nThe following parts are independent of one another, so they may be solved in any order.\n\nJupiter acceleration\n\nHow does the orbital period of an unknown comet change if its orbit was affected by Jupiter's gravity in such a way that the semi-major axis of its orbit became twice as large?\n\nAstronomer Verne\n\nThe French science-fiction writer Jules Verne wrote in his novel \"Off on a Comet\" about a comet that returns to the Earth once every two years and reaches Jupiter at the aphelion of its orbit. Can such a comet exist? Justify with a calculation; a yes/no answer without calculation earns no points.\n\nHalley\n\nThe smallest distance of the famous Halley's comet from the Sun is 0.586 au, its largest distance 35.1 au. Determine the eccentricity and the period in years of this comet.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Galaxies of the dog-heads (20 points)\n\nSuppose that in the emptiest corner of the Universe there are two identical spiral galaxies, each with a mass of $1.5\\times10^{12}\\,M_\\odot$. In one of them live the ingenious aliens, the dog-heads (peninukid), who have just learned astronomical observation and use for it the units and observing instruments common on the Earth. Since the neighbouring galaxy (named Kassikõrv) is the only extragalactic object they see, all their knowledge of the Universe is largely based on studying it. The dog-heads measured the apparent magnitude of the neighbouring galaxy as 3.44. Now answer the following questions:\n\n1. How far is Kassikõrv from the home planet of the dog-heads, if according to the dog-heads' estimate the absolute magnitude of both galaxies should be $-21.5$?\n\n2. The dog-heads do not know the mass of Kassikõrv, but they measured its rotation speed, using the Doppler shift produced at the edges of the galaxy by its rotation. Assuming that the rotation plane of Kassikõrv is perpendicular to the dog-heads (as printed), at which wavelengths do the dog-heads measure the hydrogen alpha lines $\\mathrm{H}\\alpha = 656$ nm of the galaxy Kassikõrv?\n\n3. The dog-heads live in their galaxy at 2/3 of the way from the centre to the edge of the galaxy; the radius of the galaxy may be taken as 46.56 kpc. At the farthest point of the galaxy a supernova similar to the Earth's supernova of 1054 exploded. Its absolute magnitude at the maximum of the explosion may be taken as $-19$. With what apparent magnitude did the dog-heads see this event?\n\n4. Which appears brighter to them, the new supernova or Kassikõrv?",
+     "paper_label": "Open competition – junior group"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Short questions (10 points)\n\nBelow are 5 statements; mark whether each statement is true or false, using \"TRUE\" or \"+\" for a true statement and \"FALSE\" or \"-\" for a false one. You do not have to justify the answers.\n\n1. All galaxies are moving away from us because of the expansion of the Universe.\n\n2. The Moon does not emit light itself but reflects the light of the Sun.\n\n3. All planets are smaller than the Sun.\n\n4. The stars in a constellation are, as a rule, also close to one another in space.\n\n5. The colour of stars depends on their surface temperature.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Calendars (10 points)\n\nThe solar year lasts 365.25 days. In the lunar calendar, however, a year has 354 days. The days \"left over\" each year are kept in reserve, and when 30 days have accumulated an extra month is added to the lunar calendar. If Peeter's birthday is 1 January 2026 (and at that moment it is the first day of the year in both calendars), when will his birthday again be on the first day of the year according to both calendars?",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Beer and Mädler map the Moon (15 points)\n\nIn the 19th century Wilhelm Beer and Johann Heinrich Mädler compiled one of the first accurate maps of the Moon (Mappa Selenographica). To estimate the relief of the lunar surface they used the shadows of craters, which arise near the terminator when the Sun is low.\n\nConsider a simplified crater on the surface of the Moon. Let the height of the crater rim be $h$, the length of the shadow $l$ and the altitude of the Sun above the horizon $\\alpha$.\n\nWe assume that:\n\n- the lunar surface is locally flat,\n- the Sun's rays are parallel,\n- the crater rim is vertical.\n\n(a) Finding the altitude of the Sun (6 p)\n\nBeer and Mädler measured the shadow length of one crater as 8.6 km. The height of the crater rim was estimated as 1.5 km.\n\n1. Find the altitude $\\alpha$ of the Sun with respect to the lunar horizon.\n\n2. Explain why such measurements are made precisely near the terminator.\n\n(b) Determining the height of a crater (6 p)\n\nFor another crater the shadow length was measured as 12 km. At the same time the altitude of the Sun was $\\alpha = 12^\\circ$. Find the height of the crater rim.\n\n(c) Limitations of the method (3 p)\n\nThe map compiled by Beer and Mädler was very accurate for its time, but not perfect. Name at least two reasons why determining the height of craters by means of shadows may give inaccurate results.",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Star chart (15 points)\n\nFigure 1: Star chart\n\n1. Mark and write the answers to the problem on the star chart of Appendix 1! Mark the ecliptic, the meridian and the celestial pole. The exact position of the lines need not be perfect; what matters is their correct direction and placement.\n\n2. Name which of the constellations visible on the chart are circumpolar (never set).\n\n3. Decide whether the following statements are true or false. Base your answer on the situation shown on the star chart, not on the accuracy of the lines you have drawn.\n\n(a) The bright band of the Milky Way is visible on this star chart.\n\n(b) The constellation Capricornus is in the region of the northern sky on this star chart.\n\n(c) Polaris is high above the horizon on this star chart.\n\n(d) All the bright stars visible on the chart lie close to the bright band of the Milky Way on this star chart.\n\n4. Name the stars marked with the letters A–E. You may use either the commonly known names of the stars or their Bayer designations.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ee-2026-q4-1.png",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Exoplanet transit (20 points)\n\nAstronomers are observing the star HD 209458 and notice that its brightness periodically decreases for a short time.\n\nSuch a drop in brightness occurs when a planet passes in front of the star and covers part of the stellar surface. This phenomenon is called a transit, and it is one of the main methods by which astronomers discover planets around other stars, i.e. exoplanets.\n\nThe figure shows the relative brightness of the star, obtained by photometry, as a function of time.\n\nIn addition, it is known that:\n\n- the orbital period is $P = 3.52$ days;\n- the radius of the star is $R_* = 1.16\\,R_\\odot$.\n\nWe assume that:\n\n- the orbit is circular;\n- the planet passes across the central part of the star;\n- the path travelled during the transit is approximately $2R_*$.\n\nUse the formulae\n$$\\frac{\\Delta F}{F} \\approx \\left(\\frac{R_p}{R_*}\\right)^2, \\qquad v \\approx \\frac{2R_*}{t}, \\qquad a = \\frac{vP}{2\\pi}.$$\n\n(a) Find the radius of the planet $R_p$ in kilometres.\n\n(b) Find the distance $a$ of the planet from the star in kilometres.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ee-2026-q2-1.png",
+     "paper_label": "Open competition – junior group"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "The stolen Moon (20 points)\n\nThe main character of the film \"Despicable Me\" is the villain Gru, whose aim is to commit the crime of the century — to steal the Moon!\n\nFor this the super-villain Gru flies with his spaceship to the Moon and successfully shrinks it with a top-secret shrink ray. After shrinking, the Moon is so small that Gru can hold it in his hand.\n\nWhat magnitude would the shrunken Moon have for a werewolf on the Earth who, at the moment of shrinking, is howling towards the full Moon?\n\nFrom how far away is such a shrunken Moon visible to the human eye (the brightness of the faintest stars visible to the human eye is $V \\approx 6^{\\rm m}$)?\n\nNB! Also describe the assumptions made for the solution.",
+     "paper_label": "Open competition – junior group"
+    }
+   ]
+  }
+ ]
+}
