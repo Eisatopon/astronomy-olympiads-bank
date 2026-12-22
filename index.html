@@ -39,7 +39,7 @@
    "@type": "Dataset",
    "@id": "https://hipparchus.eisatopon.gr/#dataset",
    "name": "Hipparchus – World Astronomy & Astrophysics Olympiads Bank",
-   "description": "6914 astronomy and astrophysics olympiad problems from 46 competition series, 1994–2026, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Nepal (2019); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Struve (2022–2025); Russia St Petersburg (2012–2026); Russia Moscow (2006–2026); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2026); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Bolivia (2012–2014); Brazil (2004–2026); Brazil Level 3 (2004–2026); Belarus (2021–2025); Belarus Regional (2021–2025); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
+   "description": "7453 astronomy and astrophysics olympiad problems from 47 competition series, 1994–2026, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Nepal (2019); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Struve (2022–2025); Russia St Petersburg (2012–2026); Russia Moscow (2006–2026); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2026); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Bolivia (2012–2014); Brazil (2004–2026); Brazil Level 3 (2004–2026); Brazil Levels 1-2 (2004–2026); Belarus (2021–2025); Belarus Regional (2021–2025); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
    "url": "https://hipparchus.eisatopon.gr/",
    "keywords": [
     "astronomy",
@@ -82,6 +82,7 @@
     "Bolivia",
     "Brazil",
     "Brazil Level 3",
+    "Brazil Levels 1-2",
     "Belarus",
     "Belarus Regional",
     "Serbia",
@@ -134,6 +135,7 @@
     "https://astronomos.gr/",
     "http://www.scielo.org.bo/scielo.php?script=sci_serial&pid=1562-3823",
     "https://sistema.oba.org.br/site/?p=conteudo&idcat=9&pag=conteudo&m=s",
+    "https://site.oba.org.br/provas-e-gabaritos",
     "https://adu.by/ru/uchenikam/respublikanskaya-olimpiada-po-uchebnym-predmetam/astronomiya.html",
     "https://www.das.org.rs/naoc.html",
     "https://zvjezdarnica.hr/",
@@ -362,6 +364,12 @@
      "name": "Brazilian Astronomy and Astronautics Olympiad (OBA, Olimpíada Brasileira de Astronomia e Astronáutica), level 3 (grades 6–9)",
      "encodingFormat": "application/json",
      "contentUrl": "https://hipparchus.eisatopon.gr/Brazil-oba-level3-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Brazilian Astronomy and Astronautics Olympiad (OBA, Olimpíada Brasileira de Astronomia e Astronautica), levels 1 and 2 (grades 1–5)",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://hipparchus.eisatopon.gr/Brazil-oba-levels12-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1166,7 +1174,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 // Local copies (python -m http.server) read the files next to the page; the published site reads the raw files.
 const BASE = /^(localhost|127\.)/.test(location.hostname) ? './' : 'https://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261222-nsea';
+const DATA_VERSION = '20261222-oba12';
 const FIRST = 1990, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -1208,6 +1216,7 @@ const REGION_OF = {
     br: 'americas',
     bo: 'americas',
     br3: 'americas',
+    br12: 'americas',
     by: 'europe',
     by3: 'europe',
     rs: 'europe',
@@ -1259,6 +1268,7 @@ const COUNTRIES = [
     { key: 'bo', name: 'Bolivia', flag: '🇧🇴', file: 'Bolivia-obaa-problems.json', kind: 'years', full: 'Bolivian Astronomy and Astrophysics Olympiad (OBAA), district, departmental and national stages — translated from the official Spanish exams published in the Revista Boliviana de Fisica' },
     { key: 'br', name: 'Brazil', flag: '🇧🇷', file: 'Brazil-oba-problems.json', kind: 'years', full: 'Brazilian Astronomy and Astronautics Olympiad (OBA), level 4 paper (secondary school) — translated from the official Portuguese papers' },
     { key: 'br3', name: 'Brazil Level 3', flag: '🇧🇷', file: 'Brazil-oba-level3-problems.json', kind: 'years', full: 'Brazilian Astronomy and Astronautics Olympiad (OBA), level 3 paper (grades 6-9) — translated from the official Portuguese papers' },
+    { key: 'br12', name: 'Brazil Levels 1-2', flag: '🇧🇷', file: 'Brazil-oba-levels12-problems.json', kind: 'years', full: 'Brazilian Astronomy and Astronautics Olympiad (OBA), level 1 (grades 1-3) and level 2 (grades 4-5) papers — translated from the official Portuguese papers' },
     { key: 'by', name: 'Belarus', flag: '🇧🇾', file: 'Belarus-astronomy-problems.json', kind: 'years', full: 'Belarus Republican Olympiad in Astronomy, final stage — translated from the official Russian papers' },
     { key: 'by3', name: 'Belarus Regional', flag: '🇧🇾', file: 'Belarus-astronomy-regional-problems.json', kind: 'years', full: 'Belarus Republican Olympiad in Astronomy, 3rd (regional) stage — translated from the official Russian papers' },
     { key: 'rs', name: 'Serbia', flag: '🇷🇸', file: 'Serbia-astronomy-problems.json', kind: 'years', full: 'Republic Competition in Astronomy of the Serbian Astronomical Society (national final, secondary schools): theory, data analysis and observation — translated from the official Serbian papers' },
@@ -1302,7 +1312,7 @@ const tabRows = () => COUNTRIES.filter(c => scopeOf(c) === state.tab);
    checks, topics, likes and shared ?p= links stay valid. A merged row is a pseudo entry of CBY
    (not of COUNTRIES) with `parts`, highest level first; each part gets `merge` and `grade`. */
 const MERGES = {
-    brfin: { country: 'Brazil', sub: 'OBA', full: 'Brazilian Astronomy and Astronautics Olympiad (OBA), level 4 (secondary school) and level 3 (grades 6-9) papers — translated from the official Portuguese papers', parts: [['br', 'Level 4'], ['br3', 'Level 3']] },
+    brfin: { country: 'Brazil', sub: 'OBA', full: 'Brazilian Astronomy and Astronautics Olympiad (OBA), levels 1-4 (primary to secondary school) papers — translated from the official Portuguese papers', parts: [['br', 'Level 4'], ['br3', 'Level 3'], ['br12', 'Levels 1-2']] },
     byall: { country: 'Belarus', sub: 'Republican Olympiad', full: 'Belarus Republican Olympiad in Astronomy, final stage and 3rd (regional) stage — translated from the official Russian papers', parts: [['by', 'Final stage'], ['by3', 'Regional stage']] },
     ruall: { country: 'Russia', sub: 'All-Russian final', full: 'All-Russian Astronomy Olympiad, final stage: grade 11 and grades 9-10 — translated from the official Russian papers', parts: [['ruao', 'Grade 11'], ['ru910', 'Grades 9-10']] },
     lkall: { country: 'Sri Lanka', sub: 'SLAAO', full: 'Sri Lankan Olympiad on Astronomy and Astrophysics (SLAAO) and Sri Lankan Junior Astronomy Olympiad (SLJAO), Institute of Physics, Sri Lanka — English text of the official bilingual papers', parts: [['lk', 'Senior (SLAAO)'], ['lkj', 'Junior (SLJAO)']] },
@@ -2449,6 +2459,8 @@ const ORGANISERS = {
     br: {comp: 'Brazilian Astronomy and Astronautics Olympiad (OBA)', org: 'the Brazilian Astronomy and Astronautics Olympiad (OBA, oba.org.br), run by the Brazilian Astronomical Society (SAB) with the Brazilian Space Agency (AEB)', rights: 'OBA', short: 'the OBA', lang: () => 'Portuguese',
         note: p => p.year === 2026 || p.year === 2021 ? 'Statement taken from the official answer-key edition of the paper, the only publication found (answers not copied).' : ''},
     br3: {comp: 'Brazilian Astronomy and Astronautics Olympiad (OBA)', org: 'the Brazilian Astronomy and Astronautics Olympiad (OBA, oba.org.br), run by the Brazilian Astronomical Society (SAB) with the Brazilian Space Agency (AEB)', rights: 'OBA', short: 'the OBA', lang: () => 'Portuguese',
+        note: p => p.year === 2026 ? 'Statement taken from the official answer-key edition of the paper, the only publication found (answers not copied).' : ''},
+    br12: {comp: 'Brazilian Astronomy and Astronautics Olympiad (OBA)', org: 'the Brazilian Astronomy and Astronautics Olympiad (OBA, oba.org.br), run by the Brazilian Astronomical Society (SAB) with the Brazilian Space Agency (AEB)', rights: 'OBA', short: 'the OBA', lang: () => 'Portuguese',
         note: p => p.year === 2026 ? 'Statement taken from the official answer-key edition of the paper, the only publication found (answers not copied).' : ''},
     by: {comp: 'Belarus Republican Olympiad in Astronomy, final stage', org: 'the National Institute of Education of the Republic of Belarus (adu.by), which publishes the papers of the Republican Olympiad', rights: 'the National Institute of Education (adu.by)', short: 'the National Institute of Education of Belarus', lang: () => 'Russian'},
     by3: {comp: 'Belarus Republican Olympiad in Astronomy, 3rd (regional) stage', org: 'the National Institute of Education of the Republic of Belarus (adu.by), which publishes the papers of the Republican Olympiad', rights: 'the National Institute of Education (adu.by)', short: 'the National Institute of Education of Belarus', lang: () => 'Russian'},
