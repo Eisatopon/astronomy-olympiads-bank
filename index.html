@@ -1189,7 +1189,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 // Local copies (python -m http.server) read the files next to the page; the published site reads the raw files.
 const BASE = /^(localhost|127\.)/.test(location.hostname) ? './' : 'https://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261224-fidelity';
+const DATA_VERSION = '20261224-topics';
 const FIRST = 1990, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -1527,7 +1527,7 @@ function sameStatement(record, text) {
     return typeof record.h === 'string' && record.h === textHash(text);
 }
 /* Fallback topics for statements without a reviewed record (metadata/topic-overrides.json). */
-const TOPICS = ['Celestial mechanics & orbits', 'Spherical astronomy & coordinates/time', 'Observational astronomy & instruments/optics', 'Stellar astrophysics', 'Galaxies & cosmology', 'Solar system & planetary science', 'Data analysis / Observational round'];
+const TOPICS = ['Celestial mechanics & orbits', 'Spherical astronomy & coordinates/time', 'Observational astronomy & instruments/optics', 'Stellar astrophysics', 'Galaxies & cosmology', 'Solar system & planetary science', 'Data analysis / Observational round', 'General physics & mathematics'];
 function classifyStatement(text) {
     const t = String(text).replace(/https?:\/\/\S+/g, '').normalize('NFKC').toLowerCase();
     const tests = [
@@ -1537,7 +1537,8 @@ function classifyStatement(text) {
         /\b(stars?|stellar|main sequence|hertzsprung|white dwarf|neutron star|pulsar|supernova\w*|red giant|luminosity|effective temperature|black ?body|wien|stefan|spectral (?:type|class)|cepheid|variable star|nuclear fusion|hydrogen burning|accretion|eclipsing|binary)\b/,
         /\b(galax\w*|milky way|hubble|redshift|cosmolog\w*|universe|dark matter|dark energy|big bang|cosmic microwave|cmb|quasars?|active galactic|agn|clusters? of galaxies|galaxy clusters?|expansion|scale factor|friedmann|critical density|gravitational lens\w*)\b/,
         /\b(planets?|planetary|moons?|lunar|solar system|asteroids?|comets?|meteor\w*|jupiter|saturn|mars|venus|mercury|uranus|neptune|pluto|earth|sun|solar|exoplanets?|transits?|eclipses?|kuiper|oort|atmosphere)\b/,
-        /\b(data analysis|data table|plot (?:the|a)|graph paper|least squares|fit (?:a|the)|light curve|observational round|planetarium)\b/
+        /\b(data analysis|data table|plot (?:the|a)|graph paper|least squares|fit (?:a|the)|light curve|observational round|planetarium)\b/,
+        /(?!)/ // General physics & mathematics: reviewed records only, never guessed
     ];
     const topics = TOPICS.filter((name, i) => tests[i].test(t));
     return topics.length ? topics.slice(0, 2) : ['Unclassified'];
