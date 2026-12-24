@@ -1190,7 +1190,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 // Local copies (python -m http.server) read the files next to the page; the published site reads the raw files.
 const BASE = /^(localhost|127\.)/.test(location.hostname) ? './' : 'https://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261224-context';
+const DATA_VERSION = '20261224-lines';
 const FIRST = 1990, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -1495,6 +1495,25 @@ function typeset(el) {
 }
 
 const IMG_RE = /(https?:\/\/\S+?)[ \t]*\.(png|jpe?g|gif|webp|svg)\b\.?/gi;
+// Text outside math: **bold**, *italic*, and a single newline is a line break (options, lists, data lines).
+// A newline next to a displayed formula stays a space: the formula already stands on its own line.
+const MATH_SPLIT_RE = /(\$\$[\s\S]*?\$\$|\\\$|\$(?:\\.|[^$\\])+\$)/;
+function emphasis(s, bold, italic) {
+    return s.replace(/\*\*([^*\n]+)\*\*/g, (m, x) => bold(x))
+        .replace(/(^|[\s(“"])\*(?!\s)([^*\n]*?[^\s*])\*(?=[\s).,;:!?”"]|$)/g, (m, a, x) => a + italic(x));
+}
+function mapText(s, fn) {
+    const parts = String(s).split(MATH_SPLIT_RE), display = x => x !== undefined && x.startsWith('$$');
+    return parts.map((x, i) => i % 2 ? x : fn(x, display(parts[i - 1]), display(parts[i + 1]))).join('');
+}
+function breakLines(x, afterDisplay, beforeDisplay, br) {
+    if (afterDisplay) x = x.replace(/^[ \t]*\n/, ' ');
+    if (beforeDisplay) x = x.replace(/\n[ \t]*$/, ' ');
+    return x.replace(/[ \t]*\n/g, br);
+}
+function richHtml(s) {
+    return mapText(s, (x, a, b) => breakLines(emphasis(x, y => `<b>${y}</b>`, y => `<i>${y}</i>`), a, b, '<br>'));
+}
 function bodyHtml(text, record) {
     let figs = [];
     let s = esc(text).replace(IMG_RE, (m, url, ext) => {
@@ -1506,8 +1525,8 @@ function bodyHtml(text, record) {
     // A paragraph made only of answer-choice lines "(A) …" … "(E) …" keeps one choice per line.
     const isChoices = x => { const ls = x.split('\n').map(l => l.trim()).filter(Boolean); return ls.length > 1 && ls.every(l => /^\([A-E]\)/.test(l)); };
     let html = s.split(/\n{2,}/).map(x => x.trim()).filter(Boolean).map(x => isChoices(x)
-        ? `<div class="para choices">${x.split('\n').map(l => l.trim()).filter(Boolean).map(l => `<span class="choice">${l}</span>`).join('')}</div>`
-        : `<div class="para">${x.replace(/\n(?=\s*•)/g, '<br>')}</div>`).join('');
+        ? `<div class="para choices">${x.split('\n').map(l => l.trim()).filter(Boolean).map(l => `<span class="choice">${richHtml(l)}</span>`).join('')}</div>`
+        : `<div class="para">${richHtml(x)}</div>`).join('');
     figs.forEach(u => { html += `<figure class="fig"><img src="${esc(u)}" alt="${esc(record?.figureAlt || 'Figure')}" loading="lazy" referrerpolicy="no-referrer"></figure>`; });
     return html;
 }
@@ -2889,15 +2908,17 @@ function texText(x) {
 function texStatement(text) {
     const figs = [];
     const s = String(text).replace(IMG_RE, (m, url, ext) => { figs.push(`${url}.${ext}`); return ''; }).trim();
-    let out = '', last = 0;
+    const texLines = (x, a, b) => breakLines(emphasis(texText(x), y => `\\textbf{${y}}`, y => `\\emph{${y}}`).replace(/\n[ \t]*(?=\n)/g, '\u0001'), a, b, '\n\n').replace(/\u0001/g, '\n');
+    let out = '', last = 0, prev = false;
     for (const m of s.matchAll(TEX_MATH_RE)) {
-        out += texText(s.slice(last, m.index));
+        out += texLines(s.slice(last, m.index), prev, m[0].startsWith('$$') || m[0].startsWith('\\['));
+        prev = m[0].startsWith('$$') || m[0].startsWith('\\[');
         // "\\ [" inside arrays would be read as \\[length]; a {} keeps the bracket as text.
         const math = m[0].replace(/\\\\(\s*)\[(?![\d.]+(?:pt|mm|cm|em|ex)\])/g, '\\\\{}$1[');
         out += m[0] === '\\$' ? m[0] : math.startsWith('$$') ? `\\[${math.slice(2, -2)}\\]` : math;
         last = m.index + m[0].length;
     }
-    out += texText(s.slice(last));
+    out += texLines(s.slice(last), prev, false);
     out = out.split(/\n\s*\n/).map(x => x.trim().replace(/\n(?=\s*(\([A-E]\)|•))/g, '\n\n')).filter(Boolean).join('\n\n');
     figs.forEach(u => {
         const name = u.split('/').pop();
