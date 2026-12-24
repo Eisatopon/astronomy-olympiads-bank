@@ -1,0 +1,151 @@
+{
+ "competition": "Costa Rican Olympiad in Astronomy and Astronautics (Olimpiada Costarricense de Astronomía y Astronáutica, OCAA) — final",
+ "years": [
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Suppose that a new planet has suddenly been discovered in the Solar System. Observations indicate that this planet has a radius equivalent to 1% of that of our star. What is the radius of the planet?\n\nAnother series of studies gives the following properties: it is at about 4000 solar diameters from the centre of our system. What is the distance to the planet?\n\nEstimate the luminosity absorbed if it is known that the planet reflects a fraction (albedo) $A = 0.30$ of the incident luminosity.\n\nConstants (from the list in the paper): $T_\\odot = 5800$ K, $R_\\odot = 6.96 \\times 10^8$ m, $\\sigma = 5.67 \\times 10^{-8}$ W/m$^2$K$^4$.\n\nEquation from the list in the paper: $L_a = \\dfrac{R_\\odot^2 \\sigma T_\\odot^4 \\pi R^2}{r^2}(1-A)$.",
+     "paper_label": "Final, Level 1",
+     "problem_orig": "Suponga que de repente se ha descubierto un nuevo planeta en el sistema solar. Las observaciones señalan que este planeta tiene un radio equivalente al 1% del de nuestra estrella. ¿Cuál es el radio del planeta?\n\nOtra serie de estudios arrojan las siguientes propiedades: se encuentra a unos 4000 diámetros solares del centro de nuestro sistema. ¿Cuál es la distancia al planeta?\n\nEstime la luminosidad absorbida si se sabe que el planeta refleja una fracción (albedo) de $A = 0.30$ de la luminosidad incidente.\n\nConstantes (de la lista del examen): $T_\\odot = 5800$ K, $R_\\odot = 6,96 \\times 10^8$ m, $\\sigma = 5,67 \\times 10^{-8}$ W/m$^2$K$^4$.\n\nEcuación de la lista del examen: $L_a = \\dfrac{R_\\odot^2 \\sigma T_\\odot^4 \\pi R^2}{r^2}(1-A)$.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Suppose that a planet X exists with the following characteristics: its diameter is twice that of the Earth and its density is 3/2 of that of the Earth.\n\n- What is the diameter of the planet X if the diameter of the Earth is 12742 km?\n- If the density of the Earth ($\\rho$) is 5510 kg/m$^3$, what is the density of the planet X?\n\nCalculate the force of gravity that a person of 70 kg would feel on the surface of the planet X.\n\nConstants (from the list in the paper): $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$.",
+     "paper_label": "Final, Level 1",
+     "problem_orig": "Suponga la existencia del planeta X, el cual presenta las siguientes características: su diámetro es el doble del de la Tierra y su densidad es 3/2 de la de la Tierra.\n\n- ¿Cuánto es el diámetro del planeta X si el diámetro de la Tierra es de 12742 km?\n- Si la densidad de la Tierra ($\\rho$) es de 5510 kg/m$^3$ ¿Cuánto es la densidad del planeta X?\n\nCalcule la fuerza de gravedad que sentiría una persona de 70 kg en la superficie del planeta X.\n\nConstantes (de la lista del examen): $G = 6,67 \\times 10^{-11}$ N m$^2$/kg$^2$.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "In our system a body A is discovered that has a mass of 0.001 solar masses and enters into orbit with the Sun. This celestial body has an orbital period that is 11 times that of the Earth. The body has an eccentricity of 0.048.\n\n(a) What is the mass of the body in kilograms?\n(b) How many years does the body take to go once around the Sun?\n(c) Determine the value of the semi-major axis ($a$).\n(d) What is the distance between the Sun and the centre of the orbit of this body?\n(e) Which object is closer to the Sun, the body A or the Earth? Explain your reasoning; it is not necessary to do the calculations.\n\nConstants (from the list in the paper): $M_\\odot = 1.99 \\times 10^{30}$ kg, $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$.",
+     "paper_label": "Final, Level 1",
+     "problem_orig": "En nuestro sistema se descubre un cuerpo A que tiene una masa de 0,001 masas solares y el mismo entra en órbita con el Sol. Este cuerpo celeste presenta un periodo orbital que es 11 veces el de la Tierra. Si dicho cuerpo presenta una excentricidad de 0.048.\n\n(a) ¿Cuánto es la masa del cuerpo en kilogramos?\n(b) ¿Cuántos años tarda el cuerpo en dar una vuelta al Sol?\n(c) Determine el valor del semieje mayor ($a$).\n(d) ¿Cuál es la distancia entre el Sol y el centro de la órbita de este cuerpo?\n(e) ¿Qué objeto se encuentra más cerca del Sol? ¿El cuerpo A o la Tierra? Explique su razonamiento, no es necesario hacer los cálculos.\n\nConstantes (de la lista del examen): $M_\\odot = 1,99 \\times 10^{30}$ kg, $G = 6,67 \\times 10^{-11}$ N m$^2$/kg$^2$.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Spectroscopic measurements are made of light at 397 nm coming from a galaxy in Ursa Major, revealing a change in wavelength of about 20.0 nm.\n\n(a) Considering the Doppler effect, what is the speed of the galaxy?\n(b) Is it moving away from us or approaching us? Why?",
+     "paper_label": "Final, Level 1",
+     "problem_orig": "Se hacen mediciones espectroscópicas de luz a 397 nm que vienen de una galaxia en la Osa Mayor, revelando un cambio en longitud de onda de unos 20,0 nm.\n\n(a) Considerando el efecto Doppler, ¿Cuál es la velocidad de la galaxia?\n(b) ¿Se aleja o se acerca a nosotros? ¿Por qué?",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "A new planet has suddenly been discovered in the Solar System. Observations indicate that this planet has a surface temperature equivalent to 0.009 times that of our star. Another series of studies gives the following properties: it is at about 4200 solar radii from the centre of our system, and the light that it absorbs is approximately 40% of the light that it emits. Find the albedo of the new planet.\n\nEquations from the list in the paper: $L_a = \\dfrac{R_\\odot^2 \\sigma T_\\odot^4 \\pi R^2}{r^2}(1-A)$, $L_e = 2\\pi R^2 \\sigma T^4$.",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "De repente se ha descubierto un nuevo planeta en el sistema solar. Las observaciones señalan que este planeta tiene una temperatura superficial equivalente a 0,009 veces la de nuestra estrella. Otra serie de estudios arrojan las siguientes propiedades: se encuentra a unos 4200 radios solares del centro de nuestro sistema y la luz que absorbe es aproximadamente 40% de la que emite. Encuentre el albedo del nuevo planeta.\n\nEcuaciones de la lista del examen: $L_a = \\dfrac{R_\\odot^2 \\sigma T_\\odot^4 \\pi R^2}{r^2}(1-A)$, $L_e = 2\\pi R^2 \\sigma T^4$.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "An astronaut carrying all their equipment is able to jump vertically at most 50 cm on the Earth. Suppose that a planet X exists with the following characteristics: its diameter is twice that of the Earth and its density is 3/2 of that of the Earth. Calculate how far vertically the astronaut would jump on the planet X.\n\nConstants (from the list in the paper): $g_\\oplus = 9.8$ m/s$^2$.",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "Un astronauta cargando todo su equipo es capaz de saltar en vertical un máximo de 50 cm en la Tierra. Suponga la existencia del planeta X, el cual presenta las siguientes características: su diámetro es el doble del de la Tierra y su densidad es 3/2 de la de la Tierra. Calcule cuánta distancia en vertical saltaría el astronauta en el planeta X.\n\nConstantes (de la lista del examen): $g_\\oplus = 9,8$ m/s$^2$.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "In our system a body suddenly appears that has a mass of 0.001 solar masses and enters into orbit with the Sun. This celestial body has an orbital period that is 11 times that of the Earth. The body has an eccentricity of 0.048.\n\n(a) What is the distance between the Sun and the centre of its orbit?\n(b) If we now suppose that the eccentricity of the body is that of the Earth (0.017), what would its orbital period be in terms of the orbital period of the Earth?\n\nConstants (from the list in the paper): $M_\\odot = 1.99 \\times 10^{30}$ kg, $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$.",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "En nuestro sistema de repente aparece un cuerpo que tiene una masa de 0,001 masas solares y el mismo entra en órbita con el Sol. Este cuerpo celeste presenta un periodo orbital que es 11 veces el de la Tierra. Si dicho cuerpo presenta una excentricidad de 0.048.\n\n(a) ¿Cuál es la distancia entre el Sol y el centro de su órbita?\n(b) Si ahora suponemos que la excentricidad del cuerpo es la de la Tierra (0,017), ¿cuál sería su período orbital en términos del periodo orbital terrestre?\n\nConstantes (de la lista del examen): $M_\\odot = 1,99 \\times 10^{30}$ kg, $G = 6,67 \\times 10^{-11}$ N m$^2$/kg$^2$.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "In a not so distant future it will be possible to detect the presence of planets that move around other stars. If a planet moves around its star at 50 km/s while emitting light at a frequency of $3.330 \\times 10^{14}$ Hz, then:\n\n(a) what frequency will we receive from this planet when it is moving directly away from us? (Give your answer with 4 significant figures.)\n(b) To what part of the spectrum does this frequency belong?",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "En un futuro no tan distante, será posible detectar la presencia de planetas que se mueven alrededor de otras estrellas. Si un planeta se mueve alrededor de su estrella a 50 km/s mientras emite luz a una frecuencia de $3,330 \\times 10^{14}$ Hz, entonces:\n\n(a) ¿cuál frecuencia recibiremos de este planeta cuando se está alejando directamente de nosotros? (Dé su respuesta con 4 cifras significativas)\n(b) ¿A qué parte del espectro pertenece dicha frecuencia?",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Today, 25 September 2021, the equatorial coordinates of the Sun are:\nRight ascension: $12^{\\rm h}\\,04^{\\rm m}\\,55^{\\rm s}$\n\nConsider the following list of stars with their respective coordinates:\n\n$$\\begin{array}{|l|c|}\\hline \\text{Star} & \\text{Right ascension} \\\\ \\hline \\text{Arcturus} & 14^{\\rm h}\\,15^{\\rm m}\\,38^{\\rm s} \\\\ \\hline \\text{Antares} & 16^{\\rm h}\\,29^{\\rm m}\\,24^{\\rm s} \\\\ \\hline \\text{Altair} & 19^{\\rm h}\\,50^{\\rm m}\\,47^{\\rm s} \\\\ \\hline \\text{Achernar} & 01^{\\rm h}\\,37^{\\rm m}\\,47^{\\rm s} \\\\ \\hline \\text{Aldebaran} & 04^{\\rm h}\\,35^{\\rm m}\\,55^{\\rm s} \\\\ \\hline \\end{array}$$\n\n(a) With the Sun at the zenith and considering an observer on the equator, which of the listed stars appear by day? That is, which stars would be above the horizon at that moment? Do the calculations needed to determine it.\n(b) Explain why we can see only certain stars at each time of the year.\n(c) Explain briefly what the culmination of a star at a given place is.",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "Hoy 25 de setiembre del 2021, las coordenadas ecuatoriales del Sol son:\nAscensión recta: $12^{\\rm h}\\,04^{\\rm m}\\,55^{\\rm s}$\n\nConsidere la siguiente lista de estrellas con sus respectivas coordenadas:\n\n$$\\begin{array}{|l|c|}\\hline \\text{Estrella} & \\text{Ascensión recta} \\\\ \\hline \\text{Arcturus} & 14^{\\rm h}\\,15^{\\rm m}\\,38^{\\rm s} \\\\ \\hline \\text{Antares} & 16^{\\rm h}\\,29^{\\rm m}\\,24^{\\rm s} \\\\ \\hline \\text{Altair} & 19^{\\rm h}\\,50^{\\rm m}\\,47^{\\rm s} \\\\ \\hline \\text{Achernar} & 01^{\\rm h}\\,37^{\\rm m}\\,47^{\\rm s} \\\\ \\hline \\text{Aldebarán} & 04^{\\rm h}\\,35^{\\rm m}\\,55^{\\rm s} \\\\ \\hline \\end{array}$$\n\n(a) Con el Sol en el cenit y considerando un observador en el ecuador ¿Cuáles de las estrellas listadas aparecen de día? O sea, ¿cuáles estrellas estarían sobre el horizonte para ese momento? Haga los cálculos necesarios para determinarlo.\n(b) Explique porqué es que solo podemos ver ciertas estrellas en cada época del año.\n(c) Explique brevemente ¿qué es la culminación de una estrella en un lugar dado?",
+     "orig_lang": "es"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The Schwarzschild radius is defined as the radius from which not even light manages to escape from a massive body $M$ of very high gravity. To obtain this solution the conservation of energy must be used, for which the following relations are required:\n\n$$E_{\\text{initial}} = \\frac{1}{2}mv^2 - \\frac{GMm}{r}$$\n\nThe idea is that if a particle managed to escape, it would travel until all its energy is $E_f = 0$ J. However, if the massive body has a sufficiently high gravity, the particle will never escape.\n\n(a) On the basis of the above, and using energy considerations for a particle that initially travels at $v = c$, find an expression for the Schwarzschild radius $R_S$ in terms of $c$, $G$ and $M$. (9 points)\n(b) Determine the Schwarzschild radius for a massive body similar to a star that is at the Chandrasekhar limit ($M_{\\rm Ch} = 1.44\\,M_\\odot$). (5 points)\n(c) Determine the acceleration of gravity, or effective gravity, on the surface of the hypothetical object of part (b), knowing that $F = \\dfrac{GMm}{r^2}$. (3 points)\n\nConstants (from the list in the paper): $G = 6.67 \\times 10^{-11}$ m$^3$/kg s$^2$, $c = 3.0 \\times 10^8$ m/s, $M_\\odot = 1.99 \\times 10^{30}$ kg.",
+     "paper_label": "Final, Level 1",
+     "problem_orig": "El radio de Schwarzschild se define como aquel radio al cual ni la luz logra escapar de un cuerpo masivo $M$ de muy alta gravedad. Para obtener dicha solución se debe utilizar la conservación de la energía, donde se requieres las siguientes relaciones:\n\n$$E_{\\text{inicial}} = \\frac{1}{2}mv^2 - \\frac{GMm}{r}$$\n\nLa idea radica en que si una partícula lograse escapar, la misma llegará tan lejos hasta que toda su energía sea $E_f = 0$ J. Sin embargo si el cuerpo masivo tiene una gravedad lo suficientemente alta dicha partícula nunca escapará.\n\n(a) Basándose en lo anterior y usando consideraciones energéticas de una partícula que viaja inicialmente a $v = c$ encuentre una expresión para el radio de Schwarzschild $R_S$ en términos de $c$, $G$ y $M$. (9 pts)\n(b) Determine el radio de Schwarzschild para un cuerpo masivo semejante a una estrella que está en el límite de Chandrashekar ($M_{\\rm Ch} = 1,44\\,M_\\odot$). (5 pts)\n(c) Determine la aceleración de la gravedad o gravedad efectiva, en la superficie del objeto hipotético del inciso (b) sabiendo que $F = \\dfrac{GMm}{r^2}$. (3 pts)\n\nConstantes (de la lista del examen): $G = 6,67 \\times 10^{-11}$ m$^3$/kg s$^2$, $c = 3,0 \\times 10^8$ m/s, $M_\\odot = 1,99 \\times 10^{30}$ kg.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The mean latitude at which auroras occur on our planet is about $85.0^\\circ$, or $\\theta = 5.00^\\circ$ from the Pole. If the particles arriving in the solar wind have a charge $q = 1.60 \\times 10^{-19}$ C, a mass $m = 1.50 \\times 10^{-25}$ kg and a speed $v = 3.00 \\times 10^7$ m/s, determine the value of the magnetic field of the Earth if the particles are trapped in a circular motion along the latitude mentioned.\n\n*Note:* The radius at which the particles turn at that latitude is $R_{\\text{Aurora}} = 555 \\times 10^3$ m. The magnetic force is given by $F = qvB$, where $B$ is the magnetic field. (15 points)\n\nFigure 1: Diagram of the situation of Problem 3.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/cr-2022-n1-p3.png",
+     "paper_label": "Final, Level 1",
+     "problem_orig": "La latitud media a la que ocurren las auroras en nuestro planeta es de unos $85,0^\\circ$ ó $\\theta = 5,00^\\circ$ desde el Polo. Si las partículas que llegan en el viento solar poseen una carga $q = 1,60 \\times 10^{-19}$ C, una masa $m = 1,50 \\times 10^{-25}$ kg y una velocidad $v = 3,00 \\times 10^7$ m/s, determine el valor del campo magnético de la Tierra si las partículas quedan atrapadas en un movimiento circular a lo largo de la latitud mencionada.\n\n*Nota:* El radio al que giran las partículas a esa latitud es $R_{\\text{Aurora}} = 555 \\times 10^3$ m. Además la fuerza magnética está dada por $F = qvB$ donde $B$ es el campo magnético. (15 pts)\n\nFigura 1: Diagrama de la situación del Problema 3.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/cr-2022-n1-p3.png",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "For a star the relation between its absolute magnitude $M$, its apparent magnitude $m$ and its distance $r$ is\n\n$$M = m + 5 - 5\\log_{10}(r).$$\n\nThe stars Pollux and Spica both have the same apparent magnitude $m$. If the absolute magnitude $M$ of Pollux is 1.2, and if it is also known that the distances to Spica and to Pollux are 11.04 pc and 1.84 pc respectively, what is the absolute magnitude of Spica? (18 points)",
+     "paper_label": "Final, Level 1",
+     "problem_orig": "Para una estrella la relación entre su magnitud absoluta $M$, su magnitud aparente $m$ y su distancia $r$ es\n\n$$M = m + 5 - 5\\log_{10}(r).$$\n\nLas estrellas Pollux y Spica ambas poseen la misma magnitud aparente $m$. Si la magnitud absoluta $M$ de Pollux es de 1,2 y si además se sabe que las distancias a Spica y a Pollux son de 11,04 pc y de 1,84 pc respectivamente ¿cuál es la magnitud absoluta de Spica? (18 pts)",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "The Schwarzschild radius is defined as the radius from which not even light manages to escape from a massive body $M$ of very high gravity. The idea is that if a particle managed to escape, it would travel until both its potential energy and its kinetic energy are exhausted; however, if the massive body has a sufficiently high gravity, the particle will never escape.\n\n(a) On the basis of the above, and using energy considerations for a particle that initially travels at $c$, find an expression for the Schwarzschild radius $R_S$ in terms of $c$, $G$ and $M$. (9 points)\n(b) Determine the Schwarzschild radius for a massive body similar to a star that is at the Chandrasekhar limit. (5 points)\n(c) Determine the acceleration of gravity, or effective gravity, on the surface of the hypothetical object of part (b). (3 points)\n\nConstants (from the list in the paper): $G = 6.67 \\times 10^{-11}$ m$^3$/kg s$^2$, $c = 3.0 \\times 10^8$ m/s, $h = 6.626 \\times 10^{-34}$ J s, $M_\\odot = 1.99 \\times 10^{30}$ kg, $m_H = 1.67 \\times 10^{-27}$ kg, $\\omega_3^0 = 2.018$.\n\nEquation from the list in the paper: $M_{\\rm Ch} = \\dfrac{\\omega_3^0\\sqrt{3\\pi}}{2}\\left(\\dfrac{\\hbar c}{G}\\right)^{3/2}\\dfrac{1}{(\\mu_e m_H)^2}$.",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "El radio de Schwarzschild se define como aquel radio al cual ni la luz logra escapar de un cuerpo masivo $M$ de muy alta gravedad. La idea radica en que si una partícula lograse escapar, la misma llegará tan lejos hasta que se agoten tanto su energía potencial como su energía cinética sin embargo si el cuerpo masivo tiene una gravedad lo suficientemente alta dicha partícula nunca escapará.\n\n(a) Basándose en lo anterior y usando consideraciones energéticas de una partícula que viaja inicialmente a $c$ encuentre una expresión para el radio de Schwarzschild $R_S$ en términos de $c$, $G$ y $M$. (9 pts)\n(b) Determine el radio de Schwarzschild para un cuerpo masivo semejante a una estrella que está en el límite de Chandrashekar. (5 pts)\n(c) Determine la aceleración de la gravedad o gravedad efectiva, en la superficie del objeto hipotético del inciso (b). (3 pts)\n\nConstantes (de la lista del examen): $G = 6,67 \\times 10^{-11}$ m$^3$/kg s$^2$, $c = 3,0 \\times 10^8$ m/s, $h = 6,626 \\times 10^{-34}$ J s, $M_\\odot = 1,99 \\times 10^{30}$ kg, $m_H = 1,67 \\times 10^{-27}$ kg, $\\omega_3^0 = 2,018$.\n\nEcuación de la lista del examen: $M_{\\rm Ch} = \\dfrac{\\omega_3^0\\sqrt{3\\pi}}{2}\\left(\\dfrac{\\hbar c}{G}\\right)^{3/2}\\dfrac{1}{(\\mu_e m_H)^2}$.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "If the Hubble parameter determines the age of the observable Universe, this parameter can be determined if, conversely, the age of the Universe is known. Assume that in 4000 million years (the approximate time that life has taken to evolve on the Earth) a measurement of the Hubble parameter is made. If the Universe is now 13800 million years old, what value will the Hubble parameter have at that moment, in units of (km/s)/Mpc, assuming that it changes linearly? (8 points)\n\nConstants (from the list in the paper): $H_0 = 72$ (km/s)/Mpc, 1 AU $= 1.49 \\times 10^8$ km, 1 pc = 206265 AU, 1 pc = 3.26 light-years.",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "Si el parámetro de Hubble determina la edad del Universo observable, es posible determinar dicho parámetro si a la inversa se conoce la edad del Universo. Asuma que dentro de 4000 millones de años (tiempo aproximado que le ha tomado a la vida evolucionar en la Tierra), se hace una medición del parámetro de Hubble, si actualmente el universo tiene 13800 millones de años ¿qué valor tendrá el parámetro de Hubble en ese momento en unidades de (km/s)/Mpc asumiendo que el mismo cambia linealmente? (8 pts)\n\nConstantes (de la lista del examen): $H_0 = 72$ (km/s)/Mpc, 1 U.A. $= 1,49 \\times 10^8$ km, 1 pc = 206265 U.A., 1 pc = 3,26 año-luz.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "The mean latitude at which auroras occur on our planet is about $85.0^\\circ$, or $\\theta = 5.00^\\circ$ from the Pole. If the particles arriving in the solar wind have a charge $q = 1.60 \\times 10^{-19}$ C, a mass $m = 1.50 \\times 10^{-25}$ kg and a speed $v = 3.00 \\times 10^7$ m/s, determine the value of the magnetic field of the Earth if the particles are trapped in a circular motion along the latitude mentioned. (15 points)\n\nFigure 1: Diagram of the situation of Problem 3.\n\nConstants (from the list in the paper): $R_\\oplus = 6.37 \\times 10^6$ m.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/cr-2022-n2-p3.png",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "La latitud media a la que ocurren las auroras en nuestro planeta es de unos $85,0^\\circ$ ó $\\theta = 5,00^\\circ$ desde el Polo. Si las partículas que llegan en el viento solar poseen una carga $q = 1,60 \\times 10^{-19}$ C, una masa $m = 1,50 \\times 10^{-25}$ kg y una velocidad $v = 3,00 \\times 10^7$ m/s, determine el valor del campo magnético de la Tierra si las partículas quedan atrapadas en un movimiento circular a lo largo de la latitud mencionada. (15 pts)\n\nFigura 1: Diagrama de la situación del Problema 3.\n\nConstantes (de la lista del examen): $R_\\oplus = 6,37 \\times 10^6$ m.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/cr-2022-n2-p3.png",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "Two stars $A$ and $B$ are in a circular binary orbital system. It is known that the distance of $A$ from the centre of mass of the system is 2 AU, and also that the mass of $A$ is $2\\,M_\\odot$. If the reduced mass of the system is $4/3\\,M_\\odot$, find:\n\n(a) The mass of $B$. (4 points)\n(b) The distance of $B$ from the centre of mass. (4 points)\n(c) The distance between $A$ and $B$. (4 points)\n(d) The period of the binary system (in years). (4 points)\n\nConstants (from the list in the paper): $G = 6.67 \\times 10^{-11}$ m$^3$/kg s$^2$, $M_\\odot = 1.99 \\times 10^{30}$ kg, 1 AU $= 1.49 \\times 10^8$ km.",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "Sean dos estrellas $A$ y $B$ las cuales se encuentran en un sistema orbital circular binario. Se sabe que la distancia de $A$ al centro de masa del sistema es de 2 U.A. y además se sabe que la masa de $A$ es de $2\\,M_\\odot$. Si la masa reducida del sistema es de $4/3\\,M_\\odot$ encuentre:\n\n(a) La masa de $B$. (4 pts)\n(b) La distancia de $B$ al centro de masa. (4 pts)\n(c) La distancia entre $A$ y $B$. (4 pts)\n(d) El período del sistema binario (en años). (4 pts)\n\nConstantes (de la lista del examen): $G = 6,67 \\times 10^{-11}$ m$^3$/kg s$^2$, $M_\\odot = 1,99 \\times 10^{30}$ kg, 1 U.A. $= 1,49 \\times 10^8$ km.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "For a star the relation between its absolute magnitude $M$, its apparent magnitude $m$ and its distance $r$ is\n\n$$M = m + 5 - 5\\log_{10}(r).$$\n\n(a) How far would a star that is at 20 parsecs have to move away for a change of 3 in its apparent magnitude to be observed? (9 points)\n(b) The stars Pollux and Spica both have the same apparent magnitude. If the absolute magnitude of Pollux is 1.2 and the distance to Spica is 6 times the distance to Pollux, what is the absolute magnitude of Spica? (9 points)",
+     "paper_label": "Final, Level 2",
+     "problem_orig": "Para una estrella la relación entre su magnitud absoluta $M$, su magnitud aparente $m$ y su distancia $r$ es\n\n$$M = m + 5 - 5\\log_{10}(r).$$\n\n(a) ¿Cuánto se debería alejar una estrella que se encuentra a 20 parsec para que se observe una variación de la magnitud aparente de 3? (9 pts)\n(b) Las estrellas Pollux y Spica ambas poseen la misma magnitud aparente. Si la magnitud absoluta de Pollux es de 1,2 y si la distancia a Spica es 6 veces la distancia a Pollux ¿cuál es la magnitud absoluta de Spica? (9 pts)",
+     "orig_lang": "es"
+    }
+   ]
+  }
+ ]
+}
