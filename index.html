@@ -973,6 +973,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 .sup-close { position: absolute; top: 6px; right: 8px; width: 30px; height: 30px; border: 0; border-radius: 50%; background: transparent; color: rgba(255,255,255,.75); font-size: 20px; line-height: 1; cursor: pointer; }
 .sup-close:hover { background: rgba(255,255,255,.12); color: #fff; }
 .sup-closed .sup-strip { display: none; }
+.txt-link { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
 </style>
 </head>
 
@@ -1189,7 +1190,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 // Local copies (python -m http.server) read the files next to the page; the published site reads the raw files.
 const BASE = /^(localhost|127\.)/.test(location.hostname) ? './' : 'https://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261224-topics';
+const DATA_VERSION = '20261224-context';
 const FIRST = 1990, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -1500,6 +1501,8 @@ function bodyHtml(text, record) {
         figs.push(`${url}.${ext}`);
         return '';
     });
+    // Editorial lines such as "[The photograph … official paper: https://…]" get a clickable address.
+    s = s.replace(/https?:\/\/[^\s\]<>"]+[^\s\]<>".,;:)]/g, u => `<a class="txt-link" href="${u}" target="_blank" rel="noopener">${u}</a>`);
     // A paragraph made only of answer-choice lines "(A) …" … "(E) …" keeps one choice per line.
     const isChoices = x => { const ls = x.split('\n').map(l => l.trim()).filter(Boolean); return ls.length > 1 && ls.every(l => /^\([A-E]\)/.test(l)); };
     let html = s.split(/\n{2,}/).map(x => x.trim()).filter(Boolean).map(x => isChoices(x)
