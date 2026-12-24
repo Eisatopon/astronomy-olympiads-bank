@@ -2,6 +2,837 @@
  "competition": "Flemish Astronomy Olympiad (Vlaamse Sterrenkunde Olympiade, VSO), Belgium — first round",
  "years": [
   {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which statement about the North Pole during the summer solstice is true?\n\na) The Sun is stationary in the sky there.\nb) The Sun reaches the zenith at noon.\nc) The Sun describes a circle at an altitude of $23.5^\\circ$ above the horizon.\nd) It is dark there.\ne) None of the above.",
+     "paper_label": "First round",
+     "problem_orig": "Welke uitspraak over de Noordpool, tijdens de zomerzonnewende is waar?\n\na) De Zon staat er stationair aan de hemel.\nb) De Zon bereikt het zenit op de middag.\nc) De Zon beschrijft een cirkel op een hoogte van 23,5° boven de horizon.\nd) Het is er donker.\ne) Geen van bovenstaande.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "An observer is standing on the Grand-Place in Brussels and observes a star at the zenith. At the same moment another observer, who is at the same latitude but $20^\\circ$ farther to the west, will observe that same star\n\na) also at the zenith;\nb) north of the zenith;\nc) south of the zenith;\nd) east of the zenith;\ne) west of the zenith.",
+     "paper_label": "First round",
+     "problem_orig": "Een waarnemer staat op de Grote Markt in Brussel en neemt een ster waar in het zenit. Op hetzelfde ogenblik zal een andere waarnemer die zich op dezelfde breedteligging bevindt, maar 20° meer naar het westen, diezelfde ster waarnemen\n\na) eveneens in het zenit;\nb) ten noorden van het zenit;\nc) ten zuiden van het zenit;\nd) ten oosten van het zenit;\ne) ten westen van het zenit.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "In which of the following situations is it possible to observe the full Moon?\n\na) The Moon sets around noon.\nb) The Moon rises around noon.\nc) The Moon is high in the sky at dawn.\nd) The Moon sets around midnight.\ne) The Moon sets when the Sun rises.",
+     "paper_label": "First round",
+     "problem_orig": "In welk van volgende situaties is het mogelijk om de volle maan waar te nemen?\n\na) De Maan gaat onder omstreeks de middag.\nb) De Maan komt op omstreeks de middag.\nc) De Maan staat hoog aan de hemel bij de dageraad.\nd) De Maan gaat onder omstreeks middernacht.\ne) De Maan gaat onder wanneer de Zon opkomt.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "The sky on Earth looks blue because\n\na) blue light is not easily absorbed by the Earth's atmosphere.\nb) blue light is reflected into the atmosphere by the oceans.\nc) blue light is not easily scattered by the Earth's atmosphere.\nd) air molecules scatter blue light more than the other colours of visual light.\ne) the human eye is most sensitive to blue light.",
+     "paper_label": "First round",
+     "problem_orig": "De hemel op Aarde ziet er blauw uit omdat\n\na) blauw licht niet gemakkelijk geabsorbeerd wordt door de aardatmosfeer.\nb) blauw licht door de oceanen gereflecteerd wordt in de atmosfeer.\nc) blauw licht niet gemakkelijk verstrooid wordt door de aardatmosfeer.\nd) luchtmoleculen blauw licht meer verstrooien dan de andere kleuren in het visueel licht.\ne) het menselijk oog het meest gevoelig is voor blauw licht.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "In what way can craters teach us something about the ages of planetary surfaces?\n\na) Impact craters give rise to the production of carbon-14, which makes age determination by radioactive methods possible.\nb) Material ejected when impact craters are formed can sometimes reach the Earth, and its age can then be determined.\nc) The dimensions of craters become smaller in a predictable way.\nd) The density of craters increases in the course of time, which means that older planetary surfaces contain more craters.\ne) Each of the above.",
+     "paper_label": "First round",
+     "problem_orig": "Op welke manier kunnen kraters ons iets leren over de leeftijden van planeetoppervlakken?\n\na) Inslagkraters geven aanleiding tot de productie van koolstof-14, waardoor leeftijdsbepaling op basis van radioactieve methoden mogelijk is.\nb) Materiaal dat uitgestoten wordt bij het ontstaan van inslagkraters kan soms de Aarde bereiken, en daarvan kan dan de leeftijd bepaald worden.\nc) De afmetingen van kraters worden kleiner op een voorspelbare wijze.\nd) De kraterdichtheid neemt toe in de loop van de tijd, wat betekent dat oudere planeetoppervlakken meer kraters bevatten.\ne) Elk van bovenstaande.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Suppose that the Sun were to contract and that its mass stayed the same, so that its density increased. What would then happen to the orbit of the Earth around the Sun?\n\na) The orbit of the Earth would become smaller.\nb) The orbit of the Earth would become larger.\nc) The Earth would no longer be gravitationally bound to the Sun and would thus leave the Solar System.\nd) The Earth would fall into the Sun.\ne) The orbit of the Earth would remain unchanged.",
+     "paper_label": "First round",
+     "problem_orig": "Veronderstel dat de Zon zou samentrekken en dat de massa ervan gelijk zou blijven, zodat de dichtheid zou toenemen. Wat zou er dan gebeuren met de baan van de Aarde rond de Zon?\n\na) De aardbaan zou kleiner worden.\nb) De aardbaan zou groter worden.\nc) De Aarde zou niet meer gravitationeel gebonden zijn aan de Zon en zou dus het zonnestelsel verlaten.\nd) De Aarde zou op de Zon invallen.\ne) De aardbaan zou ongewijzigd blijven.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Why are the Jovian planets in general larger than the terrestrial planets?\n\na) Because of the formation of ice farther out in the Solar System, the Jovian planets could grow faster than the terrestrial planets.\nb) In the nebula from which the Solar System arose there was more material in the outer parts, so that larger planets could form there.\nc) The moons of the Jovian planets helped to stabilise the rotation of these planets, so that more infalling material was diverted to these planets.\nd) Two of the above reasons.\ne) All the above reasons.",
+     "paper_label": "First round",
+     "problem_orig": "Waarom zijn de Joviaanse planeten over het algemeen groter dan de terrestrische planeten?\n\na) Door de vorming van ijs meer naar buiten in het zonnestelsel konden de Joviaanse planeten sneller groeien dan de terrestrische planeten.\nb) In de nevel waaruit het zonnestelsel is ontstaan was er meer materiaal in de buitenste delen, waardoor daar grotere planeten konden ontstaan.\nc) De maantjes van de Joviaanse planeten hebben geholpen bij het stabiliseren van de rotatie van deze planeten, waardoor meer invallend materiaal werd afgeleid naar deze planeten.\nd) Twee van bovenstaande redenen.\ne) Alle bovenstaande redenen.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Someone who stood on a pair of scales on Saturn would find a weight similar to that on Earth. What is the reason for this?\n\na) Saturn has about the same mass as the Earth, and weight depends only on the mass of the planet.\nb) The larger diameter of Saturn would normally cause a larger weight, but the rings cancel this effect.\nc) Saturn has a much larger mass than the Earth, but on the surface of the planet one is farther from the centre.\nd) On all planets of the Solar System one would measure about the same weight, regardless of the size of the planet.\ne) The larger diameter of Saturn would normally cause a larger weight, but the large planet Jupiter compensates for this effect.",
+     "paper_label": "First round",
+     "problem_orig": "Iemand die op een weegschaal op Saturnus zou gaan staan, zou een gelijkaardig gewicht vaststellen als op Aarde. Wat is de reden hiervoor?\n\na) Saturnus heeft ongeveer dezelfde massa als de Aarde, en gewicht hangt enkel af van de massa van de planeet.\nb) De grotere diameter van Saturnus zou normaal een groter gewicht veroorzaken, maar de ringen doen dit effect teniet.\nc) Saturnus heeft een veel grotere massa dan de Aarde, maar op het oppervlak van de planeet bevindt men zich verder van het centrum.\nd) Op alle planeten van het zonnestelsel zou men ongeveer hetzelfde gewicht meten, onafhankelijk van de grootte van de planeet.\ne) De grotere diameter van Saturnus zou normaal een groter gewicht veroorzaken, maar de grote planeet Jupiter compenseert dit effect.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Most heavy elements (by which we mean all elements heavier than hydrogen and helium) on Earth were formed:\n\na) by stars that reached the end of their lives before our Solar System came into being.\nb) in chemical reactions that took place in the primitive oceans and atmosphere of the Earth.\nc) in nuclear reactions in the Sun.\nd) in the hot, dense, early Universe.\ne) as a result of human activities after the industrial revolution.",
+     "paper_label": "First round",
+     "problem_orig": "De meeste zware elementen (waaronder we alle elementen zwaarder dan waterstof en helium verstaan) op Aarde zijn gevormd:\n\na) door sterren die het einde van hun leven hebben bereikt vooraleer ons zonnestelsel is ontstaan.\nb) in chemische reacties die hebben plaatsgevonden in de primitieve oceanen en atmosfeer van de Aarde.\nc) in kernreacties in de Zon.\nd) in het hete, dichte, vroege heelal.\ne) ten gevolge van menselijke activiteiten na de industriële revolutie.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Why are astronauts in an orbit around the Earth weightless?\n\na) Lack of friction ensures conservation of potential energy.\nb) The centrifugal force cancels gravity.\nc) The engines of their spacecraft counteract the Earth's gravity.\nd) There is no gravity there.\ne) They are in free fall towards the Earth with a tangential speed.",
+     "paper_label": "First round",
+     "problem_orig": "Waarom zijn astronauten in een baan rond de Aarde gewichtsloos?\n\na) Gebrek aan wrijving zorgt voor behoud van potentiële energie.\nb) De centrifugale kracht heft de zwaartkracht op.\nc) De motoren van hun ruimtetuig werken de zwaartekracht van de Aarde tegen.\nd) Er is daar geen zwaartekracht.\ne) Ze bevinden zich in vrije val naar de Aarde met een tangentiële snelheid.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "A day on Mercury lasts twice as long as a year on Mercury. This remarkable fact\n\na) means that the rotation period (motion about the axis) of Mercury must be longer than the revolution period (motion around the Sun).\nb) is the result of tidal interaction between Mercury and its moons.\nc) is a consequence of the strong magnetic field of Mercury.\nd) is due to the fact that the rotation period of Mercury is 2/3 of its revolution period.\ne) finds its explanation in relativistic corrections to Newton's theory of gravitation.",
+     "paper_label": "First round",
+     "problem_orig": "Een dag op Mercurius duurt dubbel zo lang als een jaar op Mercurius. Dit merkwaardige feit\n\na) betekent dat de rotatieperiode (beweging rond de as) van Mercurius langer moet zijn dan de revolutieperiode (beweging rond de Zon).\nb) is het resultaat van getijdenwerking tussen Mercurius en zijn manen.\nc) is een gevolg van het sterk magnetisch veld van Mercurius.\nd) is te wijten aan het feit dat de rotatieperiode van Mercurius 2/3 is van zijn revolutieperiode.\ne) vindt zijn verklaring in relativistische correcties op de gravitatietheorie van Newton.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Which of the following statements about the moons of Mars is true?\n\na) The moons of Mars consist mainly of iron and nickel.\nb) The moons of Mars consist mainly of frozen water (ice) and carbon dioxide.\nc) The moons of Mars are not spherical because they are small and their gravitation is therefore not strong enough to make them spherical.\nd) The moons of Mars move in a retrograde orbit around Mars.\ne) The moons of Mars were formed from material ejected by volcanoes on Mars.",
+     "paper_label": "First round",
+     "problem_orig": "Welke van volgende uitspraken over de manen van Mars is waar?\n\na) De manen van Mars bestaan hoofdzakelijk uit ijzer en nikkel.\nb) De manen van Mars bestaan hoofdzakelijk uit bevroren water (ijs) en koolstofdioxide.\nc) De manen van Mars zijn niet bolvormig omdat ze klein zijn en hun gravitatie daardoor niet sterk genoeg is om ze bolvormig te maken.\nd) De manen van Mars bewegen in een retrograde baan rond Mars.\ne) De manen van Mars zijn gevormd uit materiaal dat is uitgeworpen door vulkanen op Mars.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "An exoplanet is discovered with a mass 40 times larger than that of our Earth, which describes an orbit around its central star with a radius of about 25 astronomical units. About this exoplanet we make four statements:\n(I) The exoplanet has a probable density of the order of 5 gram/cm$^3$.\n(II) The exoplanet has a radius that is probably 5 to 10 times larger than the radius of the Earth.\n(III) The exoplanet probably has several moons.\n(IV) The exoplanet probably consists for a considerable part of hydrogen and helium.\nWhich of the above statements may be regarded as reasonable suppositions about the exoplanet considered?\n\na) (I) and (IV);\nb) (I), (II) and (III);\nc) (II), (III) and (IV);\nd) (I), (II) and (IV);\ne) (I), (II), (III) and (IV).",
+     "paper_label": "First round",
+     "problem_orig": "Er wordt een exoplaneet ontdekt met een massa die 40 keer groter is dan die van onze Aarde en die een baan rond haar centrale ster beschrijft met een straal ongeveer 25 astronomische eenheden. Over deze exoplaneet doen we vier uitspraken:\n(I) De exoplaneet heeft een vermoedelijke dichtheid in de orde van 5 gram/cm$^3$.\n(II) De exoplaneet heeft een straal die vermoedelijk 5 tot 10 keer groter is dan de straal van de Aarde.\n(III) De exoplaneet heeft vermoedelijk meerdere maantjes.\n(IV) De exoplaneet bestaat vermoedelijk voor een aanzienlijk deel uit waterstof en helium.\nWelke van bovenstaande uitspraken mogen aanzien worden als redelijke veronderstellingen over de beschouwde exoplaneet?\n\na) (I) en (IV);\nb) (I), (II) en (III);\nc) (II), (III) en (IV);\nd) (I), (II) en (IV);\ne) (I), (II), (III) en (IV).",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "In a few billion years' time the habitable zone of the Solar System will no longer contain the Earth, but it will contain\n\na) Mars.\nb) Mercury.\nc) Venus.\nd) the Moon.\ne) the objects in the Oort Cloud.",
+     "paper_label": "First round",
+     "problem_orig": "Over enkele miljarden jaren zal de bewoonbare zone van het zonnestelsel de Aarde niet meer bevatten, maar wel\n\na) Mars.\nb) Mercurius.\nc) Venus.\nd) de Maan.\ne) de objecten in de Oortwolk.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "What would have to be the diameter of a telescope with one single primary mirror that would collect as much light as six telescopes, each with a primary mirror 4 metres in diameter, together?\n\na) 24 metres\nb) 16 metres\nc) 4.9 metres\nd) 9.8 metres\ne) 64 metres",
+     "paper_label": "First round",
+     "problem_orig": "Welke zou de diameter moeten zijn van een telescoop met één enkele hoofdspiegel, die evenveel licht zou verzamelen als zes telescopen met elk een hoofdspiegel van 4 meter diameter samen?\n\na) 24 meter\nb) 16 meter\nc) 4,9 meter\nd) 9,8 meter\ne) 64 meter",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "A star has a luminosity 44000 times larger than that of our Sun and a surface temperature of 20000 K (thus about 3.5 times larger than for the Sun). What is the radius you would expect for such a star?\n\na) 17 times larger than the radius of the Sun;\nb) 3.5 times smaller than the radius of the Sun;\nc) 2200 times larger than the radius of the Sun;\nd) 3.5 times larger than the radius of the Sun;\ne) 9.3 times larger than the radius of the Sun.",
+     "paper_label": "First round",
+     "problem_orig": "Een ster heeft een lichtkracht die 44000 keer groter is dan die van onze Zon en een oppervlaktetemperatuur die 20000 K bedraagt (dus ongeveer 3,5 keer groter is dan bij de Zon). Wat is de straal die je bij zo’n ster zou verwachten?\n\na) 17 keer groter dan de straal van de Zon;\nb) 3,5 keer kleiner dan de straal van de Zon;\nc) 2200 keer groter dan de straal van de Zon;\nd) 3,5 keer groter dan de straal van de Zon;\ne) 9,3 keer groter dan de straal van de Zon.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "An astronomer measures the light of two objects A and B and infers from it that both objects behave as black bodies. For object A the peak of the observed emission is at wavelength 1000 mm, while for object B this is at wavelength 200 mm. What is the ratio of their effective temperatures $T_A$ and $T_B$?\n\na) $T_A / T_B = 5$\nb) $T_A / T_B = 1/5$\nc) $T_A / T_B = 25$\nd) $T_A / T_B = 1/25$\ne) $T_A / T_B = 1/625$",
+     "paper_label": "First round",
+     "problem_orig": "Een astronoom meet het licht van twee objecten A en B en leidt hieruit af dat beide objecten zich als zwarte lichamen gedragen. Voor object A bevindt de piek van de waargenomen emissie zich op golflengte 1000 mm, terwijl dit voor object B op golflengte 200 mm is. Wat is de verhouding van hun effectieve temperaturen $T_A$ en $T_B$?\n\na) $T_A / T_B = 5$\nb) $T_A / T_B = 1/5$\nc) $T_A / T_B = 25$\nd) $T_A / T_B = 1/25$\ne) $T_A / T_B = 1/625$",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "Which single evolutionary stage can follow after the white dwarf?\n\na) None.\nb) Neutron star.\nc) Brown dwarf.\nd) Type Ia supernova.\ne) Planetary nebula.",
+     "paper_label": "First round",
+     "problem_orig": "Welk enig evolutionair stadium kan volgen na de witte dwerg?\n\na) Geen.\nb) Neutronenster.\nc) Bruine dwerg.\nd) Type Ia supernova.\ne) Planetaire nevel.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "Which of the following propositions is correct?\n\na) There are no green stars.\nb) The northern lights are caused by the collision between the magnetic field of the Sun and that of the Earth.\nc) Stars with a mass smaller than 9 solar masses cannot synthesise elements heavier than iron.\nd) Theoretically, stars can become infinitely large.\ne) The farther one looks, the farther back one looks in time. With a telescope that is powerful enough, one can thus look back as far as the big bang.",
+     "paper_label": "First round",
+     "problem_orig": "Welke van volgende stellingen is correct?\n\na) Er bestaan geen groene sterren.\nb) Het noorderlicht wordt veroorzaakt door de botsing tussen het magnetische veld van de Zon en dat van de Aarde.\nc) Sterren met een massa kleiner dan 9 zonsmassa’s kunnen geen elementen zwaarder dan ijzer synthetiseren.\nd) Theoretisch gezien kunnen sterren oneindig groot worden.\ne) Hoe verder men kijkt, hoe verder men terugkijkt in de tijd. Men kan dus, met een telescoop die sterk genoeg is, terugkijken tot aan de big bang.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The Sun has a luminosity of about $3.9 \\cdot 10^{26}$ watts. Compare the share of this that reaches the Earth with the mean consumption of all human activity in 2008.\n\na) The amount of solar energy is about the same.\nb) The amount of solar energy is about 100 times as large.\nc) The amount of solar energy is about 1000 times as large.\nd) The amount of solar energy is about 10000 times as large.\ne) The amount of solar energy is about 100000 times as large.",
+     "paper_label": "First round",
+     "problem_orig": "De Zon heeft een lichtkracht van ongeveer $3{,}9 \\cdot 10^{26}$ watt. Vergelijk het aandeel hiervan dat op de Aarde terechtkomt met het gemiddelde verbruik van alle menselijke activiteit in 2008.\n\na) De hoeveelheid zonne-energie is ongeveer gelijkaardig.\nb) De hoeveelheid zonne-energie is ongeveer 100 keer zo groot.\nc) De hoeveelheid zonne-energie is ongeveer 1000 keer zo groot.\nd) De hoeveelheid zonne-energie is ongeveer 10000 keer zo groot.\ne) De hoeveelheid zonne-energie is ongeveer 100000 keer zo groot.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "With the help of a spectrograph we observe an incandescent lamp shining through a cool gas located between the observer and the lamp. What shall we then observe?\n\na) a continuous spectrum with absorption lines;\nb) a continuous spectrum with both dark absorption lines and bright emission lines;\nc) a spectrum with emission lines only;\nd) a continuous spectrum with bright emission lines superposed on it;\ne) a continuous spectrum.",
+     "paper_label": "First round",
+     "problem_orig": "Met behulp van een spectrograaf nemen we een gloeilamp waar die schijnt doorheen een koel gas dat zich tussen de waarnemer en de lamp bevindt. Wat zullen we dan waarnemen?\n\na) een continu spectrum met absorptielijnen;\nb) een continu spectrum met zowel donkere absorptielijnen als heldere emissielijnen;\nc) een spectrum met louter emissielijnen;\nd) een continu spectrum met daarbovenop heldere emissielijnen;\ne) een continu spectrum.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "Star A is an M-type main-sequence star and star B is a B-type main-sequence star. Which of the following statements is then correct?\n\na) Star B is less luminous than star A.\nb) Star B has a lower surface temperature than star A.\nc) Star B spends less time on the main sequence than star A.\nd) Star B is redder than star A.\ne) None of the above statements is correct.",
+     "paper_label": "First round",
+     "problem_orig": "Ster A is een M-type hoofdreeksster en ster B is een B-type hoofdreeksster. Welk van volgende uitspraken is dan correct?\n\na) Ster B is minder lichtkrachtig dan ster A.\nb) Ster B heeft een lagere oppervlaktetemperatuur dan ster A.\nc) Ster B brengt minder tijd door op de hoofdreeks dan ster A.\nd) Ster B is roder dan ster A.\ne) Geen van bovenstaande uitspraken is correct.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "The processes below all occur in the life of massive stars ($M > 8\\,M_\\odot$, where $M_\\odot$ stands for the mass of the Sun). Which of these processes is also found in the life of some light stars ($1\\,M_\\odot \\leq M \\leq 8\\,M_\\odot$)?\n\na) the r-process;\nb) carbon burning;\nc) post-main-sequence stellar wind;\nd) supernova;\ne) each of the processes mentioned can also occur in light stars.",
+     "paper_label": "First round",
+     "problem_orig": "Onderstaande processen komen allemaal voor bij de levensloop van zware sterren ($M > 8\\,M_\\odot$, waarbij $M_\\odot$ staat voor de massa van de Zon). Welk van deze processen treft men eveneens aan in het levensverloop van sommige lichte sterren ($1\\,M_\\odot \\leq M \\leq 8\\,M_\\odot$)?\n\na) het r-proces;\nb) koolstofverbranding;\nc) post-hoofdreeks sterrenwind;\nd) supernova;\ne) elk van de genoemde processen kan ook bij lichte sterren voorkomen.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "The Andromeda galaxy is at a distance of 700000 parsec. The VLBI radio interferometer has an angular resolution of 0.001 arcseconds. What is the size of the features that can typically still be observed with the VLBI in the Andromeda galaxy?\n\na) 0.2 parsec;\nb) 0.06 parsec;\nc) 0.003 parsec;\nd) 700 parsec;\ne) 0.5 parsec.",
+     "paper_label": "First round",
+     "problem_orig": "Het Andromedastelsel bevindt zich op een afstand van 700000 parsec. De VLBI radiointerferometer heeft een hoekresolutie van 0,001 boogseconden. Wat is de grootte van de kenmerken die men met de VLBI typisch nog zal kunnen waarnemen in het Andromedastelsel?\n\na) 0,2 parsec;\nb) 0,06 parsec;\nc) 0,003 parsec;\nd) 700 parsec;\ne) 0,5 parsec.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "Below are some combinations of information about the Sun and its orbit in the Milky Way system. On the basis of which combination can it be determined how much mass is located inside the orbit of the Sun around the centre of the Milky Way?\n\na) The distance of the Sun from the centre of the Milky Way and its orbital period.\nb) The mass of the Sun and its orbital speed.\nc) The distance of the Sun from the centre of the Milky Way and the age of the Sun.\nd) The mass of the Sun and the age of the Sun.\ne) The mass of the Sun and its distance from the centre of the Milky Way system.",
+     "paper_label": "First round",
+     "problem_orig": "Hierna volgen enkele combinaties van informatie over de Zon en haar baan in het Melkwegstelsel. Op basis van welke combinatie kan bepaald worden hoeveel massa zich bevindt binnen de baan van de Zon rond het centrum van de Melkweg?\n\na) De afstand van de Zon tot het Melkwegcentrum en haar baanperiode.\nb) De massa van de Zon en haar baansnelheid.\nc) De afstand van de Zon tot het Melkwegcentrum en de leeftijd van de Zon.\nd) De massa van de Zon en de leeftijd van de Zon.\ne) De massa van de Zon en haar afstand tot het centrum van het Melkwegstelsel.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "problem": "Which of the statements below about Doppler shifts is true?\n\na) The Doppler shift changes the wavelength of the H$\\alpha$ line only.\nb) Everyone who observes the same moving object will measure the same Doppler shift (apart from errors of measurement), regardless of where the observation is made.\nc) A Doppler shift can be recognised by the fact that a known pattern of spectral features seems to occur at the 'wrong' wavelengths.\nd) Moving objects always show Doppler shifts towards the redder wavelengths.\ne) Since everything in space moves, we may expect a Doppler shift for every astronomical object.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van onderstaande uitspraken over dopplerverschuivingen is waar?\n\na) De dopplerverschuiving wijzigt de golflengte van de Hα-lijn alleen.\nb) Iedereen die eenzelfde bewegend object waarneemt, zal eenzelfde dopplerverschuiving meten (op de meetfouten na), onafhankelijk van waar de waarneming gebeurt.\nc) Een dopplerverschuiving kan herkend worden doordat een bekend patroon van spectrale fenomenen op de ‘verkeerde’ golflengten lijkt voor te komen.\nd) Bewegende objecten vertonen steeds dopplerverschuivingen naar de rodere golflengten toe.\ne) Aangezien alles in de ruimte beweegt, mogen we een dopplerverschuiving verwachten bij elk astronomisch object.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "problem": "Which of the following events cannot be the cause of a redshifted spectrum?\n\na) Light emitted in the vicinity of a massive object.\nb) The expansion of the Universe.\nc) Light passing through a dust cloud.\nd) Light emitted by an object moving away from us.\ne) All the above events can indeed cause a redshifted spectrum.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende gebeurtenissen kan niet de oorzaak zijn van een roodverschoven spectrum?\n\na) Licht dat wordt uitgezonden in de nabijheid van een massarijk object.\nb) De expansie van het heelal.\nc) Licht dat passeert doorheen een stofwolk.\nd) Licht dat wordt uitgezonden door een object dat zich van ons weg beweegt.\ne) Alle bovenstaande gebeurtenissen kunnen wel degelijk een roodverschoven spectrum veroorzaken.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "problem": "Quasars are always at large distances. Why do we find no nearby quasars?\n\na) In the recent past there are no quasars.\nb) Quasars avoid spiral galaxies.\nc) Quasars occur only in clusters of galaxies.\nd) When quasars are close to us, they look just like pulsars.\ne) It is not true: nearby quasars are indeed observed as well.",
+     "paper_label": "First round",
+     "problem_orig": "Quasars bevinden zich steeds op grote afstanden. Waarom treffen we geen nabije quasars aan?\n\na) In het recente verleden bestaan er geen quasars.\nb) Quasars vermijden spiraalstelsels.\nc) Quasars komen enkel voor in clusters van sterrenstelsels.\nd) Wanneer quasars zich dicht bij ons bevinden, zien ze er net uit als pulsars.\ne) Het klopt niet: er worden wel degelijk ook nabije quasars waargenomen.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "problem": "Which of the following is characteristic of cold dark matter?\n\na) The largest structures (such as clusters) form before the smaller objects (such as dwarf galaxies) are formed.\nb) Cold objects (such as molecular clouds) are much more common than hotter objects (such as HII regions).\nc) Large-scale structures with large voids on the one hand and dense walls and filaments on the other.\nd) Small-scale structures in the spiral arms of galaxies.\ne) None of the above.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende zaken is kenmerkend voor koude donkere materie (‘cold dark matter’)?\n\na) De grootste structuren (zoals clusters) vormen zich vooraleer de kleinere objecten (zoals dwergstelsels) worden gevormd.\nb) Koude objecten (zoals moleculaire wolken) komen veel meer voor dan hetere objecten (zoals HII gebieden).\nc) Grootschalige structuren met enerzijds grote leegtes en anderzijds dichte muren en filamenten.\nd) Kleinschalige structuren in de spiraalarmen van sterrenstelsels.\ne) Geen van bovenstaande.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "problem": "An observer is at a distance of 3 billion light-years from us. What would they then be able to see if they looked in our direction?\n\na) Most galaxies are coming towards them.\nb) They observe about as many galaxies with redshift as galaxies with blueshift.\nc) All galaxies seem to move away from a point near the centre of our Milky Way system.\nd) They find the same Hubble law as we do.\ne) None of the above.",
+     "paper_label": "First round",
+     "problem_orig": "Een waarnemer bevindt zich op een afstand van 3 miljard lichtjaar van ons vandaan. Wat zou hij/zij dan kunnen zien als hij/zij onze richting uitkijkt?\n\na) De meeste sterrenstelsels komen naar hem of haar toe.\nb) Hij/zij neemt ongeveer evenveel sterrenstelsels waar met roodverschuiving als sterrenstelsels met blauwverschuiving.\nc) Alle sterrenstelsels lijken zich weg te bewegen vanuit een punt nabij het centrum van ons Melkwegstelsel.\nd) Hij/zij stelt dezelfde wet van Hubble vast als wij.\ne) Geen van bovenstaande.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "problem": "**Eclipses**\n\n**Question 1.** During the solar eclipse of 20 March 2015, in Bruges 84.3% of the diameter of the Sun is hidden behind the Moon (at the moment of maximum eclipse). What percentage of the area of the solar disc then still remains visible?\n\n**Question 2.** During a certain solar eclipse the diameter of the Sun in the sky is $31'$ and the diameter of the Moon in the sky is $33'$. At the moment of maximum eclipse the centres of the Sun and the Moon are $7'$ apart in the sky.\na) Show that this certainly cannot be a total eclipse.\nb) What percentage of the area of the solar disc was covered by the Moon at the time of maximum eclipse?\n\n**Question 3.** During a certain annular solar eclipse the angular diameters of the Sun and the Moon are $32.6'$ and $29.4'$ respectively. By how many times is the sunlight then weakened (assuming a uniform surface brightness of the Sun)?\n\n**Question 4.** The distance between the Sun and Jupiter is 5.2 astronomical units. Ganymede, the largest moon of Jupiter, has a diameter of 5262 kilometres. The diameter of Jupiter is 142800 kilometres.\na) Calculate the maximum distance at which Ganymede may be from Jupiter for this celestial body to be able to cause a total solar eclipse for (hypothetical) observers on Jupiter.\nb) Calculate the distance at which Ganymede would have to be from Jupiter for Jupiter to be able to cause a total solar eclipse for (fictitious) inhabitants of Ganymede.",
+     "paper_label": "First round",
+     "problem_orig": "**Eclipsen**\n\n**Vraag 1.** Bij de zonsverduistering van 20 maart 2015 gaat in Brugge 84,3% van de zonnediameter achter de Maan schuil (op het ogenblik van maximale eclips). Hoeveel procent van het oppervlak van de zonneschijf blijft er dan nog zichtbaar?\n\n**Vraag 2.** Bij een bepaalde zonsverduistering bedraagt de diameter van de Zon aan de hemel 31’ en bedraagt de diameter van de Maan aan de hemel 33’. Op het ogenblik van maximale eclips bevinden de middelpunten van de Zon en de Maan zich 7’ van elkaar aan de hemel.\na) Toon aan dat het hier zeker niet om een totale eclips kan gaan.\nb) Welk percentage van de oppervlakte van de zonneschijf was door de Maan bedekt op het tijdstip van maximale eclips?\n\n**Vraag 3.** Bij een bepaalde ringvormige zonsverduistering zijn de angulaire diameters van de Zon en de Maan respectievelijk 32,6’ en 29,4’. Hoeveel keer is het zonlicht dan verzwakt (uitgaande van een uniforme oppervlaktehelderheid van de Zon)?\n\n**Vraag 4.** De afstand tussen de Zon en Jupiter bedraagt 5,2 astronomische eenheden. Ganymedes, de grootste maan van Jupiter, heeft een diameter van 5262 kilometer. De diameter van Jupiter bedraagt 142800 kilometer.\na) Bereken de maximale afstand waarop Ganymedes zich van Jupiter mag bevinden, opdat dit hemellichaam voor (hypothetische) waarnemers op Jupiter een totale zonsverduistering zou kunnen veroorzaken.\nb) Bereken de afstand waarop Ganymedes zich van Jupiter zou moeten bevinden, opdat Jupiter voor (fictieve) bewoners van Ganymedes een totale zonsverduistering zou kunnen veroorzaken.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "problem": "**Brightness and distance**\n\nSeen from the Earth, Sirius (in the constellation Canis Major) is the brightest star in the night sky. In reality, however, Sirius is a double star. The fact that we observe the star as so bright has two causes: its intrinsic luminosity and its proximity to the Earth. Mizar too is an optical multiple star system (in the constellation Ursa Major), consisting of four stars lying along the same line of sight from the Earth. Some of these stars are also gravitationally bound to one another.\nSuppose now that an observer P is on a planet in the planetary system of Sirius.\nFurthermore the following information is also given:\n• The distance of Sirius from the Earth (or from the Sun): $d_{SA} = d_{SZ} = 2.6$ pc (parsec).\n• The apparent magnitude of Sirius as we observe it on Earth: $m_{SA} = -1.46$.\n• The distance of the Sun from the Earth: $d_{ZA} = 1$ AU (astronomical unit).\n• The apparent magnitude of the Sun as we observe it on Earth: $m_{ZA} = -26.78$.\n• The distance of Sirius from the planet on which observer P is located: $d_{SP} = 10$ AU.\n• The apparent magnitudes and the parallaxes of the stars in the Mizar system:\n$$\\begin{array}{|c|l|c|c|}\\hline \\text{Star number} & \\text{Star name} & \\text{Apparent magnitude} & \\text{Parallax in milliarcseconds} \\\\ \\hline 1 & \\text{Alcor} & 3.99 \\pm 0.01 & 39.9 \\pm 0.13 \\\\ \\hline 2 & \\text{Mizar A} & 1.23 \\pm 0.01 & 38.0 \\pm 1.71 \\\\ \\hline 3 & \\text{Mizar B} & 3.86 \\pm 0.01 & 38.0 \\pm 1.71 \\\\ \\hline 4 & \\text{Sidus Ludoviciana} & 7.56 \\pm 0.01 & 8 \\pm 4 \\\\ \\hline \\end{array}$$\n\n**Question 1.**\na) Determine the apparent magnitude $m_{ZP}$ of the Sun as observed by the observer P.\nb) Determine the apparent magnitude $m_{SP}$ of the Sirius system as observed by the observer P.\n\n**Question 2.**\na) Calculate the absolute magnitudes of each of the four stars of the complete Mizar system.\nb) Calculate the combined intrinsic luminosity $L_{\\rm Mizar}$ of the Mizar system (consisting of four stars).\n\n**Question 3.**\na) Which of the four stars of the Mizar system are also gravitationally bound to one another? Explain on the basis of the data available here (or information that can be derived from them).\nb) Calculate the mean distance $d_{MA}$ between the gravitationally bound stars of the Mizar system and the Earth.\nc) Estimate the possible error in the calculated distance $d_{MA}$.\n\n**Question 4.** The equatorial coordinates of Mizar (denoted by $\\sigma_1$ in the first figure) and of Sirius (denoted by $\\sigma_2$ in the first figure) are:\n• Right ascension of Mizar: $\\alpha_{\\rm Mizar} = \\alpha_1 = 13^{\\rm h}23^{\\rm m}55.5^{\\rm s}$.\n• Declination of Mizar: $\\delta_{\\rm Mizar} = \\delta_1 = 54^\\circ55'31''$.\n• Right ascension of Sirius: $\\alpha_{\\rm Sirius} = \\alpha_2 = 6^{\\rm h}45^{\\rm m}$.\n• Declination of Sirius: $\\delta_{\\rm Sirius} = \\delta_2 = -16^\\circ43'$.\na) Calculate the geocentric angular distance $\\Delta\\theta$ between the Mizar system and the Sirius system (i.e. the angle we see from the Earth between the two stars).\nb) Calculate the mean distance $d_{MP}$ between the gravitationally bound stars of the Mizar system and the observer P.\nc) Calculate the apparent magnitude $m_{MP}$ of (the gravitationally bound stars of) the Mizar system as observed by the observer P.\n\n**Question 5.** Now assume that Alcor (star 1 in the table above) is a main-sequence star.\na) Give an estimate of the spectral type of Alcor. Use may be made of the above information (and any information calculated from it) and of the Hertzsprung–Russell diagram in the second figure.\nb) Look up which effective temperature for Alcor corresponds to this.\nc) Calculate at which wavelength the radiation of Alcor is maximal.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-32-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-32-2.png",
+     "paper_label": "First round",
+     "problem_orig": "**Helderheid en afstand**\n\nVanop Aarde gezien is Sirius (in het sterrenbeeld Grote Hond) de helderste ster aan de nachthemel. In werkelijkheid is Sirius echter een dubbelster. Het feit dat we de ster zo helder waarnemen, heeft twee oorzaken: haar intrinsieke lichtkracht en haar nabijheid tot de Aarde. Mizar is eveneens een optisch meervoudig stersysteem (in het sterrenbeeld Grote Beer), bestaande uit vier sterren die langs dezelfde gezichtslijn vanaf de Aarde gelegen zijn. Enkele van deze sterren zijn ook gravitationeel aan elkaar gebonden.\nVeronderstel nu dat een waarnemer P zich bevindt op een planeet in het planetenstelsel van Sirius.\nVerder is ook nog volgende informatie gegeven:\n• De afstand van Sirius tot de Aarde (of tot de Zon): $d_{SA} = d_{SZ} = 2{,}6$ pc (parsec).\n• De schijnbare magnitude van Sirius zoals we die op Aarde waarnemen: $m_{SA} = -1{,}46$.\n• De afstand van Zon tot de Aarde: $d_{ZA} = 1$ AE (astronomische eenheid).\n• De schijnbare magnitude van Zon zoals we die op Aarde waarnemen: $m_{ZA} = -26{,}78$.\n• De afstand van Sirius tot de planeet waarop waarnemer P zich bevindt: $d_{SP} = 10$ AE.\n• De schijnbare magnitudes en de parallaxen van de sterren in het Mizar-systeem:\n$$\\begin{array}{|c|l|c|c|}\\hline \\text{Ster nummer} & \\text{Ster naam} & \\text{Schijnbare magnitude} & \\text{Parallax in milliboogseconden} \\\\ \\hline 1 & \\text{Alcor} & 3{,}99 \\pm 0{,}01 & 39{,}9 \\pm 0{,}13 \\\\ \\hline 2 & \\text{Mizar A} & 1{,}23 \\pm 0{,}01 & 38{,}0 \\pm 1{,}71 \\\\ \\hline 3 & \\text{Mizar B} & 3{,}86 \\pm 0{,}01 & 38{,}0 \\pm 1{,}71 \\\\ \\hline 4 & \\text{Sidus Ludoviciana} & 7{,}56 \\pm 0{,}01 & 8 \\pm 4 \\\\ \\hline \\end{array}$$\n\n**Vraag 1.**\na) Bepaal de schijnbare magnitude $m_{ZP}$ van de Zon zoals die door de waarnemer P wordt waargenomen.\nb) Bepaal de schijnbare magnitude $m_{SP}$ van het Sirius systeem zoals die door de waarnemer P wordt waargenomen.\n\n**Vraag 2.**\na) Bereken de absolute magnitudes van elk van de vier sterren van het volledige Mizar-systeem.\nb) Bereken de gecombineerde intrinsieke lichtkracht $L_{\\rm Mizar}$ van het Mizar systeem (bestaande uit vier sterren).\n\n**Vraag 3.**\na) Welke van de vier sterren van het Mizar-systeem zijn ook gravitationeel gebonden met elkaar. Leg uit op basis van de hier beschikbare gegevens (of informatie die eruit afgeleid kan worden).\nb) Bereken de gemiddelde afstand $d_{MA}$ tussen de gravitationeel gebonden sterren van het Mizar systeem en de Aarde.\nc) Schat de mogelijke fout op de berekende afstand $d_{MA}$.\n\n**Vraag 4.** De equatoriale coördinaten van Mizar (aangeduid als $\\sigma_1$ op de eerste figuur) en van Sirius (aangeduid als $\\sigma_2$ op de eerste figuur) zijn:\n• Rechte klimming van Mizar: $\\alpha_{\\rm Mizar} = \\alpha_1 = 13^{\\rm h}23^{\\rm m}55{,}5^{\\rm s}$.\n• Declinatie van Mizar: $\\delta_{\\rm Mizar} = \\delta_1 = 54^\\circ55'31''$.\n• Rechte klimming van Sirius: $\\alpha_{\\rm Sirius} = \\alpha_2 = 6^{\\rm h}45^{\\rm m}$.\n• Declinatie van Sirius: $\\delta_{\\rm Sirius} = \\delta_2 = -16^\\circ43'$.\na) Bereken de geocentrische hoekafstand $\\Delta\\theta$ tussen het Mizar systeem en het Sirius systeem (i.e. de hoek die we vanop Aarde tussen beide sterren zien).\nb) Bereken de gemiddelde afstand $d_{MP}$ tussen de gravitationeel gebonden sterren van het Mizar systeem en de waarnemer P.\nc) Bereken de schijnbare magnitude $m_{MP}$ van (de gravitationeel gebonden sterren van) het Mizar systeem zoals waargenomen door de waarnemer P.\n\n**Vraag 5.** Neem nu aan dat Alcor (ster 1 uit de tabel hierboven) een hoofdreeksster is.\na) Geef een schatting voor het spectraaltype van Alcor. Daarbij mag gebruikgemaakt worden van bovenstaande (en eventueel daaruit berekende) informatie en van het Hertzsprung-Russell-diagram in de tweede figuur.\nb) Zoek op welke effectieve temperatuur voor Alcor hiermee overeenkomt.\nc) Bereken op welke golflengte de straling van Alcor maximaal is.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-32-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-32-2.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "problem": "**Colliding galaxies**\n\n**Question 1.** The Antennae (NGC 4038 and 4039) are two colliding galaxies in the constellation Corvus (the Crow).\nBy means of radio observations the redshift of these galaxies has been measured, and from it it has been derived that their distance is about 25 Mpc (Mpc = megaparsec = $10^6$ parsec).\na) Explain what is meant by redshift.\nb) Calculate the recession speed of the Antennae.\n\n**Question 2.** SN 2008sr was a type Ia supernova observed in the Antennae galaxies. The second figure shows the light curve of this supernova.\na) Explain why type Ia supernovae can be used as standard candles to determine distances in the Universe.\nb) At the moment when supernova 2008sr reached its maximum brightness, the apparent visual magnitude was 12.9. Use this (together with the second figure) to calculate the distance of the Antennae (expressed in Mpc).\nc) Why is it important that astronomers have at their disposal various independent methods for determining the distances to galaxies?\n\n[First figure: the Antennae. Second figure: absolute magnitude against time (tijd) in days (dagen).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-33-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-33-2.png",
+     "paper_label": "First round",
+     "problem_orig": "**Botsende sterrenstelsels**\n\n**Vraag 1.** De Antennes (NGC 4038 en 4039) zijn twee botsende sterrenstelsels in het sterrenbeeld Corvus (Raaf).\nAan de hand van radiowaarnemingen heeft men de roodverschuiving van deze stelsels kunnen meten, en daaruit afleiden dat hun afstand ongeveer 25 Mpc bedraagt (Mpc = megaparsec = $10^6$ parsec).\na) Leg uit wat bedoeld wordt met roodverschuiving.\nb) Bereken de verwijderingssnelheid van de Antennes.\n\n**Vraag 2.** SN 2008sr was een type Ia supernova die is waargenomen in de Antennestelsels. De tweede figuur toont de lichtcurve van deze supernova.\n\na) Leg uit waarom type Ia supernovae kunnen gebruikt worden als standaardkaarsen om afstanden in het heelal te bepalen.\nb) Op het ogenblik dat supernova 2008sr haar maximale helderheid bereikte, bedroeg de schijnbare visuele magnitude 12,9. Gebruik dit (samen met de tweede figuur) om de afstand van de Antennes (uitgedrukt in Mpc) te berekenen.\nc) Waarom is het belangrijk dat astronomen kunnen beschikken over verschillende onafhankelijke methodes om de afstanden tot sterrenstelsels te bepalen?\n[Eerste figuur: de Antennes. Tweede figuur: absolute magnitude tegenover tijd in dagen.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-33-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-33-2.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "problem": "**Special theory of relativity**\n\nAt the beginning of the 20th century a physical problem arose that had to do with the propagation of light. Experiments had shown that for every observer the speed of light was equal to one and the same speed $c$ ($= 299792458$ m/s). This led to the development of the special (1905) and general (1915) theory of relativity by Albert Einstein. He started from the following two postulates:\n• The laws of physics are the same in all inertial systems (the principle of relativity).\n• The speed of light in vacuum has the same value in all inertial systems (the principle of the constancy of the speed of light).\nThese principles were later reformulated by Landau and Lifshitz as follows:\n• The laws of physics are the same in all inertial systems (the principle of relativity).\n• The propagation speed of physical interactions is finite.\nIn this last principle the speed of light is thus a special case of the concept 'propagation speed of physical interactions'. That light propagates with exactly this speed is because the rest mass of photons (light particles) is equal to zero. This can sometimes wrongly create the impression that in the special theory of relativity space and time cannot be detached from light and its properties. Concepts such as space and time must be translated into the measuring of distances and durations, and these are determined by the propagation speed of physical interactions, which is equal to the speed of light in vacuum.\nThe combination of the above postulates means that concepts such as time, length and simultaneity are relative.\n\n**Question 1: time dilation**\nSuppose that an astronaut is on board their spaceship, which is moving with a constant speed. The astronaut has a special light clock that can be used to determine the time between 2 events. The light clock looks as shown in the first figure. At place B there is a light source that emits a light pulse; this is reflected by a mirror located at A. After that the light is detected by a detector that is also located at the point B. The distance between B and A is $L$ and the speed of light is $c$. Consequently the astronaut will observe a duration $\\Delta t = 2L/c$ between the departure and the detection on return of the light pulse.\n[First figure: the light clock used by the astronaut.]\na) Now make a sketch yourself of the situation and the light clock as seen by an observer outside the spaceship (who is 'standing still'). The light clock will thus move with a speed $v$ with respect to this observer.\nb) The observer outside the spaceship will observe a time $\\Delta t'$ between the emission and the detection on return of the light pulse. Show that\n$$\\Delta t' = \\frac{\\Delta t}{\\sqrt{1 - v^2/c^2}}$$\nc) If the spaceship moves with a speed of $0.6\\,c$ (which is 0.6 times the speed of light) and an observer 'standing still' on Earth observes that the journey takes 50 years, how much time has then elapsed on the clocks for the astronauts on board the spaceship?\n\n**Question 2: length contraction**\nThe observer outside the spaceship is holding a stick with a length $L' = 1$ m (for consistency, all quantities observed by the observer 'standing still' are marked with a $'$). The astronaut can measure the length of the stick by pressing their stopwatch when passing the beginning of the light clock and again when passing the end of the light clock. The astronaut measures a length $L$ for the stick.\na) Set up a formula that gives the relation between $L$ and $L'$.\nb) How long is the stick from the point of view of the astronaut?\n\n**Question 3: twin paradox**\nAlice and Bob are twins. Bob, who has always been the greater adventurer, leaves on a long journey to planet X in another planetary system. Planet X is 4 light-years away from the Earth. The spaceship in which Bob flies to the other planet does so with a constant speed of $0.8\\,c$.\na) How much time has elapsed for Alice when Bob arrives at the planet?\nb) Alice can follow Bob's clock in the rocket. How much time has elapsed for her brother during the journey? Compare this time with the distance between the Earth and Planet X. What can you remark about this and how can you explain it?\nc) What about the fact that both observers are equivalent? Bob can also say that Alice is moving with respect to him with a speed of $0.8\\,c$. So Bob will also see that time passes more slowly for Alice than his own time. Show that Bob sees Alice's clock advance by only 1.8 years. This differs from the time you calculated in question 1. This problem is known as the twin paradox. Can you explain what leads to this contradiction?\n\n**Question 4: simultaneity**\nThe problem of the twin paradox can also be solved by looking at the simultaneity of events within the special theory of relativity. This can be done by considering a set-up as shown in the second figure. A light source is midway between two clocks, and when it is switched on it emits light. When the light reaches the clocks, the clocks start running. For an observer standing still with respect to this set-up the two clocks will start at the same time.\n[Second figure: a light source is midway between 2 clocks. When the light from the source reaches the clocks, they start running.]\na) Show that for an observer moving to the left with a speed $v$ with respect to this set-up the left clock starts earlier than the right one, and that the time difference between these events can be given by:\n$$\\Delta t = \\frac{L'v}{c^2}\\gamma \\quad \\text{with} \\quad \\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}}$$\n($L'$ is the distance observed in the frame of reference 'standing still' and $\\Delta t$ is the time difference that Bob observes on his clock!)\nb) Use this time difference to give an explanation for question 3 c.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-34-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-34-2.png",
+     "paper_label": "First round",
+     "problem_orig": "**Speciale relativiteitstheorie**\n\nIn het begin van de 20ste eeuw stelde er zich een fysisch probleem dat te maken had met de voortplanting van het licht. Experimenten hadden namelijk aangetoond dat de lichtsnelheid voor iedere waarnemer gelijk was aan eenzelfde snelheid $c$ ($= 299792458$ m/s). Dit leidde tot de ontwikkeling van de speciale (1905) en algemene (1915) relativiteitstheorie door Albert Einstein. Hij ging uit van de volgende twee postulaten:\n• De wetten van de fysica zijn dezelfde in alle inertiaalsystemen (het relativiteitsprincipe).\n• De lichtsnelheid in vacuüm heeft dezelfde waarde in alle inertiaalsystemen (het principe van het constant zijn van de lichtsnelheid).\nDeze principes werden later door Landau en Lifchitz als volgt geherformuleerd:\n• De wetten van de fysica zijn dezelfde in alle inertiaalsystemen (het relativiteitsprincipe).\n• De voortplantingssnelheid van fysische interacties is eindig.\nBij dit laatste principe is de lichtsnelheid dus een speciaal geval van het begrip ‘voortplantingssnelheid van fysische interacties’. Dat licht zich met precies deze snelheid voortplant, komt doordat de rustmassa van fotonen (lichtdeeltjes) gelijk aan nul is. Hierdoor kan soms verkeerdelijk de indruk gecreëerd worden dat in de speciale relativiteitstheorie ruimte en tijd niet kunnen losgekoppeld worden van licht en haar eigenschappen. Begrippen als ruimte en tijd moeten vertaald worden naar het meten van afstanden en tijdsduren en deze worden bepaald door de voortplantingssnelheid van fysische interacties, die gelijk is aan de lichtsnelheid in vacuüm.\nDe combinatie van bovenstaande postulaten zorgt ervoor dat begrippen zoals tijd, lengte en gelijktijdigheid relatief zijn.\n\n**Vraag 1: tijdsdilatatie**\nStel dat een ruimtevaarder zich aan boord van zijn ruimteschip bevindt dat met een constante snelheid beweegt. De ruimtevaarder beschikt over een speciale lichtklok die hij kan gebruiken om het tijdstip tussen 2 gebeurtenissen te bepalen. De lichtklok ziet eruit zoals weergegeven in de eerste figuur. Op plaats B staat een lichtbron die een lichtpuls uitzendt; deze wordt weerkaatst door een spiegel die zich in A bevindt. Daarna wordt het licht gedetecteerd door een detector die zich ook in het punt B bevindt. De afstand tussen B en A is $L$ en de snelheid van het licht is $c$. Bijgevolg zal de ruimtevaarder een tijdsduur $\\Delta t = 2L/c$ waarnemen tussen het vertrekken en het terug detecteren van de lichtpuls.\n[Eerste figuur: de lichtklok die gebruikt wordt door de ruimtevaarder.]\n\na) Maak nu zelf een schets van de situatie en de lichtklok zoals deze door een waarnemer buiten het ruimteschip (die ‘stilstaat’) gezien wordt. De lichtklok zal dus tegenover deze waarnemer met een snelheid $v$ bewegen.\nb) De waarnemer buiten het ruimteschip zal een tijd $\\Delta t'$ waarnemen tussen het uitzenden en terug detecteren van de lichtpuls. Toon aan dat\n$$\\Delta t' = \\frac{\\Delta t}{\\sqrt{1 - v^2/c^2}}$$\nc) Als het ruimteschip zich beweegt met een snelheid van $0{,}6\\,c$ (wat 0,6 keer de lichtsnelheid is) en een ‘stilstaande’ waarnemer op Aarde neemt waar dat de reis 50 jaar duurt, hoeveel tijd is er dan verstreken op de klokken voor de ruimtevaarders die zich aan boord van het ruimteschip bevinden?\n\n**Vraag 2: lengtecontractie**\nDe waarnemer buiten het ruimteschip houdt een stok vast met een lengte $L' = 1$ m (voor de consistentie worden alle grootheden die waargenomen worden door de ‘stilstaande’ waarnemer met een $'$ aangeduid). De ruimtevaarder kan de lengte van de stok meten door zijn stopwatch in te drukken als hij aan het begin van de lichtklok passeert en opnieuw als hij aan het einde van de lichtklok passeert. Hij meet een lengte $L$ voor de stok.\na) Stel een formule op die de relatie tussen $L$ en $L'$ weergeeft.\nb) Hoe lang is de stok vanuit het standpunt van de ruimtevaarder?\n\n**Vraag 3: tweelingenparadox**\nAlice en Bob zijn tweelingen. Bob, die altijd al de grootste avonturier is geweest, vertrekt op een lange reis naar planeet X in een ander planetenstelsel. Planeet X bevindt zich op 4 lichtjaar afstand van de Aarde. Het ruimteschip waarmee Bob naar de andere planeet vliegt, doet dit met een constante snelheid van $0{,}8\\,c$.\na) Hoeveel tijd is er voor Alice verstreken als Bob aankomt op de planeet?\nb) Alice kan de klok van Bob in de raket volgen. Hoeveel tijd is er voor haar broer verstreken gedurende de reis? Vergelijk deze tijd met de afstand tussen de Aarde en Planeet X. Wat kun je hierbij opmerken en hoe kan je dit verklaren?\nc) Wat met het feit dat beide waarnemers gelijkwaardig zijn? Bob kan ook zeggen dat Alice tegenover hem beweegt met een snelheid van $0{,}8\\,c$. Dus zal Bob ook zien dat de tijd voor Alice trager verloopt dan zijn tijd. Toon aan dat Bob de klok van Alice slechts met 1,8 jaar vooruit ziet gaan. Dit verschilt van de tijd die je in vraag 1 berekend hebt. Dit probleem is gekend als de tweelingenparadox. Kun je uitleggen wat tot deze tegenstrijdigheid leidt?\n\n**Vraag 4: gelijktijdigheid**\nHet probleem van de tweelingenparadox kan ook opgelost worden door naar gelijktijdigheid van gebeurtenissen te kijken binnen de speciale relativiteitstheorie. Dit kan gedaan worden door een opstelling te beschouwen zoals weergegeven in de tweede figuur. Een lichtbron bevindt zich in het midden tussen twee klokken en als deze wordt aangelegd, zendt ze licht uit. Als het licht de klokken bereikt, dan treden de klokken in werking. Voor een waarnemer die stilstaat tegenover deze opstelling zullen beide klokken tegelijk in werking treden.\n[Tweede figuur: een lichtbron bevindt zich in het midden tussen 2 klokken. Als het licht van de bron de klokken bereikt, treden deze in werking.]\n\na) Toon aan dat voor een waarnemer die met een snelheid $v$ naar links beweegt tegenover deze opstelling de linkerklok sneller in werking treedt dan de rechtse en dat het tijdsverschil tussen deze gebeurtenissen gegeven kan worden door:\n$$\\Delta t = \\frac{L'v}{c^2}\\gamma \\quad \\text{met} \\quad \\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}}$$\n($L'$ is de afstand die waargenomen wordt in het ‘stilstaande’ referentiestelsel en $\\Delta t$ is het tijdsverschil dat Bob waarneemt op zijn klok!)\nb) Gebruik dit tijdsverschil om een verklaring te geven voor vraag 3 c.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-34-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2015-34-2.png",
+     "orig_lang": "nl"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Comet 67P/Churyumov–Gerasimenko describes its orbit around the Sun in 6.44 years. What is the length of the semi-major axis of the orbit of this comet (AU = astronomical unit)?\n\na) 41.47 AU.\nb) 16.34 AU.\nc) 6.44 AU.\nd) 3.46 AU.\ne) 1.86 AU.",
+     "paper_label": "First round",
+     "problem_orig": "Komeet 67P/Churyumov-Gerasimenko beschrijft haar baan rond de Zon in 6,44 jaar. Wat is de lengte van de halve grote as van de baan van deze komeet (AE = astronomische eenheid)?\n\na) 41,47 AE.\nb) 16,34 AE.\nc) 6,44 AE.\nd) 3,46 AE.\ne) 1,86 AE.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Which of the following statements about the solar constant is true?\n\na) The value of the solar constant is inversely proportional to the fourth power of the distance of an object from the Sun.\nb) The value of the solar constant is larger on Earth than on Mars.\nc) The value of the solar constant is the same everywhere in the Solar System.\nd) The value of the solar constant has nothing to do with the Stefan–Boltzmann law.\ne) None of the above statements is correct.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende uitspraken over de zonneconstante is waar?\n\na) De waarde van de zonneconstante is omgekeerd evenredig met de vierde macht van de afstand van een object tot de Zon.\nb) De waarde van de zonneconstante is groter op Aarde dan op Mars.\nc) De waarde van de zonneconstante is overal in het zonnestelsel gelijk.\nd) De waarde van de zonneconstante staat los van de wet van Stefan-Boltzmann.\ne) Geen van bovenstaande uitspraken is correct.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Which property of the planets in our Solar System is represented in the graph by property Y, assuming that the scale on the axis is arbitrary (but linear)?\n\na) mass of the planet;\nb) density of the planet;\nc) eccentricity of the orbit;\nd) rotation period of the planet;\ne) none of the above.\n\n[In the figure: Eigenschap Y = property Y; the planets from left to right: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-3-1.png",
+     "paper_label": "First round",
+     "problem_orig": "Welke eigenschap van de planeten in ons zonnestelsel wordt op de grafiek voorgesteld door eigenschap Y, aannemende dat de schaal op de as arbitrair (maar wel lineair) is?\n\na) massa van de planeet;\nb) dichtheid van de planeet;\nc) excentriciteit van de baan;\nd) rotatieperiode van de planeet;\ne) geen van bovenstaande.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-3-1.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "The terrestrial planets are rocky. How can this be explained?\n\na) The Sun converted all the hydrogen and helium in the inner part of the Solar System into iron and nickel.\nb) Through the gravitation of the Sun mainly heavy elements were attracted to the inner part of the Solar System.\nc) Once planetesimals had formed, the rocky ones drifted inwards, while the icy ones moved more towards the outer regions of the Solar System.\nd) Only rocky material was able to condense in the hot inner parts of the early Solar System.\ne) The terrestrial planets were originally formed far away from the Sun (where there was much rocky material) and only later migrated to the inner parts of the Solar System.",
+     "paper_label": "First round",
+     "problem_orig": "De terrestrische planeten zijn rotsachtig. Hoe is dit te verklaren?\n\na) De Zon heeft alle waterstof en helium in het binnenste deel van het zonnestelsel omgezet in ijzer en nikkel.\nb) Door de gravitatie van de Zon zijn voornamelijk zware elementen naar het binnenste deel van het zonnestelsel toe getrokken.\nc) Eenmaal planetesimalen gevormd waren, zijn de rotsachtige binnenwaarts afgedreven, terwijl de ijsachtige zich meer naar de buitengebieden van het zonnestelsel bewogen hebben.\nd) Alleen rotsachtig materiaal was in staat om te condenseren in de hete binnendelen van het vroege zonnestelsel.\ne) De terrestrische planeten zijn oorspronkelijk ver weg van de Zon gevormd (waar zich veel rotsachtig materiaal bevond) en zijn pas later naar de binnendelen van het zonnestelsel gemigreerd.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The tidal interaction between the Earth and the Moon causes\n\na) the rotation of the Earth to slow down and the Moon to move slowly towards the Earth.\nb) the rotation of the Earth to slow down and the Moon to move slowly away from the Earth.\nc) the rotation of the Earth to speed up and the Moon to move slowly towards the Earth.\nd) the rotation of the Earth to speed up and the Moon to move slowly away from the Earth.\ne) no measurable effects.",
+     "paper_label": "First round",
+     "problem_orig": "De getijdenwerking tussen de Aarde en de Maan veroorzaakt\n\na) dat de aardrotatie vertraagt en dat de Maan langzaam naar de Aarde toe beweegt.\nb) dat de aardrotatie vertraagt en dat de Maan langzaam van de Aarde weg beweegt.\nc) dat de aardrotatie versnelt en dat de Maan langzaam naar de Aarde toe beweegt.\nd) dat de aardrotatie versnelt en dat de Maan langzaam van de Aarde weg beweegt.\ne) geen meetbare effecten.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Which of the following celestial bodies has no visible craters?\n\na) Mercury.\nb) The Moon.\nc) The Earth.\nd) Mars.\ne) Uranus.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende hemellichamen heeft geen zichtbare kraters.\n\na) Mercurius.\nb) De Maan.\nc) De Aarde.\nd) Mars.\ne) Uranus.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "The thick atmosphere of Venus leads to a high temperature at the surface of the planet. What is the cause of this?\n\na) The atmosphere reflects most of the sunlight back into space.\nb) Strong winds in the thick atmosphere generate heat by friction.\nc) The atmosphere prevents infrared radiation from Venus from escaping.\nd) Chemical reactions that produce heat take place in the atmosphere.\ne) None of the above.",
+     "paper_label": "First round",
+     "problem_orig": "De dikke atmosfeer van Venus leidt tot een hoge temperatuur aan het oppervlak van de planeet. Wat is hiervan de oorzaak?\n\na) De atmosfeer reflecteert het meeste zonlicht terug in de ruimte.\nb) Hoge winden in de dikke atmosfeer genereren warmte door wrijving.\nc) De atmosfeer belet dat infrarode straling van Venus kan ontsnappen.\nd) In de atmosfeer doen zich chemische reacties voor die warmte produceren.\ne) Geen van bovenstaande.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Which of the following statements about sunspots is true?\n\na) Sunspots have a higher temperature than the surrounding solar surface.\nb) Sunspots are the same as spicules in the chromosphere.\nc) Sunspots are regions with strong magnetic fields.\nd) Sunspots are the result of shock waves in the corona of the Sun.\ne) Both a and c are true.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende uitspraken over zonnevlekken is waar?\n\na) Zonnevlekken hebben een hogere temperatuur dan het omringende zonsoppervlak.\nb) Zonnevlekken zijn hetzelfde als spicules in de chromosfeer.\nc) Zonnevlekken zijn gebieden met sterke magnetische velden.\nd) Zonnevlekken zijn het gevolg van schokgolven in de corona van de Zon.\ne) Zowel a als c zijn waar.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "A spaceship is, as a satellite, in an orbit around the Earth at 100 km above the surface of the Earth. How large is the net force on an astronaut at rest inside the space station?\n\na) Equal to her weight on Earth.\nb) A little less than her weight on Earth.\nc) Less than half of her weight on Earth.\nd) Zero (because she is weightless).\ne) A little more than her weight on Earth.",
+     "paper_label": "First round",
+     "problem_orig": "Een ruimteschip bevindt zich als een satelliet in een baan om de aarde op 100 km boven het oppervlak van de Aarde. Hoe groot is de nettokracht op een astronaute in rust binnenin het ruimtestation.\n\na) Gelijk aan haar gewicht op Aarde.\nb) Een beetje minder dan haar gewicht op Aarde.\nc) Minder dan de helft van haar gewicht op Aarde.\nd) Nul (want ze is gewichtloos).\ne) Een beetje meer dan haar gewicht op Aarde.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Why were the Ancient Greeks not able to measure stellar parallaxes?\n\na) The stars are too faint.\nb) The stars are too far away.\nc) The stars are too red.\nd) The Moon is too bright.\ne) They had no spectrographs with which to obtain stellar spectra.",
+     "paper_label": "First round",
+     "problem_orig": "Waarom waren de Oude Grieken niet in staat om stellaire parallaxen te meten?\n\na) De sterren zijn te zwak.\nb) De sterren bevinden zich te ver weg.\nc) De sterren zijn te rood.\nd) De Maan is te helder.\ne) Ze beschikten niet over spectrografen om sterspectra te bekomen.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "The American city of Los Angeles is at $34.05^\\circ$ north latitude and $118.25^\\circ$ west longitude. Which of the following stars will never come above the horizon of Los Angeles?\n\na) A star with declination $+60^\\circ$.\nb) A star with declination $+45^\\circ$.\nc) A star with declination $0^\\circ$.\nd) A star with declination $-45^\\circ$.\ne) A star with declination $-60^\\circ$.",
+     "paper_label": "First round",
+     "problem_orig": "De Amerikaanse stad Los Angeles bevindt zich op 34,05° noorderbreedte en 118,25° westerlengte. Welk van volgende sterren zal nooit boven de horizon van Los Angeles komen?\n\na) Een ster met declinatie +60°.\nb) Een ster met declinatie +45°.\nc) Een ster met declinatie 0°.\nd) Een ster met declinatie –45°.\ne) Een ster met declinatie –60°.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Observations of occultations of stars by a planet allow us to find out the following information:\n\na) the diameter of the planet;\nb) whether the planet has rings;\nc) the chemical composition of the planet;\nd) both a and b;\ne) both b and c.",
+     "paper_label": "First round",
+     "problem_orig": "Waarnemingen van sterbedekkingen door een planeet laten ons toe om volgende informatie te achterhalen:\n\na) de diameter van de planeet;\nb) het feit of de planeet ringen heeft;\nc) de chemische samenstelling van de planeet;\nd) zowel a als b;\ne) zowel b als c.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "What is at this moment the order of magnitude of the number of confirmed exoplanets?\n\na) None has really been confirmed.\nb) About ten have been confirmed.\nc) About a hundred have been confirmed.\nd) More than a thousand have already been confirmed.\ne) Millions have already been confirmed.",
+     "paper_label": "First round",
+     "problem_orig": "Wat is op dit ogenblik de grootte-orde van het aantal bevestigde exoplaneten?\n\na) Geen enkele is echt bevestigd.\nb) Er zijn er ongeveer een tiental bevestigd.\nc) Er zijn er ongeveer een honderdtal bevestigd.\nd) Er zijn er reeds meer dan duizend bevestigd.\ne) Er zijn er reeds miljoenen bevestigd.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "In a very distant planetary system two planets A and B describe an orbit around a central main-sequence star (like our Sun). A day on planet A lasts 20 Earth hours and there are 240 such days in a year on planet A. A day on planet B lasts 38 Earth hours and there are 220 such days in a year on planet B. How long does the synodic period of these two planets last, expressed in Earth years?\n\na) 1.1 years.\nb) 1.2 years.\nc) 1.3 years.\nd) 1.4 years.\ne) 1.5 years.",
+     "paper_label": "First round",
+     "problem_orig": "In een ver verwijderd planetenstelsel beschrijven twee planeten A en B een baan rond een centrale hoofdreeksster (zoals onze Zon). Een dag op planeet A duurt 20 aardse uren en er zijn 240 dergelijke dagen in een jaar op planeet A. Een dag op planeet B duurt 38 aardse uren en er zijn 220 dergelijke dagen in een jaar op planeet B. Hoe lang duurt de synodische periode van deze twee planeten, uitgedrukt in aardse jaren?\n\na) 1,1 jaar.\nb) 1,2 jaar.\nc) 1,3 jaar.\nd) 1,4 jaar.\ne) 1,5 jaar.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "A star has an absorption spectrum with numerous silicon lines. Before the starlight reaches the observer, it passes through a cold gas cloud that contains a large amount of silicon. What will the observer then detect?\n\na) An absorption spectrum with many silicon lines.\nb) An absorption and emission spectrum with lines corresponding to silicon.\nc) An emission spectrum with many silicon lines.\nd) A continuous spectrum.\ne) None of the foregoing.",
+     "paper_label": "First round",
+     "problem_orig": "Een ster heeft een absorptiespectrum met talrijke siliciumlijnen. Vooraleer het sterlicht de waarnemer bereikt, passeert het doorheen een koude gaswolk die een grote hoeveelheid silicium bevat. Wat zal de waarnemer dan detecteren?\n\na) Een absorptiespectrum met veel siliciumlijnen.\nb) Een absorptie- en emissiespectrum met lijnen die corresponderen met silicium.\nc) Een emissiespectrum met veel siliciumlijnen.\nd) Een continu spectrum.\ne) Geen van de voorgaande.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "We consider the spectrum of a galaxy with redshift $z = 1$. At which wavelength is the H$\\alpha$ line (which normally has a wavelength of 656 nm) then located?\n\na) 32.6 nm.\nb) 326 nm.\nc) 656 nm.\nd) 1312 nm.\ne) 6563 nm.",
+     "paper_label": "First round",
+     "problem_orig": "We beschouwen het spectrum van een sterrenstelsel met roodverschuiving z = 1. Op welke golflengte bevindt zich dan de Hα-lijn (die normaal golflengte 656 nm heeft)?\n\na) 32,6 nm.\nb) 326 nm.\nc) 656 nm.\nd) 1312 nm.\ne) 6563 nm.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "What kind of star is a star with a mass 70 times larger than that of the Sun and with a radius 20 times larger than that of the Sun?\n\na) A main-sequence star.\nb) A giant star.\nc) A dwarf star.\nd) A neutron star.\ne) A supergiant.",
+     "paper_label": "First round",
+     "problem_orig": "Welk soort ster is een ster met een massa die 70 keer groter is dan die van de Zon en met een straal die 20 keer groter is dan die van de Zon?\n\na) Een hoofdreeksster.\nb) Een reuzenster.\nc) Een dwergster.\nd) Een neutronenster.\ne) Een superreus.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "The radiation of a certain star peaks at the wavelength 644 nm. This star has an absolute magnitude of –0.17. How large is the radius of this star?\n\na) 13.4 times the radius of the Sun.\nb) 16.5 times the radius of the Sun.\nc) 17.8 times the radius of the Sun.\nd) 19.8 times the radius of the Sun.\ne) 20.5 times the radius of the Sun.",
+     "paper_label": "First round",
+     "problem_orig": "De straling van een bepaalde ster piekt bij de golflengte 644 nm. Deze ster heeft een absolute magnitude van –0,17. Hoe groot is de straal van deze ster?\n\na) 13,4 keer de straal van de Zon.\nb) 16,5 keer de straal van de Zon.\nc) 17,8 keer de straal van de Zon.\nd) 19,8 keer de straal van de Zon.\ne) 20,5 keer de straal van de Zon.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "The radius of star A is twice as large as that of star B, and the surface temperature of star A is two times lower than the surface temperature of star B. Which statement is then correct?\n\na) Star A has 4 times more luminosity than star B.\nb) Star A has 16 times less luminosity than star B.\nc) Star A has 16 times more luminosity than star B.\nd) Star A and star B have the same luminosity.\ne) Star A has 4 times less luminosity than star B.",
+     "paper_label": "First round",
+     "problem_orig": "De straal van ster A is dubbel zo groot als die van ster B en de oppervlaktetemperatuur van ster A is twee keer kleiner dan de oppervlaktetemperatuur van ster B. Welke uitspraak is dan correct?\n\na) Ster A heeft 4 keer meer lichtkracht dan ster B.\nb) Ster A heeft 16 keer minder lichtkracht dan ster B.\nc) Ster A heeft 16 keer meer lichtkracht dan ster B.\nd) Ster A en ster B hebben dezelfde lichtkracht.\ne) Ster A heeft 4 keer minder lichtkracht dan ster B.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "What is the Chandrasekhar limit?\n\na) The minimum mass a star must have for nuclear fusion reactions (in which hydrogen is converted into helium) still to be able to take place.\nb) The event horizon of a black hole.\nc) The region in a galaxy where the boundary between population I and population II stars lies.\nd) The maximum possible mass of a white dwarf.\ne) The region in the Solar System where the force of the solar wind has decreased so much that it is cancelled by the stream of particles originating from the interstellar medium.",
+     "paper_label": "First round",
+     "problem_orig": "Wat is de Chandrasekhar limiet?\n\na) De minimale massa die een ster moet hebben opdat er nog kernfusiereacties (waarbij waterstof wordt omgezet in helium) zouden kunnen plaatsvinden.\nb) De waarnemingshorizon van een zwart gat.\nc) Het gebied in een sterrenstelsel waar de grens ligt tussen populatie I en populatie II sterren.\nd) De maximaal mogelijke massa van een witte dwerg.\ne) Het gebied in het zonnestelsel waar de kracht van de zonnewind zo sterk is afgenomen dat ze wordt opgeheven door de stroom van deeltjes die uit het interstellaire medium afkomstig zijn.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Light from very distant galaxies turns out:\n\na) to be shifted towards longer wavelengths.\nb) to be shifted towards shorter wavelengths.\nc) to have increased in energy.\nd) to have increased in intensity.\ne) to be completely polarised.",
+     "paper_label": "First round",
+     "problem_orig": "Licht van ver verwijderde sterrenstelsels blijkt:\n\na) verschoven te zijn naar langere golflengten.\nb) verschoven te zijn naar kortere golflengten.\nc) toegenomen te zijn in energie.\nd) toegenomen te zijn in intensiteit.\ne) volledig gepolariseerd te zijn.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "For which of the following Messier objects is the association with the type and/or the constellation not correct?\n\na) M4 – globular cluster – Scorpius.\nb) M27 – spiral galaxy – Sagittarius.\nc) M42 – emission nebula – Orion.\nd) M57 – planetary nebula – Lyra.\ne) M87 – elliptical galaxy – Virgo.",
+     "paper_label": "First round",
+     "problem_orig": "Voor welk van volgende Messier objecten is het verband met het type en/of het sterrenbeeld niet correct?\n\na) M4 – bolvormige sterrenhoop – Scorpius (Schorpioen).\nb) M27 – spiraalstelsel – Sagittarius (Boogschutter).\nc) M42 – emissienevel – Orion.\nd) M57 – planetaire nevel – Lyra (Lier).\ne) M87 – elliptische galaxie – Virgo (Maagd).",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "We consider two stars, one of which has a surface temperature of 50000 K and the other of 5000 K. What is the ratio of the energy radiated per unit time and per unit area by the coolest star to that of the hottest star?\n\na) 0.01.\nb) $10^{-4}$.\nc) 10.\nd) 1000.\ne) 1/10.",
+     "paper_label": "First round",
+     "problem_orig": "We beschouwen twee sterren, waarvan de ene een oppervlaktetemperatuur heeft van 50000 K en de andere van 5000 K. Wat is de verhouding van de energie die per tijdseenheid en per oppervlakte-eenheid wordt uitgestraald door de koelste ster, ten opzichte van de heetste ster?\n\na) 0,01.\nb) $10^{-4}$.\nc) 10.\nd) 1000.\ne) 1/10.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "In a certain binary star system astronomers observe X-rays. Visually, however, only a single component can be observed. How can one find out whether the invisible component is a black hole or a neutron star?\n\na) With the present technological means it is in any case not possible to find out whether the invisible component is a black hole or a neutron star.\nb) A black hole would stand out as a black dot, whereas a neutron star always manifests itself as a pulsar.\nc) If a component in a binary star is not visible, it is automatically a black hole.\nd) Only neutron stars can emit X-rays, whereas black holes emit no radiation at all.\ne) If the mass of the invisible component is greater than about three solar masses it must be a black hole, and otherwise a neutron star.",
+     "paper_label": "First round",
+     "problem_orig": "Bij een bepaald dubbelstersysteem nemen astronomen röntgenstraling waar. Visueel is evenwel maar één enkele component waarneembaar. Hoe kan men achterhalen of de onzichtbare component een zwart gat is of een neutronenster?\n\na) Met de huidige technologische middelen is het hoe dan ook niet mogelijk te achterhalen of de onzichtbare component een zwart gat is of een neutronenster.\nb) Een zwart gat zou zich aftekenen als een zwarte stip, terwijl een neutronenster zich steeds als pulsar manifesteert.\nc) Als een component in een dubbelster niet zichtbaar is, gaat het automatisch om een zwart gat.\nd) Enkel neutronensterren kunnen röntgenstraling uitzenden, terwijl zwarte gaten helemaal geen straling uitzenden.\ne) Als de massa van de onzichtbare component groter is dan ongeveer drie zonsmassa’s moet het om een zwart gat gaan, en anders om een neutronenster.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "We consider a main-sequence star of spectral type M at a distance of 2 parsec. We observe a second main-sequence star, also of spectral type M, but which appears 4 times fainter. The distance of that second star is then:\n\na) 4 parsec.\nb) 6 parsec.\nc) 8 parsec.\nd) 16 parsec.\ne) 32 parsec.",
+     "paper_label": "First round",
+     "problem_orig": "We beschouwen een hoofdreeksster van spectraaltype M op een afstand van 2 parsec. We nemen een tweede hoofdreeksster waar, eveneens van spectraaltype M, maar die 4 keer zwakker lijkt. De afstand van die tweede ster bedraagt dan:\n\na) 4 parsec.\nb) 6 parsec.\nc) 8 parsec.\nd) 16 parsec.\ne) 32 parsec.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "problem": "According to present cosmological insights the Universe is thought to have come into being about 13.7 billion years ago after the 'big bang'. This theory is supported by:\n\na) the uniform distribution of light elements (mainly hydrogen and helium) in the Universe.\nb) the cosmic background radiation.\nc) the age and evolution of stars and galaxies.\nd) the expansion of the Universe.\ne) each of the above arguments.",
+     "paper_label": "First round",
+     "problem_orig": "Volgens de huidige kosmologische inzichten zou het heelal ongeveer 13,7 miljard jaar geleden ontstaan zijn na de ‘big bang’. Deze theorie wordt ondersteund door:\n\na) de uniforme verdeling van lichte elementen (vooral waterstof en helium) in het heelal.\nb) de kosmische achtergrondstraling.\nc) de leeftijd en evolutie van sterren en sterrenstelsels.\nd) de expansie van het heelal.\ne) elk van bovenstaande argumenten.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "problem": "Spiral galaxies contain many dust clouds that obscure the light of stars. Depending on the line of sight this dust causes more or less extinction. The optical depth along a line of sight expresses the exponential decrease of the light intensity. A typical spiral galaxy has in the V band an optical depth of 1.0 when viewed edge-on, and an optical depth of 0.1 when viewed face-on. What is the ratio of observed intensity, that is $I_{\\text{edge-on}} / I_{\\text{face-on}}$?\n\na) 0.10\nb) 0.36\nc) 0.41\nd) 0.73\ne) 0.90",
+     "paper_label": "First round",
+     "problem_orig": "Spiraalstelsels bevatten vele stofwolken die het licht van sterren verduisteren. Afhankelijk van de gezichtslijn zorgt dit stof voor meer of minder verduistering. De optische diepte langsheen een gezichtslijn drukt de exponentiële afname van de lichtintensiteit uit. Een typisch spiraalstelsel heeft in de V-band een optische diepte van 1,0 wanneer het in zijaanzicht wordt bekeken, en een optische diepte van 0,1 wanneer het in vooraanzicht wordt bekeken. Wat is de verhouding van waargenomen intensiteit, zijnde $I_{\\text{zijaanzicht}} / I_{\\text{vooraanzicht}}$?\n\na) 0,10\nb) 0,36\nc) 0,41\nd) 0,73\ne) 0,90",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "problem": "For which of the following matters is the Doppler effect of no use?\n\na) Determining the speed with which a star moves towards us.\nb) Determining the speed with which a galaxy moves away from us.\nc) Determining the internal properties of the Sun by means of helioseismology.\nd) Determining how fast a star moves across the sky.\ne) Understanding the broadening of a spectral line.",
+     "paper_label": "First round",
+     "problem_orig": "Voor welk van volgende zaken is het dopplereffect niet van nut?\n\na) Het bepalen van de snelheid waarmee een ster zich naar ons toe beweegt.\nb) Het bepalen van de snelheid waarmee een sterrenstelsel zich van ons af beweegt.\nc) Het bepalen van de interne eigenschappen van de Zon aan de hand van helioseismologie.\nd) Het bepalen hoe snel een ster zich langs de hemel beweegt.\ne) Het begrijpen van de verbreding van een spectrale lijn.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "problem": "How many times slower does time run for a person A who is moving away from a person B at 99% of the speed of light?\n\na) does not run slower, so there is no difference;\nb) about 3 times slower;\nc) about 5 times slower;\nd) about 7 times slower;\ne) about 9 times slower.",
+     "paper_label": "First round",
+     "problem_orig": "Hoeveel keer trager gaat de tijd voor een persoon A die aan een 99% van de lichtsnelheid wegbeweegt van een persoon B?\n\na) gaat niet trager, dus er is geen verschil;\nb) ongeveer 3 keer trager;\nc) ongeveer 5 keer trager;\nd) ongeveer 7 keer trager;\ne) ongeveer 9 keer trager.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "problem": "Which of the phenomena below has nothing to do with Pauli's exclusion principle?\n\na) white dwarfs;\nb) the electron structure of atoms;\nc) electrical conduction in metals;\nd) the fact that you do not fall through the chair when you sit down on it;\ne) the fact that the thermal pressure in the cores of stars is not large enough to cause fusion.",
+     "paper_label": "First round",
+     "problem_orig": "Welke van de onderstaande fenomenen heeft niets te maken met het uitsluitingsprincipe van Pauli?\n\na) witte dwergen;\nb) de elektronenstructuur van atomen;\nc) elektrische geleiding in metalen;\nd) het feit dat je niet door de stoel zakt als je erop gaat zitten;\ne) het feit dat de thermische druk in de kernen van sterren niet groot genoeg is om fusie te veroorzaken.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "problem": "**Observing and celestial mechanics**\n\n**Question 1.**\na) How many times a year is the full Moon in conjunction with Mercury?\nb) How many times a year is the full Moon in conjunction with Neptune?\nc) Can the Moon at last quarter be in conjunction with Venus?\nd) Can the Moon at last quarter be in conjunction with Uranus?\nIn each case explain the answer on the basis of reasoning (thus not merely by looking it up).\n\n**Question 2.**\na) In the night of 23 to 24 December 2015 an occultation of a bright star by the Moon could be observed from Great Britain to Japan. Given that it was full Moon on 25 December 2015, which star was then occulted by the Moon?\ni) Aldebaran (right ascension $4^{\\rm h}37^{\\rm m}$; declination $+16^\\circ31'$).\nii) Pollux (right ascension $7^{\\rm h}45^{\\rm m}$; declination $+28^\\circ02'$).\niii) Regulus (right ascension $10^{\\rm h}08^{\\rm m}$; declination $+11^\\circ58'$).\niv) Spica (right ascension $13^{\\rm h}25^{\\rm m}$; declination $-11^\\circ14'$).\nv) Antares (right ascension $16^{\\rm h}29^{\\rm m}$; declination $-26^\\circ26'$).\nExplain the answer on the basis of reasoning (thus not merely by looking it up).\nb) At the equator a star passes through the zenith at local noon of the summer solstice. What are the right ascension and the declination of this star?\ni) Right ascension $0^{\\rm h}$ and declination $0^\\circ$.\nii) Right ascension $0^{\\rm h}$ and declination $90^\\circ$.\niii) Right ascension $6^{\\rm h}$ and declination $0^\\circ$.\niv) Right ascension $12^{\\rm h}$ and declination $0^\\circ$.\nv) Right ascension $12^{\\rm h}$ and declination $9^\\circ$.\nExplain the answer on the basis of reasoning (thus not merely by looking it up).\n\n**Question 3.**\na) Which of the following planets can never be on the meridian at midnight (several answers may be possible):\ni) Jupiter.\nii) Mercury.\niii) Saturn\niv) Mars\nExplain the answer on the basis of reasoning (thus not merely by looking it up).\nb) When Venus reaches its greatest eastern elongation, what can then be said about the visibility of the planet in the sky?\ni) Venus is visible in the sky in opposition to the Sun.\nii) Venus is visible in the sky as the 'evening star'.\niii) Venus is visible in the sky as the 'morning star'.\niv) Venus is visible in the sky in conjunction with the Sun.\nv) Venus is not visible in the sky.\nHere too, explain the answer on the basis of reasoning (thus not merely by looking it up).\n\n**Question 4.** The city of Brussels is located at $50^\\circ51'$ N (north latitude) and $4^\\circ21'$ E (east longitude). The Moroccan city of Rabat is located at $34^\\circ01'$ N, $6^\\circ50'$ W (west longitude).\na) How high in the sky can the full Moon come at most in Brussels? For the calculation, effects such as geocentric parallax and refraction may be neglected.\nb) At a certain moment the star Vega culminates in Rabat. What is at that moment the hour angle of the star Vega in Brussels?",
+     "paper_label": "First round",
+     "problem_orig": "**Waarnemen en hemelmechanica**\n\n**Vraag 1.**\na) Hoeveel keer per jaar staat de volle maan in conjunctie met Mercurius?\nb) Hoeveel keer per jaar staat de volle maan in conjunctie met Neptunus?\nc) Kan de Maan in laatste kwartier in conjunctie met Venus staan?\nd) Kan de Maan in laatste kwartier in conjunctie met Uranus staan?\nLeg telkens het antwoord uit op basis van een redenering (dus niet louter door opzoeken).\n\n**Vraag 2.**\na) In de nacht van 23 op 24 december 2015 was er een bedekking van een heldere ster door de Maan waarneembaar van Groot-Brittannië tot Japan. Gegeven dat het volle maan was op 25 december 2015, welke ster werd dan bedekt door de Maan?\ni) Aldebaran (rechte klimming $4^{\\rm h}37^{\\rm m}$; declinatie +16°31’).\nii) Pollux (rechte klimming $7^{\\rm h}45^{\\rm m}$; declinatie +28°02’).\niii) Regulus (rechte klimming $10^{\\rm h}08^{\\rm m}$; declinatie +11°58’).\niv) Spica (rechte klimming $13^{\\rm h}25^{\\rm m}$; declinatie –11°14’).\nv) Antares (rechte klimming $16^{\\rm h}29^{\\rm m}$; declinatie –26°26’).\nLeg het antwoord uit op basis van een redenering (dus niet louter door opzoeken).\nb) Op de evenaar passeert een ster door het zenit op de lokale middag van de zomerzonnewende. Wat zijn de rechte klimming en de declinatie van deze ster?\ni) Rechte klimming $0^{\\rm h}$ en declinatie 0°.\nii) Rechte klimming $0^{\\rm h}$ en declinatie 90°.\niii) Rechte klimming $6^{\\rm h}$ en declinatie 0°.\niv) Rechte klimming $12^{\\rm h}$ en declinatie 0°.\nv) Rechte klimming $12^{\\rm h}$ en declinatie 9°.\nLeg het antwoord uit op basis van een redenering (dus niet louter door opzoeken).\n\n**Vraag 3.**\na) Welke van volgende planeten kunnen zich om middernacht nooit op de meridiaan bevinden (meerdere antwoorden zijn eventueel mogelijk):\ni) Jupiter.\nii) Mercurius.\niii) Saturnus\niv) Mars\nLeg het antwoord uit op basis van een redenering (dus niet louter door opzoeken).\nb) Wanneer Venus haar maximale oostelijke elongatie bereikt, wat kan dan gezegd worden over de zichtbaarheid van de planeet aan de hemel?\ni) Venus is zichtbaar aan de hemel in oppositie met de Zon.\nii) Venus is zichtbaar aan de hemel als ‘avondster’.\niii) Venus is zichtbaar aan de hemel als ‘morgenster’.\niv) Venus is zichtbaar aan de hemel in conjunctie met de Zon.\nv) Venus is niet zichtbaar aan de hemel.\nLeg ook hier weer het antwoord uit op basis van een redenering (dus niet louter door opzoeken).\n\n**Vraag 4.** De stad Brussel is gelegen op 50°51’ NB (noorderbreedte) en 4°21’ OL (oosterlengte). De Marokkaanse stad Rabat is gelegen op 34°01’ NB, 6°50’ WL (westerlengte).\na) Hoe hoog kan de volle maan in Brussel maximaal aan de hemel komen? Voor de berekening mogen effecten zoals geocentrische parallax en refractie verwaarloosd worden.\nb) Op een bepaald moment culmineert de ster Wega in Rabat. Wat is op dat ogenblik de uurhoek van de ster Wega in Brussel?",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "problem": "**Planets and dwarf planets**\n\n**Question 1.** In 2005 the dwarf planet Makemake was discovered, which at that moment was at about 52 AU (AU = astronomical unit) from the Sun. The perihelion is at 38.5 AU from the Sun and the eccentricity of the orbit of Makemake is $e = 0.159$.\na) Calculate the length $a$ (in AU) of the semi-major axis of Makemake.\nb) Calculate the orbital period (in years) of Makemake around the Sun.\nc) The mean equilibrium temperature $T_{\\text{eq}}$ of an object with albedo $A$ at a distance $d$ from the Sun is given by\n$$T_{\\text{eq}} = (1-A)^{1/4}\\,\\frac{T_\\odot}{\\sqrt 2}\\sqrt{\\frac{R_\\odot}{d}}$$\nwhere $T_\\odot$ and $R_\\odot$ represent respectively the surface temperature and the radius of the Sun. The albedo of Makemake has been determined to be $A \\approx 0.81$. What was the equilibrium temperature of Makemake at its discovery?\nd) Between which limits does the equilibrium temperature of Makemake vary?\ne) What is the name of the region of the Solar System to which Makemake belongs?\nf) Calculate the ratio of the orbital speeds of Makemake at the perihelion and the aphelion of its orbit.\n\n**Question 2.** In 2006 the International Astronomical Union drew up a definition of the concept 'planet'. The occasion was the realisation that beyond the orbit of Neptune there drifts a population of objects comparable to Pluto, a population of which several more were being discovered.\na) What is the definition of a planet?\nb) In what does a planet differ from a dwarf planet?\nc) Which are the presently known planets?\nd) Which are the presently known dwarf planets?\ne) The definition that the IAU drew up in 2006 admittedly has its merits, but also falls short in some respects. Give an overview of possible points of criticism of the present IAU definition of a planet.\n\n**Question 3.** The Hill radius $R_H$ of an object with mass $m$ describing a circular orbit with radius $a$ around an object with mass $M$ (where $M \\gg m$) can be calculated as\n$$R_H = a\\left(\\frac{m}{3M}\\right)^{1/3}$$\na) What is the (physical) meaning of the Hill radius?\nb) The minimum mass $M_{min}$ that a planet must have in order to clear a zone determined by the Hill radius within a time span shorter than the main-sequence lifetime of the central star turns out to amount to\n$$M_{min} = 0.001 \\cdot M^{5/2} \\cdot a^{9/8}$$\nwhere in this case $M_{min}$ is expressed in Earth masses, $M$ (the mass of the central star) in solar masses and $a$ (the radius of the planet's orbit) in AU.\nFor an object with mass $m$ (expressed in Earth masses) in an orbit around a central star we now consider the ratio\n$$\\Pi = \\frac{m}{M_{min}}$$\nCalculate this ratio $\\Pi$ for the planets and the dwarf planets in our Solar System.\nc) On the basis of the foregoing, indicate how the existing definitions of planets and dwarf planets could be improved quantitatively.\nd) To what extent would this also be usable for exoplanets (these are planets of stars other than our Sun)?\n\n**Question 4.** In March 2008 the spacecraft Cassini discovered that Rhea – the largest of the inner moons of Saturn – itself also has a ring, whose outer edge was bounded by the Hill radius. Calculate the ratio between the radius of this ring and that of Rhea itself. It is given here that Saturn has a radius of 60268 km and a density of 687 kg/m$^3$, while for Rhea the values of these quantities are 765 km and 1400 kg/m$^3$ respectively. The radius of the orbit of Rhea around Saturn is $r = 527000$ km.",
+     "paper_label": "First round",
+     "problem_orig": "**Planeten en dwergplaneten**\n\n**Vraag 1.** In 2005 werd de dwergplaneet Makemake ontdekt, die zich op dat moment bevond op ongeveer 52 AE (AE = astronomische eenheid) van de Zon. Het perihelium bevindt zich op 38,5 AE van de Zon en de excentriciteit van de baan van Makemake bedraagt e = 0,159.\na) Bereken de lengte $a$ (in AE) van de halve lange as van Makemake.\nb) Bereken de omlooptijd (in jaren) van Makemake rond de Zon.\nc) De gemiddelde evenwichtstemperatuur $T_{\\text{ev}}$ van een object met albedo $A$ op een afstand $d$ van de Zon is gegeven door\n$$T_{\\text{ev}} = (1-A)^{1/4}\\,\\frac{T_\\odot}{\\sqrt 2}\\sqrt{\\frac{R_\\odot}{d}}$$\nwaarbij $T_\\odot$ en $R_\\odot$ respectievelijk de oppervlaktetemperatuur en de straal van de Zon voorstellen. De albedo van Makemake is bepaald op A ≈ 0,81. Wat was de evenwichtstemperatuur van Makemake bij de ontdekking?\nd) Tussen welke grenzen varieert de evenwichtstemperatuur van Makemake?\ne) Hoe wordt het gebied van het zonnestelsel genoemd waarvan Makemake deel uitmaakt?\nf) Bereken de verhouding van de baansnelheden van Makemake in het perihelium en het aphelium van zijn baan.\n\n**Vraag 2.** In 2006 stelde de Internationale Astronomische Unie een definitie op van het begrip ‘planeet’. De aanleiding was het besef dat er voorbij de baan van Neptunus een populatie objecten te vergelijken met Pluto rondzweeft, een populatie waarvan er nog enkele meer ontdekt werden.\na) Wat is de definitie van een planeet?\nb) Waarin verschilt een planeet met een dwergplaneet?\nc) Welke zijn de thans gekende planeten?\nd) Welke zijn de thans gekende dwergplaneten?\ne) De definitie die de IAU in 2006 heeft opgesteld heeft weliswaar zijn verdiensten, maar schiet op sommige vlakken toch ook te kort. Geef een overzicht van mogelijke punten van kritiek op de huidige planeetdefinitie van de IAU.\n\n**Vraag 3.** De Hillstraal $R_H$ van een object met massa $m$ dat een cirkelvormige baan met straal $a$ beschrijft rond een object met massa $M$ (waarbij $M \\gg m$) kan berekend worden als\n$$R_H = a\\left(\\frac{m}{3M}\\right)^{1/3}$$\na) Wat is de (fysische) betekenis van de Hillstraal?\nb) De minimummassa $M_{min}$ die een planeet moet hebben om een zone bepaald door de Hillstraal op te ruimen binnen een tijdspanne kleiner dan de hoofdreeksleeftijd van de centrale ster, blijkt neer te komen op\n$$M_{min} = 0{,}001 \\cdot M^{5/2} \\cdot a^{9/8}$$\nwaarbij in dit geval $M_{min}$ uitgedrukt is in aardmassa’s, $M$ (de massa van de centrale ster) uitgedrukt is in zonsmassa’s en $a$ (de straal van de planeetbaan) uitgedrukt is in AE.\nVoor een object met massa $m$ (uitgedrukt in aardmassa’s) in een baan rond een centrale ster beschouwen we nu de verhouding\n$$\\Pi = \\frac{m}{M_{min}}$$\nBereken deze verhouding $\\Pi$ voor de planeten en de dwergplaneten in ons zonnestelsel.\nc) Geef op basis van voorgaande aan hoe de bestaande definities voor planeten en dwergplaneten kwantitatief zou kunnen verbeterd worden.\nd) In welke mate zou dit ook bruikbaar zijn voor exoplaneten (dit zijn planeten bij andere sterren dan onze Zon)?\n\n**Vraag 4.** In maart 2008 ontdekte het ruimtetuig Cassini dat Rhea – de grootste van de binnenste manen van Saturnus – zelf ook een ring heeft, waarvan de buitenrand begrensd werd door de Hillstraal. Bereken de verhouding tussen de straal van deze ring en van Rhea zelf. Hierbij is gegeven dat Saturnus een straal heeft van 60268 km en een dichtheid van 687 kg/m$^3$, terwijl voor Rhea de waarden van deze grootheden respectievelijk 765 km en 1400 kg/m$^3$ bedragen. De straal van de baan van Rhea rond Saturnus is r = 527000 km.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "problem": "**Brightness and distance**\n\n**Question 1.** A star has an effective temperature $T_{eff} = 8700$ K, absolute magnitude $M = 1.6$ and apparent magnitude $m = 7.2$.\na) Calculate the distance of this star.\nb) Calculate the luminosity of this star.\nc) Calculate the radius of this star.\n\n**Question 2.** A star has an effective temperature $T_{eff} = 4000$ K, apparent visual magnitude $m = 12.2$ and parallax $p = 0.001''$. For this star the bolometric correction is $BC = -0.6$.\na) What is the luminosity of this star (expressed in solar luminosities)?\nb) What kind of star is this (and why)?\ni) red giant\nii) blue giant\niii) red dwarf\n\n**Question 3.** The first figure shows the so-called period–luminosity relation for classical Cepheids. This relation represents the connection between the absolute magnitude and the period for this type of star.\nThe star HV2063 is a classical Cepheid in a galaxy of the Local Group. The second figure shows the light curve of the star HV2063; this is a graph of the apparent magnitude against time.\na) Explain how it is possible to determine the distance to the star HV2063 on the basis of the two graphs.\nb) Use this method to calculate the distance to this Cepheid yourself as well.\nc) The interstellar extinction for the star considered is estimated at $A = 0.25$ magnitude. How large is the influence of this on the estimate of the distance of the star?\n[In the figures: Absolute magnitude (M) against Periode in dagen = period in days; Schijnbare magnitude (m) = apparent magnitude against Tijd in dagen = time in days.]\n\n**Question 4.**\na) A binary star system consists of two components A and B whose ratio of brightnesses is 2. From the Earth the binary star system cannot be resolved into separate components and we observe the system as a star of apparent magnitude 5. Determine the apparent magnitudes of the two stars (A and B) separately.\nb) Sirius A, with a visual magnitude $m = -1.47$, is the brightest star in the night sky. This star has a radius $R_A = 1.7\\,R_\\odot$ and is the primary star of a binary system. The existence of the companion, Sirius B, was inferred in 1844 by means of astrometry by the well-known mathematician and astronomer Friedrich Wilhelm Bessel (thus quite some time before Sirius B was observed directly). We suppose that Sirius A and Sirius B have the same spectral type. Sirius B, however, is 10 magnitudes fainter than Sirius A. Calculate the radius $R_B$ of Sirius B.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-33-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-33-2.png",
+     "paper_label": "First round",
+     "problem_orig": "**Helderheid en afstand**\n\n**Vraag 1.** Een ster heeft een effectieve temperatuur $T_{eff}$ = 8700 K, absolute magnitude M = 1,6 en schijnbare magnitude m = 7,2.\na) Bereken de afstand van deze ster.\nb) Bereken de lichtkracht van deze ster.\nc) Bereken de straal van deze ster.\n\n**Vraag 2.** Een ster heeft een effectieve temperatuur $T_{eff}$ = 4000 K, schijnbare visuele magnitude m = 12,2 en parallax p = 0,001”. Voor deze ster is de bolometrische correctie BC = –0,6.\na) Wat is de lichtkracht van deze ster (uitgedrukt in zonslichtkracht)?\nb) Welk soort ster is dit (en waarom)?\ni) rode reus\nii) blauwe reus\niii) rode dwerg\n\n**Vraag 3.** De eerste figuur toont de zogenaamde periode-lichtkrachtrelatie voor klassieke Cepheïden. Deze relatie geeft het verband weer tussen de absolute magnitude en de periode voor dit type sterren.\nDe ster HV2063 is een klassieke Cepheïde in een sterrenstelsel in de Lokale Groep. De tweede figuur toont de lichtkromme van de ster HV2063; dit is een grafiek van de schijnbare magnitude ten opzichte van de tijd.\na) Leg uit hoe het mogelijk is om op basis van de twee grafieken de afstand te bepalen tot de ster HV2063.\nb) Gebruik deze methode om de afstand tot deze Cepheïde ook zelf te berekenen.\nc) De interstellaire extinctie voor de beschouwde ster wordt geschat op A = 0,25 magnitude. Hoe groot is de invloed hiervan op de schatting van de afstand van de ster?\n\n**Vraag 4.**\na) Een dubbelstersysteem bestaat uit twee componenten A en B waarvan de verhouding der helderheden 2 bedraagt. Vanop Aarde kan het dubbelstersysteem niet in afzonderlijke componenten opgelost worden en nemen we het systeem waar als een ster van schijnbare magnitude 5. Bepaal de schijnbare magnituden van de twee sterren (A en B) afzonderlijk.\nb) Sirius A is met een visuele magnitude m = –1,47 de helderste ster aan de nachthemel. Deze ster heeft een straal $R_A = 1{,}7\\,R_\\odot$ en is de primaire ster van een dubbelstersysteem. Het bestaan van de begeleider, Sirius B, werd door middel van astrometrie in 1844 afgeleid door de bekende wiskundige en astronoom Friedrich Wilhelm Bessel (dus een hele tijd vooraleer Sirius B rechtstreeks is waargenomen). We veronderstellen dat Sirius A en Sirius B hetzelfde spectraaltype hebben. Sirius B is evenwel 10 magnituden zwakker dan Sirius A. Bereken de straal $R_B$ van Sirius B.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-33-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-33-2.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "problem": "**Gravity**\n\n**Question 1 (International Space Station).**\na) Make a sketch of the motion of the ISS around the Earth at a height of 410 km above the Earth's surface. Indicate which forces act on the ISS.\nb) Use the sketch with the forces to give an explanation of why the ISS describes a circular orbit around the Earth.\nc) Determine the speed of the ISS on this circular orbit.\n\n**Question 2 (Escape velocity).**\na) With what speed must a satellite be launched so that it could escape completely from the gravitational field of the Earth?\nb) With what speed must a satellite be launched so that it could escape completely from the gravitational field of the Sun?\n\n**Question 3 (Lagrange points).**\na) Explain what Lagrange points are. How many of these points are there in the Sun–Earth system?\nb) Set up an equation for the Lagrange point located between the Sun and the Earth. Use $R$ for the distance from the Sun to the Earth and $r$ for the distance between the Sun and the Lagrange point.\nc) Now do the same for the two other Lagrange points located on the Sun–Earth line.\nd) There are also Lagrange points that do not lie on the Sun–Earth line. How do these points manifest themselves in our Solar System?\ne) The Algol paradox is a paradoxical situation in the evolution of binary star systems. A fundamental property in stellar evolution is that the more mass a star has, the faster it will evolve. In the case of Algol and other binary systems something totally different can be observed. The less massive star has already become a red giant, while the most massive star is still on the main sequence. Give a clear explanation of these observations (tip: Lagrange points will play a role).\n\n**Question 4 (Galaxies).** Observations of velocity profiles of stars in galaxies yield a typical profile, which is shown in the figure.\na) How is such a curve observed?\nb) Explain the shape of the predicted curve.\nc) Explain the two most common theories that predict why the observed curve deviates from the predicted one. Which in your opinion is the most obvious theory, and why?\n[In the figure: Baansnelheid = orbital speed, Afstand vanaf centrum galaxie = distance from the centre of the galaxy, Waargenomen = observed, Voorspeld = predicted.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-34-1.png",
+     "paper_label": "First round",
+     "problem_orig": "**Zwaartekracht**\n\n**Vraag 1.** (International Space Station).\na) Maak een schets van de beweging van het ISS rondom de Aarde op een hoogte van 410 km boven het aardoppervlak. Duid aan welke krachten er inwerken op het ISS.\nb) Gebruik de schets met de krachten om een verklaring te geven waarom het ISS een cirkelvormige baan rondom de Aarde beschrijft.\nc) Bepaal de snelheid van het ISS op deze cirkelvormige baan.\n\n**Vraag 2.** (Ontsnappingssnelheid).\na) Met welke snelheid dient een satelliet afgeschoten te worden zodat deze volledig aan het zwaartekrachtveld van de Aarde zou kunnen ontsnappen.\nb) Met welke snelheid dient een satelliet afgeschoten te worden zodat deze volledig aan het zwaartekrachtveld van de Zon zou kunnen ontsnappen.\n\n**Vraag 3.** (Lagrangepunten).\na) Leg uit wat Lagrangepunten zijn. Hoeveel van deze punten bevinden er zich in het systeem Zon-Aarde.\nb) Stel een vergelijking op voor het Lagrangepunt dat zich tussen de Zon en de Aarde bevindt. Gebruik $R$ als de afstand van de Zon tot de Aarde en $r$ als de afstand tussen de Zon en het Lagrangepunt.\nc) Doe nu hetzelfde voor de twee andere Lagrangepunten die zich op de lijn Zon-Aarde bevinden.\nd) Er zijn ook Lagrangepunten die niet op de lijn Zon-Aarde liggen. Hoe uiten deze punten zich in ons zonnestelsel?\ne) De Algol paradox is een paradoxale situatie in de evolutie van dubbelstersystemen. Een fundamentele eigenschap in sterevolutie is dat hoe meer massa een ster heeft, hoe sneller deze zal evolueren. In het geval van Algol en andere binaire systemen kan iets totaal anders geobserveerd worden. De minder massieve ster is al een rode reus geworden terwijl de massiefste ster zich nog op de hoofdreeks bevindt. Geef een duidelijke verklaring voor deze waarnemingen (tip: Lagrangepunten zullen een rol spelen).\n\n**Vraag 4.** (Sterrenstelsels).\nObservaties van snelheidsprofielen van sterren in sterrenstelsels leveren een typisch profiel op dat weergegeven wordt in de figuur.\na) Hoe wordt zo’n curve waargenomen?\nb) Verklaar de vorm van de voorspelde curve.\nc) Leg de twee meest gangbare theorieën uit die voorspellen waarom de geobserveerde curve afwijkt van de voorspelde. Welke is volgens jou de meest voor de hand liggende theorie en waarom?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2016-34-1.png",
+     "orig_lang": "nl"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The fact that the escape velocity of the Moon is smaller than that of the Earth is due mainly to:\n\na) the distance of the Moon from the Earth.\nb) the smaller mass (which for the Moon is 81 times smaller than for the Earth).\nc) the smaller radius (which for the Moon is about 4 times smaller than for the Earth).\nd) the higher temperature on the Moon.\ne) the fact that the Moon is alternately closer to and farther from the Sun than the Earth (because of the monthly motion of the Moon around the Earth).",
+     "paper_label": "First round",
+     "problem_orig": "Het feit dat de ontsnappingssnelheid van de Maan kleiner is dan die van de Aarde is voornamelijk te wijten aan:\n\na) de afstand van de Maan tot de Aarde.\nb) de kleinere massa (die bij de Maan 81 keer kleiner is dan bij de Aarde).\nc) de kleinere straal (bij de Maan ongeveer 4 keer kleiner is dan bij de Aarde).\nd) de hogere temperatuur op de Maan.\ne) het feit dat de Maan afwisselend dichter bij en verder van de Zon staat dan de Aarde (door de maandelijkse beweging van de Maan rond de Aarde).",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "At which place (shown on the map) can the Pole Star never be observed in the course of a year?\n\na) Place A.\nb) Place B.\nc) Place C.\nd) Place D.\ne) none (i.e. the Pole Star can at some time be observed at each of the places A, B, C and D in the course of the year).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-2-1.png",
+     "paper_label": "First round",
+     "problem_orig": "Op welke plaats (weergegeven op de kaart) kan de Poolster in de loop van een jaar nooit waargenomen worden?\n\na) Plaats A.\nb) Plaats B.\nc) Plaats C.\nd) Plaats D.\ne) geen enkele (i.e. de Poolster kan op elk van de plaatsen A, B, C en D wel eens waargenomen worden in de loop van het jaar).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-2-1.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "With which other object in the Solar System does Venus show the greatest similarity as regards mass and density?\n\na) Jupiter.\nb) Phobos.\nc) Mars.\nd) Deimos.\ne) the Earth.",
+     "paper_label": "First round",
+     "problem_orig": "Met welk ander object in het zonnestelsel vertoont Venus de grootste gelijkenis op vlak van massa en dichtheid?\n\na) Jupiter.\nb) Phobos.\nc) Mars.\nd) Deimos.\ne) de Aarde.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "On both the Moon and Mercury there are large temperature differences between day and night. The main reason for this variation is\n\na) the absence of an atmosphere.\nb) the rocky composition.\nc) the distance from the Sun.\nd) the small mass.\ne) none of the above.",
+     "paper_label": "First round",
+     "problem_orig": "Zowel op de Maan als op Mercurius zijn er grote temperatuursverschillen tussen dag en nacht. De hoofdreden voor deze variatie is\n\na) het ontbreken van een atmosfeer.\nb) de rotsachtige samenstelling.\nc) de afstand tot de Zon.\nd) de kleine massa.\ne) geen van bovenstaande.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Which of the graphs shown here best represents how the gravitational force between the Earth and the Sun varies during the motion of the Earth around the Sun in the course of the year?\n\na) (1)\nb) (2)\nc) (3)\nd) (4)\ne) None of these graphs represents this even approximately.\n\n[In the figure: Gravitatiekracht = gravitational force, Maand = month.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-5-1.png",
+     "paper_label": "First round",
+     "problem_orig": "Welk van de hier afgebeelde grafieken geeft het best weer hoe de gravitatiekracht tussen de Aarde en de Zon verloopt tijdens de beweging van de Aarde rond de Zon gedurende het jaar?\n\na) (1)\nb) (2)\nc) (3)\nd) (4)\ne) Geen enkele van deze grafieken geeft dit ook maar bij benadering weer.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-5-1.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Uranus and Neptune look blue\n\na) because their atmospheres absorb blue light very efficiently;\nb) because they both have a mass that is much lower than is considered normal for a gas planet;\nc) because the surface of both is covered with water and their cloud deck is very thin;\nd) because their atmospheres absorb red light very efficiently;\ne) because very high wind speeds prevail, which causes a strong blueshift.",
+     "paper_label": "First round",
+     "problem_orig": "Uranus en Neptunus zien er blauw uit\n\na) omdat hun atmosferen blauw licht zeer efficiënt absorberen;\nb) omdat ze beide een massa hebben die veel lager is dan normaal geacht wordt voor een gasplaneet;\nc) omdat hun beider oppervlak bedekt is met water en hun wolkendek erg ijl is;\nd) omdat hun atmosferen rood licht zeer efficiënt absorberen;\ne) omdat er erg hoge windsnelheden heersen, wat een sterke blauwverschuiving veroorzaakt.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "The length of the semi-major axis of the orbit of Mercury is 0.387 astronomical units. For Venus it is 0.719 astronomical units. What is the maximum elongation (the angular distance between the Sun and the planet) of Mercury as seen from Venus? It may be supposed that both planets describe a circular orbit.\n\na) $15.5^\\circ$.\nb) $28.2^\\circ$.\nc) $32.6^\\circ$.\nd) $42.9^\\circ$.\ne) $57.4^\\circ$.",
+     "paper_label": "First round",
+     "problem_orig": "De lengte van de halve lange as van de baan van Mercurius bedraagt 0,387 astronomische eenheden. Bij Venus is dat 0,719 astronomische eenheden. Wat is de maximale elongatie (de hoekafstand tussen de Zon en de planeet) van Mercurius gezien vanaf Venus? Er mag verondersteld worden dat beide planeten een cirkelvormige baan beschrijven.\n\na) 15,5°.\nb) 28,2°.\nc) 32,6°.\nd) 42,9°.\ne) 57,4°.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "A friend with a mass of 65 kg is standing near you. How far away exactly must they stand to exert the same force as the planet Mars (with a mass of $6.4 \\cdot 10^{23}$ kg), which is at a distance of 0.52 astronomical units?\n\na) 2.3 metres.\nb) 0.8 mm.\nc) 0.8 metres.\nd) 2.3 mm.\ne) 2.3 km.",
+     "paper_label": "First round",
+     "problem_orig": "Een vriend met een massa van 65 kg staat in je buurt. Hoe ver moet die precies staan om dezelfde kracht uit te oefenen als de planeet Mars (met een massa van $6{,}4 \\cdot 10^{23}$ kg) die op een afstand van 0,52 astronomische eenheden staat?\n\na) 2,3 meter.\nb) 0,8 mm.\nc) 0,8 meter.\nd) 2,3 mm.\ne) 2,3 km.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "A comet follows an elliptical orbit around the Sun with an aphelion distance of 31.5 astronomical units and a perihelion distance of 0.5 astronomical units. What is the period of this comet?\n\na) 181 years.\nb) 16 years.\nc) 64 years.\nd) 6.3 years.\ne) 32 years.",
+     "paper_label": "First round",
+     "problem_orig": "Een komeet volgt een elliptische baan rond de Zon met een apheliumafstand van 31,5 astronomische eenheden en een periheliumafstand van 0,5 astronomische eenheden. Wat is de periode van deze komeet?\n\na) 181 jaar.\nb) 16 jaar.\nc) 64 jaar.\nd) 6,3 jaar.\ne) 32 jaar.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Below are four statements about what would happen if a comet were to strike the Earth:\n(I) Large amounts of molten rock would come down on the Earth and thus cause large forest fires.\n(II) The ice caps at the poles would melt.\n(III) Considerable amounts of radioactive material would cause the death of the greater part of animal life on Earth.\n(IV) Thick clouds of carbon dioxide would form that would block sunlight for a long time.\nWhich statements are certainly true?\n\na) (I) and (IV);\nb) (II) and (III);\nc) (I), (II) and (III);\nd) (I), (II) and (IV);\ne) (II), (III) and (IV).",
+     "paper_label": "First round",
+     "problem_orig": "Hieronder staan vier uitspraken over wat er zou gebeuren als een komeet zou inslaan op de Aarde:\n(I) Grote hoeveelheden gesmolten rots zouden op de Aarde neerkomen en zo grote bosbranden veroorzaken.\n(II) De ijskappen aan de polen zouden smelten.\n(III) Aanzienlijke hoeveelheden radioactief materiaal zouden de dood veroorzaken van het merendeel van het dierlijk leven op Aarde.\n(IV) Er zouden dikke wolken koolstofdioxide gevormd worden die voor langere tijd het zonlicht zouden blokkeren.\nWelke uitspraken zijn zeker waar?\n\na) (I) en (IV);\nb) (II) en (III);\nc) (I), (II) en (III);\nd) (I), (II) en (IV);\ne) (II), (III) en (IV).",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "The figure shows some configurations of reflecting telescopes. Which order correctly represents these configurations?\n\na) Prime focus – Newtonian focus – Cassegrain focus – Coudé focus.\nb) Newtonian focus – Prime focus – Cassegrain focus – Coudé focus.\nc) Newtonian focus – Prime focus – Coudé focus – Cassegrain focus.\nd) Prime focus – Newtonian focus – Coudé focus – Cassegrain focus.\ne) None of the above.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-11-1.png",
+     "paper_label": "First round",
+     "problem_orig": "Op de figuur zijn enkele configuraties van spiegeltelescopen weergegeven. Welke volgorde geeft deze configuraties correct weer?\n\na) Primair brandpunt – Newton brandpunt – Cassegrain brandpunt – Coudé brandpunt.\nb) Newton brandpunt – Primair brandpunt – Cassegrain brandpunt – Coudé brandpunt.\nc) Newton brandpunt – Primair brandpunt – Coudé brandpunt – Cassegrain brandpunt.\nd) Primair brandpunt – Newton brandpunt – Coudé brandpunt – Cassegrain brandpunt.\ne) Geen van bovenstaande.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-11-1.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Which of the following stars is circumpolar in Romania (at $44^\\circ25'$ north latitude and $26^\\circ06'$ east longitude)?\n\na) $\\zeta$ Hercules (right ascension 16h41m, declination $+31^\\circ36'$).\nb) $\\beta$ Boötis (right ascension 15h01m, declination $+40^\\circ23'$).\nc) $\\theta$ Aurigae (right ascension 05h59m, declination $+37^\\circ12'$).\nd) $\\gamma$ Draconis (right ascension 17h56m, declination $+51^\\circ26'$).\ne) Each of the stars mentioned is circumpolar in Romania.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende sterren is circumpolair in Roemenië (op 44°25’ noorderbreedte en 26°06’ oosterlengte)?\n\na) ζ Hercules (rechte klimming 16h41m, declinatie +31°36’).\nb) β Boötis (rechte klimming 15h01m, declinatie +40°23’).\nc) θ Aurigae (rechte klimming 05h59m, declinatie +37°12’).\nd) γ Draconis (rechte klimming 17h56m, declinatie +51°26’).\ne) Elk van de genoemde sterren is circumpolair in Roemenië.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "When the constellation Leo is setting, which other constellation of the zodiac is then rising?\n\na) Sagittarius (the Archer).\nb) Libra (the Scales).\nc) Aquarius (the Water Bearer).\nd) Cancer (the Crab).\ne) Pisces (the Fishes).",
+     "paper_label": "First round",
+     "problem_orig": "Wanneer het sterrenbeeld Leeuw aan het ondergaan is, welk ander sterrenbeeld van de zodiak is dan aan het opkomen?\n\na) Sagittarius (de Schutter).\nb) Libra (de Weegschaal).\nc) Aquarius (de Waterman).\nd) Cancer (de Kreeft).\ne) Pisces (de Vissen).",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "The orbit of an exoplanet around a star has a projected semi-major axis of $0.24''$. What minimum aperture must a telescope have for its resolution to be sufficient to resolve that orbit in light of 1000 nm wavelength?\n\na) 0.13 metres.\nb) 0.52 metres.\nc) 1.05 metres.\nd) 3.10 metres.\ne) 2.04 metres.",
+     "paper_label": "First round",
+     "problem_orig": "De baan van een exoplaneet rond een ster heeft een geprojecteerde halve lange as van 0,24”. Welke opening moet een telescoop minimaal hebben opdat de resolutie ervan voldoende zou zijn om die baan te kunnen oplossen in licht van 1000 nm golflengte?\n\na) 0,13 meter.\nb) 0,52 meter.\nc) 1,05 meter.\nd) 3,10 meter.\ne) 2,04 meter.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Suppose that the absolute magnitude of a certain star is 3.25. Around the star there is an exoplanet at a distance of 0.67 astronomical units from the star. What is the apparent magnitude of the star seen from the exoplanet?\n\na) –29.2.\nb) –28.6.\nc) –28.3.\nd) –27.5.\ne) –26.9.",
+     "paper_label": "First round",
+     "problem_orig": "Veronderstel dat de absolute magnitude van een bepaalde ster 3,25 bedraagt. Rond de ster bevindt zich een exoplaneet op een afstand van 0,67 astronomische eenheden van de ster. Wat is de schijnbare magnitude van de ster gezien vanaf de exoplaneet?\n\na) –29,2.\nb) –28,6.\nc) –28,3.\nd) –27,5.\ne) –26,9.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "A binary star has two components A and B. Star A has a mass of 5 solar masses and star B has the same mass as our Sun. We assume that the stars describe circular orbits. How many times closer to the centre of mass is star A than star B?\n\na) 1 time.\nb) 3 times.\nc) 5 times.\nd) 10 times.\ne) 25 times.",
+     "paper_label": "First round",
+     "problem_orig": "Een dubbelster heeft twee componenten A en B. Ster A heeft een massa van 5 zonsmassa’s en ster B heeft dezelfde massa als onze Zon. We gaan ervan uit dat de sterren cirkelvormige banen beschrijven. Hoeveel keer dichter bevindt ster A zich bij het massacentrum dan ster B?\n\na) 1 keer.\nb) 3 keer.\nc) 5 keer.\nd) 10 keer.\ne) 25 keer.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "At which wavelength does a star with a temperature of 5000 K emit the most radiation?\n\na) 58 nm.\nb) 580 nm.\nc) 460 nm.\nd) 290 nm.\ne) 5800 nm.",
+     "paper_label": "First round",
+     "problem_orig": "Op welke golflengte zendt een ster met een temperatuur van 5000 K het meest straling uit?\n\na) 58 nm.\nb) 580 nm.\nc) 460 nm.\nd) 290 nm.\ne) 5800 nm.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "A star has a parallax of 0.25 arcseconds. What is the distance of this star?\n\na) 2 parsec.\nb) 0.5 light-years.\nc) 2 light-years.\nd) 4 parsec.\ne) 0.5 parsec.",
+     "paper_label": "First round",
+     "problem_orig": "Een ster heeft een parallax van 0,25 boogseconden. Wat is de afstand van deze ster?\n\na) 2 parsec.\nb) 0,5 lichtjaar.\nc) 2 lichtjaar.\nd) 4 parsec.\ne) 0,5 parsec.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "Two main-sequence stars A and B have the same spectral type and apparent visual magnitudes of 17 and 12. If star A is at a distance of 1 kiloparsec, what is then the distance of star B?\n\na) 10 parsec.\nb) 100 parsec.\nc) 10 kiloparsec.\nd) 50 parsec.\ne) 100 kiloparsec.",
+     "paper_label": "First round",
+     "problem_orig": "Twee hoofdreekssterren A en B hebben hetzelfde spectraaltype en schijnbare visuele magnitudes van 17 en 12. Als ster A zich op een afstand van 1 kiloparsec bevindt, wat is dan de afstand van ster B?\n\na) 10 parsec.\nb) 100 parsec.\nc) 10 kiloparsec.\nd) 50 parsec.\ne) 100 kiloparsec.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The most decisive factor for the time a star spends on the main sequence of the Hertzsprung–Russell diagram\n\na) is the radius of the star.\nb) is the metallicity of the star.\nc) is the ratio between hydrogen and helium in the star.\nd) is the mass of the star.\ne) is the distance of the star from the Earth.",
+     "paper_label": "First round",
+     "problem_orig": "De meest bepalende factor voor de tijd die een ster op de hoofdreeks van het Hertzsprung-Russell-diagram doorbrengt,\n\na) is de straal van de ster.\nb) is het metaalgehalte van de ster.\nc) is de verhouding tussen waterstof en helium in de ster.\nd) is de massa van de ster.\ne) is de afstand van de ster tot de Aarde.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "The Great Orion Nebula (M42) in the constellation Orion\n\na) is a Herbig–Haro object;\nb) is a reflection nebula;\nc) is an emission nebula;\nd) contains only young stars of low mass;\ne) is probably about 5 billion years old.",
+     "paper_label": "First round",
+     "problem_orig": "De Grote Orionnevel (M42) in het sterrenbeeld Orion\n\na) is een Herbig-Haro object;\nb) is een reflectienevel;\nc) is een emissienevel;\nd) bevat enkel jonge sterren met een lage massa;\ne) is vermoedelijk ongeveer 5 miljard jaar oud.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "Which of the following well-known Messier objects can be seen in the constellation Hercules?\n\na) M13.\nb) M31.\nc) M42.\nd) M57.\ne) M83.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende bekende Messier objecten is te zien in het sterrenbeeld Hercules?\n\na) M13.\nb) M31.\nc) M42.\nd) M57.\ne) M83.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "At the edge of a certain old globular cluster the escape velocity is 8.5 km/s. The globular cluster contains only red stars, each with about half the mass of our Sun. The radius of the globular cluster is 100 parsec. Estimate the mass of this globular cluster (expressed in solar masses; $1\\,M_\\odot = 1.99 \\cdot 10^{30}$ kg).\n\na) $1.2 \\cdot 10^4\\,M_\\odot$.\nb) $6.8 \\cdot 10^4\\,M_\\odot$.\nc) $3.1 \\cdot 10^5\\,M_\\odot$.\nd) $5.6 \\cdot 10^5\\,M_\\odot$.\ne) $8.4 \\cdot 10^5\\,M_\\odot$.",
+     "paper_label": "First round",
+     "problem_orig": "Aan de rand van een bepaalde oude bolvormige sterrenhoop bedraagt de ontsnappingssnelheid 8,5 km/s. De bolvormige sterrenhoop bevat allemaal rode sterren met elk ongeveer de helft van de massa van onze Zon. De straal van de bolvormige sterrenhoop bedraagt 100 parsec. Schat de massa van deze bolvormige sterrenhoop (uitgedrukt in zonsmassa’s; 1 $M_\\odot$ = $1{,}99 \\cdot 10^{30}$ kg).\n\na) $1{,}2 \\cdot 10^{4}$ $M_\\odot$.\nb) $6{,}8 \\cdot 10^{4}$ $M_\\odot$.\nc) $3{,}1 \\cdot 10^{5}$ $M_\\odot$.\nd) $5{,}6 \\cdot 10^{5}$ $M_\\odot$.\ne) $8{,}4 \\cdot 10^{5}$ $M_\\odot$.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "Which of the statements below about interacting (or colliding) galaxies is true?\n\na) In a collision between two galaxies the greater part of the stars also collide with one another.\nb) Although galaxies can interact, such collisions have little impact on the appearance of the individual galaxies.\nc) Interactions between galaxies are the result of strong electric forces between the gas in the galaxies.\nd) There is no real evidence that galaxies collide, and although it is theoretically possible, we do not yet know whether this actually occurs.\ne) Collisions between galaxies can completely tear smaller galaxies apart.",
+     "paper_label": "First round",
+     "problem_orig": "Welke van onderstaande uitspraken over interagerende (of botsende) sterrenstelsels is waar?\n\na) Bij een botsing tussen twee sterrenstelsels, komt ook het merendeel van de sterren met elkaar in botsing.\nb) Hoewel sterrenstelsels kunnen interageren, hebben dergelijke botsingen weinig impact op het uitzicht van de individuele stelsels.\nc) Interacties tussen sterrenstelsels zijn het gevolg van sterke elektrische krachten tussen het gas in de stelsels.\nd) Er is geen echt bewijs dat sterrenstelsels botsen en hoewel het theoretisch mogelijk is, weten we nog niet of dit ook werkelijk voorkomt.\ne) Botsingen tussen sterrenstelsels kunnen kleinere sterrenstelsels volledig uiteenrukken.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "In the spectrum of an active galactic nucleus (AGN) an emission line of hydrogen is observed at a wavelength of 687.2 nm. The rest wavelength of this hydrogen line is 121.6 nm. Calculate the recession speed of this object with respect to us.\n\na) $1.40 \\cdot 10^5$ km/s.\nb) $2.14 \\cdot 10^5$ km/s.\nc) $2.57 \\cdot 10^5$ km/s.\nd) $2.82 \\cdot 10^5$ km/s.\ne) $3.00 \\cdot 10^5$ km/s.",
+     "paper_label": "First round",
+     "problem_orig": "In het spectrum van een actieve galactische kern (AGN) neemt men een emissielijn van waterstof waar op 687,2 nm golflengte. De rustgolflengte van deze waterstoflijn is 121,6 nm. Bereken de verwijderingssnelheid van dit object ten opzichte van ons.\n\na) $1{,}40 \\cdot 10^{5}$ km/s.\nb) $2{,}14 \\cdot 10^{5}$ km/s.\nc) $2{,}57 \\cdot 10^{5}$ km/s.\nd) $2{,}82 \\cdot 10^{5}$ km/s.\ne) $3{,}00 \\cdot 10^{5}$ km/s.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "problem": "Which of the following phenomena cannot be used to determine the distance between celestial bodies?\n\na) a transit of Venus across the solar disc.\nb) the change in the position in the sky of stars without measurable proper motion over an interval of six months.\nc) the Doppler shift in the spectrum of stars.\nd) a total solar eclipse.\ne) the period of variable stars of the Cepheid type.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van volgende verschijnselen is niet bruikbaar om de afstand tussen hemellichamen te bepalen?\n\na) een Venusovergang over de zonneschijf.\nb) de wijziging van de positie van sterren zonder meetbare eigenbeweging aan de hemel met een tussentijd van zes maanden.\nc) de dopplerverschuiving in het spectrum van sterren.\nd) een totale zonsverduistering.\ne) de periode van veranderlijke sterren van het Cepheïde type.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "problem": "A certain galaxy is at a distance of 7 Mpc. What is then (approximately) the recession speed of this galaxy?\n\na) 7 km/s.\nb) 10 km/s.\nc) 70 km/s.\nd) 490 km/s.\ne) On the basis of the information supplied this is impossible to determine (even approximately).",
+     "paper_label": "First round",
+     "problem_orig": "Een bepaald sterrenstelsel bevindt zich op een afstand van 7 Mpc. Wat is dan (bij benadering) de verwijderingssnelheid van dit stelsel?\n\na) 7 km/s.\nb) 10 km/s.\nc) 70 km/s.\nd) 490 km/s.\ne) Op basis van de verstrekte informatie valt dit onmogelijk (zelfs maar bij benadering) te bepalen.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "problem": "Which of the statements below about gravitational lenses is wrong?\n\na) Every object bends light, even if the object does not contain much mass.\nb) If the curvature of space were not influenced by mass, we would never see gravitational lenses.\nc) Only objects whose mass is dominated by dark matter can bend light.\nd) Gravitational lenses can produce several images of the same object.\ne) The image of galaxies located behind clusters is often distorted by gravitational lensing.",
+     "paper_label": "First round",
+     "problem_orig": "Welk van onderstaande uitspraken over gravitatielenzen is foutief?\n\na) Elk object buigt licht af, ook als het object niet veel massa bevat.\nb) Als de kromming van de ruimte niet zou beïnvloed worden door massa, dan zouden we nooit gravitatielenzen zien.\nc) Alleen objecten waarvan de massa gedomineerd wordt door donkere materie kunnen licht afbuigen.\nd) Gravitatielenzen kunnen meerdere beelden van eenzelfde object produceren.\ne) Het beeld van sterrenstelsels die zich achter clusters bevinden wordt vaak vervormd door gravitationele lenzing.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "problem": "What is the origin of the cosmic background radiation?\n\na) Gamma radiation produced during the first seconds after the Big Bang.\nb) Glowing gas dating from the time when the Universe became transparent.\nc) The first stars formed in the Universe.\nd) Neutrinos produced in nuclear reactions during the first 200 seconds after the Big Bang.\ne) The collision between galaxies.",
+     "paper_label": "First round",
+     "problem_orig": "Wat is de oorsprong van de kosmische achtergrondstraling?\n\na) Gammastraling die geproduceerd werd tijdens de eerste seconden na de Big Bang.\nb) Gloeiend gas dat dateert uit de tijd dat het heelal transparant werd.\nc) De eerste sterren die in het heelal gevormd zijn.\nd) Neutrino’s die geproduceerd zijn in nucleaire reacties tijdens de eerste 200 seconden na de Big Bang.\ne) De botsing tussen sterrenstelsels.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "problem": "We start from the following cosmological parameters (current values):\n• the density of dark energy: $\\rho_\\Lambda = 6.7 \\cdot 10^{-27}$ kg/m$^3$\n• the density of dark matter: $\\rho_{DM} = 2.4 \\cdot 10^{-27}$ kg/m$^3$\n• the density of normal matter: $\\rho_B = 0.5 \\cdot 10^{-27}$ kg/m$^3$\nWhat is then the ratio between the density of dark energy at the moment of the emission of the cosmic background radiation and the present density of dark energy?\n\na) 0.432.\nb) 2.31.\nc) 1.\nd) 2.5.\ne) 0.5.",
+     "paper_label": "First round",
+     "problem_orig": "We gaan uit van volgende kosmologische parameters (actuele waarden):\n• de dichtheid van donkere energie: $\\rho_\\Lambda = 6{,}7 \\cdot 10^{-27}$ kg/m$^3$\n• de dichtheid van donkere materie: $\\rho_{DM} = 2{,}4 \\cdot 10^{-27}$ kg/m$^3$\n• de dichtheid van normale materie: $\\rho_B = 0{,}5 \\cdot 10^{-27}$ kg/m$^3$\nWat is dan de verhouding tussen de dichtheid van donkere energie op het ogenblik van de emissie van de kosmische achtergrondstraling, en de huidige dichtheid van donkere energie?\n\na) 0,432.\nb) 2,31.\nc) 1.\nd) 2,5.\ne) 0,5.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "problem": "**Stars**\n\nFor the questions below the following constants may be used:\n• Boltzmann constant: $k = 1.38 \\times 10^{-23}$ J/K\n• Speed of light: $c = 299\\,792\\,458$ m/s\n• Gravitational constant: $G = 6.67 \\times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$\n• Solar mass: $M_{\\rm Sun} = 1.9891 \\times 10^{30}$ kg\n• Mass of the Earth: $M_{\\rm Earth} = 5.972 \\times 10^{24}$ kg\nCalculated masses must always be expressed in the unit solar mass.\n\n**Question 1: hydrogen fusion (converting mass into energy).**\na) Describe the proton–proton chain that is responsible for the greater part of the energy production in the Sun.\nb) What is the mass fraction that is converted into energy in this chain?\nc) In which form is this energy released?\nd) How much hydrogen is converted into helium in the Sun every second? For this start from the datum that the luminosity of the Sun is $3.8 \\times 10^{26}$ W.\ne) How many times per second does the fusion reaction of hydrogen into helium take place in the Sun?\n\n**Question 2: the ideal gas law (pressure in the Sun).**\nThe pressure in the Sun, which ensures that it does not collapse completely under the influence of gravitational forces, arises from the thermal motion of the gas particles in the Sun. The pressure exerted by this gas can be described by the ideal gas law, which describes the relation between the pressure of a gas and the temperature and particle density of the gas:\n$$P = nkT$$\nHere $P$ represents the pressure of the gas, $n$ the particle density (for example in particles per cubic centimetre) and $T$ the temperature (in kelvin).\na) The core of the Sun consists of about $10^{26}$ particles per cubic centimetre and has a temperature of 15 million kelvin. Compare the gas pressure in the core of the Sun with the gas pressure of the Earth's atmosphere at sea level, where there are about $2.4 \\times 10^{19}$ particles per cubic centimetre at a temperature of 300 kelvin.\nb) How would the pressure in the core of the Sun change if all the hydrogen in the core had been converted into helium, assuming that this happens without a change of volume or of temperature in the core? Use your answer to explain what will really happen if the core can shrink and heat up. (Assume that the core of the Sun initially consists only of hydrogen that is completely ionised, and ends with only ionised helium. Take into account that the core of the Sun is electrically neutral.)\n\n**Question 3: gravity versus pressure.**\nA gas cloud can collapse into a star if the inward force caused by gravitation is greater than the outward force caused by the thermal pressure. For this, a minimum mass of the cloud can be calculated at which the two forces will be equal. This mass is given by:\n$$M_{\\rm balance} = 18 \\cdot M_{\\rm Sun} \\cdot \\sqrt{\\frac{T^3}{n}}$$\nwhere $T$ represents the temperature (in kelvin) and $n$ the particle density (in particles per cubic centimetre).\na) A typical molecular cloud has a temperature of 30 K and a mean density of 300 particles per cubic centimetre. What is the minimum mass that the cloud must have for a star to be able to form?\nb) As a gas cloud collapses, the density will increase. The temperature, on the other hand, can remain considerably low as long as the cloud can emit enough thermal energy, generated by the gravitational contraction of the cloud, in the form of radiation. Suppose that the density of a cloud reaches 300 000 particles per cubic centimetre, but that it still has a temperature of 30 K. What mass is then needed for star formation to go ahead?\nc) Compare the mass you obtained in questions (a) and (b) with the mass of an average star. What can you conclude from this about star formation?\n\n**Question 4: Schwarzschild radius.**\na) Explain what the Schwarzschild radius $R_s$ of a black hole is and show that it can be written as:\n$$R_s = \\frac{2GM}{c^2}$$\nb) What is the Schwarzschild radius of a black hole with a mass of $10\\,M_{\\rm Sun}$?\nc) Black holes observed in the present Universe always have a mass that exceeds the neutron star limit; this limit is approximately equal to three solar masses. Stephen Hawking and others, however, speculate that much less heavy mini black holes could have been formed during the Big Bang. Suppose that such a mini black hole had the mass of the Earth; how large would it then be?\nd) What would be the effect on the orbit of the Earth if the Sun were replaced by a black hole of the same mass?",
+     "paper_label": "First round",
+     "problem_orig": "**Sterren**\n\nVoor onderstaande vragen mag gebruikgemaakt worden van volgende constanten:\n• Boltzmann constante: $k = 1{,}38 \\times 10^{-23}$ J/K\n• Lichtsnelheid: $c = 299\\,792\\,458$ m/s\n• Gravitationele constante: $G = 6{,}67 \\times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$\n• Zonsmassa: $M_{\\rm zon} = 1{,}9891 \\times 10^{30}$ kg\n• Massa aarde: $M_{\\rm aarde} = 5{,}972 \\times 10^{24}$ kg\nBerekende massa’s dienen steeds uitgedrukt te worden in de eenheid zonsmassa.\n\n**Vraag 1: waterstoffusie (omzetten van massa naar energie).**\na) Beschrijf de proton-proton ketting die zorgt voor het merendeel van de energieproductie in de Zon.\nb) Wat is de massafractie die in energie omgezet wordt in deze keten.\nc) In welke vorm komt deze energie vrij?\nd) Hoeveel waterstof wordt er iedere seconde naar helium omgezet in de Zon? Vertrek hiervoor van het gegeven dat de lichtkracht van de Zon $3{,}8 \\times 10^{26}$ W is.\ne) Hoeveel keer per seconde gebeurt de fusiereactie van waterstof in helium in de Zon?\n\n**Vraag 2: de ideale gaswet (druk in de Zon).**\nDe druk in de Zon die ervoor zorgt dat deze niet volledig ineenstort onder de invloed van gravitatiekrachten, komt voort uit de thermische beweging van de gasdeeltjes in de Zon. De druk die dit gas uitoefent, kan beschreven worden door de ideale gaswet die de relatie tussen de druk van een gas en de temperatuur en deeltjesdichtheid van het gas beschrijft:\n$$P = nkT$$\nHierin stelt $P$ de druk van het gas voor, $n$ de deeltjesdichtheid (bijvoorbeeld in deeltjes per kubieke centimeter) en $T$ de temperatuur (in kelvin).\na) De kern van de Zon bestaat uit ongeveer $10^{26}$ deeltjes per kubieke centimeter en heeft een temperatuur van 15 miljoen kelvin. Vergelijk de gasdruk in de kern van de Zon met de gasdruk van de aardse atmosfeer op zeeniveau, waar zich ongeveer $2{,}4 \\times 10^{19}$ deeltjes per kubieke centimeter bevinden op een temperatuur van 300 kelvin.\nb) Hoe zou de druk in de kern van de Zon veranderen als alle waterstof in de kern omgezet is in helium, ervan uitgaande dat dit gebeurt zonder volumeverandering of temperatuursverandering in de kern? Gebruik uw antwoord om uit te leggen wat er werkelijk zal gebeuren als de kern kan verkleinen en opwarmen. (Ga ervan uit dat de kern van de Zon initieel enkel uit waterstof bestaat dat volledig geïoniseerd is, en eindigt met enkel geïoniseerd helium. Hou er rekening mee dat de kern van de Zon elektrisch neutraal is.)\n\n**Vraag 3: zwaartekracht versus druk.**\nEen gaswolk kan ineenstorten tot een ster als de inwaartse kracht veroorzaakt door gravitatie groter is dan de uitwaartse kracht die veroorzaakt wordt door de thermische druk. Hiervoor kan een minimummassa van de wolk berekend worden waarbij beide krachten even groot zullen zijn. Deze massa wordt gegeven door:\n$$M_{\\rm balans} = 18 \\cdot M_{\\rm zon} \\cdot \\sqrt{\\frac{T^3}{n}}$$\nwaarin $T$ de temperatuur (in kelvin) voorstelt en $n$ de deeltjesdichtheid (in deeltjes per kubieke centimeter).\na) Een typische moleculaire wolk heeft een temperatuur van 30 K en een gemiddelde dichtheid van 300 deeltjes per kubieke centimeter. Wat is de minimale massa die de wolk moet hebben zodat er een ster kan gevormd worden?\nb) Naarmate een gaswolk instort, zal de dichtheid toenemen. De temperatuur daarentegen kan aanzienlijk laag blijven zolang de wolk genoeg thermische energie, gegenereerd door de gravitationele samentrekking van de wolk, in de vorm van straling kan uitzenden. Veronderstel dat de dichtheid van een wolk een dichtheid van 300 000 deeltjes per kubieke centimeter bereikt, maar nog steeds een temperatuur van 30 K heeft. Welke massa is dan nodig om de stervorming te laten doorgaan?\nc) Vergelijk de massa die je in vraag (a) en (b) bekomen hebt met de massa van een gemiddelde ster. Wat kan je hieruit besluiten over stervorming?\n\n**Vraag 4: Schwarzschildstraal.**\na) Leg uit wat de Schwarzschildstraal $R_s$ van een zwart gat is en toon aan dat deze geschreven kan worden als:\n$$R_s = \\frac{2GM}{c^2}$$\nb) Wat is de Schwarzschildstraal van een zwart gat met een massa van $10\\,M_{\\rm zon}$?\nc) Zwarte gaten die waargenomen worden in het huidige heelal hebben steeds een massa die de neutronenster limiet overschrijdt; deze limiet is ongeveer gelijk aan drie zonsmassa’s. Stephen Hawking en anderen speculeren echter dat veel minder zware mini-zwarte gaten gevormd konden worden tijdens de Big Bang. Veronderstel dat zo’n mini zwart gat de massa van de Aarde zou hebben, hoe groot zou het dan zijn?\nd) Wat zou het effect zijn op de baan van de Aarde als de Zon vervangen zou worden door een zwart gat met eenzelfde massa?",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "problem": "**Exoplanets**\n\nIn 1995 the first real exoplanet was discovered, around the star 51 Pegasi. This discovery was made by studying the spectrum of the parent star and deriving from it small changes in the radial velocity of the star (as a result of the motion of the planet and the star around their common centre of mass). The planet turned out to describe a practically circular orbit with a period of 4.23 days. This detection method thus uses the radial velocity and is based on the Doppler effect. The first figure shows the variation of the radial velocity of 51 Pegasi.\n\n**Question 1.**\na) The second figure (not to scale) shows schematically the position of the star 51 Pegasi with respect to the centre of mass of the star–planet system (derived from the variation of the radial velocity as shown in the first figure). Indicate in the boxes with which point in the variation of the radial velocity (A, B, C, D) each position corresponds, and explain your choice clearly! It may be assumed that the star moves clockwise.\nb) On the basis of the first figure, determine the speed of the star around the centre of mass of the star–planet system. Also give an estimate of the error made.\n\n**Question 2.**\na) The star 51 Pegasi has a mass comparable to that of our Sun. Now estimate the distance of the planet found from the star 51 Pegasi (expressed in astronomical units). It may be supposed that the mass of the planet is negligible compared with that of the star.\nb) Estimate the mass of the exoplanet found, expressed in terms of the mass of Jupiter ($M_J = 1.9 \\cdot 10^{27}$ kg).\nc) Explain why the estimate just found is a lower limit for the real mass of the exoplanet.\n\n**Question 3.** Now no longer suppose that the mass of the planet is negligible compared with that of the star 51 Pegasi. Then calculate the mass of the exoplanet (expressed in Jupiter masses). Tip: use can be made of an expression that gives the ratio of the radii of the orbits of the planet ($r_{\\rm planet}$) and of the star ($r_{\\rm star}$) around the common centre of mass ($r_{\\rm planet}/r_{\\rm star}$).\n\n[In the figures: Radiële snelheid = radial velocity, Fase = phase, Richting van de waarnemer = direction of the observer, Massacentrum = centre of mass.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-32-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-32-2.png",
+     "paper_label": "First round",
+     "problem_orig": "**Exoplaneten**\n\nIn 1995 werd de eerste echte exoplaneet ontdekt, rond de ster 51 Pegasi. Deze ontdekking gebeurde door het spectrum van de moederster te bestuderen en daaruit kleine veranderingen in de radiële snelheid van de ster af te leiden (ten gevolge van de beweging van de planeet en de ster rond hun gemeenschappelijk massacentrum). De planeet bleek een vrijwel cirkelvormige baan te beschrijven met een periode van 4,23 dagen. Deze detectiemethode maakt dus gebruik van de radiële snelheid en is gebaseerd op het dopplereffect. De eerste figuur geeft het verloop van de radiële snelheid van 51 Pegasi weer.\n\n**Vraag 1.**\na) De tweede figuur (niet op schaal) geeft schematisch de positie weer van de ster 51 Pegasi ten opzichte van het massacentrum van het systeem ster – planeet (afgeleid uit het verloop van de radiële snelheid zoals weergegeven in de eerste figuur). Geef in de vakjes aan met welk punt in het verloop van de radiële snelheid (A, B, C, D) elke positie correspondeert, en leg je keuze duidelijk uit! Daarbij mag aangenomen worden dat de ster in wijzerzin beweegt.\nb) Bepaal op basis van de eerste figuur de snelheid van de ster rond het massacentrum van het systeem ster – planeet. Geef eveneens een schatting van de gemaakte fout.\n\n**Vraag 2.**\na) De ster 51 Pegasi heeft een massa die vergelijkbaar is met die van onze zon. Schat nu de afstand van de gevonden planeet tot de ster 51 Pegasi (uitgedrukt in astronomische eenheden). Daarbij mag verondersteld worden dat de massa van de planeet verwaarlooswaar is ten opzichte van die van de ster.\nb) Schat de massa van de gevonden exoplaneet, uitgedrukt in termen van de massa van Jupiter ($M_J = 1{,}9 \\cdot 10^{27}$ kg).\nc) Leg uit waarom de zopas gevonden schatting een ondergrens is voor de echte massa van de exoplaneet.\n\n**Vraag 3.** Veronderstel nu niet langer dat de massa van de planeet verwaarlooswaar is ten opzichte van die van de ster 51 Pegasi. Bereken dan de massa van de exoplaneet (uitgedrukt in Jupitermassa’s). Tip: er kan gebruikgemaakt worden van een uitdrukking die de verhouding van de stralen van de banen van de planeet ($r_{\\rm planeet}$) en van de ster ($r_{\\rm ster}$) rond het gemeenschappelijke massacentrum weergeeft ($r_{\\rm planeet}/r_{\\rm ster}$).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-32-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-32-2.png",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "problem": "**Galaxies**\n\nIn the world of galaxies many properties are related to one another. With the help of a few measurements one can already find out a great deal about a galaxy.\n\n**Question 1.** There is, for example, the Tully–Fisher relation for spiral galaxies, which gives the relation between luminosity and rotation speed:\n$$L = 3.9 \\cdot V_{rot}^4$$\nin the K band, with $V_{rot}$ in km/s and $L$ expressed in units of the luminosity of the Sun.\na) Explain what $L$ and $V_{rot}$ are.\nb) Explain why $L$ and $V_{rot}$ are related to each other.\n\n**Question 2.** For a spiral galaxy measurements were made in the near infrared (K band) and in the radio region (21 cm line). The galaxy turns out to have an apparent magnitude of 16.7. From the 21 cm line we derive that it rotates at a speed of 150 km/s.\na) Use the Tully–Fisher relation to determine the distance to this galaxy.\nb) Verify this distance with the help of Hubble's law. From the 21 cm line it turns out that the galaxy is moving away from us with a speed of 6790 km/s.\n\n**Question 3.** The counterpart for elliptical galaxies is the Faber–Jackson relation, where the luminosity can be determined from the central velocity dispersion $\\sigma$:\n$$L = 2 \\cdot 10^{10}\\left(\\frac{\\sigma}{200}\\right)^4$$\nin the V band, with $\\sigma$ in km/s and $L$ expressed in units of the luminosity of the Sun.\na) Suppose that the previous observation was not of a spiral galaxy, but of an elliptical galaxy with the same luminosity. What would then be the velocity dispersion $\\sigma$?\nb) Explain the concept of velocity dispersion.\nc) What is the stellar mass of this object? State your source for the K-band mass–luminosity ratio.",
+     "paper_label": "First round",
+     "problem_orig": "**Sterrenstelsels**\n\nIn de wereld van sterrenstelsels staan vele eigenschappen met elkaar in verband. Aan de hand van enkele metingen kan men al veel te weten komen over een sterrenstelsel.\n\n**Vraag 1.** Zo is er bijvoorbeeld de Tully-Fisher relatie voor spiraalstelsels, die het verband tussen lichtkracht en rotatiesnelheid geeft:\n$$L = 3{,}9 \\cdot V_{rot}^4$$\nin de K-band, met $V_{rot}$ in km/s en $L$ uitgedrukt in eenheden van lichtkracht van de Zon.\na) Leg uit wat $L$ en $V_{rot}$ zijn.\nb) Leg uit waarom $L$ en $V_{rot}$ met elkaar in verband staan.\n\n**Vraag 2.** Voor een spiraalstelsel werden metingen gedaan in het nabije infrarood (K-band) en in het radiogebied (21 cm lijn). Het sterrenstelsel blijkt een schijnbare magnitude te hebben van 16,7. Uit de 21 cm lijn leiden we af dat het roteert aan een snelheid van 150 km/s.\na) Gebruik de Tully-Fisher relatie om de afstand tot dit sterrenstelsel te bepalen.\nb) Verifieer deze afstand aan de hand van de wet van Hubble. Uit de 21 cm lijn blijkt dat het sterrenstelsel van ons weg beweegt met een snelheid van 6790 km/s.\n\n**Vraag 3.** De tegenhanger voor ellipsvormige sterrenstelsels is de Faber-Jackson relatie, waar de lichtkracht kan bepaald worden aan de hand van de centrale snelheidsdispersie $\\sigma$:\n$$L = 2 \\cdot 10^{10}\\left(\\frac{\\sigma}{200}\\right)^4$$\nin de V band, met $\\sigma$ in km/s en $L$ uitgedrukt in eenheden van de lichtkracht van de Zon.\na) Stel dat de vorige observatie geen spiraalstelsel was, maar een ellipsvormig stelsel met dezelfde lichtkracht. Wat zou dan de snelheidsdispersie $\\sigma$ zijn?\nb) Leg het begrip snelheidsdispersie uit.\nc) Wat is de stellaire massa van dit object? Vermeld je bron voor de K-band massa-lichtkracht verhouding.",
+     "orig_lang": "nl"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "problem": "**Gravitational waves**\n\nOn 14 September 2015 gravitational waves could be observed directly for the first time. This was done with the two LIGO detectors in Hanford and Livingston (USA). The observed signal is shown in the figure.\nFor this problem we shall suppose that this signal is caused by a small test mass $m$ describing an orbit around a much larger mass $M$ (i.e. $m \\ll M$). In doing so we shall look at various models for the nature of the central mass.\n\nBy emitting gravitational waves the test mass $m$ loses energy. As a result the orbit becomes smaller, until the test mass finally ends up on the surface of the larger object or, in the case of a black hole, on the innermost stable circular orbit (ISCO); for the radius $R_{\\rm ISCO}$ of this orbit it holds that $R_{\\rm ISCO} = 3R_{\\rm S}$, where $R_{\\rm S}$ represents the Schwarzschild radius of the black hole. That is the moment of the so-called merger or collision (marked 'epoch of merger' in the figure). It is also the moment at which the amplitude of the gravitational wave is maximal, and the frequency too is then maximal (and is always twice the orbital frequency; the latter is the number of revolutions per unit time).\nWe shall concentrate here on the gravitational waves at the moment just before the collision, assuming that Kepler's laws still hold then. After the collision the shape of the signal changes drastically.\n\n**Question 1.**\na) Consider the signal of the gravitational waves in the figure and estimate the period $T_0$ of the wave just before the merger.\nb) From this calculate the frequency $f_0$ of the wave just before the collision.\n\n**Question 2.** For stars on the main sequence in the Hertzsprung–Russell diagram the radius $R_{MS}$ and the mass $M_{MS}$ of a star are related by a power law:\n$$R_{MS} \\sim (M_{MS})^{\\alpha}$$\nHere\n$\\alpha = 0.8$ for $M_{MS} > 1\\,M_\\odot$\n$\\alpha = 1.0$ for $0.08\\,M_\\odot \\leq M_{MS} \\leq 1\\,M_\\odot$\na) Suppose that the central object were a main-sequence star. Then set up an expression for the maximum frequency $f_{MS}$ of the gravitational waves, as a function of the mass ($M_{MS}/M_\\odot$) of the central star and as a function of $\\alpha$. Tip: as already mentioned above, the frequency $f_{grav}$ of the gravitational wave is maximal at the moment just before the collision, and it is twice the orbital frequency $f_{orb}$ of the test object ($f_{grav} = 2 f_{orb}$).\nb) Use this result to determine the value of $\\alpha$ that will give rise to the maximum possible frequency of the gravitational waves $f_{MS,max}$ for any main-sequence star whatsoever.\nc) Also calculate this maximum possible frequency of the gravitational waves $f_{MS,max}$.\n\n**Question 3.**\na) White dwarfs have a mass that can never be higher than $1.44\\,M_\\odot$ (the so-called Chandrasekhar limit). For white dwarfs the following relation holds between the mass and the radius:\n$$R_{WD} \\sim (M_{WD})^{-\\frac13}$$\nThe radius of a white dwarf with the same mass as our Sun is about 6000 km. Calculate the highest possible frequency $f_{WD,max}$ of the emitted gravitational waves in the case that the test mass described an orbit around a white dwarf.\nb) Neutron stars are very compact objects with masses between 1 and 3 solar masses, and with radii between 10 and 15 km. Now determine the interval of frequencies (thus $f_{NS,min}$ and $f_{NS,max}$) of the emitted gravitational waves in the case that the test mass described an orbit very close to a neutron star.\nc) If the central mass were a black hole, the innermost stable circular orbit of a test object has radius $R_{\\rm ISCO}$ with $R_{\\rm ISCO} = 3R_{\\rm S}$, where $R_{\\rm S}$ represents the Schwarzschild radius of the black hole. Calculate the frequency $f_{BH}$ of the emitted gravitational waves in the case that the test mass described an orbit around a black hole, as a function of the mass ($M_{BH}/M_\\odot$) of the black hole.\n\n**Question 4.**\na) Above (question 1) the frequency $f_0$ of the gravitational wave just before the collision was already determined. On the basis of the results of the previous questions (question 2 and question 3), which kinds of objects then do or do not qualify as the central object (main-sequence star, white dwarf, neutron star, black hole) in the collision that gave rise to the gravitational wave observed on 14 September 2015?\nb) Make an estimate of the mass $M_{obj}$ of this central object (expressed in $M_\\odot$).\n\n**Question 5.** It has been calculated that in the event that gave rise to the gravitational wave observed on 14 September 2015 about 3 times the mass of the Sun was converted into energy. It is claimed that this corresponded to the joint energy production of all the stars in the Universe during the 0.2 seconds that the event lasted. Clarify this claim in a quantitative way, with the help of realistic estimates and assumptions.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-34-1.png",
+     "paper_label": "First round",
+     "problem_orig": "**Gravitatiegolven**\n\nOp 14 september 2015 konden zwaartekrachtgolven voor het eerst rechtstreeks waargenomen worden. Dat gebeurde met de twee LIGO-detectoren in Hanford en Livingston (USA). Het waargenomen signaal wordt getoond in de figuur.\nVoor deze opgave zullen we veronderstellen dat dit signaal veroorzaakt wordt door een kleine testmassa $m$ die een baan beschrijft rond een veel grotere massa $M$ (i.e. $m \\ll M$). Daarbij zullen we verschillende modellen bekijken voor de aard van de centrale massa.\n\nDoor het uitzenden van gravitatiegolven verliest de testmassa $m$ energie. Hierdoor wordt de baan kleiner, tot de testmassa uiteindelijk op het oppervlak van het groter object terechtkomt, of in het geval van een zwart gat op de binnenste stabiele cirkelvormige baan (innermost stable circular orbit of ISCO); voor de straal $R_{\\rm ISCO}$ van deze baan geldt dat $R_{\\rm ISCO} = 3R_{\\rm S}$ waarbij $R_{\\rm S}$ de Schwarzschild straal van het zwart gat voorstelt. Dat is het ogenblik van de zogenoemde vermenging of botsing (aangeduid met ‘epoch of merger’ op de figuur). Dat is ook het moment waarop de amplitude van de gravitatiegolf maximaal is, en ook de frequentie is dan maximaal (en is steeds dubbel zo groot als de baanfrequentie; deze laatste is het aantal omlopen per tijdseenheid).\nWe zullen ons hier toespitsen op de gravitatiegolven op het ogenblik vlak voor de botsing, waarbij we er van uitgaan dat de wetten van Kepler dan nog gelden. Na de botsing verandert de vorm van het signaal drastisch.\n\n**Vraag 1.**\na) Beschouw het signaal van de gravitatiegolven in de figuur en schat de periode $T_0$ van de golf vlak voor de vermenging.\nb) Bereken hieruit de frequentie $f_0$ van de golf vlak voor de botsing.\n\n**Vraag 2.** Voor sterren op de hoofdreeks in het Hertzsprung-Russell-diagram staan de straal $R_{MS}$ en de massa $M_{MS}$ van een ster met elkaar in verband via een machtwet:\n$$R_{MS} \\sim (M_{MS})^{\\alpha}$$\nHierbij geldt\n$\\alpha = 0{,}8$ voor $M_{MS} > 1\\,M_\\odot$\n$\\alpha = 1{,}0$ voor $0{,}08\\,M_\\odot \\leq M_{MS} \\leq 1\\,M_\\odot$\na) Veronderstel dat het centrale object een hoofdreeksster zou zijn. Stel dan een uitdrukking op voor de maximale frequentie $f_{MS}$ van de gravitatiegolven, in functie van de massa ($M_{MS}/M_\\odot$) van de centrale ster en in functie van α. Tip: zoals hoger reeds vermeld is de frequentie $f_{grav}$ van de gravitatiegolf maximaal op het ogenblik net voor de botsing, en is deze dubbel zo groot als de baanfrequentie $f_{baan}$ van het testobject ($f_{grav} = 2 f_{baan}$).\nb) Gebruik dit resultaat om de waarde van α te bepalen die aanleiding zal geven tot de maximaal mogelijke frequentie van de gravitatiegolven $f_{MS,max}$ voor om het even welke hoofdreeksster.\nc) Bereken ook deze maximaal mogelijke frequentie van de gravitatiegolven $f_{MS,max}$.\n\n**Vraag 3.**\na) Witte dwergen hebben een massa die nooit hoger kan zijn dan 1,44 $M_\\odot$ (de zogenoemde Chandrasekhar limiet). Voor witte dwergen geldt volgende relatie tussen de massa en de straal:\n$$R_{WD} \\sim (M_{WD})^{-\\frac13}$$\nDe straal van een witte dwerg met dezelfde massa als onze Zon bedraagt ongeveer 6000 km. Bereken de hoogst mogelijke frequentie $f_{WD,max}$ van de uitgezonden gravitatiegolven in het geval de testmassa een baan zou beschrijven rond een witte dwerg.\nb) Neutronensterren zijn zeer compacte objecten met massa’s tussen 1 en 3 zonsmassa’s, en met stralen tussen 10 en 15 km. Bepaal nu het interval van frequenties (dus $f_{NS,min}$ en $f_{NS,max}$) van de uitgezonden gravitatiegolven in het geval de testmassa een baan zou beschrijven zeer dicht bij een neutronenster.\nc) In het geval de centrale massa een zwart gat zou zijn, heeft de binnenste stabiele cirkelvormige baan van een testobject straal $R_{\\rm ISCO}$ met $R_{\\rm ISCO} = 3R_{\\rm S}$ waarbij $R_{\\rm S}$ de Schwarzschild straal van het zwart gat voorstelt. Bereken de frequentie $f_{ZG}$ van de uitgezonden gravitatiegolven in het geval de testmassa een baan zou beschrijven rond een zwart gat, in functie van de massa ($M_{ZG}/M_\\odot$) van het zwart gat.\n\n**Vraag 4.**\na) Hiervoor (vraag 1) werd reeds de frequentie $f_0$ van de gravitatiegolf vlak voor de botsing bepaald. Op basis van de resultaten van de vorige vragen (vraag 2 en vraag 3), welk soort objecten komen dan al dan niet in aanmerking als centraal object (hoofdreeksster, witte dwerg, neutronenster, zwart gat) bij de botsing die aanleiding heeft gegeven tot de waargenomen gravitatiegolf op 14 september 2015?\nb) Maak een schatting voor de massa $M_{obj}$ van dit centrale object (uitgedrukt in $M_\\odot$).\n\n**Vraag 5.** Men heeft berekend dat bij de gebeurtenis die aanleiding heeft gegeven tot de gravitatiegolf die is waargenomen op 14 september 2015 ongeveer 3 keer de massa van de Zon is omgezet in energie. Er wordt beweerd dat dit overeenkwam met de gezamenlijke energieproductie van alle sterren in het heelal gedurende de 0,2 seconden die de gebeurtenis heeft geduurd. Verduidelijk deze bewering op kwantitatieve wijze, aan de hand van realistische schattingen en aannames.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/vso-2017-34-1.png",
+     "orig_lang": "nl"
+    }
+   ]
+  },
+  {
    "year": 2018,
    "problems": [
     {
