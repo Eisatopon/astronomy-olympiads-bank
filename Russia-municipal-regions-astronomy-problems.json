@@ -1453,6 +1453,190 @@
      "paper_label": "Moscow region, municipal stage (grade 11)",
      "problem_orig": "**Телескоп**\nАстроном любитель проводит наблюдения в одном из лучших мест для астрономических наблюдений, в Кавказкой горной обсерватории МГУ (КГО МГУ), где размер изображений звезд составляет $0.4''$, проводит наблюдения с телескопом диаметром 200 мм и фокусом 1 м, имеет окуляры с фокусом 6 и 20 мм. Длина волны видимого света составляет $\\lambda = 550$ нм. Считая предельное разрешение глаза составляет $1'$. Разрешение телескопа для видимого диапазона длинн волн можно определить по формуле:\n$$\\theta = 1.22 \\cdot \\frac{206265'' \\cdot \\lambda}{D_T},$$\nгде $\\theta$ – угол, который разрешает телескоп в угловых секундах, $\\lambda$ – длина волны наблюдаемого излучения, $D_T$ – диаметр объектива телескопа. Угловое увеличение телескопа можно определить из:\n$$\\Gamma = \\frac{F_T}{f_o} \\iff \\alpha_{\\text{в окуляре}} = \\Gamma \\cdot \\alpha_{\\text{на небе}},$$\nгде $F_T$ – фокус объектива телескопа, $f_o$ – фокус окуляра телескопа, $\\alpha_{\\text{в окуляре}}$ – видимый угловой размер в окуляре, $\\alpha_{\\text{на небе}}$ – видимый угловой размер на небе. При каком максимальном диаметре объектива влияние атмосферы размывает теоретический предел разрешения телескопа? Определите увеличение телескопа для каждого окуляра. Определите с каким окуляром размытие звезд будет заметно для данного телескопа, а с каким нет?",
      "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 1,
+     "problem": "Find the constellations familiar to you in the fragment of a star map offered and name them. Describe interesting objects in these constellations.\nFig. A fragment of a map of the starry sky.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-7-8-1-1.png",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Найдите на предлагаемом фрагменте звездной карты знакомые вам созвездия, назовите их. Опишите интересные объекты в этих созвездиях.\nРис. Фрагмент карты звездного неба.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-7-8-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 2,
+     "problem": "In which two cases does the altitude of a celestial body above the horizon not change during a day? Draw a diagram of the diurnal motion of the stars in these cases.",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "В каких двух случаях высота светила над горизонтом в течение суток не меняется? Нарисовать схему суточного движения звезд в этих случаях.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 3,
+     "problem": "Which edge of the solar disc, the eastern or the western, is the first to come into contact with the Moon during an eclipse of the Sun? And during a lunar eclipse?",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Какой край солнечного диска, восточный или западный, первый соприкасается с Луной при затмении Солнца? А при лунном затмении?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 4,
+     "problem": "1) Express in angular measure the quantities measured on the time scale: 13 h 20 min; 20 h 50 min; 8 h 15 min 11 s.\n2) Express in hours, minutes and seconds of time the astronomical coordinates (right ascensions) measured in angular measure: $284^\\circ 15' 17''$; $17^\\circ 57' 1''$; $91^\\circ 13' 59''$.",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "1) Выразите в угловой мере величины, измеренные во временной шкале: 13 час 20 мин; 20 час 50 мин; 8 час 15 мин 11 сек.\n2) Выразите в часах, минутах и секундах времени астрономические координаты (прямые восхождения), измеренные в угловой мере: $284^\\circ 15' 17''$; $17^\\circ 57' 1''$; $91^\\circ 13' 59''$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 5,
+     "problem": "If the Earth had a satellite with a period of revolution of 8 lunar months, what would the distance to it be?",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Если бы у Земли был спутник с периодом обращения в 8 лунных месяцев, каково было бы расстояние до него?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 6,
+     "problem": "What will change if the plane of the ecliptic coincides with the plane of the equator?",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Что изменится, если плоскость эклиптики будет совпадать с плоскостью экватора?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 1,
+     "problem": "Find the constellations familiar to you in the fragment of a star map offered, name them and outline them with lines. Describe interesting objects in these constellations.\nFig. A fragment of a map of the starry sky\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-9-1-1.png",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Найдите на предлагаемом фрагменте звездной карты знакомые вам созвездия, назовите их, обведите их линиями. Опишите интересные объекты в этих созвездиях.\nРис. Фрагмент карты звездного неба\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-9-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 2,
+     "problem": "The parallax of the Sun is measured from the surface of the Moon. Within what limits can its parallax vary for observations at different times of the Earth's year and at different positions of the Moon in its orbit?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "С поверхности Луны измеряется параллакс Солнца. В каких пределах может изменяться его параллакс при наблюдениях в разное время года Земли и при разных положениях Луны на своей орбите?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 3,
+     "problem": "Can a star be covered with the head of a match held at a distance of about 50 cm? Look with one eye only. Why? Explain the effect observed. Make a drawing. Take the diameter of the pupil of the human eye to be 6 mm and the size of the match head to be 2 mm.",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Можно ли головкой спички, держа ее на расстоянии около 50 см, закрыть звезду? Смотреть только одним глазом. Почему? Объяснить наблюдаемый эффект. Сделать чертеж. Считать диаметр зрачка человеческого глаза равным 6 мм, а размер головки спички 2 мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 4,
+     "problem": "What phases does the Earth show in the lunar sky? And in the Martian sky?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Какие фазы показывает Земля на лунном небе? А на марсианском?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 5,
+     "problem": "At noon the length of the shadow of a vertical rod was equal to its height. Calculate the geographical latitude of the place and state the approximate date of the observation, knowing that it was made in spring. (The declination of the Sun is $\\delta = +14^\\circ 47'$.) A graph of the change of the Sun's coordinates is attached.\nFig. Graph of the change of the Sun's coordinates.\n[In the figure: vertical axis – declination of the Sun $\\delta$, degrees; horizontal axis – right ascension $\\alpha$, hours; the dates are written as day.month.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-9-5-1.png",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "В полдень длина тени вертикального стержня была равна его высоте. Вычислите географическую широту места и укажите примерную дату наблюдения, зная, что оно производилось весной. (Склонение Солнца $\\delta = +14^\\circ 47'$.) График изменения координат Солнца прилагается.\nРис. График изменения координат Солнца.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-9-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 6,
+     "problem": "How would the seasons and the alternation of day and night change, qualitatively, if the eccentricity of the Earth's orbit increased to 0.5 while the period of revolution and the inclination of the Earth's orbit to the plane of the ecliptic were preserved?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Как изменились бы, качественно, времена года и смена дня и ночи, если бы эксцентриситет земной орбиты увеличился до 0,5 при сохранении периода обращения и наклона Земной орбиты к плоскости эклиптики?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 1,
+     "problem": "About 1100 years BC Chinese astronomers established that on the day of the summer solstice the altitude of the Sun at noon was $h_1 = 79^\\circ 07'$ (south of the zenith), and on the day of the winter solstice $h_2 = 31^\\circ 19'$. Calculate the geographical latitude $\\varphi$ of the point of observation and the angle $\\varepsilon$ of the inclination of the ecliptic to the equator at that time.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Около 1100 лет до нашей эры китайскими астрономами было установлено, что в день летнего солнцестояния высота Солнца в полдень равнялась $h_1 = 79^\\circ 07'$ (к югу от зенита), а в день зимнего солнцестояния $h_2 = 31^\\circ 19'$. Вычислите географическую широту $\\varphi$ пункта наблюдения и угол $\\varepsilon$, бывшего тогда наклона эклиптики к экватору.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 2,
+     "problem": "For future cosmonauts on Mars the Earth is now a morning, now an evening luminary, periodically passing now superior conjunction (behind the Sun), now inferior conjunction (in front of the Sun), like Venus for the Earth. Why does this happen? At what intervals of time will the Earth pass conjunction? The sidereal period of revolution of Mars is 687 days.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Земля для будущих космонавтов на Марсе является то утренним, то вечерним светилом, периодически проходя то верхнее соединение (за Солнцем), то нижнее соединение (перед Солнцем) подобно Венере для Земли. Почему это так происходит? Через какие промежутки времени Земля будет проходить соединение? Сидерический период обращения Марса равен 687 дней.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 3,
+     "problem": "The masses of the Earth and the Moon are in the ratio $81 : 1$, and their radii in the ratio $1 : 0.27$. What is the acceleration of free fall on the Moon?",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Массы Земли и Луны относятся как $81 : 1$, а их радиусы как $1 : 0.27$. Чему равно ускорение свободного падения на Луне?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 4,
+     "problem": "The Voyager 2 spacecraft, launched in 1977, is at present successfully continuing its flight outside the Solar System. It is now at a distance of about 130 AU, but it is possible to maintain communication with it. How many times less heat does the craft receive? What is the magnitude of the Sun as seen by the craft?",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Космический аппарат Вояджер-2, запущенный в 1977 году, в настоящее время успешно продолжает полет за пределами солнечной системы. Сейчас он удалился на расстояние около 130 а.е., однако с ним удается поддерживать связь. Во сколько раз меньше тепла получает аппарат? Какой звездной величины Солнце видит аппарат?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 5,
+     "problem": "Compare the ratios of the amounts of heat received per unit surface area in Moscow ($\\varphi = 55^\\circ 45'$) on the days of the summer and winter solstices and on the days when the Earth passes through perihelion (in winter) and through aphelion (in summer). How many times greater is the influence of the inclination of the Sun's rays than the influence of the change in the distance from the Sun?\nNote. The eccentricity of the Earth's orbit is $e = 0.017$.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Сравните отношения количеств теплоты, получаемых на единицу поверхности в Москве ($\\varphi = 55^\\circ 45'$) в дни летнего и зимнего солнцестояний и в дни прохождения Земли через перигелий (зимой) и через афелий (летом). Во сколько раз влияние наклона солнечных лучей больше влияния изменения расстояния от Солнца?\nПримечание. Эксцентриситет земной орбиты $e = 0.017$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 6,
+     "problem": "The slit of a spectrograph is set along the equatorial diameter of Saturn, as in the figure. In the spectrogram obtained, lines are visible, absorption bands obtained for different parts of Saturn and its rings. Explain the inclinations of the lines in different directions both for Saturn and for its rings.\nFig. A section of the spectrum of Saturn\n[In the figure: Щель – slit; Красный – red.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-10-6-1.png",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Щель спектрографа установлена по экваториальному диаметру Сатурна, как на рисунке. На полученной спектрограмме видны линии, полосы поглощения, полученные для разных участков Сатурна и его колец. Объясните наклоны линий в разные стороны и у Сатурна и у его колец.\nРис. Участок спектра Сатурна\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-10-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 1,
+     "problem": "As a result of an emergency, cosmonauts landed on 25 June in an unknown area. How can they determine **from the Sun** the geographical longitude and latitude of the place, if they still have a mechanical watch with hands running on Moscow time? The cosmonauts remember that the equation of time is close to zero at this time of the year. Solve the problem in general form, without reference to a particular time on the watch.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "В результате нештатной ситуации космонавты приземлились 25 июня в неизвестном районе. Как **по Солнцу** определить географическую долготу и широту места, если у них сохранились механические часы со стрелками, идущие по московскому времени? Космонавты помнят, что уравнение времени в это время года близко к нулю. Решить задачу в общем виде, без привязки к конкретному времени на часах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 2,
+     "problem": "Can an eagle make out from a height of 100 metres the silhouette of a mouse running on the ground? Take the diameter of the lens of the eagle's eye to be 3 mm, and the size of the mouse to be 10 cm.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Может ли орел с высоты 100 метров разглядеть силуэт бегающей по земле мыши? Принять диаметр хрусталика глаза орла равным 3 мм, а размер мыши — 10 см.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 3,
+     "problem": "The magnitude of the star Betelgeuse ($T = 3500$ K) increased by 0.1 mag. Spectral studies showed that a region with a temperature $T_1 = 3000$ K had appeared on its surface. What is the size of this spot (as a fraction of the area of the disc of Betelgeuse)?",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Звездная величина звезды Бетельгейзе ($T = 3500$ K) увеличилась на 0.1 зв вел. Спектральные исследования показали, что на ее поверхности возникла область с температурой $T_1 = 3000$ К. Каков размер этого пятна (в долях площади диска Бетельгейзе)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 4,
+     "problem": "The mean density of the matter of a red giant star is $\\rho = 1.5 \\cdot 10^{-7}$ g/cm$^3$. Estimate the minimum possible period of axial rotation of such a star.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Средняя плотность вещества звезды красного гиганта составляет $\\rho = 1.5 \\cdot 10^{-7}$ г/см$^3$. Оцените минимально возможный период осевого вращения такой звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 5,
+     "problem": "In a spectroscopic binary star a periodic shift of the spectral lines has been found, alternately to one side and to the other from the central position, as in the figure. The shift $+\\Delta\\lambda$ to the red region is greater than the shift $-\\Delta\\lambda$ to the blue one. Explain the cause of the shift of the spectral lines and the cause of the asymmetry of their shift.\nFig. The shift of the spectral lines in the spectrum of the star\n[In the figure: Фиолетовый – violet; Красный – red.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-11-5-1.png",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "У спектрально-двойной звезды выявлено периодическое смещение спектральных линий попеременно то в одну, то в другую сторону от центрального положения, как на рисунке. Причем смещение $+\\Delta\\lambda$ в красную область больше, чем смещение в синюю $-\\Delta\\lambda$. Объясните причину смещения спектральных линий и причину несимметричности их смещения.\nРис. Смещение спектральных линий в спектре звезды\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2021-11-5-1.png",
+     "orig_lang": "ru"
     }
    ]
   },
@@ -2529,6 +2713,174 @@
      "problem": "At the beginning of the astronomical exploration of the Solar System, in 1766, the German physicist J. Titius formulated a rule that approximately describes the distances of the planets from the Sun. In 1781, after the discovery of Uranus, the semi-major axis of whose orbit corresponded exactly to this rule, J. E. Bode suggested the possible existence of a fifth planet from the Sun between the orbits of Mars and Jupiter, at a distance of 2.8 AU from our star, which has not been discovered to this day. Instead of it an asteroid belt was formed; the asteroids could not \"stick together\" into a planet because of the influence of the gravity of massive Jupiter. What would be the period of revolution of this failed planet around the Sun in Earth years? 1 AU = 150 million km is the mean distance from the Earth to the Sun. The orbits of the planets may be considered to be circles lying in the same plane, with the centre at the Sun.",
      "paper_label": "Arkhangelsk region, municipal stage (grade 11)",
      "problem_orig": "В начале астрономического исследования Солнечной системы в 1766 г. немецким физиком И. Тициусом было сформулировано правило, приблизительно описывающее расстояния планет от Солнца. В 1781 г. после открытия Урана, большая полуось орбиты которого точно соответствовала этому правилу, И. Э. Боде предположил о возможности существования пятой от Солнца планеты между орбитами Марса и Юпитера на расстоянии 2,8 а. е. от нашего светила, которая и до сих пор не была обнаружена. Вместо неё образовался пояс астероидов, которые не смогли «слипнуться» в планету из-за влияния тяготения массивного Юпитера. Каков был бы период обращения этой несостоявшейся планеты вокруг Солнца в земных годах? 1 а. е. = 150 млн. км — среднее расстояние от Земли до Солнца. Орбиты планет можно считать окружностями, лежащими в одной плоскости, с центром в Солнце.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 1,
+     "problem": "Name the constellations and stars that you have recognised on the attached star map (Fig. 1).\nThink up yourself by what figure you would join the stars into a new constellation of your own.\nFig. 1. Star map.\n[In the figure the stars Вега (Vega), Денеб (Deneb) and Альтаир (Altair) are labelled.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2022-7-8-1-1.png",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Назови созвездия и звезды, которые узнал на прилагаемой звездной карте - Рис. 1.\nПридумай сам, какой фигурой объединил бы звезды в свое новое созвездие.\nРис. 1. Звездная карта.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2022-7-8-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 2,
+     "problem": "Help the Martians! Draw up for them a calendar whose months consist **only** of 30 and 31 days and determine the necessary frequency of leap years. The Martian day lasts 24 hours 39 min 35.2 s, the Martian sidereal year is 686.98 Earth days.",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Помоги марсианам! Составь для них календарь, месяцы которого состоят **только** из 30 и 31 дня и определи необходимую частоту високосных годов. Марсианские сутки длятся 24 часа 39 мин 35.2 сек, марсианский сидерический год - 686.98 земных суток.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 3,
+     "problem": "How much greater is the light-gathering capability [literally \"penetrating power\"] of the J. Webb telescope, which has 18 mirrors with a total area $S_W = 25.4$ m$^2$, compared with the Hubble telescope, the diameter of whose mirror is $D = 2.4$ m?",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Насколько больше проницающая способность телескопа Дж. Уэбба, имеющего 18 зеркал общей площадью $S_W = 25.4$ м$^2$ по сравнению с телескопом Хаббла, диаметр зеркала которого $D = 2.4$ м.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 4,
+     "problem": "Up to what maximum range $D$ can the human eye determine distance? The resolution of the eye is $p = 1$ arcminute, and the distance between the pupils is $B = 62$ mm.",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "До какой максимальной дальности $D$ человеческий глаз может определять расстояние? Разрешение глаза $p = 1$ угловой минуте, а межзрачковое расстояние $B = 62$ мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 1,
+     "problem": "Calculate the risks of a space mission. If a fragment of space debris damaged one of the eighteen segments of the mirror of the composite objective of the J. Webb Space Telescope, by how many magnitudes would its limiting magnitude fall?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Рассчитайте риски космической миссии. Если фрагмент космического мусора повредил бы один из восемнадцати сегментов зеркала составного объектива космического телескопа им. Дж Уэбба, насколько упала бы его проницающая способность в звездных величинах?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 2,
+     "problem": "How many times deeper into the Universe will the J. Webb telescope, which has 18 mirrors with a total area $S = 25.4$ m$^2$, allow us to look compared with the Hubble telescope, the diameter of whose mirror is $D = 2.4$ m?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Во сколько раз глубже во Вселенную позволит заглянуть телескоп имени Дж Уэбба, имеющий 18 зеркал общей площадью $S = 25.4$ м$^2$ по сравнению с телескопом имени Хаббла, диаметр зеркала которого $D = 2.4$ м.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 3,
+     "problem": "An operator controlling a Mars rover sends a radio signal to the vehicle and waits for a reply about the command received and executed, in order to send the next command. What is the waiting time when Mars is in opposition and when it is in conjunction? It has been established from observations that the synodic period of revolution of Mars is $S_{syn} = 2.135$ years.",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Управляющий марсоходом оператор посылает аппарату радиосигнал и ждет ответа о принятой и исполненной команде, чтобы послать следующую команду. Каково время ожидания, когда Марс находится в противостоянии и когда в соединении? Из наблюдений установлено, что синодический период обращения Марса равен $S_{синод} = 2.135$ лет.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 4,
+     "problem": "The star Deneb is at a distance of 1412 light-years and has an apparent magnitude of 1.25. Determine how many times Deneb exceeds the Sun in luminosity.",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Звезда Денеб находится на расстоянии 1412 св. лет и имеет видимую звездную величину 1.25. Определить во сколько раз Денеб превосходит по светимости Солнце.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 5,
+     "problem": "Jupiter came to opposition on the day of the autumnal equinox. Draw a diagram of the positions of the Earth, Jupiter and the nodes of the orbit. What are its equatorial coordinates? When will the next opposition occur? How will its equatorial coordinates change by then?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Юпитер вступил в противостояние в день осеннего равноденствия. Нарисовать схему расположения Земли, Юпитера, узлов орбиты. Каковы его экваториальные координаты? Когда наступит следующее противостояние? Как изменятся при этом его экваториальные координаты?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 6,
+     "problem": "A white dwarf has a mass $m_{wd} = 0.6 M_{Sun}$ ($M_{Sun}$ is the mass of the Sun), a luminosity $L_{wd} = 0.001 L_{Sun}$ ($L_{Sun}$ is the luminosity of the Sun) and a surface temperature $T_{wd} = 12000$ K. How many times is its mean density higher than the solar one?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Белый карлик имеет массу $m_{бк} = 0.6 M_{Sun}$ ($M_{Sun}$ – масса Солнца), светимость $L_{бк} = 0.001 L_{Sun}$ ($L_{Sun}$ – светимость Солнца) и температуру поверхности $T_{бк} = 12000$ K. Во сколько раз его средняя плотность выше солнечной?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 1,
+     "problem": "Which of the space telescopes has the better angular resolution: the giant James Webb telescope or the Hubble telescope? The J. Webb telescope consists of 18 mirrors with a total diameter of 6.5 metres and works in the range from 0.6 to 28.5 μm, while the mirror of the Hubble telescope has a diameter of 2.4 metres and works in the range 0.11–2.4 μm.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Какой из космических телескопов имеет лучшее угловое разрешение: гигантский телескоп имени Джеймса Вебба или телескоп имени Хаббла? Телескоп Дж Вебба состоит из 18 зеркал общим диаметром 6.5 метров и работает в диапазоне от 0.6 до 28.5 мкм, а зеркало телескопа Хаббла имеет диаметр 2.4 метра и работает в диапазоне 0.11-2.4 мкм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 2,
+     "problem": "During observations of a star that is similar to the Sun in its physical characteristics, a fall of its luminosity by 0.1% for 5 hours was detected, caused by the revolution of an exoplanet around the star. Assuming that the orbit of the exoplanet is circular and that the transit took place through the centre of the disc of the star, find the size of the planet, the distance between the planet and the star, and the length of the year on the exoplanet. Can the existence of organic life on it be supposed?",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "При наблюдении звезды, которая по своим физическим характеристикам похожа на Солнце, обнаружено падение ее светимости на 0.1% в течение 5 часов, вызванное обращением экзопланеты вокруг звезды. Считая, что орбита экзопланеты круговая, и прохождение состоялось через центр диска звезды, найти размер планеты, расстояние между планетой и звездой, продолжительность года на экзопланете. Можно ли предположить существование на ней органической жизни?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 3,
+     "problem": "The star Arcturus, being at a distance of 36.7 light-years, holds second place in speed of movement relative to the stars on the celestial sphere, after Barnard's Star. Measurements have established that the displacement of Arcturus on the celestial sphere is $\\mu_\\alpha = -1.1''$/year in right ascension and $\\mu_\\delta = -2.0''$/year in declination, with a radial velocity $V_r = -5.2$ km/s. Find the total space velocity of Arcturus in kilometres per second.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Звезда Арктур, находясь на расстоянии 36.7 световых лет, занимает второе место по скорости перемещения относительно звезд на небесной сфере, после звезды Летящая Барнарда. Измерения установили смещение Арктура на небесной сфере по прямому восхождению $\\mu_\\alpha = -1.1''$/год и по склонению $\\mu_\\delta = -2.0''$/год при радиальной скорости $V_r = -5.2$ км/c. Найти полную пространственную скорость Арктура в километрах в секунду.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 4,
+     "problem": "A new moon occurred on the day of the autumnal equinox.\nAt what altitude will the Moon culminate on the day it reaches first quarter at a point with geographical latitude $\\varphi$?\nFind the altitude of the Moon also for the case when the new moon took place on the day of the vernal equinox.\nHow will the inclination of the Moon's orbit to the plane of the ecliptic affect the altitude of the Moon?",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Новолуние произошло в день осеннего равноденствия. На какой высоте будет кульминировать Луна в день достижения ею первой четверти в пункте с географической широтой $\\varphi$? Найдите высоту Луны также для случая, когда новолуние состоялось в день весеннего равноденствия. Как будет влиять на высоту Луны наклонение ее орбиты к плоскости эклиптики?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 5,
+     "problem": "Star A is twice as hot, twice as far away and looks two magnitudes brighter than star B. Find the ratio of the sizes of the stars. Do not take interstellar absorption into account.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Звезда A вдвое горячее, вдвое дальше и выглядит на две звездные величины ярче, чем звезда B. Найдите соотношение размеров звезд. Межзвездное поглощение не учитывать.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 1,
+     "problem": "The Earth, illuminated and heated by the Sun, is in the \"belt of life\" at a distance equal to 1 AU, where the heat flux of energy is sufficient for the appearance and existence of organic life.\nWhat size does the star Betelgeuse appear to possible inhabitants of an exoplanet located in the \"belt of life\" of this star?\nThe temperature of the star Betelgeuse is 3500 K, its radius is 800 solar radii. The temperature of the Sun = 5800 K.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Земля, освещаемая и обогреваемая Солнцем, находится в «поясе жизни» на расстоянии, равном 1 а.е., где тепловой поток энергии достаточен для возникновения и существования органической жизни. Какого размера выглядит звезда Бетельгейзе для возможных жителей экзопланеты, находящейся в «поясе жизни» этой звезды? Температура звезды Бетельгейзе 3500 К, радиус равен 800 радиусов Солнца. Температура Солнца = 5800 К.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 2,
+     "problem": "Observations have established that the brightness of a Cepheid varies from magnitude 3.6 at maximum brightness to magnitude 4.2 at minimum. At the same time the temperature changes: from 5400 K at maximum to 4800 K at minimum. Determine by how many times the radius of the Cepheid changed.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Наблюдения установили, что яркость цефеиды меняется от 3.6 зв. величин в максимуме блеска до 4.2 зв. величины в минимуме. При этом изменяется температура: от 5400К в максимуме до 4800К в минимуме. Определить, во сколько изменился радиус цефеиды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 3,
+     "problem": "In the constellation Orion, at a distance of 400 light-years from the Earth, is the giant star Betelgeuse (alpha Orionis), which has a brightness of 0.4 mag and is approaching us with a radial velocity of 29.1 km/s, while its displacement in the plane of the sky is $\\mu_\\alpha = 0.0275''$/year in the direction of the hour angles and $\\mu_\\delta = 0.0113''$/year along the declination axis. At what shortest distance from the Earth and in how many years will Betelgeuse fly past?\nWhat will the star look like (brightness in magnitudes)?",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "В созвездии Орион на расстоянии 400 св. лет от Земли находится гигантская звезда Бетельгейзе (альфа Ориона), имеющая яркость 0.4 зв. вел, приближающаяся к нам с радиальной скоростью 29.1 км/сек, причем смещение в картинной плоскости в направлении часовых углов составляет $\\mu_\\alpha = 0.0275''$/год, а по оси склонения $\\mu_\\delta = 0.0113''$/год. На каком кратчайшем расстоянии от Земли и через сколько лет пролетит Бетельгейзе? Как будет выглядеть звезда (яркость в звездных величинах)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 4,
+     "problem": "An exoplanet revolves around a star with a period $T_0 = 1.2$ years. But the star flared up, shed its envelope and turned from a red supergiant into a white dwarf. Observations suggest that the exoplanet was not damaged and its orbit did not change in size, but the period of revolution around the star increased and became equal to $T_1 = 1.3$ years.\nDetermine what mass of the star was shed with the envelope.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Вокруг звезды вращается экзопланета с периодом $T_0 = 1.2$ года. Но звезда вспыхнула, сбросила оболочку и из красного сверхгиганта превратилась в белого карлика. Наблюдения позволяют предположить, что экзопланета не пострадала, ее орбита не претерпела изменений размеров, но период обращения вокруг звезды увеличился и стал равным $T_1 = 1.3$ года. Определить, какая масса звезды была сброшена оболочкой.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 5,
+     "problem": "In the binary star system $\\gamma$ (gamma) Andromedae, which is at a distance $D = 355$ light-years from us, one of the components, $\\gamma_2$, is in its turn a binary star. This pair consists of two stars of spectral class K3 (temperature 4500 K) with brightnesses $+5.1^m$ and $+6.3^m$. It has also been possible to determine the period of their orbital motion $T = 61$ years and the angular distance $\\rho = 0.8''$ from each other. Find the masses and sizes of these stars.\nFig. Gamma Andromedae. In a telescope two components of the star system are clearly visible – a brighter one, orange in colour, and a blue, less bright component 10 arcseconds away from it.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2022-11-5-1.png",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "В двойной системе звезд $\\gamma$ (гамма) Андромеды, находящейся от нас на расстоянии $D = 355$ св. лет, один из компонентов, $\\gamma_2$, в свою очередь, является двойной звездой. Эта пара состоит из двух звезд спектрального класса К3 (температура 4500К) с блеском $+5.1^m$ и $+6.3^m$ . Удалось также определить период их орбитального движения $T = 61$ год и угловое расстояние $\\rho = 0.8''$ друг от друга. Найдите массы и размеры этих звезд.\nРис. Гамма Андромеды. В телескоп отчётливо видны два компонента звёздной системы - более яркий, оранжевого цвета, и отстоящий от него на 10 угловых секунд голубой, менее яркий компонент.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2022-11-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 6,
+     "problem": "In the dark summer-autumn sky, in the constellation Hercules, a hazy spot of magnitude 5.8 can be made out with the naked eye – the globular star cluster M13. In a telescope individual stars of magnitude 9.5 can be made out at the edges. Determine how many stars the globular cluster contains. Assume that all the stars of the cluster are of the solar type. (Take into account that there are no stars brighter in absolute magnitude than $M = -5$).",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "На темном летне-осеннем небе в созвездии Геркулес можно разглядеть невооруженным глазом туманное пятнышко 5.8 зв. величины — шаровое скопление звезд М13. В телескоп по краям можно разглядеть отдельные звезды 9.5 зв. величины. Определить, сколько звезд содержится в шаровом скоплении. Считать, что все звезды скопления солнечного типа. (Учесть, что не существует звезд ярче по абсолютной величине, чем $M = -5$).",
      "orig_lang": "ru"
     }
    ]
@@ -4270,6 +4622,158 @@
      "problem": "**The spherical shape of celestial bodies**\nWhere is the boundary between small and large celestial bodies? Beginning from what \"critical\" mass $M_{cr}$, from what \"critical\" size $R_{cr}$, will a celestial body have a spherical shape? Obtain numerical estimates for bodies made of granite. The density of granite is $\\rho = 2700$ kg/m$^3$. The ultimate strength of granite is $\\sigma_m = 10^8$ Pa. For the volume of a non-spherical body take the estimating formula $V \\approx R^3$, where $R$ is the characteristic size of the body.\n$G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$ is the gravitational constant.",
      "paper_label": "Tula region, municipal stage (grade 11)",
      "problem_orig": "**Сферическая форма небесных тел**\nГде проходит граница между малыми и большими небесными телами? Начиная с какой «критической» массы $M_{кр}$, с какого «критического» размера $R_{кр}$ небесное тело будет иметь сферическую форму? Численные оценки получите для тел из гранита. Плотность гранита $\\rho = 2700$ кг/м$^3$. Предел прочности гранита $\\sigma_m = 10^8$ Па. Для объема несферического тела принять оценочную формулу $V \\approx R^3$, где $R$ – характерный размер тела.\n$G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$ – гравитационная постоянная.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 1,
+     "problem": "Name the constellations, stars and other notable objects that are visible on the map.\nFig. Star map.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-7-8-1-1.png",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Назови созвездия, звезды, и другие примечательные объекты, которые видны на карте.\nРис. Звездная карта.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-7-8-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 2,
+     "problem": "If the Earth is imagined as a ball 13 cm in diameter, at what distance from its surface (on this scale) do the cosmonauts fly in the ISS? With what speed does the ISS move on this scale? Take the diameter of the Earth to be 13000 km. Take the altitude of the ISS above the Earth to be 400 km. The period of revolution of the ISS around the Earth is 90 minutes.",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Если представить Землю в виде шара диаметром 13 см, то на каком расстоянии от его поверхности (в таком масштабе) летают космонавты в МКС? С какой скоростью движется МКС в таком масштабе? Диаметр Земли считать равным 13000 км. Высоту МКС над Землей считать равной 400 км. Период обращения МКС вокруг Земли равен 90 минут.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 3,
+     "problem": "Why are there \"summer\" constellations, which are visible only in summer, and \"winter\" ones, observed only in winter?\nWhich \"summer\" constellations can be seen at midnight in July in the southern part of the horizon, and which \"winter\" ones are visible at midnight in January?",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Почему есть «летние» созвездия, которые видны только летом и «зимние», наблюдаемые только зимой. Какие «летние» созвездия можно видеть в полночь в июле в южной области горизонта, а какие «зимние» видны в полночь в январе?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 4,
+     "problem": "Does the duration of twilight depend on the geographical position of the observer – the longitude and latitude?",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Зависит ли продолжительность сумерек от географического положения наблюдателя — долготы и широты?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 5,
+     "problem": "The photo shows two pictures of the polar region of the stars taken with a certain interval of time.\nFig. 1. A picture of the Polar region.\nFig. 2. Another picture of the Polar region.\nWith what interval of time were these pictures taken?\nWhich of the pictures was taken first?\n[In the figures: С – north; СЗ – north-west; СВ – north-east.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-7-8-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-7-8-5-2.png",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "На фото представлены два снимка полярной области звезд, сделанные с некоторым промежутком по времени.\nРис. 1. Снимок Полярной области.\nРис. 2. Другой снимок Полярной области.\nС каким интервалом по времени сделаны эти снимки? Какой из снимков сделан первым?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-7-8-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-7-8-5-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 74,
+     "number": 6,
+     "problem": "Why do meteor showers recur every year on the same dates? Name the best-known meteor showers.\nWhy are their names connected with the names of constellations?",
+     "paper_label": "Rostov region, municipal stage (grades 7–8)",
+     "problem_orig": "Почему ежегодно в одних и тех же числах повторяются метеорные потоки? Назови наиболее известные метеорные потоки. Почему их названия связаны с названиями созвездий?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 1,
+     "problem": "The Martians, having come out of their underground shelters, launched their first artificial satellite of Mars (ASM for short). The ASM entered a circular orbit with an altitude $h = 400$ km.\nDetermine how many times faster or slower the ASM will fly around the surface of its planet compared with an Earth satellite that flies around the Earth in 94 minutes. The mass of Mars is $M = 6.4 \\cdot 10^{23}$ kg, the radius of Mars is $r_M = 3400$ km.",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Марсиане, выйдя из своих подпочвенных убежищ, запустили свой первый искусственный спутник Марса (сокращенно ИСМ). ИСМ вышел на круговую орбиту с высотой $h = 400$ км. Определить, во сколько раз быстрее или медленнее ИСМ облетит поверхность своей планеты по сравнению со спутником Земли, который облетает Землю за 94 минуты. Масса Марса $M = 6.4 \\cdot 10^{23}$ кг, радиус Марса $r_M = 3400$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 2,
+     "problem": "Not far from an astronaut who has landed on the Moon, a meteorite crashed into the ground. What sound and visual phenomena could the astronaut have noticed?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Недалеко от высадившегося на Луне астронавта в почву врезался метеорит. Какие звуковые и визуальные явления мог заметить астронавт?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 3,
+     "problem": "In 1974 earthlings sent a message from the antenna of the radio telescope at Arecibo (the state of Puerto Rico, $18^\\circ 21'$ N, $66^\\circ 45'$ W) in the direction of the globular cluster M 13 (right ascension 16h 42m, declination $+36^\\circ 28'$).\nIts antenna is made in a karst depression in the form of a parabolic bowl 300 metres in diameter, whose axis is directed vertically upwards. The receiver of the focused radiation, suspended on cables, can move, covering a region up to a distance of 20 degrees from the zenith.\nWould it have been possible to send a message to the inhabitants of the Andromeda Nebula (right ascension 0h 43m, declination $+41^\\circ 16'$)?",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "С антенны радиотелескопа в Аресибо (государство Пуэрто-Рико, $18^\\circ 21'$ с.ш., $66^\\circ 45'$ з.д.) в 1974 году землянами было послано сообщение в направлении шарового скопления М 13 (прямое восхождение 16ч 42м, склонение $+36^\\circ 28'$).\nЕго антенна выполнена в карстовой выемке в виде параболической чаши диаметром 300 метров, ось которой направлена вертикально вверх. Подвешенный на тросах приемник сфокусированного излучения может перемещаться, охватывая область на расстоянии 20 градусов от зенита.\nВозможно ли было направить послание обитателям в Туманности Андромеда (прямое восхождение 0ч 43м, склонение $+41^\\circ 16'$)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 75,
+     "number": 4,
+     "problem": "An observer sees the Moon cover a star with its disc.\nIn what time will the star come out from behind the other edge of the disc?\nThe sidereal period of revolution of the Moon around the Earth is 27.5 days, and take its angular diameter to be $d = 0.5^\\circ$.",
+     "paper_label": "Rostov region, municipal stage (grade 9)",
+     "problem_orig": "Наблюдатель видит, как Луна своим диском закрывает звезду. Через сколько времени звезда выйдет из-за другого края диска? Звездный период обращения Луны вокруг Земли 27.5 суток, а ее угловой диаметр считать равным $d = 0.5^\\circ$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 1,
+     "problem": "For a star with a parallax of 0.0435 arcseconds, a temperature of 8500 K and a brightness of magnitude 2.2, periodic falls of brightness have been recorded. The phenomenon is probably caused by the transit in front of the disc of the star of a dark body, an exoplanet, eclipsing part of the radiation of the star.\nDetermine the size of the exoplanet compared with the size of the Earth, if the ratio of the radius of the exoplanet to the radius of the parent star is 0.03. Take the diameter of the Sun to be equal to 100 diameters of the Earth.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "У звезды, параллакс которой 0.0435 секунд дуги, имеющей температуру 8500К и яркость 2.2 звездной величины, зарегистрированы периодические падения блеска. Явление, вероятно, вызывается прохождением перед диском звезды темного тела - экзопланеты, затмевающего часть излучения звезды. Определить размер экзопланеты по сравнению с размером Земли, если отношение радиуса экзопланеты к радиусу родительской звезды равно 0.03. Диаметр Солнца считать равным 100 диаметрам Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 2,
+     "problem": "What differences in the motion of the Sun relative to the stars during the Martian year exist for a Martian astronomer (as opposed to an observer on the Earth)? The inclinations of the axes of rotation of the Earth and Mars to the plane of the ecliptic are $\\varepsilon_{Earth} = 23.45^\\circ$, $\\varepsilon_{Mars} = 25.19^\\circ$.",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Какие отличия в движении Солнца относительно звезд в течение марсианского года существуют для марсианского астронома (в отличие от земного наблюдателя)? Наклон оси вращения Земли и Марса к плоскости эклиптики $\\varepsilon_{Земли} = 23.45^\\circ$, $\\varepsilon_{Марса} = 25.19^\\circ$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 3,
+     "problem": "Astronauts on a photon-muon (with an adjustable exhaust velocity of the photons!!) starship set off to study the structure of the photosphere of the star Betelgeuse, whose radius is $R = 800 R_{sun}$, mass $M = 16.5 M_{sun}$, temperature $T = 3500$ K.\nThe task of the researchers is to enter a circular orbit around the star at the closest possible distance $D$ from it, but so that the heating of the hull of the starship does not exceed the solar constant that earthlings are used to.\nWhat speed must the starship have in this case?\nWhat will the apparent angular disc of Betelgeuse be?\nWill the astronauts be able to make out details of the photosphere?",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Астронавты на фотонно-мюонном (с регулируемой скоростью истечения фотонов!!) звездолете отправились исследовать структуру фотосферы звезды Бетельгейзе, радиус которой $R = 800 R_{sun}$, масса $M = 16.5 M_{sun}$, температура $T = 3500$ K. Задача исследователям - выйти на круговую орбиту вокруг звезды на максимально близком расстоянии от неё $D$, но так, чтобы обогрев корпуса звездолета не превысил привычную для землян солнечную постоянную. Какую скорость в этом случае должен иметь звездолет? Каков будет видимый угловой диск Бетельгейзе? Смогут ли астронавты рассмотреть детали фотосферы?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 4,
+     "problem": "Spectroscopic observations have revealed in the Sun periodic shifts of the spectral lines, which reach the value $\\Delta\\lambda = 0.0002$ Å to one side and the other at the wavelength $\\lambda = 4500$ Å. The period of the oscillations $T$ coincides with the period of revolution of Jupiter around the Sun (12 years), which testifies to the gravitational connection of the system of these two bodies.\nFind the mass of the Sun, knowing the mass of Jupiter and the radius of the orbit ($M_J = 318.0$ Earth masses, $R_J = 5.2$ AU).",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Спектроскопическими наблюдениями у Солнца выявлены периодические смещения спектральных линий, которые достигают величины $\\Delta\\lambda = 0.0002$ Å в ту и другую сторону при длине волны $\\lambda = 4500$ Å. Период колебаний $T$ совпадает с периодом обращения Юпитера вокруг Солнца (12 лет), что свидетельствует о гравитационной связи системы этих двух тел. Найти массу Солнца, зная массу Юпитера и радиус орбиты ($M_Ю = 318.0$ масс Земли, $R_Ю = 5.2$ а.е.).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 76,
+     "number": 5,
+     "problem": "When does true noon occur in Rostov-on-Don (latitude $47^\\circ 13'$; longitude 2 hours 39 minutes) on the day on which this task is being done?\nDetermine the equation of time from the attached picture.\nThe equation of time is the difference between mean solar time (MST) and true solar time (TST), that is ET = MST − TST.\n[In the figure: vertical axis – minutes; the columns are the months from December to January, with the days of the month below them.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-10-5-1.png",
+     "paper_label": "Rostov region, municipal stage (grade 10)",
+     "problem_orig": "Когда в день выполнения задания наступает истинный полдень в Ростове-на-Дону (широта $47^\\circ 13'$; долгота 2 часа 39 минут). Уравнение времени определить по прилагаемой картинке. Уравнение времени — разница между средним солнечным временем (ССВ) и истинным солнечным временем (ИСВ), то есть УВ = ССВ − ИСВ.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-10-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 1,
+     "problem": "Periodic falls of brightness by 0.001 magnitude have been recorded for a star. The phenomenon is probably caused by the transit in front of the disc of the star of a dark body, an exoplanet, eclipsing part of the radiation of the star. Determine the size of the exoplanet compared with the size of the star.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "У звезды зарегистрированы периодические падения блеска на 0.001 звездной величины. Явление, вероятно, вызывается прохождением перед диском звезды темного тела - экзопланеты, затмевающего часть излучения звезды. Определить размер экзопланеты по сравнению с размером звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 2,
+     "problem": "Can Martians observe solar eclipses? What do they look like? Is it possible to see the solar corona? Take the distance of Phobos from the surface of Mars to be 6000 km, of Deimos – 20 000 km. Take the radius of Phobos to be 11.2 km, the radius of Deimos – 6.2 km.",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Могут ли марсиане наблюдать солнечные затмения? Как они выглядят? Возможно ли видеть Солнечную корону? Расстояние Фобоса от поверхности Марса считать равным 6000 км, Деймоса – 20 000 км. Радиус Фобоса считать равным 11.2 км, радиус Деймоса – 6.2 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 3,
+     "problem": "The photograph shows an image of the crescent moon located low above the horizon.\nIn what geographical regions of the Earth can such a picture be observed? At what time of day? of the year?\n[In the figure: Запад – west; Северо-запад – north-west; Горизонт – horizon.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-11-4-1.png",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "На снимке представлено изображение месяца, невысоко расположенного над горизонтом. В каких географических районах Земли можно наблюдать подобную картину? В какое время суток? года?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-rostov-2023-11-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 77,
+     "number": 4,
+     "problem": "In summer, near the day of the summer solstice, a rainbow was observed in the evening. In which part of the horizon was it visible?",
+     "paper_label": "Rostov region, municipal stage (grade 11)",
+     "problem_orig": "Летом, вблизи дня летнего солнцестояния, в вечернее время наблюдалась радуга. В какой части горизонта она была видна?",
      "orig_lang": "ru"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "competition": "St Petersburg Astronomy Olympiad — grades 5–10, theoretical round",
+ "competition": "St Petersburg Astronomy Olympiad — theoretical round (grades 5–10) and selection round (grades 5–11)",
  "years": [
   {
    "year": 2024,
@@ -162,6 +162,206 @@
      "problem": "Astronomers have discovered a single object, GPM J1839–10, which for three decades has been emitting five-minute narrowly directed radio signals with a period of 22 minutes. Estimate the size of the emitting region.",
      "paper_label": "Theoretical round (grade 10)",
      "problem_orig": "Астрономами был открыт одиночный объект GPM J1839–10, который на протяжении трех десятков лет испускает пятиминутные узконаправленные радиосигналы с периодом 22 минуты. Оцените размеры излучающей области.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 1,
+     "problem": "The sidereal day (the period of the Earth's rotation about its axis) is shorter than the mean solar day by approximately 1/366. By how many minutes is the sidereal day shorter than the mean solar day?",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Звездные сутки (период вращения Земли вокруг своей оси) короче средних солнечных суток примерно на 1/366 часть. На сколько минут звездные сутки короче средних солнечных?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 2,
+     "problem": "Choose the true statements. The observer is on the Earth, the events take place in the current century.\n(a) The full Moon of June can be observed in the constellation Gemini.\n(b) In December the Moon at new moon can be in the constellation Ophiuchus.\n(c) On 6 October the Moon at third quarter can be observed in the constellation Gemini.\n(d) On 1 January the full Moon can be observed in the constellation Sagittarius.\n(e) On 29 June the Moon at first quarter can be observed in the constellation Virgo.\n(f) On some day of the year the Moon can be observed in the constellation Cetus.",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Выберите верные утверждения. Наблюдатель находится на Земле, события происходят в текущем столетии.\n(a) Полная июньская Луна может наблюдаться в созвездии Близнецов.\n(b) В декабре Луна в новолунии может находиться в созвездии Змееносца.\n(c) 6 октября Луна в третьей четверти может наблюдаться в созвездии Близнецов.\n(d) 1 января полная Луна может наблюдаться в созвездии Стрельца.\n(e) 29 июня Луна в первой четверти может наблюдаться в созвездии Девы.\n(f) В некоторый день года Луна может наблюдаться в созвездии Кита.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 3,
+     "problem": "The mean distance from the Earth to the Moon is 384 thousand km. Express it in Earth radii.",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Среднее расстояние от Земли до Луны — 384 тыс. км. Выразите его в радиусах Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 4,
+     "problem": "Choose the stars that are visible to an observer in St Petersburg on at least one day of the year.\n(a) The Pole Star\n(b) Arcturus\n(c) Alpha Centauri\n(d) Capella\n(e) Canopus\n(f) Alpha Tucanae",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Выберите звезды, которые хотя бы в какой-то день года видны наблюдателю в Санкт-Петербурге.\n(a) Полярная\n(b) Арктур\n(c) Альфа Центавра\n(d) Капелла\n(e) Канопус\n(f) Альфа Тукана",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) Another name of the Pole Star is Dubhe.\n(b) If the planets of the Solar System are arranged in order of decreasing mass, Neptune will be third.\n(c) If the planets of the Solar System are arranged in order of decreasing radius, Neptune will be third.\n(d) The point on the surface of the Earth diametrically opposite to St Petersburg is in Antarctica.\n(e) The period of the change of the phases of the Moon exceeds the period of revolution of the Moon around the Earth by more than a day.\n(f) The Gregorian calendar began to be used in the XVI century.\n(g) The angle between the axis of rotation of the Earth and the plane of the Earth's orbit around the Sun is between 60 and 70 degrees.\n(h) Spots are observed on no more than two objects of the Solar System.",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) Другое название Полярной звезды — Дубхе.\n(b) Если упорядочить планеты Солнечной системы в порядке убывания массы, то Нептун окажется третьим.\n(c) Если упорядочить планеты Солнечной системы в порядке убывания радиуса, то Нептун окажется третьим.\n(d) Диаметрально противоположная Санкт-Петербургу на поверхности Земли точка находится в Антарктиде.\n(e) Период смены фаз Луны более чем на сутки превышает период обращения Луны вокруг Земли.\n(f) Григорианский календарь начали использовать в XVI веке.\n(g) Угол между осью вращения Земли и плоскостью орбиты Земли вокруг Солнца заключен в пределах от 60 до 70 градусов.\n(h) Пятна наблюдаются не более чем на двух объектах Солнечной системы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 1,
+     "problem": "The star Alnilam has a mass of about 40 solar masses and a radius of 32 solar radii. How many times is the mean density of the Sun greater than the mean density of the star Alnilam?",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Звезда Альнилам имеет массу около 40 масс Солнца при радиусе 32 радиуса Солнца. Во сколько раз средняя плотность Солнца больше средней плотности звезды Альнилам?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 2,
+     "problem": "Choose the true statements about objects of the Solar System, assuming that the orbits of all the planets lie in one plane.\n(a) For an observer on Mars, Venus and the Sun can be observed at opposite points of the sky.\n(b) For an observer on Saturn, both Jupiter and Mars are never observed at the point of the sky opposite to the Sun.\n(c) An observer on Mercury can sometimes observe the fully illuminated disc of Venus.\n(d) For an observer on the Earth, Mars and Saturn can be observed in opposite regions of the sky.\n(e) The largest objects of the main asteroid belt can be observed from the night side of Jupiter.\n(f) Some objects of the Kuiper belt can be observed from the night side of Pluto.",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Выберите верные утверждения об объектах Солнечной системы, предполагая, что орбиты всех планет лежат в одной плоскости.\n(a) Для наблюдателя на Марсе Венера и Солнце могут наблюдаться в противоположных точках неба.\n(b) Для наблюдателя на Сатурне и Юпитер, и Марс никогда не наблюдаются в противоположной от Солнца точке неба.\n(c) Наблюдатель на Меркурии иногда может наблюдать полностью освещенный диск Венеры.\n(d) Для земного наблюдателя Марс и Сатурн могут наблюдаться в противоположных областях неба.\n(e) С ночной стороны Юпитера можно наблюдать крупнейшие объекты Главного пояса астероидов.\n(f) С ночной стороны Плутона можно наблюдать некоторые объекты пояса Койпера.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 3,
+     "problem": "What is the shortest distance (in kilometres) along the surface of the Earth from St Petersburg to the South geographical pole?",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Чему равно (в километрах) кратчайшее расстояние по поверхности Земли от Санкт-Петербурга до Южного географического полюса?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 4,
+     "problem": "Choose the true statements about stars.\n(a) There are stars with a mass of 0.4 solar masses.\n(b) There are stars with a radius of 200 solar radii.\n(c) The surface temperature of a main-sequence star can reach 3 million degrees Celsius.\n(d) The distance to the star closest to the Earth is less than 1 parsec.\n(e) Stars of the colour of the Sun are the most common stars in the Galaxy.\n(f) Stars cannot move with a speed greater than 100 km/s relative to the Sun.",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Выберите верные утверждения о звездах.\n(a) Существуют звезды с массой 0.4 массы Солнца.\n(b) Существуют звезды с радиусом 200 радиусов Солнца.\n(c) Температура поверхности звезды Главной последовательности может достигать 3 миллионов градусов Цельсия.\n(d) Расстояние до ближайшей к Земле звезды составляет менее 1 парсека.\n(e) Звезды цвета Солнца являются самыми распространенными звездами в Галактике.\n(f) Звезды не могут двигаться со скоростью больше 100 км/с относительно Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) As a result of the reforms of Julius Caesar longitude began to be counted from the Greenwich meridian.\n(b) During an annular solar eclipse the Moon is closer to the apogee of its orbit than during a total solar eclipse.\n(c) The mean density of the Sun is greater than the density of water under ordinary conditions.\n(d) The best season of the year for observing a variable star in the constellation Pisces is the end of March or the beginning of April.\n(e) Because of the absorption of light in the Earth's atmosphere objects on the horizon become dimmer by no more than 15%.\n(f) The distance to the Andromeda Nebula is about 20 astronomical units.\n(g) There are asteroids moving around the Sun in the orbit of Jupiter.\n(h) A meteor is a celestial body that has entered the Earth's atmosphere.",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) В результате реформ Юлия Цезаря долготу стали отсчитывать от гринвичского меридиана.\n(b) Во время кольцеобразного солнечного затмения Луна находится ближе к апогею своей орбиты, чем во время полного солнечного затмения.\n(c) Средняя плотность Солнца больше плотности воды при обычных условиях.\n(d) Лучший сезон года для наблюдения переменной звезды в созвездии Рыб — конец марта или начало апреля.\n(e) Из-за поглощения света в атмосфере Земли объекты, находящиеся на горизонте, тускнеют не более чем на 15%.\n(f) Расстояние до Туманности Андромеды составляет около 20 астрономических единиц.\n(g) Существуют астероиды, движущиеся вокруг Солнца по орбите Юпитера.\n(h) Метеором называется небесное тело, попавшее в атмосферу Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 1,
+     "problem": "Two planets move around a star in circular orbits. The speed of the planet closer to the star is twice the speed of the more distant planet. How many times is the orbital period of the more distant planet greater than the orbital period of the closer planet?",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "Вокруг звезды по круговым орбитам движутся две планеты. Скорость движения более близкой к звезде планеты вдвое больше скорости более далекой планеты. Во сколько раз орбитальный период более далекой планеты больше орбитального периода более близкой планеты?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 2,
+     "problem": "A \"hot Jupiter\" moves in a circular orbit around a star that is an analogue of the Sun. Choose the true statements.\n(a) The radius of the orbit of the \"hot Jupiter\" is less than 2 AU.\n(b) The mass of the \"hot Jupiter\" is greater than 0.5 Earth masses.\n(c) The temperature of the \"hot Jupiter\" is greater than 8000 K.\n(d) The mean density of the \"hot Jupiter\" can exceed 20 grams per cubic centimetre.\n(e) The radius of the \"hot Jupiter\" can be equal to 80000 km.\n(f) The illuminance on the surface of the \"hot Jupiter\" exceeds the illuminance on the surface of the Earth.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "Вокруг звезды — аналога Солнца по круговой орбите движется «горячий юпитер». Выберите верные утверждения.\n(a) Радиус орбиты «горячего юпитера» меньше 2 а.е.\n(b) Масса «горячего юпитера» больше 0.5 массы Земли.\n(c) Температура «горячего юпитера» больше 8000 К.\n(d) Средняя плотность «горячего юпитера» может превышать 20 граммов на кубический сантиметр.\n(e) Радиус «горячего юпитера» может быть равен 80000 км.\n(f) Освещенность на поверхности «горячего юпитера» превышает освещенность на поверхности Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 3,
+     "problem": "In June the full Moon occulted a certain asteroid. The distance between the Moon and the asteroid at that moment was 90 million km. Taking the orbit of the asteroid to be circular, determine its period of revolution around the Sun in years.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "В июне произошло покрытие полной Луной некоторого астероида. Расстояние между Луной и астероидом в этот момент составило 90 миллионов км. Считая орбиту астероида круговой, определите период его обращения вокруг Солнца в годах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 4,
+     "problem": "Choose the true statements about objects of the Solar System.\n(a) Mars can approach the Earth to a distance of less than 0.5 AU.\n(b) The distance between Jupiter and Saturn is sometimes smaller than that between the Earth and Venus.\n(c) The distance between Uranus and Saturn is never less than 6 AU.\n(d) Light covers the distance from Jupiter to Saturn in no less than 10 minutes.\n(e) Neptune can be made out with the naked eye from Venus.\n(f) Pluto can be made out with the naked eye from Jupiter.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "Выберите верные утверждения об объектах Солнечной системы.\n(a) Марс может приближаться к Земле на расстояние меньше 0.5 а.е.\n(b) Расстояние между Юпитером и Сатурном бывает меньшим, чем между Землей и Венерой.\n(c) Расстояние между Ураном и Сатурном не бывает меньше 6 а.е.\n(d) Свет преодолевает расстояние от Юпитера до Сатурна не менее чем за 10 минут.\n(e) С Венеры можно различить Нептун невооруженным глазом.\n(f) С Юпитера можно различить Плутон невооруженным глазом.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) The tides raised on the Earth by the Sun are greater than those raised by the Moon.\n(b) Evening nautical twilight ends later than evening civil twilight.\n(c) The apexes of the Sun relative to the nearby stars and relative to the centre of the Galaxy are different.\n(d) There is at least one planet the distance to which can be measured by the radar method.\n(e) There is at least one star the distance to which can be measured by the radar method.\n(f) A sundial shows mean solar time.\n(g) One hour on the celestial sphere contains 15 degrees.\n(h) When observing with an optical telescope with a mirror diameter of 6 metres a greater magnification can be obtained than when observing with a telescope with a mirror diameter of 2 metres.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) Приливы, создаваемые на Земле Солнцем, больше, чем создаваемые Луной.\n(b) Вечерние навигационные сумерки заканчиваются позже, чем вечерние же гражданские сумерки.\n(c) Апексы Солнца относительно близких звезд и относительно центра Галактики различаются.\n(d) Существует хотя бы одна планета, расстояние до которой можно измерить методом радиолокации.\n(e) Существует хотя бы одна звезда, расстояние до которой можно измерить методом радиолокации.\n(f) Солнечные часы показывают среднее солнечное время.\n(g) В одном часе на небесной сфере содержится 15 градусов.\n(h) При наблюдении в оптический телескоп с диаметром зеркала 6 метров можно получить большее увеличение, чем при наблюдении в телескоп с диаметром зеркала 2 метра.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 1,
+     "problem": "A centaur asteroid (showing no cometary activity) moves in an elliptical orbit with a perihelion distance of 12 AU and an aphelion distance of 36 AU. By how many times do the maximum and minimum illuminances produced by it on the Earth differ?",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "Астероид-кентавр (не проявляющий кометной активности) движется по эллиптической орбите с перигелийным расстоянием 12 а.е. и афелийным расстоянием 36 а.е. Во сколько раз отличаются максимальная и минимальная освещенности, создаваемые им на Земле?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 2,
+     "problem": "In a distant star system two terrestrial planets revolve in one plane in circular orbits around a main-sequence star with a mass of 1.5 solar masses. It is known that the minimum distance between the planets is 2 AU, and the orbital period of the first planet is two times smaller than the orbital period of the second. Choose the true statements.\n(a) The radius of the orbit of the outer planet lies in the range from 5 AU to 6 AU.\n(b) The period of revolution of the inner planet is in the range from 10 to 12 years.\n(c) The temperature of the photosphere of the star is higher than that of the Sun.\n(d) The orbital speed of the second planet is greater than that of the first.\n(e) The angular diameter of the star when observed from the more distant planet will be 2.4 times greater than that of the Sun when observed from the Earth.\n(f) The angular velocity of the motion of the planet closer to the star is greater than that of the more distant one.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "В далекой звездной системе вокруг звезды Главной последовательности с массой 1.5 массы Солнца в одной плоскости по круговым орбитам обращаются две планеты земного типа. Известно, что минимальное расстояние между планетами составляет 2 а.е., а орбитальный период первой планеты в два раза меньше орбитального периода второй. Выберите верные утверждения.\n(a) Радиус орбиты внешней планеты лежит в пределах от 5 а.е. до 6 а.е.\n(b) Период обращения внутренней планеты находится в пределах от 10 до 12 лет.\n(c) Температура фотосферы звезды выше, чем у Солнца.\n(d) Орбитальная скорость второй планеты больше чем первой.\n(e) Угловой диаметр звезды при наблюдении с более далекой планеты будет в 2.4 раза больше, чем у Солнца при наблюдении с Земли.\n(f) Угловая скорость движения более близкой к звезде планеты больше, чем у более далекой.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 3,
+     "problem": "A radio galaxy is at a cosmological redshift $z = 0.056$. Determine the distance to it in megaparsecs.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "Радиогалактика находится на космологическом красном смещении $z = 0.056$. Определите расстояние до нее в мегапарсеках.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 4,
+     "problem": "When observed from a near-Earth orbit, two stars have the same apparent magnitudes. Choose the true statements, if interstellar absorption is neglected.\n(a) The temperatures of the stars must be the same.\n(b) The radii of the stars must be the same.\n(c) If the luminosities of the stars are the same, the distances to them must also be the same.\n(d) The illuminances produced by the stars must be the same.\n(e) If the temperatures of the stars differ by a factor of two, then, at equal distances to the stars, their radii also differ by a factor of two.\n(f) If the distances to the stars differ by a factor of three, their luminosities differ by a factor of nine.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "При наблюдении с околоземной орбиты две звезды имеют одинаковые видимые звездные величины. Выберите верные утверждения, если межзвездным поглощением пренебречь.\n(a) Температуры звезд должны быть одинаковы.\n(b) Радиусы звезд должны быть одинаковы.\n(c) Если светимости звезд одинаковы, то и расстояния до них должны быть одинаковы.\n(d) Освещенности, создаваемые звездами, должны быть одинаковыми.\n(e) Если температуры звезд отличаются вдвое, то, при одинаковых расстояниях до звезд, их радиусы также отличаются вдвое.\n(f) Если расстояния до звезд отличаются втрое, то их светимости отличаются в девять раз.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) The first extrasolar planet was discovered in the 1950s.\n(b) Most extrasolar planets are discovered by direct observation.\n(c) Among the discovered extrasolar planets there are objects in orbits with eccentricities less than 0.05.\n(d) Most of the extrasolar planets discovered at present are terrestrial planets.\n(e) Extrasolar planets around red dwarfs have been discovered.\n(f) By the present time systems with more than four extrasolar planets in orbits around one star have already been discovered.\n(g) Planets revolving around neutron stars are known.\n(h) Observations of extrasolar planets make it possible to determine the parameters of spots on stars.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) Первая внесолнечная планета была открыта в 1950-х годах.\n(b) Большинство внесолнечных планет открывают прямым наблюдением.\n(c) Среди открытых внесолнечных планет есть объекты на орбитах с эксцентриситетами меньше 0.05.\n(d) Большинство открытых в настоящее время внесолнечных планет — это планеты земного типа.\n(e) Были открыты внесолнечные планеты вокруг красных карликов.\n(f) К настоящему времени уже открыты системы с более чем четырьмя внесолнечными планетами на орбитах вокруг одной звезды.\n(g) Известны планеты, обращающиеся вокруг нейтронных звезд.\n(h) Наблюдения внесолнечных планет позволяют определить параметры пятен на звездах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 1,
+     "problem": "Two black holes of equal mass merged into one. 10% of the total mass of the original black holes was spent on the emission of gravitational waves. Determine how many times the radius of the black hole formed is greater than the radius of each of the two original black holes.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Две черных дыры одинаковой массы слились в одну. 10% суммарной массы исходных черных дыр было потрачено на излучение гравитационных волн. Определите, во сколько раз радиус образовавшейся черной дыры больше радиуса каждой из двух исходных черных дыр.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 2,
+     "problem": "A binary star consists of components that are main-sequence stars whose masses are equal to 4 and 8 solar masses. The components revolve around each other in circular orbits with an orbital period equal to 2 years. The angle between the plane of the sky and the plane of the orbit of the system is $30^\\circ$. The parallax of the binary is $0''.2$. Choose the true statements.\n(a) The more massive component is twice as close to the barycentre of the system as the less massive one.\n(b) The distance between the components is equal to 2 AU.\n(c) The eccentricity of the ellipses described in the sky by the components of the system during an orbital period is equal to 0.5.\n(d) The maximum angular distance between the components of the binary is $0''.72$.\n(e) The minimum angular distance between the components of the binary is $0''.36$.\n(f) The lifetime of the more massive component on the main sequence is greater than that of the less massive component.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Двойная звезда состоит из компонент, являющихся звездами Главной последовательности, массы которых равны 4 и 8 массам Солнца. Компоненты вращаются друг вокруг друга по круговым орбитам с орбитальным периодом, равным 2 годам. Угол между картинной плоскостью и плоскостью орбиты системы равен 30°. Параллакс двойной равен $0''.2$. Выберите верные утверждения.\n(a) Более массивная компонента находится в два раза ближе к барицентру системы, чем менее массивная.\n(b) Расстояние между компонентами равно 2 а.е.\n(c) Эксцентриситет эллипсов, описываемых на небе компонентами системы за орбитальный период, равен 0.5.\n(d) Максимальное угловое расстояние между компонентами двойной равно $0''.72$.\n(e) Минимальное угловое расстояние между компонентами двойной равно $0''.36$.\n(f) Время жизни более массивной компоненты на Главной последовательности больше, чем у менее массивной компоненты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 3,
+     "problem": "It is known that the energy density of a magnetic field is proportional to the square of its induction. How many times is the total energy of the magnetic field contained in a layer 1 metre thick at the surface of a white dwarf greater than the energy in a layer 1 metre thick at the surface of the Sun? The induction of the magnetic field of the Sun is $10^{-4}$ T, and that of the white dwarf is $10^2$ T. The radius of the white dwarf is 100 times smaller than the radius of the Sun. As the answer give the decimal logarithm of the ratio of the energies.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Известно, что плотность энергии магнитного поля пропорциональна квадрату его индукции. Во сколько раз полная энергия магнитного поля, заключенная в слое толщиной 1 метр у поверхности белого карлика, больше энергии в слое толщиной 1 метр у поверхности Солнца? Индукция магнитного поля Солнца составляет $10^{-4}$ Тл, а белого карлика — $10^2$ Тл. Радиус белого карлика в 100 раз меньше радиуса Солнца. В качестве ответа укажите десятичный логарифм отношения энергий.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 4,
+     "problem": "Choose the true statements about artificial satellites of the Earth.\n(a) A satellite can move in a stable circular orbit with a radius of 1.2 million km relative to the centre of the Earth.\n(b) The speed of a satellite in a circular orbit at an altitude of 6400 km lies in the range from 5.2 km/s to 5.9 km/s.\n(c) Because of the large number of artificial satellites of the Earth its centre of mass is displaced by 30 km relative to the centre of the core.\n(d) For an accurate determination of the position of an observer on the surface of the Earth it is sufficient for the observer to see three navigation satellites above the horizon.\n(e) There is an orbit in which a satellite will \"hang\" motionless above one point of the Earth's equator.\n(f) If the linear speed of a satellite in a low circular near-Earth orbit is doubled, then at some moment of time the satellite will move away to a distance of more than 10000 km from the Earth's surface.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Выберите верные утверждения о искусственных спутниках Земли.\n(a) Спутник может двигаться по устойчивой круговой орбите радиусом 1.2 млн. км относительно центра Земли.\n(b) Скорость движения спутника на круговой орбите высотой 6400 км лежит в пределах от 5.2 км/с до 5.9 км/с.\n(c) Вследствие большого количества искусственных спутников Земли ее центр масс смещен на 30 км относительно центра ядра.\n(d) Для точного определения положения наблюдателя на поверхности Земли достаточно, чтобы над горизонтом наблюдатель видел три навигационных спутника.\n(e) Существует орбита, находясь на которой спутник будет неподвижно «висеть» над одной точкой земного экватора.\n(f) Если у спутника, находящегося на низкой круговой околоземной орбите, вдвое увеличить линейную скорость движения, то спутник в некоторый момент времени удалится на расстояние более 10000 км от земной поверхности.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) Stars are born only in giant molecular clouds.\n(b) The mean absorption in the disc of the Galaxy is 5 magnitudes per kiloparsec.\n(c) The diameter of a typical region of ionised hydrogen is 1.3 kpc.\n(d) Stars of small mass can form in gas and dust clouds with a diameter of 1 parsec.\n(e) In observations in the infrared range the absorption of radiation by dust turns out to be smaller than in observations in the visible and ultraviolet ranges.\n(f) The mean radius of an interstellar dust grain is 0.1 mm.\n(g) Of all the molecules in the interstellar medium, the easiest to detect in observations are carbon monoxide molecules.\n(h) The most common molecules in the interstellar medium are carbon dioxide molecules.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) Звезды рождаются только в гигантских молекулярных облаках.\n(b) Среднее поглощение в диске Галактики составляет 5 звездных величин на килопарсек.\n(c) Диаметр типичной области ионизованного водорода составляет 1.3 кпк.\n(d) Звезды малых масс могут образовываться в газопылевых облаках диаметром 1 парсек.\n(e) При наблюдениях в инфракрасном диапазоне поглощение излучения пылью оказывается меньше, чем при наблюдениях в видимом и ультрафиолетовом диапазонах.\n(f) Средний радиус межзвездной пылинки равен 0.1 мм.\n(g) Среди всех молекул в межзвездной среде проще всего обнаружить при наблюдениях молекулы угарного газа.\n(h) Самыми распространенными молекулами в межзвездной среде являются молекулы углекислого газа.",
      "orig_lang": "ru"
     }
    ]
@@ -327,6 +527,206 @@
      "problem": "An open star cluster consisting of a thousand identical stars with an absolute magnitude of $0^m$ is $10^m$ fainter than a globular star cluster consisting of a million stars similar to the Sun. Estimate the maximum distance to the globular star cluster.",
      "paper_label": "Theoretical round (grade 10)",
      "problem_orig": "Рассеянное звездное скопление, состоящее из тысячи одинаковых звезд, имеющих абсолютную звездную величину $0^m$, на $10^m$ тусклее, чем шаровое звездное скопление, состоящее из миллиона звезд, похожих на Солнце. Оцените максимальное расстояние до шарового звездного скопления.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 1,
+     "problem": "The mean synodic month (the period of repetition of identical phases of the Moon) is 29.5 days. What is the number of synodic months in one tropical year (equal to 365.24 days)?",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Средний синодический месяц (период повторения одинаковых фаз Луны) составляет 29.5 суток. Чему равно количество синодических месяцев в одном тропическом году (равном 365.24 суток)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 2,
+     "problem": "Choose from the list the constellations that are visible to an observer in St Petersburg at least sometimes and at least partly.\n(a) Ursa Major\n(b) Orion\n(c) Tucana\n(d) Octans\n(e) Dorado\n(f) Auriga",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Выберите из списка созвездия, которые хотя бы иногда и хотя бы частично видны наблюдателю в Санкт-Петербурге.\n(a) Большая Медведица\n(b) Орион\n(c) Тукан\n(d) Октант\n(e) Золотая Рыба\n(f) Возничий",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 3,
+     "problem": "Deneb radiates 250 thousand times more energy per second than the Sun. Determine in how many years the Sun radiates as much energy as Deneb does in one day.",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Денеб излучает в секунду в 250 тысяч раз больше энергии, чем Солнце. Определите, за сколько лет Солнце излучает столько же энергии, сколько Денеб за одни сутки.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 4,
+     "problem": "Choose the true facts about asteroids.\n(a) One of the two institutions in the world that have the right to give names to asteroids is the Institute of Applied Astronomy of the Russian Academy of Sciences, located in St Petersburg.\n(b) The names of the asteroids discovered in the XIX century are, as a rule, the names of various heroes of ancient mythology.\n(c) The smaller an asteroid is in size, the more likely it is to have the shape of a sphere.\n(d) Russian and Italian astronomers of the XIX century disagreed about the century in which the first asteroid was discovered.\n(e) The first asteroid discovered is not now considered an asteroid.\n(f) The name \"asteroid\" arose because these objects looked like stars in observations.",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Выберите верные факты об астероидах.\n(a) Одним из двух учреждений мира, имеющих право присваивать названия астероидам, является Институт прикладной астрономии Российской Академии наук, расположенный в Санкт-Петербурге.\n(b) Названия открытых в XIX веке астероидов - это, как правило, имена различных героев из античной мифологии.\n(c) Чем меньше астероид по размеру, тем более вероятно, что он имеет форму шара.\n(d) Российские и итальянские астрономы XIX века расходились во мнении, в каком веке был открыт первый астероид.\n(e) Первый открытый астероид сейчас астероидом не считается.\n(f) Название «астероид» возникло из-за того, что эти объекты при наблюдениях были похожи на звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 16,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) At about 21–22 December the shortest day will be in Australia.\n(b) The transition to the Gregorian calendar in most countries of Europe took place in the XV century.\n(c) The number of constellations and the number of areas of the sky into which the celestial sphere is divided by the boundaries of the constellations are the same.\n(d) The Moon at last quarter looks the same in the Southern hemisphere of the Earth as in the Northern one.\n(e) Exactly half of the planets of the Solar System do not have a solid surface.\n(f) The number of known minor planets in the Solar System is greater than the number of extrasolar planets known now.\n(g) In St Petersburg the Sun can sometimes be observed at the zenith.\n(h) The characteristic lifetime of atmospheric vortices (cyclones or anticyclones) on the planets of the Solar System cannot exceed one year.",
+     "paper_label": "Selection round (grades 5–6)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) Примерно 21–22 декабря в Австралии будет самый короткий день.\n(b) Переход на григорианский календарь в большинстве стран Европы произошел в XV веке.\n(c) Число созвездий и число участков на небе, на которые небесная сфера разделена границами созвездий, совпадают.\n(d) Луна в фазе последней четверти в Южном полушарии Земли выглядит так же, как и в Северном.\n(e) Ровно половина планет Солнечной системы не имеет твердой поверхности.\n(f) Количество известных малых планет в Солнечной системе больше, чем количество известных сейчас внесолнечных планет.\n(g) В Санкт-Петербурге Солнце иногда можно наблюдать в зените.\n(h) Характерное время существования атмосферных вихрей (циклонов или антициклонов) на планетах Солнечной системы не может превышать одного года.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 1,
+     "problem": "A planet makes one rotation about its axis in 30 hours. The radius of the planet is 5000 km. With what speed (in km/s) must one move along the equator of the planet in order to \"stop the rotation of the planet\", observing the central star hanging motionless above the horizon?",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Планета совершает один оборот вокруг своей оси за 30 часов. Радиус планеты равен 5000 км. С какой скоростью (в км/с) нужно двигаться по экватору планеты, чтобы «остановить вращение планеты», при этом наблюдая центральную звезду неподвижно висящей над горизонтом?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 2,
+     "problem": "Choose the true statements about objects of the Solar System.\n(a) The greater the radius and mass of an object, the closer its shape is to a sphere.\n(b) All the small bodies of the Solar System are close to a sphere in shape.\n(c) The highest mountain is on Mars.\n(d) The deepest depression is on Venus.\n(e) All the small bodies of the Solar System have a lighter surface than that of Mars.\n(f) Among the asteroids there are objects with a darker surface than that of Mercury.",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Выберите верные утверждения об объектах Солнечной системы.\n(a) Чем больше радиус и масса объекта, тем ближе его форма к шару.\n(b) Все малые тела Солнечной системы близки по форме к шару.\n(c) Наиболее высокая гора находится на Марсе.\n(d) Наиболее глубокая впадина находится на Венере.\n(e) Все малые тела Солнечной системы имеют более светлую поверхность, чем у Марса.\n(f) Среди астероидов встречаются объекты с более темной поверхностью, чем у Меркурия.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 3,
+     "problem": "The Sun has a radius of $7 \\cdot 10^5$ km and a mean density of 1.4 g/cm$^3$. The radius of the Sun's core is 20% of the radius of the Sun, the mean density of the core is 150 g/cm$^3$. What fraction of the total mass of the Sun is the mass of its core? Give the answer in per cent.",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Солнце имеет радиус $7 \\cdot 10^{5}$ км и среднюю плотность 1.4 г/см$^3$. Радиус ядра Солнца составляет 20% радиуса Солнца, средняя плотность ядра равна 150 г/см$^3$. Какую долю от полной массы Солнца составляет масса его ядра? Ответ укажите в процентах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 4,
+     "problem": "Choose the true statements about the visibility of the Sun in different regions of the Earth.\n(a) On 21 June, in the city of Murmansk ($69^\\circ$ north latitude, $33^\\circ$ east longitude) and the village of Uelen ($66^\\circ$ north latitude, $170^\\circ$ west longitude), the Sun can at some moment be observed above the horizon simultaneously.\n(b) The difference of the true solar time in the settlement of Provideniya ($64^\\circ$ north latitude, $173^\\circ$ west longitude) and the city of Anadyr ($65^\\circ$ north latitude, $178^\\circ$ east longitude) does not exceed 20 minutes during the daylight hours.\n(c) Polar nights are observed in the city of Dudinka ($69^\\circ$ north latitude, $86^\\circ$ east longitude).\n(d) On the day of the summer solstice, in the city of Singapore ($1^\\circ$ north latitude, $104^\\circ$ east longitude), the Sun rises higher at noon than in the city of Trivandrum ($9^\\circ$ north latitude, $77^\\circ$ east longitude).\n(e) The difference of the time of the time zones between places whose longitudes differ by $3^\\circ$ can be 2 hours.\n(f) On the day of the winter solstice the Sun cannot be observed simultaneously at diametrically opposite points of the Earth's surface.",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Выберите верные утверждения о видимости Солнца в разных областях Земли.\n(a) 21 июня в городе Мурманске (69° северной широты, 33° восточной долготы) и селе Уэлен (66° северной широты, 170° западной долготы) Солнце может в некоторый момент одновременно наблюдаться над горизонтом.\n(b) Разность истинного солнечного времени в поселке Провидения (64° северной широты, 173° западной долготы) и городе Анадырь (65° северной широты, 178° восточной долготы) в течение светового дня не превышает 20 минут.\n(c) В городе Дудинка (69° северной широты, 86° восточной долготы) наблюдаются полярные ночи.\n(d) В день летнего солнцестояния в городе Сингапур (1° северной широты, 104° восточной долготы) Солнце поднимается в полдень выше, чем в городе Тривандрам (9° северной широты, 77° восточной долготы).\n(e) Разность времени часовых зон между пунктами, долготы которых отличаются на 3°, может составлять 2 часа.\n(f) В день зимнего солнцестояния Солнце не может одновременно наблюдаться в диаметрально противоположных точках земной поверхности.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) All of the following constellations are visible in St Petersburg: Pavo, Grus, Cygnus.\n(b) Moving with a speed of 30 km/s, it is possible to cover a distance of 1 light-year in less than 150 years.\n(c) All the planets revolve in their orbits around the Sun in one and the same direction.\n(d) Annular lunar eclipses can be observed on the Earth.\n(e) The polar radius of the Earth is smaller than the equatorial one by 81 km.\n(f) On crossing the date line from west to east the calendar must be set back by one day.\n(g) In the Solar System all the terrestrial planets have a density greater than all the giant planets.\n(h) The mean length of the year in the Gregorian calendar is greater than the mean length of the year in the Julian calendar.",
+     "paper_label": "Selection round (grades 7–8)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) В Петербурге видны все следующие созвездия: Павлин, Журавль, Лебедь.\n(b) При движении со скоростью 30 км/с можно преодолеть расстояние в 1 световой год менее чем за 150 лет.\n(c) Все планеты обращаются по орбитам вокруг Солнца в одном и том же направлении.\n(d) На Земле можно наблюдать кольцеобразные лунные затмения.\n(e) Полярный радиус Земли меньше экваториального на 81 км.\n(f) При пересечении линии перемены дат с запада на восток календарь надо перевести на одни сутки назад.\n(g) В Солнечной системе все планеты земной группы имеют плотность больше, чем все планеты-гиганты.\n(h) Средняя продолжительность года в григорианском календаре больше, чем средняя продолжительность года в юлианском календаре.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 1,
+     "problem": "In 1991 astronomers detected a particle whose energy was equal to $3 \\cdot 10^{20}$ eV. With what speed must a ball with a mass of 100 g be thrown for it to have such a kinetic energy? Give the answer in metres per second. 1 eV = $1.6 \\cdot 10^{-19}$ J.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "В 1991 году астрономы обнаружили частицу, энергия которой была равна $3 \\cdot 10^{20}$ эВ. С какой скоростью надо бросить мячик массой 100 г, чтобы он обладал такой кинетической энергией? Ответ дайте в метрах в секунду. 1 эВ = $1.6 \\cdot 10^{-19}$ Дж.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 2,
+     "problem": "Choose the true statements for an observer located on the territory of Russia.\n(a) A star with declination $+70^\\circ$ is above the horizon at any place for longer than a star with declination $+65^\\circ$.\n(b) A star with declination $-10^\\circ$ is above the horizon at any place for a shorter time than a star with declination $+15^\\circ$.\n(c) An object with an apparent magnitude $+7^m.3$ is inaccessible to observation with the naked eye.\n(d) An object with an apparent magnitude $+6^m.8$ can be observed with the naked eye at an altitude of $4^\\circ$ above the horizon.\n(e) In the winter months the altitude of the Moon above the horizon can reach $82^\\circ$.\n(f) The sidereal time at two places can differ by 10 hours.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "Выберите верные утверждения для наблюдателя, находящегося на территории России.\n(a) Звезда со склонением +70° в любом пункте находится над горизонтом дольше, чем звезда со склонением +65°.\n(b) Звезда со склонением −10° в любом пункте находится над горизонтом меньшее время, чем звезда со склонением +15°.\n(c) Объект с видимой звездной величиной $+7^m.3$ недоступен для наблюдения невооруженным глазом.\n(d) Объект с видимой звездной величиной $+6^m.8$ можно наблюдать невооруженным глазом на высоте 4° над горизонтом.\n(e) В зимние месяцы высота Луны над горизонтом может достигать 82°.\n(f) Звездное время в двух пунктах может различаться на 10 часов.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 3,
+     "problem": "When observed from a certain asteroid, the apparent angular diameter of the Sun is equal to $20'$. How many minutes will a signal take to travel from the asteroid to the Earth at the moment when the asteroid is at eastern quadrature for an observer on the Earth? Take the orbits of the Earth and the asteroid to be circular and lying in one plane.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "При наблюдении с некоторого астероида видимый угловой диаметр Солнца равен 20'. Сколько минут сигнал будет идти от астероида до Земли в тот момент, когда астероид находится в восточной квадратуре для земного наблюдателя? Орбиты Земли и астероида считать круговыми и лежащими в одной плоскости.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 4,
+     "problem": "Several small planets revolve around a yellow dwarf in circular orbits in one plane. Choose the true statements.\n(a) If the ratio of the periods of revolution of two planets is $2 : 3$, the radii of the orbits of these planets are in the ratio $4 : 9$.\n(b) If the radius of a circular orbit is increased three times, the orbital speed will decrease by approximately 1.7 times.\n(c) If the period of revolution in a circular orbit is increased two times, the orbital speed increases by approximately 1.4 times.\n(d) If the mass of the star suddenly increases by one and a half times, the orbits of the planets will turn from circular into parabolic.\n(e) If the mass of the star suddenly decreases three times, the orbits of the planets will turn from circular into hyperbolic.\n(f) If the radii of the orbits of two planets are in the ratio $1 : 3$, their synodic period can be equal to 6 Earth years.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "Вокруг желтого карлика по круговым орбитам в одной плоскости обращаются несколько небольших планет. Выберите верные утверждения.\n(a) Если отношение периодов обращения двух планет равно 2 : 3, то радиусы орбит этих планет находятся в отношении 4 : 9.\n(b) При увеличении радиуса круговой орбиты втрое орбитальная скорость снизится примерно в 1.7 раза.\n(c) При увеличении периода обращения по круговой орбите вдвое орбитальная скорость возрастает примерно в 1.4 раза.\n(d) При внезапном увеличении массы звезды в полтора раза орбиты планет превратятся из круговых в параболические.\n(e) При внезапном уменьшении массы звезды втрое орбиты планет превратятся из круговых в гиперболические.\n(f) Если радиусы орбит двух планет относятся как 1 : 3, то их синодический период может быть равным 6 земным годам.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) 10 parsecs contain more than 20 light-years.\n(b) If an object has a parallax equal to 2 arcseconds, the distance to it is equal to 2 parsecs.\n(c) If an object has a parallax equal to 0.25 arcseconds, the distance to it is equal to 4 parsecs.\n(d) If the radii of planets with a solid surface differ by a factor of two, the masses differ by no more than 5 times.\n(e) Capella is a star that does not set in St Petersburg.\n(f) The point of the winter solstice is in the constellation Sagittarius.\n(g) On average approximately 13 hours pass between two successive ocean tides at one place on the Earth.\n(h) The greater the diameter of the objective of a telescope, the more contrasting the image of an extended object that can be obtained with it.",
+     "paper_label": "Selection round (grade 9)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) В 10 парсеках содержится более 20 световых лет.\n(b) Если объект имеет параллакс, равный 2 угловым секундам, то расстояние до него равно 2 парсекам.\n(c) Если объект имеет параллакс, равный 0.25 угловой секунды, то расстояние до него равно 4 парсекам.\n(d) Если радиусы планет с твердой поверхностью различаются вдвое, то массы отличаются не более чем в 5 раз.\n(e) Капелла является незаходящей звездой в Санкт-Петербурге.\n(f) Точка зимнего солнцестояния находится в созвездии Стрельца.\n(g) В среднем между двумя последовательными океанскими приливами в одном месте Земли проходит примерно 13 часов.\n(h) Чем больше диаметр объектива телескопа, тем более контрастное изображение протяженного объекта на нем можно получить.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 1,
+     "problem": "A variable star is at a distance of 750 pc and at minimum brightness is visible as an object of magnitude $5^m.5$. At maximum brightness it has the same brightness as it would have at minimum brightness but observed from a distance of 300 pc. Determine the magnitude of the star at maximum brightness.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "Переменная звезда находится на расстоянии 750 пк и в минимуме блеска видна как объект звездной величины, равной $5^m.5$. В максимуме блеска она имеет такую же яркость, какую бы имела в минимуме блеска, но при наблюдении с расстояния в 300 пк. Определите звездную величину звезды в максимуме блеска.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 2,
+     "problem": "The table gives data (artificial) on two stars.\n$\\begin{array}{|l|c|c|c|c|} \\hline \\text{Name} & \\begin{array}{c} \\text{Right} \\\\ \\text{ascension} \\end{array} & \\text{Declination} & \\begin{array}{c} \\text{Distance} \\\\ \\text{(pc)} \\end{array} & \\begin{array}{c} \\text{Apparent} \\\\ \\text{magnitude} \\end{array} \\\\ \\hline \\text{Star-1} & 3^h\\,00^m & 45^\\circ 00' & 7.0 & 3^m.0 \\\\ \\hline \\text{Star-2} & 4^h\\,00^m & 46^\\circ 00' & 8.0 & 4^m.1 \\\\ \\hline \\end{array}$\nChoose the true statements about them.\n(a) The angular distance between the stars for an observer on the Earth does not exceed $14^\\circ.8$.\n(b) If interstellar absorption is not taken into account, the ratio of the luminosities of star-1 and star-2 does not exceed 1.5.\n(c) Light travels from star-1 to star-2 for 5 to 7 years.\n(d) The surface temperature of star-1 can be higher than that of star-2.\n(e) Star-2 is in the constellation Aries.\n(f) Star-1 is in principle accessible to an observer in St Petersburg.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "В таблице приведены данные (искусственные) о двух звездах.\n$\\begin{array}{|l|c|c|c|c|} \\hline \\text{Обозначение} & \\begin{array}{c} \\text{Прямое} \\\\ \\text{восхождение} \\end{array} & \\text{Склонение} & \\begin{array}{c} \\text{Расстояние} \\\\ \\text{(пк)} \\end{array} & \\begin{array}{c} \\text{Видимая} \\\\ \\text{звездная} \\\\ \\text{величина} \\end{array} \\\\ \\hline \\text{Звезда-1} & 3^h\\,00^m & 45^\\circ 00' & 7.0 & 3^m.0 \\\\ \\hline \\text{Звезда-2} & 4^h\\,00^m & 46^\\circ 00' & 8.0 & 4^m.1 \\\\ \\hline \\end{array}$\nВыберите верные утверждения о них.\n(a) Угловое расстояние между звездами для земного наблюдателя не превышает $14^\\circ.8$.\n(b) Если не учитывать межзвездное поглощение, отношение светимостей звезды-1 и звезды-2 не превышает 1.5.\n(c) От звезды-1 до звезды-2 свет идет от 5 до 7 лет.\n(d) Температура поверхности звезды-1 может быть выше, чем у звезды-2.\n(e) Звезда-2 находится в созвездии Овна.\n(f) Звезда-1 принципиально доступна для наблюдателя в Санкт-Петербурге.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 3,
+     "problem": "The effective temperature of a main-sequence star is $10 \\cdot 10^3$ K, and its radius is 1.8 solar radii. Find the absolute bolometric magnitude of the star.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "Эффективная температура звезды Главной последовательности равна $10 \\cdot 10^{3}$ К, а радиус равен 1.8 радиуса Солнца. Найдите абсолютную болометрическую звездную величину звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 4,
+     "problem": "Choose the true statements about the Moon.\n(a) The Moon can be seen in the constellation Canis Major from a spacecraft.\n(b) At a distance of 20000 km from the surface of the Moon the apparent diameter of the lunar disc is about 19 degrees.\n(c) In December the full Moon is observed above the horizon in St Petersburg for longer than 12 hours.\n(d) In June the full Moon is above the horizon for longer than 12 hours for an observer in St Petersburg.\n(e) The Moon at first quarter can be observed from the surface of the Earth on 22 March in the constellation Pisces.\n(f) For an observer on Mercury the full Moon and the Earth can be observed in one constellation.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "Выберите верные утверждения о Луне.\n(a) С космического аппарата можно увидеть Луну в созвездии Большого Пса.\n(b) На расстоянии 20000 км от поверхности Луны видимый диаметр лунного диска составляет около 19 градусов.\n(c) В декабре полная Луна в Санкт-Петербурге наблюдается над горизонтом дольше 12 часов.\n(d) В июне полная Луна для наблюдателя в Санкт-Петербурге находится над горизонтом дольше 12 часов.\n(e) Луна в фазе первой четверти может наблюдаться с поверхности Земли 22 марта в созвездии Рыб.\n(f) Для наблюдателя на Меркурии полная Луна и Земля могут наблюдаться в одном созвездии.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 20,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) On the solar analemma the points of the vernal and autumnal equinoxes are at the crossing of the \"figure of eight\".\n(b) The radio telescope of the Svetloe observatory, located 65 km north of St Petersburg, can take part in joint VLBI observations of the radio source SgrA* in January with radio telescopes in Australia and New Zealand.\n(c) On Mars, as on the Earth, the sidereal day is shorter than the solar day.\n(d) At a constant radial velocity the star that has the greater proper motion will be the one the distance to which is smaller.\n(e) At equal effective temperatures the star with the greater volume will have the greater luminosity.\n(f) A star with a higher surface temperature emits its maximum of energy at longer wavelengths.\n(g) The annual parallax of the star closest to the Sun does not exceed $1''$.\n(h) The number of known open clusters in the Galaxy is greater than the number of all the globular star clusters in it.",
+     "paper_label": "Selection round (grade 10)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) На солнечной аналемме в пересечении «восьмерки» находятся точки весеннего и осеннего равноденствия.\n(b) Радиотелескоп обсерватории Светлое, находящейся на 65 км севернее Санкт-Петербурга, может участвовать в совместных с радиотелескопами из Австралии и Новой Зеландии РСДБ-наблюдениях радиоисточника SgrA* в январе.\n(c) На Марсе, как и на Земле, звездные сутки короче солнечных.\n(d) При постоянной лучевой скорости большее собственное движение будет иметь та звезда, расстояние до которой меньше.\n(e) При равных эффективных температурах большей светимостью будет обладать звезда с большим объемом.\n(f) Звезда с большей температурой поверхности высвечивает максимум энергии на больших длинах волн.\n(g) Годичный параллакс самой близкой к Солнцу звезды не превышает $1''$.\n(h) Количество известных рассеянных скоплений в Галактике больше, чем количество всех шаровых звездных скоплений в ней же.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 1,
+     "problem": "Find the value of the gravitational deflection of a ray of light passing near the surface of a white dwarf, if it is known that the mass of the white dwarf is equal to the mass of the Sun, and the radius of the white dwarf is equal to the radius of the Earth. Give the answer in arcseconds.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Найдите величину гравитационного отклонения луча света, проходящего рядом с поверхностью белого карлика, если известно, что масса белого карлика равна массе Солнца, а радиус белого карлика равен радиусу Земли. Ответ дайте в угловых секундах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 2,
+     "problem": "Choose the true statements about galaxies.\n(a) In the spectrum of a galaxy of the Local Group the Balmer-alpha line can be observed at a wavelength of 6560 Å.\n(b) Within the Local Group galaxies with an absolute magnitude in the range from $+4^m.3$ to $+5^m.3$ can be observed.\n(c) Within a region of radius 50 Mpc centred on our Galaxy objects with an absolute magnitude of $-37^m.3$ are observed.\n(d) The observed velocity of a galaxy at a distance of 130 Mpc can exceed 6000 km/s.\n(e) A galaxy with a redshift $z = 0.08$ is at a distance of more than 200 Mpc from the observer.\n(f) Among the satellites of the Milky Way there are no objects with a surface brightness fainter than $+17^m$ per square second.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Выберите верные утверждения о галактиках.\n(a) В спектре галактики Местной группы линия Бальмер-альфа может наблюдаться на длине волны 6560 Å.\n(b) В пределах Местной группы могут наблюдаться галактики с абсолютной звездной величиной в пределах от $+4^m.3$ до $+5^m.3$.\n(c) В пределах области радиуса 50 Мпк с центром в нашей Галактике наблюдаются объекты с абсолютной звездной величиной $-37^m.3$.\n(d) Наблюдаемая скорость галактики на расстоянии 130 Мпк может превышать 6000 км/с.\n(e) Галактика с красным смещением z = 0.08 находится от наблюдателя на расстоянии более 200 Мпк.\n(f) Среди спутников Млечного Пути не существует объектов с поверхностной яркостью слабее $+17^m$ с квадратной секунды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 3,
+     "problem": "A star has an apparent magnitude $2^m.9$. Suddenly exactly half of this star was covered by a dust cloud that reduces the transmission of light by a factor of two. What magnitude does the star have now?",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Звезда имеет видимую звездную величину $2^m.9$. Внезапно ровно половину этой звезды закрыло пылевое облако, которое уменьшает пропускание света в два раза. Какую звездную величину теперь имеет звезда?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 4,
+     "problem": "A binary star consists of main-sequence stars. The first star has a mass equal to 1.1 solar masses and a luminosity of 1.5 solar luminosities, the second star has a mass of 0.46 solar masses and a luminosity of 0.0016 solar luminosities. The stars move in circular orbits, the distance between the stars is 8.0 AU. The observer's line of sight lies in the plane of the orbits. Choose the true statements.\n(a) The centre of mass of the system is located approximately twice as close to the second star as to the first.\n(b) At the centre of mass of the binary the gravitational accelerations produced by the two stars will be equal.\n(c) The absolute magnitude of the system as a single whole is $+5^m.2$ with a possible error of $0^m.2$.\n(d) The radial velocity of the more massive star relative to the centre of mass of the binary does not exceed 4.5 km/s.\n(e) The radius of the first star can be two times smaller than the radius of the second star.\n(f) During one orbital period the lines in the spectrum of the more massive star undergo smaller relative shifts than the lines in the spectrum of the less massive component.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Двойная звезда состоит из звезд Главной последовательности. Первая звезда имеет массу, равную 1.1 массы Солнца, и светимость 1.5 светимости Солнца, вторая звезда — массу 0.46 массы Солнца и светимость 0.0016 светимости Солнца. Звезды движутся по круговым орбитам, расстояние между звездами составляет 8.0 а.е. Луч зрения наблюдателя лежит в плоскости орбит. Выберите верные утверждения.\n(a) Центр масс системы расположен примерно вдвое ближе ко второй звезде, чем к первой.\n(b) В центре масс двойной создаваемые обеими звездами гравитационные ускорения будут равны.\n(c) Абсолютная звездная величина системы как единого целого составляет $+5^m.2$ с возможной погрешностью $0^m.2$.\n(d) Лучевая скорость более массивной звезды относительно центра масс двойной не превышает 4.5 км/с.\n(e) Радиус первой звезды может быть вдвое меньше радиуса второй звезды.\n(f) В течение одного орбитального периода линии в спектре более массивной звезды испытывают меньшие относительные смещения, чем линии в спектре менее массивного компонента.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 5,
+     "problem": "You are offered several statements. For each of them choose whether you agree with it (\"yes\") or not (\"no\"); the option \"I do not know\" may also be chosen.\n(a) If the temperatures of the two stars in a binary system differ by a factor of two, the depths of the minima of brightness (in units of illuminance) at the moment of the transits will differ by a factor of two.\n(b) If the radial velocity of a galaxy in the frame of reference connected with the barycentre of the Solar System turned out to be 300 km/s, the galaxy is at a distance of about 4 Mpc from the Sun.\n(c) For the open clusters observed in the Galaxy the maximum and minimum ages differ by no more than 7 times.\n(d) Stars of spectral class K and luminosity class V have on average a stronger stellar wind than dwarfs of spectral class O.\n(e) If the thermonuclear reactions in the centre of the Sun suddenly stop, astronomers on the Earth will learn about it no earlier than several centuries later.\n(f) There are more stars of early spectral classes in the Milky Way than stars of late classes.\n(g) If the first star is at a distance of 5 pc, and the annual parallax of the second star is $0''.3$, the second star is farther away than the first.\n(h) When we look at stars with the naked eye, we see the radiation coming from their photospheres.",
+     "paper_label": "Selection round (grade 11)",
+     "problem_orig": "Вам предлагается несколько утверждений. Для каждого из них выберите, согласны Вы с ним («да») или нет («нет»), можно также выбрать вариант «не знаю».\n(a) Если в двойной системе температуры двух звезд отличаются вдвое, то глубины минимумов блеска (в единицах освещенности) в момент прохождений будут отличаться вдвое.\n(b) Если лучевая скорость галактики в системе отсчета, связанной с барицентром Солнечной системы, оказалась равной 300 км/с, то галактика находится на расстоянии около 4 Мпк от Солнца.\n(c) У наблюдаемых в Галактике рассеянных скоплений максимальный и минимальный возраст отличаются не более чем в 7 раз.\n(d) Звезды спектрального класса K и класса светимости V в среднем обладают более сильным звездным ветром, чем карлики спектрального класса O.\n(e) Если в центре Солнца внезапно прекратятся термоядерные реакции, астрономы на Земле узнают об этом не раньше чем через несколько веков.\n(f) Звезд ранних спектральных классов в Млечном Пути больше, чем звезд поздних классов.\n(g) Если первая звезда находится на расстоянии 5 пк, а годичный параллакс второй звезды равен $0''.3$, то вторая звезда дальше первой.\n(h) Когда мы смотрим на звезды невооруженным глазом, мы видим излучение, приходящее из их фотосфер.",
      "orig_lang": "ru"
     }
    ]
