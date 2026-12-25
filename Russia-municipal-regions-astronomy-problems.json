@@ -167,6 +167,171 @@
    ]
   },
   {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "The asteroid (518) Halawe revolves around the Sun, completing a full revolution in 4.03 Earth years. The asteroid completes a rotation about its own axis in 14.3 hours. Determine the length of the year on the asteroid in units of days on the asteroid.",
+     "paper_label": "Leningrad region, municipal stage (grades 5–7)",
+     "problem_orig": "Астероид (518) Халва вращается вокруг Солнца, совершая полный оборот за 4.03 земных года. Вокруг своей оси астероид совершает оборот за 14.3 часа. Определите продолжительность года на астероиде в единицах суток на астероиде.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "Which of these distances — 2 astronomical units, 2 light years, 2 thousand light years, 2 million light years — can be the distance to the Andromeda Nebula? Why?",
+     "paper_label": "Leningrad region, municipal stage (grades 5–7)",
+     "problem_orig": "Какое из расстояний — 2 астрономических единицы, 2 световых года, 2 тысячи световых лет, 2 миллиона световых лет — может быть расстоянием до Туманности Андромеды? Почему?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "A school-student astronomer is examining images of Solar System objects in a computer planetarium. The image of Jupiter has a diameter of 570 pixels. How many pixels will the diameter of the image of Mars occupy on the same scale, if it is known that the radius of Jupiter is approximately 71 thousand kilometres and the radius of Mars is approximately 3400 km?",
+     "paper_label": "Leningrad region, municipal stage (grades 5–7)",
+     "problem_orig": "Школьник-астроном рассматривает изображения объектов Солнечной системы в компьютерном планетарии. Изображение Юпитера имеет диаметр 570 пикселей. Сколько пикселей будет занимать диаметр изображения Марса в том же масштабе, если известно, что радиус Юпитера равен примерно 71 тысяче километров, а радиус Марса приблизительно равен 3400 км?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 4,
+     "problem": "Arrange the following objects in order of increasing distance from the Sun: Neptune, Venus, (225088) Gonggong, Mars, Saturn.",
+     "paper_label": "Leningrad region, municipal stage (grades 5–7)",
+     "problem_orig": "Расположите в порядке увеличения расстояния от Солнца следующие объекты: Нептун, Венера, (225088) Гун-гун, Марс, Сатурн.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 5,
+     "problem": "Julian dates (JD) are a system of continuous time reckoning from noon on 1 January 4713 BC. It is known that Nova Centauri 2013 was discovered at night, before noon, on 2 December 2013, which corresponded to JD 2456628. What was the Julian date at the moment of the discovery of Nova Reticuli 2020, if it was detected on 15 July 2020 after noon?",
+     "paper_label": "Leningrad region, municipal stage (grades 5–7)",
+     "problem_orig": "Юлианские даты (JD) — система непрерывного счёта времени с полудня 1 января 4713 года до нашей эры. Известно, что Новая Центавра 2013 года была открыта ночью и до полудня 2 декабря 2013 года, что соответствовало JD 2456628. Какова была юлианская дата в момент открытия Новой Сетки 2020 года, если её обнаружили 15 июля 2020 года после полудня?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "The beginning astronomer Vasya heard part of a message on the radio: \"... Jupiter is today in the constellation Vo...\". Having decided to show off his knowledge of the constellations, Vasya wrote down that Jupiter is in the constellation Volosy Veroniki (Coma Berenices). Can Vasya's note be true?",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "Начинающий астроном Вася услышал по радио часть сообщения: «... Юпитер сегодня находится в созвездии Во... ». Решив блеснуть знанием созвездий, Вася записал, что Юпитер находится в созвездии Волос Вероники. Может ли запись Васи быть правдивой?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "The star Lacaille 9352 at the present time has the coordinates on the celestial sphere $\\alpha_0 = 23^h05^m52^s$, $\\delta_0 = -35^\\circ51'11''$. A hundred years ago the coordinates of this star were $\\alpha_1 = 23^h05^m07^s$, $\\delta_1 = -35^\\circ53'24''$. What will its coordinates be 50 years after the present time?",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "Звезда Лакайль 9352 в настоящее время имеет координаты на небесной сфере $\\alpha_0 = 23^h05^m52^s$, $\\delta_0 = -35^\\circ51'11''$. Сто лет назад координаты этой звезды были равны $\\alpha_1 = 23^h05^m07^s$, $\\delta_1 = -35^\\circ53'24''$. Чему будут равны ее координаты через 50 лет после настоящего времени?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "problem": "According to one estimate, the radius of the Wolf–Rayet star WR 142 is 80% of the radius of the Sun, and its mass is 28 times greater than the solar mass. By what factor is the density of WR 142 greater than the density of the Sun? If the mean density of the Sun is 1.4 g/cm$^3$, by what factor is the mean density of WR 142 higher than the density of gold, equal to 19.3 g/cm$^3$?",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "По одной из оценок радиус звезды Вольфа–Райе WR 142 равен 80% радиуса Солнца, а масса в 28 раз превышает солнечную. Во сколько раз плотность WR 142 больше плотности Солнца? Если средняя плотность Солнца равна 1.4 г/см$^3$, то во сколько раз средняя плотность WR 142 выше плотности золота, равной 19.3 г/см$^3$ ?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 4,
+     "problem": "In which season of the year is it best to observe from St Petersburg Saturn when it is at opposition? Explain your answer in as much detail as possible.",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "В какой сезон года лучше всего наблюдать из Петербурга Сатурн, находящийся в противостоянии? Объясните свой ответ как можно подробнее.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 5,
+     "problem": "The recently discovered asteroid 2020 AV2 has a mean distance from the Sun of 83 million kilometres. What is the period of its revolution around the Sun?",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "У недавно открытого астероида 2020 AV2 среднее расстояние от Солнца составляет 83 миллиона километров. Чему равен период его обращения вокруг Солнца?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "In which constellation — Sagittarius or Canes Venatici — can a greater number of variable stars be observed?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "В каком созвездии — Стрельца или Гончих Псов — можно наблюдать большее количество переменных звезд?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "Neptune's satellite Triton, being at almost the same distance from the planet as the Moon is from the Earth, has a period of revolution 5 times shorter than the period of revolution of the Moon around the Earth. By what factor is the mass of Neptune greater than the mass of the Earth?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Спутник Нептуна Тритон, находясь почти на таком же расстоянии от планеты, как и Луна от Земли, имеет период обращения в 5 раз меньший, чем период обращения Луны вокруг Земли. Во сколько раз масса Нептуна больше массы Земли?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 3,
+     "problem": "The declination of Acrux (this is $\\alpha$ of the Southern Cross) is $-63^\\circ06'$. Can it be seen from any point of Europe, if it is known that the capital of Egypt, Cairo, is located at $30^\\circ03'$ north latitude and $31^\\circ14'$ east longitude?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Склонение Акрукса (это $\\alpha$ Южного Креста) равно $-63^\\circ06'$. Можно ли его увидеть из какой-либо точки Европы, если известно, что столица Египта Каир находится на $30^\\circ03'$ северной широты и $31^\\circ14'$ восточной долготы?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 4,
+     "problem": "Betelgeuse ($\\alpha$ Orionis) has on average an apparent magnitude of $+0^m.6$ and radiates only 12% of its energy in the visible range of the spectrum. The rest falls mainly in the infrared range. Estimate what the mean apparent magnitude of Betelgeuse would be if the human eye could see not only in the optical but also in the infrared range.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Бетельгейзе ($\\alpha$ Ориона) в среднем имеет видимую звездную величину $+0^m.6$ и излучает только 12% энергии в видимом диапазоне спектра. Остальное в основном приходится на инфракрасный диапазон. Оцените, какой была бы средняя видимая звездная величина Бетельгейзе, если бы человеческий глаз мог бы видеть не только в оптическом, но и в инфракрасном диапазоне.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 5,
+     "problem": "The altitude of the Chandra telescope above the Earth's surface is 14307 km at the perigee of its orbit and 134528 km at the apogee. Determine the eccentricity of the geocentric orbit of the satellite.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Высота полета телескопа «Чандра» над поверхностью Земли в перигее орбиты составляет 14307 км, а в апогее — 134528 км. Определите эксцентриситет геоцентрической орбиты спутника.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "On 13 October Mars will be at opposition (in the direction opposite to the direction to the Sun), and on 31 October Uranus will be at opposition. Estimate the angular distance between Mars and Uranus on 13 October.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "13 октября Марс окажется в противостоянии (направлении, противоположном направлению на Солнце), а 31 октября в противостоянии будет находиться Уран. Оцените угловое расстояние между Марсом и Ураном 13 октября.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "According to one estimate, the globular cluster $\\omega$ Centauri contains about 10 million stars, and the diameter of the cluster itself is about 50 pc. By what factor is the mean distance between the stars of the cluster smaller than the mean distance between stars in the neighbourhood of the Sun, if it is known that in the solar neighbourhood the number density of stars is about 0.1 stars per pc$^3$?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "По одной из оценок, в шаровом скоплении $\\omega$ Центавра содержится около 10 миллионов звёзд, а диаметр самого скопления составляет около 50 пк. Во сколько раз среднее расстояние между звёздами скопления меньше среднего расстояния между звёздами в окрестности Солнца, если известно, что в солнечной окрестности концентрация звёзд составляет около 0.1 звезды в пк$^3$?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "Estimate the amount of absorption (in magnitudes) along the line of sight from the Sun to an open cluster, if its radius is 7 light years and its angular diameter is 6 arcminutes. The apparent magnitude of the cluster is $7^m$, and its absolute magnitude is $-6^m$.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Оцените величину поглощения (в звёздных величинах) на луче зрения от Солнца до рассеянного скопления, если его радиус равен 7 световым годам, угловой диаметр равен 6 угловым минутам. Видимая звездная величина скопления равна $7^m$, а абсолютная звёздная величина равна $-6^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "Determine the maximum elongation of the asteroid 2020 AV2 when observed from the Earth, if the semi-major axis of its orbit is 0.555 AU and the eccentricity is 0.177. Consider the Earth's orbit to be circular.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Определите максимальную элонгацию астероида 2020 AV2 при наблюдении с Земли, если большая полуось его орбиты равна 0.555 а.е., а эксцентриситет равен 0.177. Орбиту Земли считайте круговой.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "The beginning astronomer Vasya became interested in the nebula IC 3568 (the \"Lemon Slice\"). Vasya has an amateur telescope with a mirror diameter of 80 mm. Can Vasya hope to make out any details at all of this object in the telescope, if the apparent diameter of the nebula is approximately $0'.17$?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Начинающий астроном Вася заинтересовался туманностью IC 3568 («Кусочек лимона»). У Васи есть любительский телескоп с диаметром зеркала 80 мм. Может ли Вася надеяться рассмотреть в телескоп хоть какие-то детали этого объекта, если видимый диаметр туманности равен приблизительно $0'.17$?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
    "year": 2021,
    "problems": [
     {
@@ -328,6 +493,110 @@
      "paper_label": "St Petersburg, municipal stage (grade 11)",
      "problem_orig": "Юпитер является ярким радиоисточником. Он излучает на частоте 18 МГц, причем известно, что излучение порождается электронами, находящимися в магнитном поле Юпитера. Оцените величину индукции этого магнитного поля.",
      "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "A certain star, when observed from the Pulkovo Observatory, is at upper culmination at an altitude of $80^\\circ$ above the horizon. What is the declination of the star?",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "Некоторая звезда при наблюдениях из Пулковской обсерватории оказывается в верхней кульминации на высоте 80° над горизонтом. Чему равно склонение звезды?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "In the English-language tradition, the full moon that occurs within two weeks of the day of the autumnal equinox is called the Harvest Moon. In which constellations can the Moon be observed at that time?",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "В англоязычной традиции полнолуние, происходящее в пределах двух недель от дня осеннего равноденствия, называют Урожайной Луной. А в каких созвездиях при этом может наблюдаться Луна?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "problem": "19 November is the anniversary of Mikhail Vasilyevich Lomonosov — he was born 310 years ago. On which day of the week was he born?\n\n[Editorial note, not printed in this question: the paper is dated 19 November 2021.]",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "19 ноября отмечается юбилей Михаила Васильевича Ломоносова — он родился 310 лет назад. В какой день недели он родился?\n\n[Примечание редакции, в условии отсутствует: работа датирована 19 ноября 2021 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 4,
+     "problem": "According to one hypothesis, the massive halo around galaxies is created not by dark matter but, for example, by a large number of brown dwarfs. Taking the mass of the dark halo of the Milky Way to be $10^{12}$ solar masses, the characteristic radius of the halo to be 200 kiloparsecs, and the mean mass of a brown dwarf to be 0.03 solar masses, determine the mean distance (in parsecs) between the brown dwarfs in such a halo.",
+     "paper_label": "Leningrad region, municipal stage (grades 8–9)",
+     "problem_orig": "По одной из гипотез массивное гало вокруг галактик создается не темной материей, а, например, большим количеством коричневых карликов. Считая массу тёмного гало Млечного Пути равной $10^{12}$ масс Солнца, характерный радиус гало равным 200 килопарсекам, а среднюю массу коричневого карлика равной 0.03 массы Солнца, определите среднее расстояние (в парсеках) между коричневыми карликами в таком гало.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "Around a star with a radius of 76 solar radii there is a shell of stellar wind. The apparent angular diameter of the shell is 5.64 milliarcseconds. The distance to the star is 1700 pc. By what factor does the linear radius of the shell exceed the radius of the star itself?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Вокруг звезды с радиусом 76 радиусов Солнца расположена оболочка звездного ветра. Видимый угловой диаметр оболочки составляет 5.64 миллисекунды дуги. Расстояние до звезды составляет 1700 пк. Во сколько раз линейный радиус оболочки превышает радиус самой звезды?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "The beginning St Petersburg astronomer Vasya read that the Geminid meteor shower is one of the most powerful, and wanted to observe it. The maximum of the shower's activity falls in the middle of December. At approximately what time — after sunset, close to the middle of the night, or shortly before dawn — will the radiant of the shower be highest above the horizon on that day?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Начинающий петербургский астроном Вася прочитал, что метеорный поток Геминиды — один из наиболее мощных, и захотел его пронаблюдать. Максимум активности поток приходится на середину декабря. В какое приблизительно время — после заката, близ середины ночи, незадолго до рассвета — радиант потока будет выше всего над горизонтом в этот день?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 3,
+     "problem": "For the first time a planet similar to Jupiter has been discovered around a white dwarf. The mass of the white dwarf is 0.5 solar masses. The period of revolution of the planet is 6.5 years. Find the semi-major axis of the planet's orbit.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Впервые у белого карлика обнаружена планета, похожая на Юпитер. Масса белого карлика 0.5 масс Солнца. Период обращения планеты 6.5 лет. Найдите большую полуось орбиты планеты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 4,
+     "problem": "The beginning astronomer Vasya read in an encyclopedia about a very bright star with a temperature of 8500 K and a radius of 380 solar radii. Vasya also read that for bright stars the luminosity can be calculated by the formula $L = 1.4 \\cdot M^{3.5}$, where $L$ is the luminosity of the star and $M$ is the mass of the star, expressed in luminosities and masses of the Sun. Help Vasya determine the mass of the star.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Начинающий астроном Вася прочитал в энциклопедии об очень яркой звезде с температурой 8500 К и радиусом 380 радиусов Солнца. Также Вася прочитал, что для ярких звёзд светимость можно вычислить по формуле $L = 1.4 \\cdot M^{3.5}$, где $L$ — светимость звезды и $M$ — масса звезды, выраженные в светимостях и массах Солнца. Помогите Васе определить массу звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "In one of the modern animated films (Kung Fu Panda 2) a character says the phrase: \"We set sail in three days, at the full Moon and high tide\". Why will the tide be higher at the moment of full moon than, for example, at the moment of the last quarter?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "В одном из современных мультфильмов (Кунг-фу панда 2) персонаж произносит фразу: «Отплываем через три дня, в полную Луну и высокий прилив». Почему же в момент полнолуния прилив будет выше, чем, например, в момент последней четверти?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "The stars Betelgeuse and the primary component of the binary star EQ Pegasi have the same surface temperatures, but Betelgeuse has a mass of 15 solar masses with a radius of 760 solar radii, while the component of EQ Pegasi has a mass of 0.36 solar masses with a radius of 0.36 solar radii. By what factor do the accelerations of free fall in the photospheres of these stars differ?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Звезды Бетельгейзе и главный компонент двойной звезды EQ Пегаса обладают одинаковыми температурами поверхности, но Бетельгейзе обладает массой 15 масс Солнца при радиусе 760 радиусов Солнца, а компонент EQ Пегаса обладает массой 0.36 массы Солнца при радиусе 0.36 радиуса Солнца. Во сколько раз отличаются ускорения свободного падения в фотосферах этих звезд?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "A spacecraft is moving along the energetically most favourable trajectory from the Earth to an asteroid of the Solar System: after being put on the transfer trajectory the spacecraft moves with its engines switched off under the action of the Sun's gravity. At a distance of 1.5 AU from the Sun the spacecraft had a speed of 27.2 km/s. What will the speed of the spacecraft be at a distance of 2.5 AU from the Sun?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Космический аппарат движется по наиболее энергетически выгодной траектории от Земли к астероиду Солнечной системы: после вывода на траекторию перелета аппарат движется с выключенными двигателями под действием тяготения Солнца. На расстоянии 1.5 а.е. от Солнца космический аппарат обладал скоростью 27.2 км/с. Чему будет равна скорость КА на расстоянии 2.5 а.е. от Солнца?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "A beginning St Petersburg astronomer observes Procyon at the moment when its altitude above the horizon is at its maximum. His friend from the city of St. Petersburg ($\\varphi = 28^\\circ$ N, $\\lambda = 83^\\circ$ W) in Florida wants to make the same observations. How long after the observation in St Petersburg (Russia) will Procyon reach its greatest altitude in the city of St. Petersburg (Florida)? And how much higher above the horizon will the star be?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Начинающий петербургский астроном наблюдает Процион в момент, когда ее высота над горизонтом максимальна. Его друг из города Сент-Питерсберг ($\\varphi = 28^\\circ$ с.ш., $\\lambda = 83^\\circ$ з.д.) во Флориде хочет провести такие же наблюдения. Спустя какое время после наблюдения в Санкт-Петербурге Процион достигнет наибольшей высоты в городе Сент-Питерсберг? И насколько выше звезда будет над горизонтом?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "The discoverer of Pluto, Clyde Tombaugh, had an amateur telescope he had built with his own hands, with a mirror 23 cm (9 inches) in diameter. Could Tombaugh have seen Pluto in his telescope, if at the moment of discovery it had an apparent magnitude of 15?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "У первооткрывателя Плутона Клайда Томбо был собственноручно изготовленный любительский телескоп с зеркалом диаметром 23 см (9 дюймов). Смог бы Томбо увидеть в свой телескоп Плутон, если в момент открытия тот имел 15 видимую звездную величину?",
+     "orig_lang": "ru"
     }
    ]
   },
@@ -468,6 +737,134 @@
      "problem": "The components of a binary star revolve around each other with a period of 5.7 days, and the distance between them is 8 times smaller than the distance from the Sun to the Earth. One of the components of the binary star is an exact copy of the Sun. Find the mass of the second component.",
      "paper_label": "St Petersburg, municipal stage (grade 11)",
      "problem_orig": "Компоненты двойной звезды вращаются друг вокруг друга с периодом 5.7 суток, расстояние между ними в 8 раз меньше чем расстояние от Солнца до Земли. Одна из компонент двойной звезды — точная копия Солнца. Найдите массу второй компоненты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "The primary mirror of the ELT telescope consists of 798 hexagonal segments with a diameter of 1.5 metres, a thickness of 5 cm and a mass of 250 kg each. Estimate the total mass of the mirror.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Главное зеркало телескопа ELT состоит из 798 шестиугольных сегментов диаметром 1.5 метра, толщиной 5 см и массой 250 кг каждый. Оцените полную массу зеркала.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "In a distant planetary system two planets similar to the Earth revolve around a star in circular orbits. On the planet Mikros the local day (a \"microday\") lasts 10 Earth hours, and there are exactly 400 local days in the year. On the planet Megalos the local day (a \"megaloday\") lasts 30 Earth hours, and there are 1000 local days in the year. By what factor is the year on the planet Megalos longer than the year on the planet Mikros?",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "В далекой планетной системе вокруг звезды по круговым орбитам обращаются две планеты, похожие на Землю. На планете Микрос местные сутки («микросутки») длятся 10 земных часов, а в году ровно 400 местных суток. На планете Мегалос местные сутки («мегалосутки») длятся 30 земных часов, а в году 1000 местных суток. Во сколько раз год на планете Мегалос длится дольше года на планете Микрос?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "In the Western tradition the June full Moon is called the Strawberry Moon or the Honey Moon. It is known that in 2021 the June full moon fell on 24 June. On which day was the Strawberry Moon observed in 2022?",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "В западной традиции июньскую полную Луну называют Земляничной или Медовой. Известно, что в 2021 году июньское полнолуние пришлось на 24 июня. В какой день Земляничная Луна наблюдалась в 2022 году?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 1,
+     "problem": "On 8 November a lunar eclipse took place, and on 15 November an occultation of a certain star by the Moon occurred. In which constellation is this star located?\n\n[Editorial note, not printed in this question: the paper is dated 17 November 2022.]",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "8 ноября произошло лунное затмение, а 15 ноября состоялось покрытие Луной некоторой звезды. В каком созвездии эта звезда находится?\n\n[Примечание редакции, в условии отсутствует: работа датирована 17 ноября 2022 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "problem": "The English astronomer and mathematician Henry Gellibrand, who studied the magnetic field of the Earth and developed a method of measuring longitude during an eclipse, was born on 17 November 1597 (new style). On which day of the week did this happen?",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Английский астроном и математик Генри Геллибранд, исследовавший магнитное поле Земли и разработавший метод измерения долготы во время затмения, родился 17 ноября 1597 года (по новому стилю). В какой день недели это произошло?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "problem": "According to some data, the total length of the submarine optical cables on the Earth is about 1.5 million km. If they are stretched out into one long cable, by what factor will its length be greater than the mean distance from the Earth to the Moon? It is known that a laser beam covers the distance from the Earth to the Moon in 1.3 seconds, and that the speed of light is 300 000 km/s.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "По некоторым данным, общая длина подводных оптических кабелей на Земле — около 1.5 млн км. Если их вытянуть в один большой кабель, во сколько раз его длина будет больше среднего расстояния от Земли до Луны? Известно, что лазерный луч преодолевает расстояние от Земли до Луны за 1.3 секунды, а скорость света равна 300 000 км/с.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "The beginning astronomer Borya keeps an observing diary at home. Last week the following entry appeared in it: \"Mars is visible very clearly today; immediately after sunset its thin crescent appeared in the west. I did not manage to see Venus: it, like the Sun, is now in the constellation Capricornus. Mercury is quite well visible: today it has just moved into the constellation Pisces and was rising already after sunset.\" Are there any mistakes in Borya's notes?\n\n[Editorial note, not printed in this question: the paper is dated 17 November 2022.]",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Начинающий астроном Боря ведет у себя дома дневник наблюдений. На прошлой неделе в нем появилась такая запись: «Марс сегодня виден очень отчетливо, сразу после заката его тонкий серп появился на западе. Венеру увидеть не удалось: она, как и Солнце, сейчас в созвездии Козерога. Меркурий неплохо виден: сегодня он как раз перешел в созвездие Рыб и восходил уже после заката.» Нет ли в записях Бори ошибок?\n\n[Примечание редакции, в условии отсутствует: работа датирована 17 ноября 2022 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "Around the star Ross 508 revolves the super-Earth planet Ross 508b with a mass of at least 4 Earth masses. Assuming that the mean density of the planet is equal to the mean density of the Earth, estimate the radius of Ross 508b. Take the radius of the Earth to be 6400 km.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Вокруг звезды Росс 508 обращается планета-суперземля Росс 508b с массой не менее 4 масс Земли. Предположив среднюю плотность планеты равной средней плотности Земли, оцените радиус Росс 508b. Радиус Земли считать равным 6400 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "problem": "Mercury entered superior conjunction with the Sun on 8 November. Uranus was at opposition to the Sun on 9 November. Estimate the distance between Mercury and Uranus on these days in astronomical units. Consider the orbits of the planets to be circular. The radius of Mercury's orbit is 0.4 AU, that of Uranus is 19 AU.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Меркурий вступил в верхнее соединение с Солнцем 8 ноября. Уран оказался в противостоянии с Солнцем 9 ноября. Оцените расстояние между Меркурием и Ураном в эти дни в астрономических единицах. Орбиты планет считайте круговыми. Радиус орбиты Меркурия равен 0.4 а.е., Урана — 19 а.е.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "In a distant planetary system two planets revolve in circular orbits around a central star with a radius of 0.5 solar radii. From the first planet the central star is seen at an angle of 0.5 degrees, and from the second planet at an angle three times smaller. What is the radius of the orbit of the second planet in astronomical units?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "В далёкой планетной системе вокруг центральной звезды с радиусом 0.5 радиуса Солнца по круговым орбитам обращаются две планеты. С первой планеты центральная звезда видна под углом 0.5 градуса, со второй звезды — под втрое меньшим углом. Чему в астрономических единицах равен радиус орбиты второй планеты?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "The beginning astronomer Borya learned that the coordinates of stars can change with time. Thus, the present equatorial coordinates of one of the stars of Draco are $\\alpha = 14^h4^m23^s$, $\\delta = +64^\\circ22'33''$, and the change of the coordinates per year is $-0''.13$ and $+0''.017$ respectively. Through what angular distance on the sky will the star move in 100 years?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Начинающий астроном Боря узнал, что координаты звезд могут меняться со временем. Так, современные экваториальные координаты одной из звезд Дракона равны $\\alpha = 14^h4^m23^s$, $\\delta = +64^\\circ22'33''$, а изменение координат за год составляет $-0''.13$ и $+0''.017$ соответственно. На какое угловое расстояние на небе сдвинется звезда за 100 лет?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "The beginning astronomers Vasya and Petya want to see a particular star. Being at latitude $53^\\circ00'$, Vasya climbed a mountain 2 km high and only then was able to see the star in the south, and even then only on the horizon. To what height must Petya climb at latitude $52^\\circ00'$ in order to see the same star at least on the southern horizon? What was the declination of this star? Neglect the presence of the atmosphere.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Начинающие астрономы Вася и Петя хотят увидеть конкретную звезду. Находясь на широте $53^\\circ00'$, Вася забрался на гору высотой 2 км и только тогда смог увидеть звезду на юге, да и то лишь на горизонте. На какую высоту нужно подняться Пете на широте $52^\\circ00'$, чтобы увидеть ту же звезду хотя бы на южном горизонте? Каким было склонение этой звезды? Наличием атмосферы пренебрегите.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "A cosmonaut landed on a large asteroid with a diameter of 400 km and a mean density of 2 g/cm$^3$. Having forgotten about the presence of gravity, the cosmonaut let go of a camera. How long will the camera fall to the surface of the asteroid, if at the moment its motion began it was at a height of 1.7 m?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Космонавт высадился на крупный астероид диаметром 400 км и средней плотностью 2 г/см$^3$. Забыв о наличии гравитации, космонавт выпустил из рук фотокамеру. Сколько времени фотокамера будет падать на поверхность астероида, если в момент начала движения она находилась на высоте 1.7 м?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "It is known that Sirius has an absolute magnitude $M = 1^m.5$, and its apparent magnitude is $m = -M$. Determine the distance to Sirius.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Известно, что Сириус имеет абсолютную звездную величину $M = 1^m.5$, а его видимая звездная величина равна $m = -M$. Определите расстояние до Сириуса.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "The beginning astronomer Borya from Sosnovy Bor loves being photographed. On a clear evening on the seashore he asked to be photographed so that in the photo he would look as tall as the Sun that had just touched the horizon. At what distance from Borya must the photographer be, if Borya's height is 1 m 50 cm?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Начинающий астроном Боря из Соснового Бора любит фотографироваться. Ясным вечером на берегу моря он попросил сфотографировать его так, чтобы на фото выглядеть ростом с Солнце, только коснувшееся горизонта. На каком расстоянии от Бори должен находиться фотограф, если рост Бори составляет 1 м 50 см?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "Procyon is a binary star whose components have masses of 1.5 and 0.6 solar masses. It is known that the eccentricity of the orbits of the components is 0.4, and that the minimum distance to which the components approach each other is 9 AU. Find the orbital period of Procyon in Earth years.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Процион — двойная звезда, компоненты которой имеют массы, равные 1.5 и 0.6 масс Солнца. Известно, что эксцентриситет орбит компонент равен 0.4, а минимальное расстояние, на которое сближаются компоненты, составляет 9 а.е. Найдите орбитальный период Проциона в земных годах.",
      "orig_lang": "ru"
     }
    ]
@@ -617,6 +1014,150 @@
      "problem": "The rotation period of Haumea about its axis is the shortest among the dwarf planets. It makes a complete turn about its axis in 3.9 hours. Obtain from these data limits on the mean density of Haumea, assuming that the dwarf planet is spherical.",
      "paper_label": "St Petersburg, municipal stage (grade 11)",
      "problem_orig": "Период вращения Хаумеа вокруг своей оси самый короткий среди карликовых планет. Она делает полный оборот вокруг своей оси за 3.9 часа. Получите из этих данных ограничения на среднюю плотность Хаумеа, считая карликовую планету шарообразной.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "A planetary rover is moving along the equator of a planet with a radius of 3000 km at a speed of 2 km/h. It is known that the year on the planet lasts 2 Earth years. Will the rover manage to make a round-the-world trip along the equator in one planetary year?",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Планетоход движется по экватору планеты с радиусом 3000 км со скоростью 2 км/час. Известно, что год на планете длится 2 земных года. Успеет ли планетоход совершить кругосветное путешествие по экватору за один планетный год?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "The mass of the star VY CMa is $4 \\cdot 10^{31}$ kg, and its radius is $10^{12}$ m. Determine the mean density of the matter of this star.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Масса звезды VY CMa равна $4 \\cdot 10^{31}$ кг, а ее радиус составляет $10^{12}$ м. Определите среднюю плотность вещества этой звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "Arrange the objects in order of increasing mean distance from the Earth: the Andromeda Nebula, Venus, Halley's Comet, the globular cluster in Hercules, the Crab Nebula, Mars, the Pleiades, Saturn.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Расставьте объекты в порядке увеличения их среднего расстояния от Земли: туманность Андромеды, Венера, комета Галлея, шаровое скопление в Геркулесе, Крабовидная туманность, Марс, Плеяды, Сатурн.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 1,
+     "problem": "On a certain day of the year the Moon occulted the star Aldebaran, and a week later there was a full moon. In which month of the year did this full moon occur?",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "В некоторый день года Луна покрыла звезду Альдебаран, а через неделю наступило полнолуние. В каком месяце года случилось это полнолуние?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "problem": "Neptune was discovered on 23 September 1846. The period of its revolution around the Sun is 60 190 days. Determine the year in which Neptune was again at the same point of its orbit at which it was discovered.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Нептун был открыт 23 сентября 1846 года. Период его обращения вокруг Солнца составляет 60 190 дней. Определите год, в котором Нептун снова оказался в той же точке своей орбиты, в которой его открыли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "problem": "Saturn's satellite Rhea has a diameter of 1527 km. There are many craters on it, but only 128 of them have proper names. What is the mean distance between the centres of the craters that have names?",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Спутник Сатурна Рея имеет диаметр 1527 км. На нем множество кратеров, но лишь 128 из них имеют собственные названия. Каково среднее расстояние между центрами кратеров, имеющих названия?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 4,
+     "problem": "The angular distance between the galaxies M 31 and M 33 is $15^\\circ$, and both of them are at a distance of $8 \\cdot 10^2$ kpc from our Galaxy. Find the distance between these two galaxies.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Угловое расстояние между галактиками M 31 и M 33 составляет 15°, обе они удалены от Галактики на расстояние $8 \\cdot 10^2$ кпк. Найдите расстояние между этими двумя галактиками.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 5,
+     "problem": "Arrange the objects in order of increasing mean distance from the Earth: Sagittarius A, the Large Magellanic Cloud, Vega, the quasar 3C 273, Sirius, the Sun, the galaxy in Triangulum, the Orion Nebula.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Расставьте объекты в порядке увеличения их среднего расстояния от Земли: Стрелец A, Большое Магелланово облако, Вега, квазар 3С 273, Сириус, Солнце, галактика в Треугольнике, туманность Ориона.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "A comet, being at a distance of 1 AU from the Earth, is moving with a speed of 42 km/s, and its tail is perpendicular to the line of sight. Estimate the time in hours in which the comet travelled a distance equal to the length of its tail, if the tail has an angular size of $1^\\circ.5$.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Комета, находясь на расстоянии 1 а.е. от Земли, движется со скоростью 42 км/с, а ее хвост перпендикулярен лучу зрения. Оцените время в часах, за комета пролетела расстояние, равное длине своего хвоста, если хвост имеет угловой размер $1^\\circ.5$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "Estimate the mean number density of stars in the elliptical galaxy M87, if its radius is 150 kpc and its mass is $2.5 \\cdot 10^{12}$ solar masses.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Оцените среднюю концентрацию звёзд в эллиптической галактике M87, если её радиус равняется 150 кпк, а масса равняется $2.5 \\cdot 10^{12}$ масс Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "problem": "A geostationary satellite revolves around the Earth with a period of 1 sidereal day, and the radius of its orbit is 42 thousand km. What will be the radius of the orbit of a satellite revolving around the Earth with a period equal to 2 sidereal days?",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Геостационарный спутник обращается вокруг Земли с периодом 1 звездные сутки, а радиус орбиты составляет 42 тысячи км. Каким будет радиус орбиты спутника, обращающегося вокруг Земли с периодом, равным 2 звездным суткам?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "Determine how many Jovian days there are in the month defined by Europa (by analogy with the definition of the month by the Moon for the inhabitants of the Earth). Jupiter completes one rotation about its axis in 10 hours, and it is 318 times more massive than the Earth. The radius of Europa's orbit is 1.75 times greater than the radius of the Moon's orbit.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Определите, сколько юпитерианских дней содержится в месяце, который определяется Европой (аналогично определению месяца Луной для землян). Юпитер совершает один оборот вокруг своей оси за 10 часов, при этом он массивнее Земли в 318 раз. Радиус орбиты Европы больше радиуса орбиты Луны в 1.75 раза.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "Jupiter and Uranus are now not far from each other in the sky. The apparent magnitude of Uranus is $+5^m.6$, the apparent magnitude of Jupiter is $-2^m.9$. Find the ratio of the illuminances produced by Jupiter and Uranus on the Earth.\n\n[Editorial note, not printed in this question: the paper is dated 14 November 2023.]",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Юпитер и Уран сейчас находятся на небе недалеко друг от друга. Видимая звездная величина Урана $+5^m.6$, видимая звездная величина Юпитера $-2^m.9$. Найдите отношение освещенностей, создаваемых Юпитером и Ураном на Земле.\n\n[Примечание редакции, в условии отсутствует: работа датирована 14 ноября 2023 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "At the latitude of St Petersburg two stars rose at the same time. The declination of the first is $-6^\\circ$, the declination of the second is $+5^\\circ$. Which of the stars will set earlier?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "На широте Санкт-Петербурга одновременно взошли две звезды. Склонение первой равно −6°, склонение второй равно +5°. Какая из звезд зайдет раньше?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "Radar ranging of an asteroid moving in the plane of the ecliptic in a circular orbit is carried out from the surface of the Earth. It is known that at maximum elongation the signal takes three times longer to reach the asteroid than at inferior conjunction. Determine the radius of the asteroid's orbit.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "С поверхности Земли проводится радиолокация астероида, движущегося в плоскости эклиптики по круговой орбите. Известно, что в максимальной элонгации сигнал до астероида идет втрое дольше, чем в нижнем соединении. Определите радиус орбиты астероида.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "A binary star consists of a red dwarf and a red giant. The surface temperatures of the stars are the same, and the radii differ by a factor of 20. Find the change in the apparent magnitude of the binary system when the giant occults the dwarf, in comparison with the maximum brightness.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Двойная звезда состоит из красного карлика и красного гиганта. Температуры поверхностей звезд одинаковы, радиусы отличаются в 20 раз. Найдите изменение видимой звездной величины двойной системы при покрытии гигантом карлика по сравнению с максимумом блеска.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "An artificial satellite of the Earth was moving in a circular orbit. As a result of a manoeuvre it was transferred to an orbit with a radius 50% larger. It turned out that the orbital speed in the new orbit is 1 km/s lower than in the original one. Determine the radius of the original orbit.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Искусственный спутник Земли двигался по круговой орбите. В результате маневра его перевели на орбиту с радиусом на 50% больше. Оказалось, что орбитальная скорость на новой орбите на 1 км/с меньше, чем на первоначальной. Определите радиус первоначальной орбиты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "A binary star consists of components with masses of 2 and 3 solar masses. The components revolve around the common centre of mass in circular orbits with a period of 5 Earth years. The maximum observed angular distance between the components is $0''.005$. Determine the distance to the system.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Двойная звезда состоит из компонент с массами 2 и 3 массы Солнца. Компоненты вращаются вокруг общего центра масс по круговым орбитам с периодом, равным 5 земным годам. Максимальное наблюдаемое угловое расстояние между компонентами составляет $0''.005$. Определите расстояние до системы.",
      "orig_lang": "ru"
     }
    ]
@@ -782,6 +1323,174 @@
      "problem": "Determine the effective temperature of a star, if its angular radius is $0''.0002$, its apparent magnitude is $8^m$, and the distance to it is $10^2$ pc.",
      "paper_label": "St Petersburg, municipal stage (grade 11)",
      "problem_orig": "Определите эффективную температуру звезды, если её угловой радиус составляет $0''.0002$, видимая звёздная величина равна $8^m$, а расстояние до нее $10^2$ пк.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "Divide the eight astronomical objects into pairs and justify your decision: Aldebaran, the asteroid belt, Venus, the Milky Way, the Andromeda Nebula, Uranus, Canopus, the Kuiper belt.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Разделите восемь астрономических объектов на пары и обоснуйте свое решение: Альдебаран, Пояс астероидов, Венера, Млечный Путь, Туманность Андромеды, Уран, Канопус, Пояс Койпера.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "The mass of Betelgeuse is $34 \\cdot 10^{30}$ kg, and its radius is $55 \\cdot 10^{10}$ m. Determine the mean density of the matter of Betelgeuse, assuming that the star has the shape of a sphere.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Масса Бетельгейзе равна $34 \\cdot 10^{30}$ кг, а ее радиус составляет $55 \\cdot 10^{10}$ м. Определите среднюю плотность вещества Бетельгейзе, считая что звезда имеет форму шара.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "The maximum speed of the Mars Exploration Rover is 5 centimetres per second. What is the smallest number of days the rover would need to cover the distance that a person walking at a speed of 4 kilometres per hour covers in two hours?",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Максимальная скорость движения марсохода Mars Exploration Rover составляет 5 сантиметров в секунду. Какое наименьшее количество дней потребовалось бы марсоходу, чтобы преодолеть расстояние, которое человек со скоростью 4 километра в час преодолеет за два часа?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 4,
+     "problem": "Arrange the given objects in order of increasing size: the Moon, the nucleus of Halley's Comet, Sirius, Venus, Jupiter. Justify your decision.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Расставьте указанные объекты в порядке увеличения их размеров: Луна, ядро кометы Галлея, Сириус, Венера, Юпитер. Обоснуйте свое решение.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 5,
+     "problem": "The spiral galaxy M 31 has an angular diameter of $3^\\circ$, and the distance to it is 800 kpc (kiloparsecs). Find its linear diameter in kpc.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Спиральная галактика M 31 имеет угловой диаметр, равный 3°, расстояние до нее составляет 800 кпк (килопарсек). Найдите ее линейный диаметр в кпк.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 1,
+     "problem": "It is known that a solar eclipse will take place on 29 March 2025. Estimate what the phase of the Moon will be on New Year's night, going into 1 January 2025.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Известно, что 29 марта 2025 года произойдет солнечное затмение. Оцените, какой будет фаза Луны в новогоднюю ночь на 1 января 2025 года.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "problem": "From the list C/1989 Y1/Skorichenko–George, 28P/Neujmin 1, C/1995 O1/Hale–Bopp, 2I/Borisov, 67P/Churyumov–Gerasimenko, choose the object that differs from the others in its origin, and explain your answer.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Выберите из списка C/1989 Y1/Скоритченко–Джорджа, 28P/Неуймина 1, C/1995 O1/Хейла–Боппа, 2I/Борисова, 67P/Чурюмова–Герасименко объект, отличающийся от других по происхождению, и поясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "problem": "An asteroid revolves around the Sun in a circular orbit. The radius of its orbit is 3 astronomical units (AU). Determine the distance from the asteroid to Jupiter, if the angle between the Sun and Jupiter as observed from the asteroid is $90^\\circ$. Take the radius of Jupiter's orbit to be 5 AU.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Астероид обращается по круговой орбите вокруг Солнца. Радиус его орбиты составляет 3 астрономические единицы (а.е.). Определите расстояние от астероида до Юпитера, если угол между Солнцем и Юпитером при наблюдении с астероида составляет 90°. Радиус орбиты Юпитера считать равным 5 а.е.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 4,
+     "problem": "The present radius of the Sun is approximately 1/200 AU, and when the Sun becomes a red giant, its radius will reach 0.4 AU. By what factor will the mean density of the Sun then change in comparison with the present one?\nIf now the angular diameter of the Sun's disc for an observer on Saturn is $3'$, what will it be when the Sun becomes a red giant? Express the result in degrees.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "Современный радиус Солнца составляет примерно 1/200 а.е., а когда Солнце станет красным гигантом, его радиус достигнет 0.4 а.е. Во сколько раз при этом изменится средняя плотность Солнца по сравнению с нынешней?\nЕсли сейчас угловой диаметр диска Солнца для наблюдателя с Сатурна равен 3', каким он окажется, когда Солнце станет красным гигантом? Выразите результат в градусах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "A foe is a unit of energy equal to $10^{44}$ joules, used to measure the large amounts of energy released in supernova explosions and gamma-ray bursts. In how many years will the Sun radiate such an energy, if it emits $4 \\cdot 10^{26}$ joules per second?",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Foe — единица энергии, равная $10^{44}$ джоулей, использующаяся для измерения больших количеств энергии, выделяющейся при взрывах сверхновых и гамма-всплесках. За сколько лет Солнце высветит такую энергию, если за секунду оно излучает $4 \\cdot 10^{26}$ джоулей?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "The distance to an asteroid at conjunction turned out to be three times greater than the distance to it at opposition. Determine the radius of the asteroid's orbit, assuming it to be circular and lying in the plane of the ecliptic.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Расстояние до астероида в соединении оказалось втрое больше расстояния до него в противостоянии. Определите радиус орбиты астероида, считая ее круговой и находящейся в плоскости эклиптики.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "problem": "The radius of Betelgeuse is about 800 solar radii, and the distance to it is 170 pc. Estimate the observed angular diameter of Betelgeuse.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Радиус Бетельгейзе составляет около 800 радиусов Солнца, а расстояние до нее — 170 пк. Оцените наблюдаемый угловой диаметр Бетельгейзе.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "Two planets revolve around a star in circular orbits in the same plane. The period of revolution of the inner planet is 8 years, and the outer planet is at opposition every 12 years. Determine the ratio of the radii of the orbits of the planets.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Вокруг звезды по круговым орбитам в одной плоскости вращаются две планеты. Период обращения внутренней планеты равен 8 годам, а внешняя планета оказывается в противостоянии каждые 12 лет. Определите отношение радиусов орбит планет.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "Estimate the gas pressure in the photosphere of the Sun and express it in atmospheres, if it is known that the temperature of the gas is $6 \\cdot 10^3$ K and the density of the gas is $10^{-7}$ g/cm$^3$.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Оцените газовое давление в фотосфере Солнца и выразите его в атмосферах, если известно, что температура газа составляет $6 \\cdot 10^3$ К, а плотность газа составляет $10^{-7}$ г/см$^3$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 3,
+     "problem": "The tube of the 26-inch refracting telescope of the Pulkovo Observatory has a length of 10.4 metres and rotates about an axis passing through the centre of the tube. During observations of a certain star the telescope turns so as to remain pointed at this star all the time. What will be the minimum possible and the maximum possible speeds of the end of the telescope tube relative to the axis during the observations?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Труба 26-дюймового телескопа-рефрактора Пулковской обсерватории имеет длину 10.4 метра и вращается вокруг оси, проходящей через центр трубы. Во время наблюдений некоторой звезды телескоп поворачивается так, чтобы он все время оставался наведенным на эту звезду. Какими во время наблюдений будут минимально возможная и максимально возможная скорости движения конца трубы телескопа относительно оси?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 4,
+     "problem": "A certain star had an apparent magnitude of $4^m$. Several million years later a dense gas and dust cloud turned out to be on the straight line between the star and the observer, because of which only 1/100 of the star's former radiation began to reach the observer. Assuming that the observer's eye is built in the same way as the human eye, determine whether the star will be accessible to observation with the naked eye.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Некоторая звезда имела видимую звездную величину $4^m$. Через несколько миллионов лет на прямой между звездой и наблюдателем оказалось плотное газопылевое облако, из-за чего к наблюдателю стала приходить лишь 1/100 прежнего излучения от звезды. Предположив, что глаз наблюдателя устроен так же, как и человеческий, определите, будет ли звезда доступна для наблюдения невооруженным глазом.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "The young astronomer Vova noticed that the angular size of the Sun as observed from the Earth varies from $31'27''$ to $32'33''$. Determine from these data the eccentricity of the Earth's orbit.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Юный астроном Вова заметил, что угловой размер Солнца при наблюдении с Земли меняется от $31'27''$ до $32'33''$. Определите по этим данным эксцентриситет орбиты Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "The first list gives gases, the second gives objects of the Solar System whose atmospheres contain these gases. For each gas find the object in whose atmosphere this gas is the most abundant one. Explain your choice.\n1) Atomic hydrogen, molecular nitrogen, carbon dioxide, molecular hydrogen.\n2) The Earth, Mars, the Sun, Jupiter.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "В первом списке приведены газы, во втором — объекты Солнечной системы, в состав атмосфер которых эти газы входят. Для каждого газа найдите объект, в атмосфере которого этот газ — наиболее распространенный. Объясните свой выбор.\n1) Атомарный водород, молекулярный азот, углекислый газ, молекулярный водород.\n2) Земля, Марс, Солнце, Юпитер.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "The luminosity of Deneb, on the assumption that the distance to it is 3200 light years, is estimated as 250 thousand solar luminosities. What would be the apparent magnitude of such a Deneb if it were at the same distance from the Sun as Sirius? The distance from Sirius to the Sun is 8.6 light years.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Светимость Денеба в предположении, что расстояние до него составляет 3200 световых лет, оценивается как 250 тысяч светимостей Солнца. Чему была бы равна видимая звездная величина такого Денеба, если он находился бы на том же расстоянии от Солнца, что и Сириус? Расстояние от Сириуса до Солнца равно 8.6 световых лет.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "In a double pulsar the masses of the components are equal and amount to 1.3 solar masses each, and the orbital period of the system is 2.6 hours. Find the semi-major axis of the system.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "В двойном пульсаре массы компонентов равны и составляют 1.3 массы Солнца каждая, а орбитальный период системы равен 2.6 часа. Найдите большую полуось системы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "A star is receding from the Sun with a speed of 300 km/s. At what wavelength will the line with a laboratory wavelength of 656.3 nm be seen in the spectrum of the star?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Звезда удаляется от Солнца со скоростью 300 км/с. На какой длине волны будет видна в спектре звезды линия, имеющая лабораторную длину волны 656.3 нм?",
      "orig_lang": "ru"
     }
    ]
@@ -987,6 +1696,174 @@
      "problem": "A small star cluster consists of 50 stars with a luminosity equal to the luminosity of the Sun, 100 stars with a luminosity of 0.7 of the luminosity of the Sun, and 20 stars with a luminosity of 1.5 of the luminosity of the Sun. What is the apparent magnitude of such a cluster when it is observed from a distance of 900 parsecs? Neglect interstellar absorption. The absolute magnitude of the Sun is $+4^m.8$.",
      "paper_label": "St Petersburg, municipal stage (grade 11)",
      "problem_orig": "Небольшое звездное скопление состоит из 50 звезд со светимостью, равной светимости Солнца, 100 звезд со светимостью 0.7 светимости Солнца, и 20 звезд со светимостью 1.5 светимости Солнца. Чему равна видимая звездная величина такого скопления при наблюдении его с расстояния 900 парсек? Межзвездным поглощением пренебречь. Абсолютная звездная величина Солнца равна $+4^m.8$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "In a distant planetary system the year on one of the planets lasts 1.5 times longer than the Earth's year, and the day is 4 hours longer than the Earth's day. Determine how many planetary days the planetary year contains.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "В далекой планетной системе на одной из планет год длится в 1.5 раза дольше земного, а сутки содержат на 4 часа больше, чем земные. Определите, сколько планетных суток содержит планетный год.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "Match the objects in the upper row with the objects in the lower row:\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Earth} & \\text{Sun} & \\text{Mars} & \\text{Jupiter} \\\\ \\hline \\text{Callisto} & \\text{Moon} & \\text{Deimos} & \\text{Saturn} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Сопоставьте объекты из верхнего ряда объектам из нижнего ряда:\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Земля} & \\text{Солнце} & \\text{Марс} & \\text{Юпитер} \\\\ \\hline \\text{Каллисто} & \\text{Луна} & \\text{Деймос} & \\text{Сатурн} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "It is known that the volume of Jupiter is 1000 times smaller than the volume of the Sun. What will the angular diameter of Jupiter at conjunction be for an observer on the Earth? It is known that the angular diameter of the Sun is $30'$; the radius of Jupiter's orbit may be taken to be 5 AU.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "Известно, что объем Юпитера в 1000 раз меньше объема Солнца. Чему будет равен угловой диаметр Юпитера, находящегося в соединении, для земного наблюдателя? Известно, что угловой диаметр Солнца равен 30', радиус орбиты Юпитера можно считать равным 5 а.е.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 4,
+     "problem": "On 14 December the maximum of the Geminid meteor shower, from the constellation Gemini, will be observed. At what time by ordinary clocks will it be best to observe it in the Leningrad region? Support your answer with reasoning.",
+     "paper_label": "Leningrad region, municipal stage (grade 7)",
+     "problem_orig": "14 декабря будет наблюдаться максимум метеорного потока Геминиды из созвездия Близнецов. В какое время по обычным часам его лучше всего будет наблюдать в Ленинградской области? Подкрепите свой ответ рассуждениями.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 1,
+     "problem": "In the Maya calendar it is assumed that any year has a length of 365 days. Estimate in how many years the Maya calendar will fall behind the Gregorian calendar by 1 year.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "В календаре майя предполагается, что любой год имеет длину, равную 365 суткам. Оцените, за сколько лет календарь майя отстанет от григорианского календаря на 1 год.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "problem": "On 22 September in a certain city of Russia the Sun rose 6 hours 40 minutes earlier than in St Petersburg. Estimate the geographical longitude of this city.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "22 сентября в некотором городе России Солнце взошло на 6 часов 40 минут раньше, чем в Санкт-Петербурге. Оцените географическую долготу этого города.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "problem": "In its yearly motion across the sky the Sun is not observed in this constellation, although it passes very close to it. The Moon, however, can be observed in this constellation. There are many bright stars in this constellation, and three blue stars form a \"belt\". Which constellation is meant? Explain your answer.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "В своем годичном движении по небу Солнце не наблюдается в этом созвездии, хоть и проходит очень близко к нему. Луна же в этом созвездии может наблюдаться. В этом созвездии много ярких звезд, а три голубые звезды образуют «пояс». О каком созвездии идет речь? Ответ поясните.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 4,
+     "problem": "To what angular distance from the Sun can the Earth move away for an observer on Mars, if the radius of Mars's orbit is 1.5 AU? The orbits of the Earth and Mars may be considered circular and lying in the same plane.",
+     "paper_label": "Leningrad region, municipal stage (grade 8)",
+     "problem_orig": "На какое угловое расстояние от Солнца может удалиться Земля для наблюдателя на Марсе, если радиус орбиты Марса равен 1.5 а.е.? Орбиты Земли и Марса можно считать круговыми и лежащими в одной плоскости.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "The outburst of the nova V339 Delphini was observed on 14 August 2013. The star is at a distance of 4.0 kpc from the Sun. Which century was it on the Earth at the moment when the outburst could have been seen by observers in the immediate vicinity of the star?",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "Вспышка новой звезды V339 Дельфина наблюдалась 14 августа 2013 года. Звезда находится на расстоянии 4.0 кпк от Солнца. Какой век был на Земле в момент, когда вспышку могли увидеть наблюдатели в непосредственной окрестности звезды?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "An iron core with a density of $8 \\cdot 10^3$ kg/m$^3$ occupies 20% of the volume of a certain planet, and the remaining part of the volume is occupied by a silicate mantle with a density of $2.8 \\cdot 10^3$ kg/m$^3$. Determine the mean density of the planet.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "У некоторой планеты 20% объема занимает железное ядро с плотностью $8 \\cdot 10^3$ кг/м$^3$, а оставшуюся часть объема занимает кремниевая мантия с плотностью $2.8 \\cdot 10^3$ кг/м$^3$. Определите среднюю плотность планеты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "problem": "In 1991 astronomers detected a particle whose energy was $3 \\cdot 10^{20}$ eV. With what speed must a ball of mass 100 grams be thrown for it to have the same kinetic energy? It is known that 1 eV $= 1.6 \\cdot 10^{-19}$ J.",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "В 1991 году астрономы обнаружили частицу, энергия которой была равна $3 \\cdot 10^{20}$ эВ. С какой скоростью надо бросить мячик массой 100 граммов, чтобы он обладал такой же кинетической энергией? Известно, что 1 эВ $= 1.6 \\cdot 10^{-19}$ Дж.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 4,
+     "problem": "On 16 August the Moon was observed at last quarter. In which constellation was the Moon observed on 31 August of the same year?",
+     "paper_label": "Leningrad region, municipal stage (grade 9)",
+     "problem_orig": "16 августа Луна наблюдалась в последней четверти. В каком созвездии наблюдалась Луна 31 августа того же года?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "A spherical galaxy contains $1.0 \\cdot 10^{11}$ stars similar to the Sun and has a radius of 9 kpc. What must be the speed, in km/s, of a dwarf satellite galaxy revolving in a circular orbit with a radius of 11 kpc?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Шарообразная галактика содержит $1.0 \\cdot 10^{11}$ звезд, похожих на Солнце, и имеет радиус 9 кпк. Чему должна быть равна в км/с скорость движения карликовой галактики-спутника, обращающейся по круговой орбите с радиусом 11 кпк?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "An observer in the Northern Hemisphere of the Earth measured the altitude of the Sun at the moment of upper culmination, and it turned out to be $h = 58^\\circ$. On the same day the declination of the Sun was $\\delta = +13^\\circ$. Find the latitude of the place of observation and the maximum possible altitude of the Sun at this place on the day of the summer solstice.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Наблюдатель, находящийся в Северном полушарии Земли, измерил высоту Солнца в момент верхней кульминации, и она оказалась равной $h = 58^\\circ$. В тот же день склонение Солнца составляло $\\delta = +13^\\circ$. Найдите широту места наблюдения и максимальную возможную высоту Солнца в этом месте в день летнего солнцестояния.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 3,
+     "problem": "A traveller was walking along the equator of a planet with a radius of 3000 km, on which geographical coordinates are introduced by analogy with those of the Earth. He started from a point with longitude $25^\\circ$ E and, moving in the direction of increasing longitude, came to a point with longitude $130^\\circ$ W. By what factor is the distance he covered along the equator greater than his displacement relative to the centre of the planet?",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Путешественник шел по экватору планеты с радиусом 3000 км, географические координаты на которой введены по аналогии с земными. Стартовал он из точки с долготой 25° в.д. и пришел, двигаясь в сторону увеличения долготы, в точку с долготой 130° з.д. Во сколько раз расстояние, пройденное им по экватору, больше перемещения относительно центра планеты?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 4,
+     "problem": "An asteroid is moving around the Sun in an elliptical orbit. The speed at the perihelion of the orbit is 120% greater than the speed at aphelion. Determine the eccentricity of the orbit.",
+     "paper_label": "Leningrad region, municipal stage (grade 10)",
+     "problem_orig": "Астероид движется вокруг Солнца по эллиптической орбите. Скорость в перигелии орбиты на 120% больше скорости в афелии. Определите эксцентриситет орбиты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "For an observer on the Earth the star $\\gamma$ Vir moved across the sky by $15''$ in 25 years, being at a distance of 12 pc from the Sun. Determine the total speed of the star in km/s, if along the line of sight it is moving with a speed of 19 km/s towards the Sun.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Для земного наблюдателя звезда $\\gamma$ Vir за 25 лет сдвинулась по небу на $15''$, находясь при этом на расстоянии 12 пк от Солнца. Определите полную скорость звезды в км/с, если вдоль луча зрения она движется со скоростью 19 км/с в сторону Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "A spiral galaxy looks in the Earth's sky like an ellipse with an axis ratio of 3 : 2 and has an area of $4.7 \\cdot 10^2$ square arcseconds. Taking the radius of the galaxy to be 7 kpc, determine the distance to it.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Спиральная галактика на земном небе выглядит как эллипс с отношением осей 3 : 2 и обладает площадью $4.7 \\cdot 10^2$ квадратных угловых секунд. Считая радиус галактики равным 7 кпк, определите расстояние до нее.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "A red giant has an apparent magnitude in the V band of $m_V = 6^m.5$. The bolometric correction for such stars is $BC = -2^m.1$. The annual parallax of the star is $\\pi = 0''.005$. Determine the bolometric luminosity of the star in solar luminosities, if it is known that the absolute bolometric magnitude of the Sun is $+4^m.7$.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Красный гигант имеет видимую звездную величину в полосе V, равную $m_V = 6^m.5$. Болометрическая поправка для таких звезд $BC = -2^m.1$. Годичный параллакс звезды $\\pi = 0''.005$. Определите болометрическую светимость звезды в светимостях Солнца, если известно, что абсолютная болометрическая величина Солнца равна $+4^m.7$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "A binary star consists of components with masses $4\\,M_\\odot$ and $2\\,M_\\odot$ (where $M_\\odot$ is the mass of the Sun), moving around the common centre of mass in circular orbits with a period of 6 years. Find the distance between the components.",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Двойная звезда состоит из компонент с массами $4\\,M_\\odot$ и $2\\,M_\\odot$ (где $M_\\odot$ — масса Солнца), движущихся вокруг общего центра масс по круговым орбитам с периодом 6 лет. Найдите расстояние между компонентами.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "A very-long-baseline radio interferometer consists of telescopes separated by a distance of 8000 km. At what frequencies must the observations be carried out so that details 10 AU in size could in principle be resolved at the centre of the Galaxy (the distance to which is 8 kpc)?",
+     "paper_label": "Leningrad region, municipal stage (grade 11)",
+     "problem_orig": "Радиоинтерферометр со сверхдлинной базой состоит из телескопов, разнесенных на расстояние 8000 км. На каких частотах должны вестись наблюдения, чтобы в центре Галактики (расстояние до которого составляет 8 кпк) принципиально можно было разрешить детали размером 10 а.е.?",
      "orig_lang": "ru"
     }
    ]

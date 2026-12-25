@@ -1,0 +1,335 @@
+{
+ "competition": "St Petersburg Astronomy Olympiad — grades 5–10, theoretical round",
+ "years": [
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "On 7 February a young astronomer plans to observe Venus next to the Moon. It is also known that a supermoon will occur on 17 October. Which constellation should the young astronomer observe today in order to see Venus?\n\n[Editorial note, not printed in this question: the paper is dated 4 February 2024.]",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "7 февраля юный астроном планирует наблюдать Венеру рядом с Луной. Также известно, что 17 октября произойдет суперлуние. Какое созвездие нужно наблюдать сегодня юному астроному, чтобы увидеть Венеру?\n\n[Примечание редакции, в условии отсутствует: работа датирована 4 февраля 2024 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "The Mars rover Opportunity began work on Mars on 25 January 2004. The last communication session took place on 10 June 2018. During its work the rover travelled 45 kilometres. Assuming that the rover moved with a constant speed all this time, estimate how much time the rover would need to travel from the north pole of Mars to the south pole, if it is known that the radius of Mars is half the radius of the Earth.",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "Марсоход «Оппортьюнити» начал работу на Марсе 25 января 2004 года. Последний сеанс связи состоялся 10 июня 2018 года. За время своей работы марсоход проехал 45 километров. Считая, что марсоход всё это время двигался с постоянной скоростью, оцените, сколько времени потребуется марсоходу, чтобы проехать от северного полюса Марса до южного, если известно, что радиус Марса в два раза меньше радиуса Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "During the whole of 2024 there will be 13 occultations of Antares ($\\alpha$ Scorpii) by the Moon, and 2 such occultations will take place in December. Estimate on what date the occultation in January took place and explain your answer.",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "В течение всего 2024 года произойдет 13 покрытий Антареса ($\\alpha$ Скорпиона) Луной, причём в декабре состоятся 2 таких покрытия. Оцените, какого числа произошло покрытие в январе и поясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The Moroccan sultan Abu Marwan Abd al-Malik kept postponing the battle of El-Ksar el-Kebir, because Friday is a holy day for his army, Sunday is one for the Christians, his opponents, and Saturday is one for the Jews, who were in both armies. Determine the date of the battle, if it is known that it took place on the first \"available\" day of August 1578. Do not forget to justify your conclusion.",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "Марокканский султан Абу Марван Абд аль-Малик откладывал битву при Эль-Ксар-эль-Кебире, поскольку пятница — святой день для его армии, воскресенье — для христиан, его противников, а суббота — для евреев, которые были и в той, и в другой армии. Определите дату битвы, если известно, что она состоялась в первый «доступный» день августа 1578 года? Не забудьте обосновать свой вывод.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "In a certain stellar association consisting of 110 stars, stars of various masses were found. It is known that if the masses of the stars are expressed in solar masses ($M_\\odot$), then:\n• The number of stars with masses from $0.08\\,M_\\odot$ to $2\\,M_\\odot$ is greater than the number of stars with masses from $2\\,M_\\odot$ to $10\\,M_\\odot$ by as much as the total number of stars more massive than $10\\,M_\\odot$.\n• The number of stars with a mass less than $10\\,M_\\odot$ is to the number of all the other stars as 9 : 2.\nFind the number of stars in each of the given mass ranges.",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "В некоторой звездной ассоциации, состоящей из 110 звезд, были обнаружены звезды различных масс. Известно, что если выражать массы звезд в массах Солнца ($M_\\odot$), то:\n• Число звезд с массами от $0.08\\,M_\\odot$ до $2\\,M_\\odot$ больше, чем звезд с массами от $2\\,M_\\odot$ до $10\\,M_\\odot$ на столько, сколько всего есть звезд, более массивных, чем $10\\,M_\\odot$.\n• Число звезд с массой меньше $10\\,M_\\odot$ относится к числу всех остальных звезд как 9 : 2.\nНайдите число звезд в каждом из указанных диапазонов масс.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "In the system of a certain star, at a distance of 1.5 AU from it, there is an inhabited planet. The astronomers of this planet noticed that another planet of this system moves away from the central star in their sky by no more than $30^\\circ$. At what distance from the central star is the observed planet located? The orbits of the planets in the system are circular.",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "В системе некоторой звезды на расстоянии 1.5 а.е. от нее есть обитаемая планета. Астрономы этой планеты заметили, что другая планета этой системы на их небе отдаляется от центральной звезды не более чем на 30°. На каком расстоянии от центральной звезды находится наблюдаемая планета? Орбиты планет в системе круговые.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "Neptune is now in the constellation Pisces. Estimate the date when its next opposition will occur. Explain your answer.\n\n[Editorial note, not printed in this question: the paper is dated 4 February 2024.]",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "Сейчас Нептун находится в созвездии Рыб. Оцените дату, когда произойдет его ближайшее противостояние. Поясните свой ответ.\n\n[Примечание редакции, в условии отсутствует: работа датирована 4 февраля 2024 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "The mass of a certain neutron star is 1.4 solar masses, and its period of rotation about its axis is 1 second. It is also known that the speed of a point on the equator of this star is 0.0002 of the speed of light. Assuming the matter of the neutron star to be homogeneous, find the mass of a mug with a volume of 300 millilitres filled with this matter.",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "Масса некоторой нейтронной звезды составляет 1.4 массы Солнца, а ее период вращения вокруг оси равен 1 секунде. При этом известно, что скорость точки на экваторе этой звезды равна 0.0002 скорости света. Считая вещество нейтронной звезды однородным, найдите массу кружки объемом 300 миллилитров, заполненной данным веществом.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "The beginning St Petersburg astronomer Vasya keeps a diary of astronomical observations. At the end of December the following entry appeared in the diary: \"Close to midnight I observed many bright meteors, probably from the Perseid shower. Whitish Aldebaran was visible right at the horizon, while Sirius was shining high in the sky, almost overhead. The sky was clear, the Pole Star was distinctly visible (although it was inferior to Sirius in brightness) and was located, as it should be, twice as close to the zenith as to the horizon\". Which of Vasya's statements contain mistakes, and why?",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "Начинающий петербургский астроном Вася ведёт дневник астрономических наблюдений. В конце декабря в дневнике появилась такая запись: «Близ полуночи наблюдал много ярких метеоров, должно быть, из потока Персеид. У самого горизонта был виден беловатый Альдебаран, а Сириус блистал высоко в небе, почти над головой. Небо чистое, Полярная звезда была отчетливо видна (хоть и уступала Сириусу по яркости) и находилась, как ей и положено, вдвое ближе к зениту, чем к горизонту». Какие утверждения Васи содержат ошибки и почему?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "Three planets of the Solar System are positioned relative to the Earth so that the distances from the Earth to each of these three planets are in the ratio 1:2:3. Which three planets can these be?",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "Три планеты Солнечной системы расположились относительно Земли так, что расстояния от Земли до каждой из этих трех планет соотносятся как 1:2:3. Какими могут быть эти три планеты?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "On 21 September an observer in St Petersburg looked at the sky and saw, high above the horizon, the Moon with exactly half of its disc illuminated. At that moment the observer's wristwatch showed 19 hours. Determine at what maximum possible altitude above the horizon the Moon could have been at that moment, and in which constellation it must have been. Neglect the equation of time.",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "21 сентября наблюдатель в Санкт-Петербурге взглянул на небо и увидел высоко над горизонтом Луну, у которой была освещена ровно половина диска. В этот момент наручные часы наблюдателя показывали 19 часов. Определите, на какой максимально возможной высоте над горизонтом могла располагаться Луна в тот момент и в каком созвездии она должна была находиться? Уравнением времени пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "At the beginning of December of last year Halley's Comet passed the aphelion of its orbit. Estimate its speed relative to the Sun today, if it is known that it passed the perihelion of its orbit on 9 February 1986.\n\n[Editorial note, not printed in this question: the paper is dated 4 February 2024.]",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "В начале декабря прошлого года комета Галлея прошла афелий своей орбиты. Оцените ее скорость относительно Солнца сегодня, если известно, что перигелий орбиты она прошла 9 февраля 1986 года.\n\n[Примечание редакции, в условии отсутствует: работа датирована 4 февраля 2024 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 3,
+     "problem": "In the notes to the novel \"Monday Begins on Saturday\" by Arkady and Boris Strugatsky its main character A. I. Privalov is indignant at a mistake of the authors, asserting that \"Saturn could not possibly have been in the constellation Libra at the moment described\". It is known from the text of the novel that the action takes place after the launch of the first artificial satellite of the Earth and before 1964 (the year when the novel was published). Determine who is right — the authors or their character — if it is known that Saturn is now in the constellation Aquarius.\n\n[Editorial note, not printed in this question: the paper is dated 4 February 2024.]",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "В примечаниях к повести Аркадия и Бориса Стругацких «Понедельник начинается в субботу» ее главный герой А.И. Привалов возмущается ошибкой авторов, утверждая, что «Сатурн в описываемый момент времени никак не мог находиться в созвездии Весов». Из текста повести известно, что действие происходит уже после запуска первого искусственного спутника Земли и до 1964 года (года выхода повести). Определите, кто прав — авторы или их персонаж, если известно, что сейчас Сатурн находится в созвездии Водолея.\n\n[Примечание редакции, в условии отсутствует: работа датирована 4 февраля 2024 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 4,
+     "problem": "It is widely known that vampires cannot stand sunlight. Suppose that sunlight scattered by the Moon also acts on them in the same way, if the Moon is bright enough. Estimate the mean fraction of time suitable for the existence of a vampire at a certain point of the Earth, without taking into account the relief and cloudiness, if for 6 days around new moon the Moon is not bright enough to act on a vampire.",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "Широко известно, что вампиры не выносят солнечный свет. Предположим, что на них аналогичным образом действует и солнечный свет, рассеянный Луной, если последняя достаточно яркая. Оцените среднюю долю времени, пригодного для существования вампира в некоторой точке Земли без учета рельефа и облачности, если в течение 6 суток в окрестности новолуния Луна недостаточно яркая, чтобы действовать на вампира.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 5,
+     "problem": "An amateur astronomer has a camera with a CCD sensor with square pixels, and also several lenses with different focal lengths. On one of the sunny days of 2023 he decided to observe spots on the Sun. Estimate the smallest possible focal length of a lens with which it will be possible to record spots on the Sun in a photograph. It may be assumed that a spot will become noticeable if it occupies an area of at least $4 \\times 4$ pixels in the picture. The total number of pixels of the camera is 30 million. The linear dimensions of the sensor are $36 \\times 24$ mm.",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "У астронома-любителя есть фотоаппарат с ПЗС-матрицей с квадратными пикселями, а также несколько объективов с различными фокусными расстояниями. В один из солнечных дней 2023 года он решил понаблюдать пятна на Солнце. Оцените наименьшее возможное фокусное расстояние объектива, с которым на фотографии удастся зарегистрировать пятна на Солнце. Можно считать, что пятно станет заметным, если займет на снимке площадь не менее $4 \\times 4$ пикселя. Общее количество пикселей камеры — 30 миллионов. Линейные размеры матрицы $36 \\times 24$ мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "Supernova SN 1987A reached its maximum brightness on 15 May 1987. The star ceased to be visible to the naked eye on 4 February 1988, and it became impossible to see it in a telescope with an objective diameter of 6 cm by 21 April 1989. Assuming that the luminosity of the supernova fell exponentially with time, determine the apparent magnitude of SN 1987A at the moment of maximum.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Сверхновая SN 1987A достигла максимума блеска 15 мая 1987 года. Невооруженным глазом звезда перестала быть видна 4 февраля 1988 года, а в телескоп с диаметром объектива 6 см ее стало невозможно увидеть к 21 апреля 1989 года. Считая, что падение светимости сверхновой со временем происходило экспоненциально, определите видимую звездную величину SN 1987A в момент максимума.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "An extraterrestrial astronomer is observing a star located at a distance of 2.2 pc from their stellar system. The mass of the star around which the astronomer's planet revolves is 2 solar masses. The aberrational displacement of the observed star is constant in magnitude and is exactly five times smaller than the parallactic displacement (which is also constant in magnitude). Find the radius of the orbit of the planet on which the extraterrestrial astronomer lives.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Инопланетный астроном ведёт наблюдения за звездой, находящейся на расстоянии 2.2 пк от его звёздной системы. Масса звезды, вокруг которой вращается планета астронома, равна 2 массам Солнца. При этом аберрационное смещение наблюдаемой звезды постоянно по величине и ровно в пять раз меньше параллактического (также постоянного по величине). Найдите радиус орбиты планеты, на которой живет инопланетный астроном.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "During a spacewalk from the ISS on 2 November 2023 the astronaut Jasmin Moghbeli let go of a tool bag. As journalists reported, the period of revolution of the bag around the Earth turned out to be 3 minutes less than the orbital period of the ISS. Estimate the minimum speed with which J. Moghbeli must have pushed the bag away, if the journalists are to be believed.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Во время выхода в открытый космос из МКС 2 ноября 2023 года астронавт Жасмин Могбели упустила сумку с инструментами. Как сообщили журналисты, период обращения сумки вокруг Земли оказался меньше орбитального периода МКС на 3 минуты. Оцените минимальную скорость, с которой Ж. Могбели должна была оттолкнуть от себя сумку, если верить журналистам.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 4,
+     "problem": "An amateur astronomer decided to photograph various deep-sky objects from a city balcony. To begin with, they took test pictures of a bright object, photographing the galaxy M 51 (the \"Whirlpool\", apparent magnitude $+8^m$, angular dimensions $13' \\times 12'$). As a result of processing the pictures it turned out that, in order to see the galaxy in the picture, it was necessary to take and stack 20 frames. What minimum number of frames will have to be taken when observing the hydrogen nebula NGC 7000 (the \"North America\" nebula, apparent magnitude $+4^m$, angular dimensions $120' \\times 100'$) in order to see it in the picture? Both objects were photographed under the same conditions with identical camera settings and fitted completely into the picture.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Любитель астрономии решил сфотографировать различные объекты глубокого космоса со своего городского балкона. Для начала он сделал пробные снимки яркого объекта и снял галактику M 51 («Водоворот», видимая звездная величина $+8^m$, угловые размеры $13' \\times 12'$). В результате обработки снимков выяснилось, что для того, чтобы увидеть галактику на снимке, ему необходимо было сделать и сложить 20 кадров. Какое минимальное количество кадров надо будет сделать при наблюдении водородной туманности NGC 7000 («Северная Америка», видимая звездная величина $+4^m$, угловые размеры $120' \\times 100'$), чтобы увидеть ее на снимке? Оба объекта снимались в одних и тех же условиях с одинаковыми параметрами камеры и полностью помещались на снимок.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 5,
+     "problem": "Astronomers have discovered a single object, GPM J1839–10, which for three decades has been emitting five-minute narrowly directed radio signals with a period of 22 minutes. Estimate the size of the emitting region.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Астрономами был открыт одиночный объект GPM J1839–10, который на протяжении трех десятков лет испускает пятиминутные узконаправленные радиосигналы с периодом 22 минуты. Оцените размеры излучающей области.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "Yesterday observers in Chukotka could see an occultation of Neptune by the Moon. On 5 February the Moon will be observed at first quarter. In which constellation can Neptune be observed from the Earth on 5 February?\n\n[Editorial note, not printed in this question: the paper is dated 2 February 2025.]",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "Вчера наблюдатели на Чукотке могли видеть покрытие Нептуна Луной. 5 февраля Луна будет наблюдаться в первой четверти. В каком созвездии 5 февраля Нептун можно будет наблюдать с Земли?\n\n[Примечание редакции, в условии отсутствует: работа датирована 2 февраля 2025 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "From 17 November 1970 to 14 September 1971 Lunokhod 1 worked on the surface of the Moon. During its work the lunar rover covered 10.5 km. Determine by what factor the mean speed of the lunar rover is smaller than the mean speed of the Moon's motion along its orbit. The radius of the Moon's orbit may be taken to be 60 Earth radii.",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "С 17 ноября 1970 года по 14 сентября 1971 года на поверхности Луны работал «Луноход-1». За время работы луноход преодолел 10.5 км. Определите во сколько раз средняя скорость лунохода меньше средней скорости движения Луны по орбите. Радиус орбиты Луны можно считать равным 60 радиусам Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The opposition of a planet is the situation when this planet and the Sun are in diametrically opposite directions in the Earth's sky. In 2025 Saturn will be at opposition on 21 September, Neptune on 23 September, and Uranus on 21 November. Estimate the angular distances between these planets in the Earth's sky in the autumn of 2025.",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "Противостоянием некоторой планеты называется ситуация, когда эта планета и Солнце на земном небе находятся в диаметрально противоположных направлениях. В 2025 году Сатурн окажется в противостоянии 21 сентября, Нептун — 23 сентября, а Уран — 21 ноября. Оцените угловые расстояния между этими планетами на земном небе осенью 2025 года.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "In approximately 8 billion years thermonuclear reactions in the interior of the Sun will cease and it will become a white dwarf — a small star that shines only because it is cooling down. But before that the Sun will pass through the red giant stage, when it and the surrounding planets will face a series of cataclysms. Our star will now swell, now contract again, and its maximum size will turn out to be 250 times greater than the present one. Assuming that the orbits of the celestial bodies of the Solar System will not change substantially by that time, estimate how many planets our star will engulf. Recall that at present the angular diameter of the Sun's disc is $0^\\circ.5$.",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "Приблизительно через 8 миллиардов лет в недрах Солнца прекратятся термоядерные реакции и оно станет белым карликом — малой звездой, светящейся только за счет своего остывания. Но перед этим Солнце пройдет стадию красного гиганта, когда ему и окружающим планетам предстоит череда катаклизмов. Наше светило будет то раздуваться, то снова сжиматься, а его максимальный размер окажется в 250 раз больше нынешнего. Считая, что орбиты небесных тел Солнечной системы к тому времени существенно не изменятся, оцените, сколько планет поглотит наше светило. Напомним, что сейчас угловой диаметр диска Солнца равен $0^\\circ.5$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "One of the inhabitants of Russia complained on the internet: \"It is very inconvenient to drive from Kirov to Perm. You drive 500 km in 7 hours. And in the opposite direction only 3 hours.\" What did the author mean? Why is such a situation possible? With what speed must the car travel for this, if it is assumed that it moves with the same speed in both directions?",
+     "paper_label": "Theoretical round (grades 5–6)",
+     "problem_orig": "Один из жителей России посетовал в интернете: «Очень неудобно из Кирова до Перми ехать. Путь в 500 км едешь 7 часов. А в обратную сторону только 3 часа.» Что имел в виду автор? Почему возможна такая ситуация? С какой скоростью для этого должен ехать автомобиль, если считать, что в обоих направлениях он движется с одинаковой скоростью?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "On 17 February an occultation of the star Spica by the Moon can be observed from the waters of the Pacific Ocean, and on 21 February an occultation of Antares by the Moon will be observed in South America. On which day of February will the Moon be observed at last quarter?\n\n[Editorial note, not printed in this question: the paper is dated 2 February 2025.]",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "17 февраля из акватории Тихого океана можно будет наблюдать покрытие Луной звезды Спика, а 21 февраля в Южной Америке будет наблюдаться покрытие Луной Антареса. В какой день февраля Луна будет наблюдаться в последней четверти?\n\n[Примечание редакции, в условии отсутствует: работа датирована 2 февраля 2025 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "Determine at which latitudes of the Earth, at true solar noon, the shadows of objects point south on 21 June and north on 22 December. Neglect atmospheric refraction.",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "Определите, на каких широтах Земли в истинный солнечный полдень 21 июня тени от предметов направлены на юг, а 22 декабря — на север? Атмосферной рефракцией пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "At a distance of 51.4 kpc from the Sun, in the constellation Dorado, there is the remnant of the outburst of supernova SN1987A. In September 2010 the angular diameter of the remnant as observed from the Earth was $2''$. Estimate the angular size of the supernova remnant at the present moment as observed from the planet Kepler-90 i, located in the constellation Draco at a distance of 780 pc from the Sun.",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "На расстоянии 51.4 кпк от Солнца в созвездии Золотая Рыба располагается остаток вспышки сверхновой SN1987A. В сентябре 2010 года угловой диаметр остатка при наблюдении с Земли составлял $2''$. Оцените угловой размер остатка сверхновой в данный момент при наблюдении с планеты Kepler-90 i, находящейся в созвездии Дракона на расстоянии 780 пк от Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "On the day of an equinox a traveller set out at sunrise from a point with the coordinates ($1^\\circ$ south latitude, $15^\\circ$ east longitude) and is moving with a speed of 60 km/h at an angle of $30^\\circ$ to the direction to the north (towards the Greenwich meridian). What are the coordinates of the point at which the traveller will meet the sunset? Neglect the influence of the atmosphere and the displacement of the Sun in the sky relative to the stars.",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "В день равноденствия путешественник на восходе Солнца выехал из пункта с координатами ($1^\\circ$ южной широты, $15^\\circ$ восточной долготы) и движется со скоростью 60 км/час под углом $30^\\circ$ к направлению на север (в сторону Гринвичского меридиана). Каковы координаты пункта, в котором он встретит заход Солнца? Влиянием атмосферы и перемещением на небе Солнца относительно звезд пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "A spiral galaxy and a globular star cluster are visible in the field of view of a telescope, and their apparent angular sizes turned out to be the same. Estimate the possible distance to the galaxy.",
+     "paper_label": "Theoretical round (grades 7–8)",
+     "problem_orig": "В поле зрения телескопа видна спиральная галактика и шаровое звездное скопление, причем их видимые угловые размеры совпали. Оцените возможное расстояние до галактики.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "Tonight the astronomer Vasya observed a white star in St Petersburg. At the same moment another astronomer, Dima, who was in Antarctica, observed another star. A third astronomer, Vova, who was in Murmansk, observed one more bright star on this same night. Which three stars did the astronomers observe, if it is known that all three observed stars brighter than $0^m$?\n\n[Editorial note, not printed in this question: the paper is dated 2 February 2025.]",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "Сегодня ночью астроном Вася наблюдал в Санкт-Петербурге белую звезду. В этот же момент другой астроном Дима, находясь в Антарктиде, наблюдал другую звезду. Третий астроном Вова, находясь в Мурманске, этой же ночью наблюдал еще одну яркую звезду. Какие три звезды наблюдали астрономы, если известно, что все трое наблюдали звезды ярче $0^m$.\n\n[Примечание редакции, в условии отсутствует: работа датирована 2 февраля 2025 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "In the distant future three space knights landed on a distant round planet. Someone had already visited the planet before them: near the landing site they found a stone on which was written \"If you go to the left, you will lose your horse; if you go to the right, you will also lose your horse; if you go straight ahead, you will again lose your horse\". Since they had no horses, they decided to try all three options: one walked all the time to the east, another all the time to the west, and the third to the north, and when the third reached the pole of the planet, they continued to move on in the same direction in which they had been walking before. All the knights walked with the same speed, and they met at the same time. Determine the latitude of the place where they landed on the planet.",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "В далеком будущем на далекую круглую планету высадились три космических витязя. До них на планете уже кто-то побывал: рядом с местом высадки обнаружился камень, на котором было написано «Налево пойдешь — коня потеряешь, направо пойдешь — тоже коня потеряешь, прямо пойдешь — опять-таки коня потеряешь». Поскольку коней у них не было, они решили попробовать все три варианта: один шел все время на восток, другой — все время на запад, а третий на север, а когда дошел до полюса планеты, продолжил двигаться дальше в том же направлении, в котором шел до этого. Шли все витязи с одинаковой скоростью и одновременно встретились. Определите широту места, в котором они высадились на планету.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 3,
+     "problem": "A tidal power station is a hydroelectric power station that works thanks to the tides in a sea or an ocean, which are caused by the motion of the Moon and the Sun. The most powerful power station of this type being designed is the Penzhin station (Shelikhov Gulf, Sea of Okhotsk). The height of the tides in the gulf varies from 9 to 13 metres, and the area of the basin flooded by the tide is 20 thousand square kilometres. Estimate how much energy such a power station can produce in a year, if the efficiency of the turbines is taken to be 100%.",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "Приливная электростанция — это гидроэлектростанция, работающая благодаря приливам на море или в океане, которые обеспечиваются движением Луны и Солнца. Мощнейшая проектируемая электростанция такого типа — Пенжинская (залив Шелихова, Охотское море). Высота приливов в заливе изменяется от 9 до 13 метров, а площадь затопляемого приливом бассейна равна 20 тысячам квадратных километров. Оцените, сколько энергии может выработать такая электростанция за год, если считать КПД турбин равным 100%.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 4,
+     "problem": "The annual parallax of a star is 50 times greater than its apparent angular diameter. Determine the mean density of the star in g/cm$^3$, if its mass is 2 solar masses.",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "Годичный параллакс звезды в 50 раз превышает ее видимый угловой диаметр. Определите среднюю плотность звезды в г/см$^3$, если ее масса равна 2 массам Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 9,
+     "number": 5,
+     "problem": "At a certain moment the angular sizes of Jupiter and Venus for an observer in St Petersburg coincided exactly. At what angular distance from each other in the sky can they be at that time? Consider the orbits of the planets to be circular.",
+     "paper_label": "Theoretical round (grade 9)",
+     "problem_orig": "В некоторый момент угловые размеры Юпитера и Венеры для наблюдателя из Петербурга в точности совпали. На каком угловом расстоянии друг от друга на небе они при этом могут находиться? Орбиты планет считать круговыми.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "Estimate how much time a star located in the disc of the Galaxy at a distance of 16 kpc from the centre of the Galaxy will need to complete one revolution around the centre of the Galaxy.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Оцените, сколько потребуется времени звезде, находящейся в диске Галактики на расстоянии 16 кпк от центра Галактики, на то, чтобы совершить один оборот вокруг центра Галактики.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "A spacecraft is moving around a distant spherical planet in a circular polar orbit. To transfer the spacecraft to a parabolic orbit by a tangential impulse, it must be given an increment of speed 5 times smaller than for a tangential launch into a parabolic orbit from the pole of the planet. Determine the ratio of the radius of the original orbit to the radius of the planet.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Вокруг далекой шарообразной планеты по круговой полярной орбите движется космический аппарат. Для перевода аппарата касательным импульсом на параболическую орбиту нужно придать в 5 раз меньшую добавку скорости, чем при касательном старте по параболической орбите с полюса планеты. Определите отношение радиуса исходной орбиты к радиусу планеты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "A luminous sphere revolves around the Earth in a circular orbit. Observations from the surface of the Earth show that the sphere at the zenith has an apparent magnitude of $-1^m$, while at the horizon it is $+10^m$. Estimate the height of the sphere's flight above the surface of the Earth.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Вокруг Земли по круговой орбите вращается светящийся шар. Наблюдения с поверхности Земли показывают, что шар в зените имеет видимую звездную величину, равную $-1^m$, на горизонте же она равна $+10^m$. Оцените высоту полета шара над поверхностью Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 4,
+     "problem": "It is known that black holes \"evaporate\", losing mass through radiation, and that the temperature of a black hole is related to its mass $\\mathfrak{M}$ by a dependence of the following form:\n$$T \\approx 10^{-7}\\,\\frac{\\mathfrak{M}_\\odot}{\\mathfrak{M}}\\ \\text{K}.$$\nEstimate the minimum possible density of a black hole that is capable of losing mass at the present stage of the evolution of the Universe.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Известно, что черные дыры «испаряются», теряя массу на излучение, причем температура черной дыры связана с ее массой $\\mathfrak{M}$ зависимостью следующего вида:\n$$T \\approx 10^{-7}\\,\\frac{\\mathfrak{M}_\\odot}{\\mathfrak{M}}\\ \\text{К}.$$\nОцените минимально возможную плотность черной дыры, которая на современном этапе эволюции Вселенной способна терять массу.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 5,
+     "problem": "An open star cluster consisting of a thousand identical stars with an absolute magnitude of $0^m$ is $10^m$ fainter than a globular star cluster consisting of a million stars similar to the Sun. Estimate the maximum distance to the globular star cluster.",
+     "paper_label": "Theoretical round (grade 10)",
+     "problem_orig": "Рассеянное звездное скопление, состоящее из тысячи одинаковых звезд, имеющих абсолютную звездную величину $0^m$, на $10^m$ тусклее, чем шаровое звездное скопление, состоящее из миллиона звезд, похожих на Солнце. Оцените максимальное расстояние до шарового звездного скопления.",
+     "orig_lang": "ru"
+    }
+   ]
+  }
+ ]
+}
