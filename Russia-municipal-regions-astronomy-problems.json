@@ -3751,6 +3751,198 @@
      "paper_label": "Arkhangelsk region, municipal stage (grade 11)",
      "problem_orig": "Через 25 дней после противостояния Сатурна с Солнцем любитель астрономии в северном полушарии Земли наблюдал покрытие Сатурна Луной. Какое из четырёх приведённых изображений соответствует началу наблюдавшегося покрытия? Ответ необходимо обосновать.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-arh-2023-11-6-1.png",
      "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 1,
+     "problem": "A tower casts a shadow whose length is $l = 10$ metres. The Sun is at an altitude $h = 60^\\circ$ above the horizon. Determine the height $H$ of the tower.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "Башня отбрасывает тень, длина которой равна $l = 10$ метров. Солнце находится на высоте $h = 60^\\circ$ над горизонтом. Определите высоту башни $H$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 2,
+     "problem": "If it is assumed that the hottest day occurs when the Sun passes through the zenith in its daily motion, state which days will be the \"hottest\" and which the \"coldest\" on the Earth's equator.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "Если считать, что самый жаркий день наступает, когда Солнце проходит в суточном движении через зенит, укажите, какие дни будут самыми «жаркими», а какие самыми «холодными» на земном экваторе.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 3,
+     "problem": "**Sirius**\nA spaceship leaves the Solar System with a speed $v = 20$ km/s and heads for the system of Sirius, the distance to which is $L = 8 \\cdot 10^{16}$ m. In how many years will the ship reach Sirius? 1 year $= 3.2 \\cdot 10^7$ s.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Сириус**\nКосмический корабль покидает Солнечную систему со скоростью $v = 20$ км/с и направляется в систему Сириуса, расстояние до которой $L = 8 \\cdot 10^{16}$ м. Через сколько лет корабль достигнет Сириуса? 1 год $= 3{,}2 \\cdot 10^7$ с.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 1,
+     "problem": "**Where are the days longer?**\nHow does the length of the longest day of the year change on moving from the equator to the polar circle along a meridian?",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Где дни длиннее**\nКак меняется продолжительность самого длинного дня в году при перемещении от экватора к полярному кругу вдоль меридиана?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 2,
+     "problem": "**A flight to the Andromeda Nebula**\nA starship sets out on a great space journey from the Solar System to the Andromeda galaxy M31, the distance to which is $L = 2.4 \\cdot 10^{22}$ m. How long will such a journey last, if the speed of the starship is $v = 500$ km/s? Express the flight time in seconds and years. 1 year $= 3.2 \\cdot 10^7$ s.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Полёт в туманность Андромеды**\nЗвездолёт отправляется в большое космическое путешествие из Солнечной системы в галактику Андромеды М31, расстояние до которой $L = 2{,}4 \\cdot 10^{22}$ м. Сколько времени будет длиться такое путешествие, если скорость звездолёта $v = 500$ км/с? Время полёта выразить в секундах и годах. 1 год $= 3{,}2 \\cdot 10^7$ с.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 3,
+     "problem": "**The Galaxy**\nFind the period $T$ of the Sun's revolution around the centre of the Galaxy. The distance from the Sun to the centre of the Galaxy is $r = 8000$ pc. The orbital speed of the Sun is $v = 220$ km/s. Express the result in seconds and years. 1 year $= 3.2 \\cdot 10^7$ s. 1 pc $= 3.1 \\cdot 10^{16}$ m.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Галактика**\nНайти период $T$ обращения Солнца вокруг центра Галактики. Расстояние от Солнца до центра Галактики $r = 8000$ пк. Орбитальная скорость Солнца $v = 220$ км/с. Результат выразить в секундах и годах. 1 год $= 3{,}2 \\cdot 10^7$ с. 1 пк $= 3{,}1 \\cdot 10^{16}$ м.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 4,
+     "problem": "**How many of them will fit in there?**\nHow many neutron stars can be placed inside a star of the Sun's type? The stars have the shape of a sphere. The radius of a neutron star is $r = 10$ km. The radius of the star is $R = 10^6$ km.\nThe volume of a sphere of radius $R$: $V = \\frac{4\\pi R^3}{3}$.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Сколько их туда влезет?**\nСколько нейтронных звезд можно вместить в звезду типа Солнца? Звёзды имеют форму шара. Радиус нейтронной звезды $r = 10$ км. Радиус звезды $R = 10^6$ км.\nОбъём шара радиуса $R$: $V = \\frac{4\\pi R^3}{3}$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 5,
+     "problem": "**A \"wire\"**\nSuppose that a wire with a length from the Earth to the Andromeda Nebula was made from the matter of the Earth (the length of the wire is $L = 2.4 \\cdot 10^{22}$ m). Estimate the diameter $d$ of such a wire. The radius of the Earth is $R = 6400$ km.\nThe volume of a sphere of radius $R$: $V_s = \\frac{4\\pi R^3}{3}$. The volume of a wire of diameter $d$: $V_w = \\frac{\\pi d^2 L}{4}$.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**«Проволока»**\nПредположим, что из вещества Земли удалось сделать проволоку длиной от Земли до туманности Андромеды (длина проволоки $L = 2{,}4 \\cdot 10^{22}$ м). Оценить диаметр $d$ такой проволоки. Радиус Земли $R = 6400$ км.\nОбъём шара радиуса $R$: $V_ш = \\frac{4\\pi R^3}{3}$. Объём проволоки диаметра $d$: $V_{пр} = \\frac{\\pi d^2 L}{4}$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 6,
+     "problem": "**A white dwarf**\nThe mass of this star is $M \\approx M_\\odot = 2 \\cdot 10^{30}$ kg, its mean density is $\\rho = 1.4 \\cdot 10^6$ g/cm$^3$. Estimate the radius $R$ of this star (in units of the solar radius $R_\\odot = 7 \\cdot 10^8$ m).",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Белый карлик**\nМасса этой звезды $M \\approx M_\\odot = 2 \\cdot 10^{30}$ кг, средняя плотность $\\rho = 1{,}4 \\cdot 10^6$ г/см$^3$. Оцените радиус $R$ этой звезды (в единицах солнечного радиуса $R_\\odot = 7 \\cdot 10^8$ м).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 1,
+     "problem": "The constellation Cancer is culminating in Tula. Which zodiacal constellation will be culminating at a settlement located two hours of longitude east of Tula?",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "В Туле кульминирует созвездие Рака. Какое зодиакальное созвездие будет кульминировать в населенном пункте, находящемся в двух часах восточнее Тулы по долготе?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 2,
+     "problem": "The Indians of Mesoamerica lived in high mountains ($H = 4500$ m above the level of the ocean) at a latitude $\\varphi = 13^\\circ$ N. Did they have the theoretical possibility of observing the South Celestial Pole? Take the radius of the Earth to be $R = 6371$ km.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "Индейцы Мезоамерики обитали в высоких горах ($H = 4500$ м над уровнем океана) на широте $\\varphi = 13^\\circ$ с. ш. Имели ли они теоретическую возможность наблюдать южный полюс мира? Радиус Земли считать равным $R = 6371$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 3,
+     "problem": "What is the zenith distance of the Sun at the moment of upper culmination on the day of the summer solstice at the latitude of Tula ($\\varphi = 54^\\circ$)? What is the angle of inclination of the vertical circle of the Sun to the ecliptic at this moment?",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "Каково зенитное расстояние Солнца в момент верхней кульминации в день летнего солнцестояния на широте Тулы ($\\varphi = 54^\\circ$)? Чему равен угол наклона круга высоты Солнца к эклиптике в этот момент?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 4,
+     "problem": "The radial velocity of Arcturus is $v_r = -22$ km/s, and its tangential velocity is $v_\\tau = 23$ km/s. Find the space velocity of the star and the angle formed by the direction of motion of the star with the line of sight.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "Лучевая скорость Арктура равна $v_r = -22$ км/с, а тангенциальная скорость $v_\\tau = 23$ км/с. Найти пространственную скорость звезды и угол, образованный направлением движения звезды с лучом зрения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 5,
+     "problem": "**A cloud**\nEstimate the mass $M$ of a cloud of the interstellar medium (in units of the solar mass $M_\\odot$), if its size is $R \\approx 10$ pc and the number density of the particles is $n \\approx 100$ cm$^{-3}$. The mass of one particle of the cloud is $m_0 \\approx 3 \\cdot 10^{-24}$ g. For the volume of the cloud take the estimating formula $V \\approx R^3$.\n1 pc $\\approx 3.1 \\cdot 10^{18}$ cm. The mass of the Sun is $M_\\odot = 2 \\cdot 10^{33}$ g.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Облако**\nОценить массу $M$ облака (в единицах солнечной массы $M_\\odot$) межзвёздной среды, если его размер $R \\approx 10$ пк, а концентрация частиц $n \\approx 100$ см$^{-3}$. Масса одной частицы облака $m_0 \\approx 3 \\cdot 10^{-24}$ г. Для объёма облака принять оценочную формулу $V \\approx R^3$.\n1 пк $\\approx 3{,}1 \\cdot 10^{18}$ см. Масса Солнца $M_\\odot = 2 \\cdot 10^{33}$ г.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 6,
+     "problem": "**A strange planet**\nA satellite revolves around this planet in a circular orbit with the minimum period of revolution $T_m = 100$ s. What conclusion can be drawn about the mean density $\\rho$ of this planet? The gravitational constant is $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Странная планета**\nВокруг этой планеты по круговой орбите обращается спутник с минимальным периодом обращения $T_m = 100$ с. Какой вывод можно сделать о величине средней плотности $\\rho$ этой планеты? Гравитационная постоянная $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 1,
+     "problem": "To what altitude must a spacecraft be raised for its parabolic velocity to become two times smaller than the second cosmic velocity?",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "На какую высоту необходимо вывести космический аппарат, чтобы его параболическая скорость стала в два раза меньше второй космической скорости?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 2,
+     "problem": "**Accretion luminosity**\nAccretion is the fall of matter onto a star under the action of its attraction. If the falling matter radiates away, in the collision with the surface of the star, all the energy it has acquired under the action of the forces of gravity, the luminosity of the accreting star is $L = \\dot{M} \\cdot \\frac{GM}{R}$, where $\\dot{M}$ is the accretion rate (the mass of matter falling onto the surface of the star in 1 s), $M$ and $R$ are the mass and radius of the star, $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$ is the gravitational constant. Determine the accretion rate (in kg/s and in solar masses per year) that could provide the observed luminosity of the Sun.\n1 year $= 3 \\cdot 10^7$ s. Data on the Sun: $L_\\odot = 4 \\cdot 10^{26}$ W, $M_\\odot = 2 \\cdot 10^{30}$ kg, $R_\\odot = 7 \\cdot 10^8$ m.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Аккреционная светимость**\nАккрецией называется падение вещества на звезду под действием её притяжения. Если падающее вещество при столкновении с поверхностью звезды высвечивает всю энергию, приобретённую под действием сил гравитации, то светимость аккрецирующей звезды равна $L = \\dot{M} \\cdot \\frac{GM}{R}$, где $\\dot{M}$ – темп аккреции (масса вещества, падающего за 1 с на поверхность звезды), $M$ и $R$ – масса и радиус звезды, $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$ – гравитационная постоянная. Определите темп аккреции (в кг/с и в массах Солнца в год), который мог бы обеспечить наблюдаемую светимость Солнца.\n1 год $= 3 \\cdot 10^7$ с. Данные о Солнце: $L_\\odot = 4 \\cdot 10^{26}$ Вт, $M_\\odot = 2 \\cdot 10^{30}$ кг, $R_\\odot = 7 \\cdot 10^8$ м.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 3,
+     "problem": "**The destruction of a planetary system**\nA planet moves around its star in a circular orbit. At some stage of its evolution the star instantaneously loses part of its mass. As a result the planet leaves its star irrevocably. What part of its mass did the star lose?",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Разрушение планетной системы**\nПланета движется вокруг своей звезды по круговой орбите. На каком-то этапе своей эволюции звезда мгновенно теряет часть своей массы. В результате планета безвозвратно уходит от своей звезды. Какую часть своей массы потеряла звезда?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 1,
+     "problem": "**\"Running away from the Sun\"**\nA spacecraft leaves the sphere of influence of Jupiter with a speed $V_0 = 24$ km/s relative to the Sun. 1) Along what trajectory does the spacecraft move away from the Sun? 2) With what speed (in km/s) will the spacecraft move in interstellar space?\nThe mass of the Sun is $M_\\odot = 2 \\cdot 10^{30}$ kg. The distance from the Sun to Jupiter is $r_0 = 5.2$ AU. The gravitational constant is $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$. 1 AU = 150 million km.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**«Убегание от Солнца»**\nКосмический аппарат (КА) выходит из сферы действия Юпитера со скоростью $V_0 = 24$ км/с относительно Солнца. 1) По какой траектории КА удаляется от Солнца? 2) С какой скоростью (в км/с) КА будет двигаться в межзвездном пространстве?\nМасса Солнца $M_\\odot = 2 \\cdot 10^{30}$ кг. Расстояние от Солнца до Юпитера $r_0 = 5{,}2$ а.е. Гравитационная постоянная $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$. 1 а.е. = 150 млн. км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 2,
+     "problem": "**The white dwarf 40 Eri B**\nIt has an effective surface temperature $T = 17000$ K and an absolute magnitude $M = 11.0^m$. 1) Find its luminosity (in units of the solar luminosity $L_\\odot$). 2) Find its radius $R$ (in km).\nThe radius of the Sun is $R_\\odot = 7 \\cdot 10^8$ m. The effective temperature of the Sun's surface is $T_\\odot = 5800$ K.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Белый карлик 40 Eri B**\nОн имеет эффективную температуру поверхности $T = 17000$ К и абсолютную звёздную величину $M = 11{,}0^m$. 1) Найти его светимость (в единицах солнечной светимости $L_\\odot$). 2) Найти его радиус $R$ (в км).\nРадиус Солнца $R_\\odot = 7 \\cdot 10^8$ м. Эффективная температура поверхности Солнца $T_\\odot = 5800$ К.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 3,
+     "problem": "Our Solar System is approaching the star Vega with a speed $v = 14$ km/s. The parallax of Vega is $\\pi = 0.12''$. In how many years will the apparent brightness of Vega increase by $0.1^m$? 1 pc $\\approx 3.1 \\cdot 10^{18}$ cm.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "Наша Солнечная система приближается к звезде Веге со скоростью $v = 14$ км/с. Параллакс Веги $\\pi = 0{,}12''$. Через сколько лет видимый блеск Веги увеличится на $0{,}1^m$? 1 пк $\\approx 3{,}1 \\cdot 10^{18}$ см.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 4,
+     "problem": "**The rotation of the Earth**\nThe length of the day on the Earth in the present epoch is $T_0 = 24$ hours. However, because of tidal friction the length of the day on the Earth increases by $\\Delta T = 10^{-3}$ s in $\\Delta t = 100$ years.\n1) Assuming that the Earth's rotation is uniformly decelerated, find the angular acceleration $\\varepsilon$ of the Earth. 1 year $= 3.2 \\cdot 10^7$ s.\nHint printed in the paper: use the formula of \"approximate calculation\" $(1 \\pm x)^n = 1 \\pm nx$ for $x \\ll 1$.\n2) Suppose that some day the Earth will stop rotating about its axis. In how many years ($\\tau$) will this happen?",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Вращение Земли**\nДлительность суток на Земле в современную эпоху $T_0 = 24$ часа. Однако из-за приливного трения продолжительность суток на Земле увеличивается на $\\Delta T = 10^{-3}$ с за $\\Delta t = 100$ лет.\n1) Считая вращение Земли равнозамедленным, найдите угловое ускорение $\\varepsilon$ Земли. 1 год $= 3{,}2 \\cdot 10^7$ с.\nУказание: примените формулу «приближённого вычисления» $(1 \\pm x)^n = 1 \\pm nx$ при $x \\ll 1$.\n2) Предположим, что когда-нибудь Земля перестанет вращаться вокруг своей оси. Через сколько лет ($\\tau$) это произойдёт?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 5,
+     "problem": "**A neutron star**\nConsider a neutron star with a mean density $\\rho = 10^{18}$ kg/m$^3$. Suppose that the radius of this star is equal to the limiting radius $R = \\alpha \\cdot R_g$, where $\\alpha = 4/3$; $R_g = 2GM/c^2$ is the gravitational radius of the star; $M$ is the mass of the star; $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$ is the gravitational constant; $c = 3 \\cdot 10^8$ m/s is the speed of light in vacuum. Calculate the radius $R$ (in km) of this star and its mass $M$ (in units of the solar mass $M_\\odot$). The mass of the Sun is $M_\\odot = 2 \\cdot 10^{30}$ kg.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Нейтронная звезда**\nРассмотрим нейтронную звезду со средней плотностью $\\rho = 10^{18}$ кг/м$^3$. Предположим, что радиус этой звезды равен предельному радиусу $R = \\alpha \\cdot R_g$, где $\\alpha = 4/3$; $R_g = 2GM/c^2$ – гравитационный радиус звезды; $M$ – масса звезды; $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$ – гравитационная постоянная; $c = 3 \\cdot 10^8$ м/с – скорость света в вакууме. Вычислить радиус $R$ (в км) этой звезды и её массу $M$ (в единицах солнечной массы $M_\\odot$). Масса Солнца $M_\\odot = 2 \\cdot 10^{30}$ кг.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 6,
+     "problem": "**The spherical shape of celestial bodies**\nWhere is the boundary between small and large celestial bodies? Beginning from what \"critical\" mass $M_{cr}$, from what \"critical\" size $R_{cr}$, will a celestial body have a spherical shape? Obtain numerical estimates for bodies made of granite. The density of granite is $\\rho = 2700$ kg/m$^3$. The ultimate strength of granite is $\\sigma_m = 10^8$ Pa. For the volume of a non-spherical body take the estimating formula $V \\approx R^3$, where $R$ is the characteristic size of the body.\n$G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$ is the gravitational constant.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Сферическая форма небесных тел**\nГде проходит граница между малыми и большими небесными телами? Начиная с какой «критической» массы $M_{кр}$, с какого «критического» размера $R_{кр}$ небесное тело будет иметь сферическую форму? Численные оценки получите для тел из гранита. Плотность гранита $\\rho = 2700$ кг/м$^3$. Предел прочности гранита $\\sigma_m = 10^8$ Па. Для объема несферического тела принять оценочную формулу $V \\approx R^3$, где $R$ – характерный размер тела.\n$G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$ – гравитационная постоянная.",
+     "orig_lang": "ru"
     }
    ]
   },
@@ -4892,6 +5084,238 @@
      "paper_label": "Arkhangelsk region, municipal stage (grade 11)",
      "problem_orig": "На какое минимальное расстояние приближается к Солнцу астероид (11480) Великий Устюг, открытый 7 сентября 1986 года в крымской обсерватории, если период его обращения вокруг Солнца 3,285 года, а расстояние в афелии составляет 2,589 а.е.?",
      "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 1,
+     "problem": "**The Earth's sister**\nVenus is called \"the Earth's sister\" because of its similar mass and size: the mass of Venus is $M_V = 0.82\\,M_\\oplus$, the radius of the planet is $R_V = 0.95\\,R_\\oplus$. By what factor is the mean density of Venus smaller than the mean density of the Earth? Determine the mean densities of Venus and the Earth (in g/cm$^3$).\nThe mass of the Earth is $M_\\oplus = 5.974 \\cdot 10^{24}$ kg, the radius of the Earth is $R_\\oplus = 6.37 \\cdot 10^3$ km, the volume of a sphere is $V = \\frac{4\\pi R^3}{3}$.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Сестра Земли**\nВенеру называют \"сестра Земли\" вследствие сходных масс и размеров, масса Венеры $M_♀ = 0{,}82\\,M_\\oplus$, радиус планеты $R_♀ = 0{,}95\\,R_\\oplus$. Во сколько раз средняя плотность Венеры меньше средней плотности Земли? Определите среднюю плотность Венеры и Земли (в г/см$^3$).\nМасса Земли $M_\\oplus = 5{,}974 \\cdot 10^{24}$ кг, радиус Земли $R_\\oplus = 6{,}37 \\cdot 10^3$ км, объем шара $V = \\frac{4\\pi R^3}{3}$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 2,
+     "problem": "**How many Suns are there in a large Sun?**\nThe star VY Canis Majoris is a supergiant star, located in the constellation Canis Major. Its radius in solar radii is $R = 1420\\,R_\\odot$. How many stars with the volume of the Sun can fit inside this star?\nThe volume of a sphere: $V = \\frac{4\\pi R^3}{3}$.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Сколько Солнц в большом Солнце?**\nЗвезда VY Большого Пса является звездой сверхгигантом, находится в созвездии Большого Пса. Её радиус в радиусах Солнца $R = 1420\\,R_\\odot$. Сколько звёзд объёмом Солнца может вместиться внутри этой звезды?\nОбъём шара: $V = \\frac{4\\pi R^3}{3}$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 3,
+     "problem": "**Astronomy Day**\nInternational Astronomy Day is celebrated twice a year, in spring and in autumn. This year the autumn day was celebrated on Saturday, 12 October. On what day of the week will 12 October fall in 2124?\n\n[Editorial note, not printed in this question: the paper is of the year 2024.]",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**День астрономии**\nВсемирный день астрономии отмечается дважды в год – весной и осенью. В этом году осенний день отмечали в субботу 12 октября. А каким днём недели будет 12 октября в 2124 году?\n\n[Примечание редакции, в условии отсутствует: работа 2024 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 4,
+     "problem": "**Distant Mars**\nPetya Vasechkin decided to find out from observations how many kilometres there are from the Earth to Mars. From a reference book he learned that the diameter of Mars is 6780 km. Having observed this planet on the most suitable day, Petya established that its apparent diameter was 25 arcseconds. With the help of these data determine what distance the young astronomer could have obtained. Accompany the solution with a drawing.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Далёкий Марс**\nПетя Васечкин решил из наблюдений узнать, сколько километров от Земли до Марса. Из справочника он узнал, что диаметр Марса равен 6780 км. Пронаблюдав за этой планетой, в наиболее подходящий день, Петя установил, что видимый диаметр составляет 25 угловых секунд. С помощью этих данных определите, какое расстояние мог получить юный астроном. Решение сопроводите рисунком.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 5,
+     "problem": "**The brightest supernova**\nNot simply novae but supernovae can be born in galaxies. Such a one is SN 2006gy, one of the brightest supernovae ever recorded in the history of observations. The distance at which this star is located is 73000 kpc. How many years ago did this star \"flare up\"?\n1 kpc (kiloparsec) is a multiple of 1 pc, 1 pc (parsec) = 3.26 light years.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Ярчайшая сверхновая**\nВ галактиках могут рождаться не просто новые, а сверхновые звёзды. Таковой является SN 2006gy – одна из самых ярких сверхновых когда-либо регистрируемых в истории наблюдений. Расстояние, на котором находится эта звезда, составляет 73000 кпк. Сколько лет назад \"вспыхнула\" эта звезда?\n1 кпк (килопарсек) – кратная величина 1 пк, 1 пк (парсек) = 3,26 световых года.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 6,
+     "problem": "**What is visible in the sky?**\nBefore you is a picture made from a photograph of the southern part of the sky with the constellations that can be observed in Tula at 10 o'clock in the evening. Having analysed the picture, answer the following questions.\n1) In which season of the year were the observations made?\n2) How were you able to determine this?\n3) Name at least 4 constellations that can be made out in the picture.\n[Z is the zenith. Labels: Денеб – Deneb, Вега – Vega, Альтаир – Altair, Арктур – Arcturus, Сатурн – Saturn. The cardinal points along the horizon are given by their Russian letters: В – east, ЮВ – south-east, Ю – south, ЮЗ – south-west, З – west.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-7-6-1.png",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Что видно на небе?**\nПеред вами представлен рисунок по фото южной части неба с созвездиями, которые можно наблюдать в Туле в 10 часов вечера. Проанализировав рисунок, ответьте на следующие вопросы.\n1) В какое время года проводились наблюдения?\n2) Как вы смогли это определить?\n3) Назовите не менее 4-х созвездий, которые можно рассмотреть на фото.\n[Z – зенит.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-7-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 1,
+     "problem": "**A message from Mars**\nHow many minutes will a powerful signal sent with the speed of light at the time of opposition travel from Mars to the Earth? At what time of day will this signal be received (by day or by night; explain your answer)?\nThe speed of light in vacuum is $c = 2.998 \\cdot 10^5$ km/s, the radius of the orbit of Mars is $a_M = 1.5237$ AU, the radius of the Earth's orbit is $a_\\oplus = 1.0000$ AU, the astronomical unit is 1 AU $= 1.496 \\cdot 10^8$ km.\n[In the figure S is the Sun, T is the Earth, M is Mars.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-8-1-1.png",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Послание с Марса**\nСколько минут будет идти мощный сигнал, отправленный со скоростью света во время противостояния с Марса на Землю? В какое время суток будет получен этот сигнал (днём или ночью, ответ поясните)?\nСкорость света в вакууме $c = 2{,}998 \\cdot 10^5$ км/с, радиус орбиты Марса $a_♂ = 1{,}5237$ а.е., радиус орбиты Земли $a_\\oplus = 1{,}0000$ а.е., астрономическая единица 1 а.е. $= 1{,}496 \\cdot 10^8$ км.\n[На рисунке S – Солнце, T – Земля, M – Марс.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-8-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 2,
+     "problem": "**The ground track of a satellite**\nThe ground track of a satellite is the projection of the satellite's orbit onto the surface of a celestial body (for example, the Earth). By how many degrees and in which direction must the ground track of a polar artificial satellite of the Earth shift during one of its revolutions, when it moves in a circular orbit with a speed $v = 7$ km/s at an altitude of 1770 km? The orbit of polar satellites passes over both poles of the planet.\nThe radius of the Earth is $R_\\oplus = 6.37 \\cdot 10^3$ km, the period of the Earth's axial rotation is $T_\\oplus = 23.93$ h.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Трасса спутника**\nТрассой спутника называют проекцию орбиты спутника на поверхность небесного тела (например, Земли). На сколько градусов и в каком направлении должна смещаться трасса полёта полярного искусственного спутника Земли за один его оборот при движении по круговой орбите со скоростью $v = 7$ км/с на высоте 1770 км? Орбита полярных спутников проходит над обоими полюсами планеты.\nРадиус Земли $R_\\oplus = 6{,}37 \\cdot 10^3$ км, период осевого вращения Земли $T_\\oplus = 23{,}93$ ч.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 3,
+     "problem": "**Radar ranging of Venus**\nDetermine the value of the astronomical unit (considering it unknown) from the data of radar ranging of Venus at inferior conjunction, if a radio pulse sent with the speed of light from the Earth to the planet came back after 4 min 36 s.\nThe speed of light in vacuum is $c = 2.998 \\cdot 10^5$ km/s, the radius of the orbit of Venus is $a_V = 0.7233$ AU, the radius of the Earth's orbit is $a_\\oplus = 1.0000$ AU.\n[In the figure S is the Sun, В is Venus, T is the Earth.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-8-3-1.png",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Радиолокация Венеры**\nОпределите значение астрономической единицы (считая её неизвестной) по данным радиолокации Венеры в нижнем соединении, если радиоимпульс, отправленный со скоростью света с Земли к планете, возвратился через 4 мин 36 с.\nСкорость света в вакууме $c = 2{,}998 \\cdot 10^5$ км/с, радиус орбиты Венеры $a_♀ = 0{,}7233$ а.е., радиус орбиты Земли $a_\\oplus = 1{,}0000$ а.е.\n[На рисунке S – Солнце, В – Венера, T – Земля.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-8-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 4,
+     "problem": "**The Moon**\nIn its orbital motion around the Earth the Moon covers $13^\\circ.177$ of the arc of its orbit per day. The synodic period $S$ of the Moon is related to the sidereal period $T$ (the period of orbital revolution) by the relation $536870912\\,S \\approx 579820585\\,T$. From these data determine the orbital period of the Moon's revolution around the Earth (in days), the synodic period of the Moon (in days) and the date of the next full moon, if the time and date of the last one (Moscow time) are 14 h 26 min on 17 October 2024.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Луна**\nЛуна при своём орбитальном движении вокруг Земли проходит $13^\\circ{,}177$ в сутки дуги своей орбиты. Синодический период Луны $S$ связан с сидерическим $T$ (периодом орбитального вращения) соотношением $536870912\\,S \\approx 579820585\\,T$. Определите из этих данных орбитальный период обращения Луны вокруг Земли (в сутках), сидерический период Луны (в сутках) и дату наступления следующего полнолуния, если время и дата начала последнего (МСК) 14 ч 26 мин 17 октября 2024 года.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 5,
+     "problem": "**Observing Saturn**\nDuring 30 minutes of observations the details of the surface of the equatorial zone of Saturn shifted by $16^\\circ.89$ in longitude. Determine the angular speed of Saturn (in degrees per hour), the rotation period of Saturn (in hours) and the speed of points lying on the equator of the planet (in km/s).\nThe radius of Saturn is $60.3 \\cdot 10^3$ km.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Наблюдение Сатурна**\nЗа 30 минут наблюдений детали поверхности экваториальной зоны Сатурна сместились на $16^\\circ{,}89$ по долготе. Определите угловую скорость Сатурна (в градусах в час), период вращения Сатурна (в часах) и скорость точек, лежащих на экваторе планеты (в км/с).\nРадиус Сатурна $60{,}3 \\cdot 10^3$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 1,
+     "problem": "**A cluster of galaxies**\nA cluster is at a distance $r \\approx 100$ Mpc from us. Its angular diameter is $\\varphi \\approx 5^\\circ$. Estimate the radius $R$ of the cluster (in Mpc).",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Скопление галактик**\nСкопление находится от нас на расстоянии $r \\approx 100$ Мпк. Его угловой диаметр $\\varphi \\approx 5^\\circ$. Оцените радиус $R$ скопления (в Мпк).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 2,
+     "problem": "**The system of the star LHS 1140**\nA planet on which life is possible was discovered around this star.\n1) The parallax of the star is $\\pi = 80$ mas. Find the distance $r$ to this star in parsecs (pc).\n2) A starship is sent to the system of the star, with a speed $v = 0.1c$ (in units of the speed of light $c = 3 \\cdot 10^8$ m/s). Estimate the time of such a flight (in years). 1 pc $\\approx 3.1 \\cdot 10^{16}$ m; 1 year $\\approx 3.2 \\cdot 10^7$ s.\n3) The mass of the planet is $M \\approx 6.6\\,M_\\oplus$, its radius is $R \\approx 1.4\\,R_\\oplus$. Here $M_\\oplus = 6 \\cdot 10^{24}$ kg, $R_\\oplus = 6400$ km are the mass and the radius of the Earth respectively. Calculate the acceleration $g$ of free fall on the surface of the planet.\nThe gravitational constant is $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$; 1 mas is 1 milliarcsecond, a submultiple of the arcsecond.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Система звезды LHS 1140**\nУ этой звезды обнаружена планета, на которой возможна жизнь.\n1) Параллакс звезды $\\pi = 80$ mas. Найдите расстояние $r$ до этой звезды в парсеках (пк).\n2) В систему звезды отправляется звездолёт, скорость которого $v = 0{,}1c$ (в единицах скорости света $c = 3 \\cdot 10^8$ м/с). Оцените время такого полёта (в годах). 1 пк $\\approx 3{,}1 \\cdot 10^{16}$ м; 1 год $\\approx 3{,}2 \\cdot 10^7$ с.\n3) Масса планеты $M \\approx 6{,}6\\,M_\\oplus$, её радиус $R \\approx 1{,}4\\,R_\\oplus$. Здесь $M_\\oplus = 6 \\cdot 10^{24}$ кг, $R_\\oplus = 6400$ км – масса и радиус Земли соответственно. Вычислите ускорение $g$ свободного падения на поверхности планеты.\nГравитационная постоянная $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$; 1 mas – 1 миллиарсекунда, кратная доля арксекунды (угловой секунды).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 3,
+     "problem": "**The entry of a spaceship into the Moon's sphere of influence**\nA spaceship (К) enters the Moon's sphere of influence as shown in the figure. The speed of the ship relative to the centre of the Earth is $V = 0.2$ km/s. The speed of the Moon relative to the centre of the Earth is $V_M = 1.0$ km/s.\n1) With what velocity $\\vec{v}$ (in magnitude and direction) does the ship enter the Moon's sphere of influence relative to the centre of the Moon?\n2) How will the ship move further inside the sphere of influence, and along what trajectory? How will the speed of the ship change (will it increase, decrease or remain unchanged)?\n[In the figure \"Сфера действия\" means \"sphere of influence\"; $\\vec{V}_Л$ is the velocity of the Moon.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-9-3-1.png",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Вход космического корабля в сферу действия Луны**\nКосмический корабль (К) входит в сферу действия Луны так, как показано на рисунке. Скорость корабля относительно центра Земли $V = 0{,}2$ км/с. Скорость Луны относительно центра Земли $V_Л = 1{,}0$ км/с.\n1) С какой скоростью $\\vec{v}$ (по модулю и направлению) корабль входит в сферу действия Луны относительно центра Луны?\n2) Как в дальнейшем будет двигаться корабль внутри сферы действия и по какой траектории? Как будет изменяться скорость корабля (возрастать, убывать, останется неизменной)?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-9-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 4,
+     "problem": "**Around a \"black hole\"**\nA spaceship moves around a \"black hole\" in a circular orbit of radius $r = 20\\,000\\,R_g$, where $R_g = \\frac{2GM}{c^2}$ is the gravitational radius of the black hole, $M$ is the mass of the black hole, $G$ is the gravitational constant, $c = 3 \\cdot 10^8$ m/s is the speed of light in vacuum. Calculate the orbital speed (in units of the speed of light $c$) of the spaceship.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Вокруг \"чёрной дыры\"**\nКосмический корабль движется вокруг \"чёрной дыры\" (ЧД) по круговой орбите радиуса $r = 20\\,000\\,R_g$, где $R_g = \\frac{2GM}{c^2}$ – гравитационный радиус ЧД, $M$ – масса ЧД, $G$ – гравитационная постоянная, $c = 3 \\cdot 10^8$ м/с – скорость света в вакууме. Вычислите орбитальную скорость (в единицах скорости света $c$) космического корабля.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 5,
+     "problem": "**The quasar 3C 273**\n1) The variability of a source of radiation makes it possible to estimate the size of the emitting region, to indicate its upper limit. The optical radiation of the quasar is strongly variable; in a time $\\tau \\approx 1$ year its luminosity changed by factors of tens and hundreds (Fig. 2). Estimate the upper limit of the size $l_m$ of the quasar. The speed of light in vacuum is $c = 3 \\cdot 10^8$ m/s, 1 year $\\approx 3.2 \\cdot 10^7$ s.\n2) Hubble's law. Galaxies and quasars recede from us with speeds $v$ proportional to the distances $R$ to them: $v = H \\cdot R$ (Fig. 3). The coefficient of proportionality $H$, called the Hubble constant, is found from observations. Estimate the speed (in km/s) with which the quasar recedes from us, if the distance to it is $R = 735$ Mpc. Estimate the Hubble constant (in $\\frac{\\text{km}}{\\text{s} \\cdot \\text{Mpc}}$) from the graph in Fig. 3.\n[The first figure is Fig. 2: the region of size $l < c\\tau$, the direction to the observer («К наблюдателю») and the luminosity («Светимость») against time («Время»). The second is Fig. 3: vertical axis – radial velocity, $10^3$ km/s; horizontal axis – distance, $10^8$ pc; «пс» is an obsolete symbol of the parsec.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-9-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-9-5-2.png",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Квазар 3С 273**\n1) Переменность источника излучения позволяет оценить размеры области излучения, указать их верхний предел. Оптическое излучение квазара сильно переменно; за время $\\tau \\approx 1$ год светимость изменялась в десятки и сотни раз (рис. 2). Оцените верхний предел размера $l_m$ квазара. Скорость света в вакууме $c = 3 \\cdot 10^8$ м/с, 1 год $\\approx 3{,}2 \\cdot 10^7$ с.\n2) Закон Хаббла. Галактики и квазары удаляются от нас со скоростями $v$, пропорциональными расстояниям $R$ до них: $v = H \\cdot R$ (рис. 3). Коэффициент пропорциональности $H$, его называют постоянной Хаббла, находят из наблюдений. Оцените скорость (в км/с), с которой удаляется от нас квазар, если расстояние до него $R = 735$ Мпк. Постоянную Хаббла (в $\\frac{\\text{км}}{\\text{с} \\cdot \\text{Мпк}}$) оцените по графику на рис. 3.\n[Первый рисунок – рис. 2, второй – рис. 3; пс – устаревшее обозначение парсек.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-9-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-9-5-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 6,
+     "problem": "**The star Sirius A**\nThe radius of this star is $R = 1.7\\,R_\\odot$, the (effective) temperature of its surface is $T = 9940$ K. The equatorial rotation speed of the star is $v_{eq} = 16.7$ km/s.\n1) Calculate the rotation period $T_0$ of the star (in Earth days). The radius of the Sun is $R_\\odot = 7 \\cdot 10^8$ m.\n2) Calculate the luminosity $L$ of this star (in units of the solar luminosity $L_\\odot = 4 \\cdot 10^{26}$ W). The Stefan–Boltzmann constant is $\\sigma = 5.67 \\cdot 10^{-8}$ W/(m$^2$·K$^4$).\n3) Calculate the mass $M$ of this star (in units of the solar mass $M_\\odot$) from the \"luminosity–mass\" relation $\\frac{L}{L_\\odot} = \\left(\\frac{M}{M_\\odot}\\right)^4$.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Звезда Сириус А**\nРадиус этой звезды $R = 1{,}7\\,R_\\odot$, температура (эффективная) её поверхности $T = 9940$ К. Экваториальная скорость вращения звезды $v_{экв} = 16{,}7$ км/с.\n1) Вычислите период вращения $T_0$ звезды (в земных сутках). Радиус Солнца $R_\\odot = 7 \\cdot 10^8$ м.\n2) Вычислите светимость $L$ этой звезды (в единицах солнечной светимости $L_\\odot = 4 \\cdot 10^{26}$ Вт). Постоянная Стефана-Больцмана $\\sigma = 5{,}67 \\cdot 10^{-8}$ Вт/(м$^2$·К$^4$).\n3) Вычислите массу $M$ этой звезды (в единицах солнечной массы $M_\\odot$) из соотношения \"светимость – масса\" $\\frac{L}{L_\\odot} = \\left(\\frac{M}{M_\\odot}\\right)^4$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 1,
+     "problem": "**The pulsar PSR B0531+21**\nThe pulsar PSR B0531+21 is at the centre of the famous Crab Nebula in Taurus, the remnant of the explosion of the supernova SN 1054. The rotation period of the pulsar is 33 ms. Determine its density.\nThe gravitational constant is $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Пульсар PSR B0531+21**\nПульсар PSR B0531+21 находится в центре знаменитой Крабовидной туманности в Тельце, остатка от взрыва сверхновой SN 1054. Период вращения пульсара 33 мс. Определите его плотность.\nГравитационная постоянная $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 2,
+     "problem": "**Saturn**\nThe radius of the orbit of Saturn in radii of the Earth's orbit is $R = 9.5388\\,R_\\oplus$. Determine the period of revolution of Saturn around the Sun.\nThe orbital period of the Earth is $T_\\oplus = 1$ sidereal year.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Сатурн**\nРадиус орбиты Сатурна в радиусах орбиты Земли $R = 9{,}5388\\,R_\\oplus$. Определите период обращения Юпитера вокруг Солнца.\nОрбитальный период обращения Земли $T_\\oplus = 1$ звёздный год.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 3,
+     "problem": "**The Lagrange point**\nDetermine the position of the Lagrange point L1 in the Earth–Moon system (from the centre of the Earth, in Earth radii). The mass of the Moon is 81 times smaller than the mass of the Earth, the distance of the Moon from the Earth is about 60 Earth radii. At the Lagrange point L1, between the centres of mass of the two bodies, the gravitational accelerations of the two bodies are numerically equal to each other but have opposite directions.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Точка Лагранжа**\nОпределите положение точки Лагранжа L1 в системе Земля – Луна (от центра Земли в земных радиусах). Масса Луны в 81 раз меньше массы Земли, расстояние Луны от Земли составляет около 60 земных радиусов. В точке Лагранжа L1, между центрами масс двух тел, гравитационные ускорения двух тел численно равны между собой, но имеют противоположные направления.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 4,
+     "problem": "**The asteroid 2022 VR1**\nThe near-Earth asteroid 2022 VR1 will fly past the Earth on the night of 16 to 17 November 2024. Its orbital period of revolution is $T = 364.27$ days. Considering the orbit of the asteroid to be circular, calculate its radius and the geocentric distance. The result should not frighten you: because of the elongation of the orbit, the real distance at which the asteroid will pass is 35.5 times greater. Determine the actual distance of the asteroid's approach to the Earth.\nThe orbital period of the Earth is $T_\\oplus = 365.26$ days = 1 sidereal year, the radius of the Earth's orbit is $a_\\oplus = 1.0000$ AU, the astronomical unit is 1 AU $= 1.496 \\cdot 10^8$ km.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Астероид 2022 VR1**\nОколоземный астероид 2022 VR1 пролетит мимо Земли в ночь с 16 на 17 ноября 2024 года. Его орбитальный период обращения $T = 364{,}27$ сут. Считая орбиту астероида круговой, вычислите её радиус и геоцентрическое расстояние. Результат не должен пугать, вследствие вытянутости орбиты, реальное расстояние, на котором пройдёт астероид, больше в 35,5 раз. Определите действительное расстояние сближения астероида с Землёй.\nОрбитальный период обращения Земли $T_\\oplus = 365{,}26$ сут. = 1 звёздный год, радиус орбиты Земли $a_\\oplus = 1{,}0000$ а.е., астрономическая единица 1 а.е. $= 1{,}496 \\cdot 10^8$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 5,
+     "problem": "**Krüger 60**\nDetermine (in units of solar masses $M_\\odot$) the mass of the binary star system Krüger 60 in the constellation Cepheus and the masses of its components, whose period of revolution is 44.3 years, the distance between them is 9.535 AU, and the ratio of the distances of the components from their common centre of mass is 2:3.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Крюгер 60**\nОпределите (в единицах солнечных масс $M_\\odot$) массу двойной звёздной системы Крюгер 60 в созвездии Цефея и массу его компонентов, период обращения которых 44,3 года, расстояние между ними 9,535 а.е., а отношение расстояний компонентов от их общего центра масс 2:3.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 6,
+     "problem": "**Deneb**\nLight covers the distance from the star Deneb ($\\alpha$ Cygni) to the Earth in 652 years. Determine the parallax of Deneb.\nThe speed of light in vacuum is $c = 2.998 \\cdot 10^5$ km/s, the parsec is 1 pc $\\approx 3.086 \\cdot 10^{16}$ m.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Денеб**\nРасстояние от звезды Денеба ($\\alpha$ Лебедя) до Земли свет проходит за 652 года. Определите параллакс Денеба.\nСкорость света в вакууме $c = 2{,}998 \\cdot 10^5$ км/с, парсек 1 пк $\\approx 3{,}086 \\cdot 10^{16}$ м.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 1,
+     "problem": "**The system of Sirius**\nThis is a binary star. Star A is a main-sequence star. Its mass is $M_A = 2\\,M_\\odot$. Star B is a white dwarf. The two stars revolve around the common centre of mass. The semi-major axis of the orbit is $a = 20$ AU. The period of revolution of the stars around the common centre of mass is $T = 50$ years. Calculate the total mass $M$ of this binary star and the mass $M_B$ of the white dwarf (in units of the solar mass).\nThe gravitational constant is $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$, the astronomical unit is 1 AU $= 1.5 \\cdot 10^{11}$ m, the mass of the Sun is $M_\\odot = 2 \\cdot 10^{30}$ kg, 1 year $= 3.2 \\cdot 10^7$ s.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Система Сириуса**\nЭто двойная звезда. Звезда А – звезда главной последовательности. Её масса $M_A = 2\\,M_\\odot$. Звезда В – белый карлик. Две звезды вращаются вокруг общего центра масс. Большая полуось орбиты $a = 20$ а.е. Период обращения звезд вокруг общего центра масс $T = 50$ лет. Вычислите общую массу $M$ этой двойной звезды и массу $M_B$ белого карлика (в единицах солнечной массы).\nГравитационная постоянная $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$, астрономическая единица 1 а.е. $= 1{,}5 \\cdot 10^{11}$ м, масса Солнца $M_\\odot = 2 \\cdot 10^{30}$ кг, 1 год $= 3{,}2 \\cdot 10^7$ с.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 2,
+     "problem": "**A cluster of galaxies**\n1) A cluster of galaxies is a gravitationally bound system. The radius of the cluster is $R \\approx 4$ Mpc. The speed of the galaxies (relative to the centre of mass of the cluster) is $v \\approx 1000$ km/s. Estimate the mass of the cluster (in kg and in units of the solar mass).\n2) A cluster of galaxies is a source of X-rays. The radiation is emitted by the hot intergalactic gas that fills the whole volume of the cluster. The gas is held in the cluster by gravity. In other words, the intergalactic gas in the cluster and the cluster as a whole are in a gravitationally bound state, in a state of equilibrium. Estimate the temperature $T$ of the intergalactic gas in the cluster.\nThe gravitational constant is $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$, the Boltzmann constant is $k = 1.38 \\cdot 10^{-23}$ J/K, the mass of the Sun is $M_\\odot = 2 \\cdot 10^{30}$ kg, the mass of a gas particle is $m = 1.7 \\cdot 10^{-27}$ kg.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Скопление галактик**\n1) Скопление галактик представляет собой гравитационно-связанную систему. Радиус скопления $R \\approx 4$ Мпк. Скорость движения галактик (относительно центра масс скопления) $v \\approx 1000$ км/с. Оцените массу скопления (в кг и в единицах солнечной массы).\n2) Скопление галактик является источником рентгеновского излучения. Излучение испускает горячий межгалактический газ, заполняющий весь объём скопления. Газ удерживается в скоплении тяготением. Другими словами, межгалактический газ в скоплении и скопление в целом находятся в состоянии гравитационной связанности, в состоянии равновесия. Оцените температуру $T$ межгалактического газа в скоплении.\nГравитационная постоянная $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$, постоянная Больцмана $k = 1{,}38 \\cdot 10^{-23}$ Дж/К, масса Солнца $M_\\odot = 2 \\cdot 10^{30}$ кг, масса частицы газа $m = 1{,}7 \\cdot 10^{-27}$ кг.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 3,
+     "problem": "**The planet of a T star**\nA planet moves around its star in a circular orbit of radius $r$ and is in the habitable zone. The intensity (flux) of the star's radiation $I = \\frac{L}{4\\pi r^2}$ at the planet is the same as that from the Sun at the Earth. The luminosity of the star is $L = 9 \\cdot 10^{-6}\\,L_\\odot$, its radius is $R = 0.1\\,R_\\odot$.\n1) At what distance $r$ from the T star is the planet?\n2) Find the mass of the star (in units of the solar mass).\n3) Estimate the orbital speed of the planet (in km/s) and the period of its revolution around the star (in hours).\n4) Estimate the surface temperature of the star.\nThe \"luminosity–mass\" relation for a T star has the form $\\frac{L}{L_\\odot} = \\left(\\frac{M}{M_\\odot}\\right)^{5/2}$.\nThe gravitational constant is $G = 6.67 \\cdot 10^{-11}$ N·m$^2$/kg$^2$, the distance from the Earth to the Sun is $a = 150$ million km, the luminosity of the Sun is $L_\\odot = 4 \\cdot 10^{26}$ W, the mass of the Sun is $M_\\odot = 2 \\cdot 10^{30}$ kg, the radius of the Sun is $R_\\odot = 7 \\cdot 10^8$ m.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Планета Т-звезды**\nПланета движется вокруг своей звезды по круговой орбите радиуса $r$ и находится в зоне обитаемости. Интенсивность (поток) излучения звезды $I = \\frac{L}{4\\pi r^2}$ на планете такая же, как и на Земле от Солнца. Светимость звезды $L = 9 \\cdot 10^{-6}\\,L_\\odot$, её радиус $R = 0{,}1\\,R_\\odot$.\n1) На каком расстоянии $r$ от Т-звезды находится планета?\n2) Найдите массу звезды (в единицах солнечной массы).\n3) Оцените орбитальную скорость планеты (в км/с) и период её обращения вокруг звезды (в часах).\n4) Оцените температуру поверхности звезды.\nСоотношение \"светимость-масса\" для Т-звезды имеет вид $\\frac{L}{L_\\odot} = \\left(\\frac{M}{M_\\odot}\\right)^{5/2}$.\nГравитационная постоянная $G = 6{,}67 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$, расстояние от Земли до Солнца $a = 150$ млн км, светимость Солнца $L_\\odot = 4 \\cdot 10^{26}$ Вт, масса Солнца $M_\\odot = 2 \\cdot 10^{30}$ кг, радиус Солнца $R_\\odot = 7 \\cdot 10^8$ м.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 4,
+     "problem": "**The rotation of a star**\nThe analysis of the equilibrium shape of a rotating gaseous configuration (a star) can be carried out on the basis of the Roche model. In this model it is assumed that the distribution of the mass of the star's matter does not change with rotation (the model of rigid-body rotation). The surface of the star is a surface of equal potential of the gravitational and centrifugal forces:\n$$\\varphi = \\varphi_{gr} + \\varphi_{cf} = \\text{const},$$\nwhere $\\varphi_{gr} = -\\frac{GM}{r}$ is the gravitational potential, $\\varphi_{cf} = -\\frac{1}{2} \\cdot \\omega^2 r^2 \\cos^2\\alpha$ is the potential of the field of the centrifugal force of inertia at the given point $r$ of the star's surface, $\\omega$ is the angular speed of the star's rotation about its axis (see the figure).\nThe star Altair. The mass of the star is $M = 1.7\\,M_\\odot$. The equatorial radius is $R_E = 2\\,R_\\odot$. The equatorial rotation speed is $v_E = 286$ km/s. Find the polar radius $R_P$ of the star (in units of the solar radius $R_\\odot$).\nThe mass of the Sun is $M_\\odot = 2 \\cdot 10^{30}$ kg, the radius of the Sun is $R_\\odot = 7 \\cdot 10^8$ m.\n[In the figure $R_П$ is the polar radius and $R_Э$ the equatorial one.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-11-4-1.png",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Вращение звезды**\nАнализ равновесной формы вращающейся газовой конфигурации (звезды) можно провести на основе модели Роша. В рамках этой модели предполагается, что распределение массы вещества звезды не изменяется при вращении (модель твердотельного вращения). Поверхность звезды представляет собой поверхность равного потенциала гравитационных и центробежных сил:\n$$\\varphi = \\varphi_{гр} + \\varphi_{цб} = \\text{const},$$\nгде $\\varphi_{гр} = -\\frac{GM}{r}$ – гравитационный потенциал, $\\varphi_{цб} = -\\frac{1}{2} \\cdot \\omega^2 r^2 \\cos^2\\alpha$ – потенциал поля центробежной силы инерции в данной точке $r$ поверхности звезды, $\\omega$ – угловая скорость вращения звезды вокруг своей оси (см. рис.).\nЗвезда Альтаир. Масса звезды $M = 1{,}7\\,M_\\odot$. Экваториальный радиус $R_Э = 2\\,R_\\odot$. Экваториальная скорость вращения $v_э = 286$ км/с. Найдите полярный радиус $R_П$ звезды (в единицах солнечного радиуса $R_\\odot$).\nМасса Солнца $M_\\odot = 2 \\cdot 10^{30}$ кг, радиус Солнца $R_\\odot = 7 \\cdot 10^8$ м.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-11-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 5,
+     "problem": "**A nebula**\nA nebula formed as a result of a supernova outburst has a radius $r = 6.2 \\cdot 10^{17}$ m and is at present expanding with a speed $v = 115$ km/s. When did the supernova outburst take place (the time of expansion to the observed radius)? The expansion of the nebula follows the law $r = \\left(\\frac{Q}{\\rho}\\right)^{1/5} t^{2/5}$, where $t$ is the time, $Q$ is the energy of the outburst, $\\rho$ is the density of the interstellar medium.\n1 year $= 3.2 \\cdot 10^7$ s.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Туманность**\nТуманность, образовавшаяся в результате вспышки сверхновой звезды, имеет радиус $r = 6{,}2 \\cdot 10^{17}$ м и в настоящее время расширяется со скоростью $v = 115$ км/с. Когда произошла вспышка сверхновой (время расширения до наблюдаемого радиуса)? Расширение туманности происходит по закону $r = \\left(\\frac{Q}{\\rho}\\right)^{1/5} t^{2/5}$, где $t$ – время, $Q$ – энергия вспышки, $\\rho$ – плотность межзвездной среды.\n1 год $= 3{,}2 \\cdot 10^7$ с.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 6,
+     "problem": "**A gravitational slingshot (manoeuvre)**\nThe figure shows the simplest model of a gravitational slingshot (manoeuvre), as a result of which a spacecraft obtains the additional speed necessary for escaping from the Solar System. The point O is the centre of the planet, $V_{pl}$ is the speed of the planet relative to the Sun. The spacecraft enters the sphere of influence of the planet at point A with a speed $V_{in}$ relative to the Sun and leaves the sphere of influence at point B with a speed $V_{out}$ relative to the Sun. In the figure $v_{in}$ and $v_{out}$ are the speeds of the spacecraft on entering and leaving the sphere of influence relative to the planet.\nA spacecraft launched from the Earth enters the sphere of influence of Jupiter with a speed $V_{in} = 6$ km/s. The speed of Jupiter is $V_{pl} = 13$ km/s. With what speed $V_{out}$ will the spacecraft fly out of the sphere of influence of Jupiter?\n[In the figure \"Сфера действия\" means \"sphere of influence\", КА – the spacecraft; the indices вх, вых and пл stand for in, out and pl.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-11-6-1.png",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Гравитационный удар (манёвр)**\nНа рисунке показана простейшая модель гравитационного удара (манёвра), в результате которого космический аппарат (КА) получает дополнительную скорость, необходимую для убегания из Солнечной системы. Точка О – центр планеты, $V_{пл}$ – скорость планеты относительно Солнца. КА входит в сферу действия планеты в точке А со скоростью $V_{вх}$ относительно Солнца и выходит из сферы действия в точке В со скоростью $V_{вых}$ относительно Солнца. На рисунке $v_{вх}$ и $v_{вых}$ – скорость КА на входе и выходе из сферы действия относительно планеты.\nКА, запущенный с Земли, входит в сферу действия Юпитера со скоростью $V_{вх} = 6$ км/с. Скорость Юпитера $V_{пл} = 13$ км/с. С какой скоростью $V_{вых}$ КА вылетит из сферы действия Юпитера?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2024-11-6-1.png",
+     "orig_lang": "ru"
     }
    ]
   },
@@ -6032,6 +6456,174 @@
      "problem": "The figures below show two light curves. A light curve is a function of the change of the brightness of an astronomical object with time. One of the curves corresponds to an eclipsing binary star, and the other to an exoplanetary system. Justify which of these dependences corresponds to the binary star and which to the exoplanetary system.\n[Fig. 1: vertical axis – magnitude, horizontal axis – time, days. Fig. 2: vertical axis – normalised flux, horizontal axis – phase (period).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-arh-2025-11-6-1.png",
      "paper_label": "Arkhangelsk region, municipal stage (grade 11)",
      "problem_orig": "На рисунках ниже представлены две кривые блеска. Кривая блеска – это функция изменения яркости астрономического объекта во времени. Одна из кривых соответствует затменной двойной звезде, а другая – экзопланетной системе. Обоснуйте, какая из этих зависимостей соответствует двойной звезде, а какая – экзопланетной системе.\n[Рис. 1: по вертикали – звёздная величина, по горизонтали – время, сутки. Рис. 2: Normalized Flux – нормализованный поток, Phase – фаза (период).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-arh-2025-11-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 1,
+     "problem": "**The Earth's equator**\nThe length of an arc of $1^\\circ$ of the Earth's equator is about 111.3 km. From these data estimate the length of an arc of the equator of $1'$ (an arcminute) and of $1''$ (an arcsecond), and the equatorial radius of the Earth.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Земной экватор**\nДлина дуги в $1^\\circ$ земного экватора составляет около 111,3 км. Оцените из этих данных длину дуги экватора в $1'$ (угловую минуту), $1''$ (угловую секунду) и экваториальный радиус Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 2,
+     "problem": "**How many Suns are there in a large Sun?**\nWhen the Sun becomes a red giant, its size will reach the Earth's orbit (and then become even larger). The radius of the Sun is $R_\\odot = 697\\,000$ km, the mean distance from the Sun to the Earth is one astronomical unit, 1 AU $= 1.496 \\cdot 10^8$ km. By what factor will the volume of the Sun increase? Write down the radius of such a red giant in radii of the present Sun.\nThe volume of a sphere: $V = \\frac{4\\pi R^3}{3}$.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Сколько Солнц в большом Солнце?**\nКогда Солнце станет красным гигантом, его размеры достигнут орбиты Земли (а затем станут ещё больше). Радиус Солнца $R_\\odot = 697\\,000$ км, среднее расстояние от Солнца до Земли равно одной астрономической единице 1 а.е. $= 1{,}496 \\cdot 10^8$ км. Во сколько раз увеличится объём Солнца? Запишите радиус такого красного гиганта в радиусах сегодняшнего Солнца.\nОбъем шара: $V = \\frac{4\\pi R^3}{3}$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 3,
+     "problem": "**A comet**\nThe short-period comet 24P/Schaumasse will reach its closest approach to the Sun on 8 January 2026; its previous approach was observed on 16 November 2017. Using the information that 16 November 2025 falls on a Sunday, determine on which days of the week the dates of these approaches fall.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Комета**\nКороткопериодическая комета 24P/Шомаса достигнет максимального своего сближения с Солнцем 8 января 2026 года, её предыдущее сближение наблюдалось 16 ноября 2017 года. Используя информацию о том, что 16 ноября 2025 года приходится на воскресенье, определите, на какие дни недели выпадают даты этих сближений.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 4,
+     "problem": "**A supernova outburst**\nChinese chronicles preserved data about the appearance in the sky in 1054 of a bright star, known today as the supernova SN 1054. The distance at which this star is located is 2 kpc. How long (in years) did the light from the outburst travel to the Earth by the moment when Chinese astronomers recorded it?\n1 kpc (kiloparsec) is a multiple of 1 pc, 1 pc (parsec) = 3.26 light years.",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Вспышка сверхновой**\nВ китайских летописях сохранились данные о появлении на небе яркой звезды в 1054 году, известной сегодня как сверхновой SN 1054. Расстояние, на котором находится эта звезда, составляет 2 кпк. Сколько времени (в годах) шёл свет от вспышки до Земли к моменту, когда его зафиксировали китайские астрономы?\n1 кпк (килопарсек) – кратная величина 1 пк, 1 пк (парсек) = 3,26 световых года.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 66,
+     "number": 5,
+     "problem": "**An experienced observer**\nBefore you is a picture made from a photograph of part of the sky with the constellations that can be observed late in the evening in the Tula region. Having analysed the picture, answer the following questions.\n1) In which season of the year were the observations made?\n2) How were you able to determine this?\n3) Name at least 4 constellations that can be made out in the picture.\n[Z is the zenith; the labels in the picture are in Russian.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2025-7-6-1.png",
+     "paper_label": "Tula region, municipal stage (grade 7)",
+     "problem_orig": "**Бывалый наблюдатель**\nПеред вами представлен рисунок по фото части неба с созвездиями, которые можно наблюдать поздно вечером в Тульской области. Проанализировав рисунок, ответьте на следующие вопросы.\n1) В какое время года проводились наблюдения?\n2) Как вы смогли это определить?\n3) Назовите не менее 4-х созвездий, которые можно рассмотреть на рисунке.\n[Z – зенит.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2025-7-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 1,
+     "problem": "**A hot Jupiter**\nIn 2016 an exoplanet was discovered in the system of the star Kepler-725, assigned to the class of gas giants (of Jupiter's type); because of their close location to their star such planets are called hot Jupiters. The mass of the exoplanet in masses of Jupiter is $M = 0.257\\,M_J$, its radius in radii of Jupiter is $0.9635\\,R_J$. Estimate by what factor the density of the exoplanet is smaller than the density of Jupiter.\nThe volume of a sphere: $V = \\frac{4\\pi R^3}{3}$.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Горячий юпитер**\nВ 2016 году в системе звезды Kepler-725 была открыта экзопланета, отнесенная к классу газовых гигантов (типа Юпитера), из-за близкого расположения к своей звезде такие планеты называют горячие юпитеры. Масса экзопланеты в массах Юпитера $M = 0{,}257\\,M_ю$, радиус в радиусах Юпитера $0{,}9635\\,R_ю$. Оцените, во сколько раз плотность экзопланеты меньше плотности Юпитера.\nОбъём шара: $V = \\frac{4\\pi R^3}{3}$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 2,
+     "problem": "**The Moon is close**\nThe astronomer Steklyashkin observed a supermoon (the closest coincidence of the full-moon phase with the Moon being in the position on its orbit closest to the Earth) on 5 November 2025; the diameter of the Moon was known, 3476 km. In the observations he estimated the size of the lunar disc at $33'$ (arcminutes), and the distance from the Earth to the Moon. Determine the value of the distance that the astronomer obtained. Accompany the solution with a drawing.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Луна близко**\nАстроном Стекляшкин наблюдал суперлуние (наиболее близкое совпадение фазы полнолуния с нахождением Луны в максимально близком положении на своей орбите к Земле) 5 ноября 2025 года, диаметр Луны был известен, 3476 км. При наблюдениях он оценил размер лунного диска в $33'$ (угловых минуты) и расстояние от Земли до Луны. Определите значение расстояния, которое получил астроном. Решение сопроводите рисунком.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 3,
+     "problem": "**The asteroid Plisetskaya**\nThe asteroid (4626) Plisetskaya, discovered on 23 December 1984, in its orbital motion around the Sun covers $0^\\circ.28783040$ of the arc of its orbit per day. The synodic period $S$ of the asteroid is related to the sidereal period $T$ (the period of orbital revolution) by the relation $2.42\\,S \\approx T$. From these data determine the orbital period of the asteroid (in years) and its synodic period (in years). How many times after the discovery have the conditions of observation of the asteroid in the same configuration been repeated?\nThe orbital period of the Earth is $T_\\oplus = 365.26$ days = 1 sidereal year.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Астероид Плисецкая**\nАстероид (4626) Плисецкая, открытый 23 декабря 1984 года, при своём орбитальном движении вокруг Солнца проходит $0^\\circ{,}28783040$ в сутки дуги своей орбиты. Синодический период астероида $S$ связан с сидерическим $T$ (периодом орбитального вращения) соотношением $2{,}42\\,S \\approx T$. Определите из этих данных орбитальный период обращения астероида (в годах), сидерический период (в годах). Сколько раз после открытия повторились условия наблюдения астероида в такой же конфигурации?\nОрбитальный период обращения Земли $T_\\oplus = 365{,}26$ сут. = 1 звёздный год.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 67,
+     "number": 4,
+     "problem": "**Observing Mars**\nDuring 30 minutes of observations the details of the surface of the equatorial zone of Mars shifted by $7^\\circ.31$ in longitude. Determine the angular speed of Mars (in degrees per hour), the rotation period of Mars (in hours) and the speed of points lying on the equator of the planet (in km/s).\nThe radius of Mars is $3.3972 \\cdot 10^3$ km.",
+     "paper_label": "Tula region, municipal stage (grade 8)",
+     "problem_orig": "**Наблюдение Марса**\nЗа 30 минут наблюдений детали поверхности экваториальной зоны Марса сместились на $7^\\circ{,}31$ по долготе. Определите угловую скорость Марса (в градусах в час), период вращения Марса (в часах) и скорость точек, лежащих на экваторе планеты (в км/с).\nРадиус Марса $3{,}3972 \\cdot 10^3$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 1,
+     "problem": "**A message from the Vulcans**\nHow many minutes would a powerful signal, sent with the speed of light at the time of the inferior conjunction of the hypothetical planet Vulcan, have travelled to the Earth? According to the estimates of astronomers the orbit of Vulcan should have been located inside the orbit of Mercury and have had a radius of 0.1427 AU. At what time of day could this signal have been received (by day or by night; explain your answer)?\nThe speed of light in vacuum is $c = 2.998 \\cdot 10^5$ km/s, the radius of the Earth's orbit is $a_\\oplus = 1.0000$ AU, the astronomical unit is 1 AU $= 1.496 \\cdot 10^8$ km.\n[In the figure S is the Sun, В is Vulcan, T is the Earth.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2025-9-1-1.png",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Послание вулканцев**\nСколько минут шёл бы мощный сигнал, отправленный со скоростью света во время нижнего соединения гипотетической планеты Вулкан на Землю? По оценкам астрономов орбита Вулкана должна была находиться внутри орбиты Меркурия, а радиус составлять 0,1427 а.е. В какое время суток мог быть получен этот сигнал (днём или ночью, ответ поясните)?\nСкорость света в вакууме $c = 2{,}998 \\cdot 10^5$ км/с, радиус орбиты Земли $a_\\oplus = 1{,}0000$ а.е., астрономическая единица 1 а.е. $= 1{,}496 \\cdot 10^8$ км.\n[На рисунке S – Солнце, В – Вулкан, T – Земля.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2025-9-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 2,
+     "problem": "**The Sun**\nDetermine the acceleration of free fall on the surface of the Sun.\n$M_\\odot = 1.989 \\cdot 10^{30}$ kg, $R_\\odot = 6.97 \\cdot 10^5$ km, $G = 6.672 \\cdot 10^{-11}$ N·m$^2$/kg$^2$.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Солнце**\nОпределите ускорение свободного падения на поверхности Солнца.\n$M_\\odot = 1{,}989 \\cdot 10^{30}$ кг, $R_\\odot = 6{,}97 \\cdot 10^5$ км, $G = 6{,}672 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 3,
+     "problem": "**The atmosphere of Venus**\nEstimate the mass of the whole atmosphere of Venus, if its pressure at the surface is 92 atm.\nThe mass of Venus is $4.869 \\cdot 10^{24}$ kg, its radius is $6.0518 \\cdot 10^3$ km, 1 atm (standard atmosphere) = 101325 Pa (a non-SI unit of pressure), $S = 4\\pi R^2$ is the area of the surface of a sphere of radius $R$.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Атмосфера Венеры**\nОцените массу всей атмосферы Венеры, если ее давление у поверхности равно 92 атм.\nМасса Венеры $4{,}869 \\cdot 10^{24}$ кг, радиус $6{,}0518 \\cdot 10^3$ км, 1 атм (физическая атмосфера) = 101325 Па (внесистемная единица измерения давления), $S = 4\\pi R^2$ – площадь поверхности сферы радиуса $R$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 68,
+     "number": 4,
+     "problem": "**Landing on Mars**\nA spacecraft enters the lower layers of the atmosphere of Mars vertically (perpendicular to the surface of the planet) with a speed of 6 km/s and experiences the action of the drag force of the medium, determined by the expression $F_d = 4\\rho v^2$ (in SI). Determine the g-load experienced by the scientific equipment of the spacecraft, whose mass is 40 t.\nThe density of the atmosphere of Mars is $\\rho = 20$ g/m$^3$, the mass of Mars is $0.10745\\,M_\\oplus$, its radius is $0.5326\\,R_\\oplus$, $g_\\oplus = 9.8067$ m/s$^2$.",
+     "paper_label": "Tula region, municipal stage (grade 9)",
+     "problem_orig": "**Посадка на Марс**\nКосмический аппарат (КА) входит вертикально в нижние слои атмосферы Марса (перпендикулярно поверхности планеты) со скоростью 6 км/с и испытывает действие силы сопротивления среды, определяемой выражением $F_c = 4\\rho v^2$ (в СИ). Определите перегрузку, испытываемую научным оборудованием КА, массой 40 т.\nПлотность атмосферы Марса $\\rho = 20$ г/м$^3$, масса Марса $0{,}10745\\,M_\\oplus$, радиус Марса $0{,}5326\\,R_\\oplus$, $g_\\oplus = 9{,}8067$ м/с$^2$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 1,
+     "problem": "**The asteroid Orpheus**\nThe near-Earth asteroid (3361) Orpheus (1982 HR) will fly past the Earth on the night of 18 to 19 November 2025. Its orbital period of revolution is $T = 486.25$ days. Considering the orbit of the asteroid to be circular, calculate its radius and the geocentric distance (in lunar distances). Taking into account the elongation of the orbit, the real distance at which the asteroid will pass is 5.54 times smaller. Determine the actual distance of the asteroid's approach to the Earth.\nThe orbital period of the Earth is $T_\\oplus = 365.26$ days = 1 sidereal year, the radius of the Earth's orbit is $a_\\oplus = 1.0000$ AU, the radius of the Moon's orbit is 1 LD (lunar distance) = 384 400 km, the astronomical unit is 1 AU $= 1.496 \\cdot 10^8$ km.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Астероид Орфей**\nОколоземный астероид (3361) Орфей (1982 HR) пролетит мимо Земли в ночь с 18 на 19 ноября 2025 года. Его орбитальный период обращения $T = 486{,}25$ сут. Считая орбиту астероида круговой, вычислите её радиус и геоцентрическое расстояние (в лунных расстояниях). Учитывая вытянутость орбиты, реальное расстояние, на котором пройдёт астероид, меньше в 5,54 раза. Определите действительное расстояние сближения астероида с Землёй.\nОрбитальный период обращения Земли $T_\\oplus = 365{,}26$ сут. = 1 звёздный год, радиус орбиты Земли $a_\\oplus = 1{,}0000$ а.е., радиус орбиты Луны 1 LD (лунное расстояние) = 384 400 км, астрономическая единица 1 а.е. $= 1{,}496 \\cdot 10^8$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 69,
+     "number": 2,
+     "problem": "**Landing on Mars**\nA spacecraft enters the lower layers of the atmosphere of Mars at an angle $z = 15^\\circ$ to the plumb line (the vertical) with a speed of 6 km/s and experiences the action of the drag force of the medium, determined by the expression $F_d = 4\\rho v^2$ (in SI). Determine the g-load experienced by the scientific equipment of the spacecraft, whose mass is 40 t.\nThe density of the atmosphere of Mars is $\\rho = 20$ g/m$^3$, the mass of Mars is $0.10745\\,M_\\oplus$, its radius is $0.5326\\,R_\\oplus$, $g_\\oplus = 9.8067$ m/s$^2$.",
+     "paper_label": "Tula region, municipal stage (grade 10)",
+     "problem_orig": "**Посадка на Марс**\nКосмический аппарат (КА) входит под углом $z = 15^\\circ$ к линии отвеса (вертикали) в нижние слои атмосферы Марса со скоростью 6 км/с и испытывает действие силы сопротивления среды, определяемой выражением $F_c = 4\\rho v^2$ (в СИ). Определите перегрузку, испытываемую научным оборудованием КА, массой 40 т.\nПлотность атмосферы Марса $\\rho = 20$ г/м$^3$, масса Марса $0{,}10745\\,M_\\oplus$, радиус Марса $0{,}5326\\,R_\\oplus$, $g_\\oplus = 9{,}8067$ м/с$^2$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 1,
+     "problem": "**The mass of the Sun**\nThe mean angular speed of the Earth's motion along its orbit is $0^\\circ.98$ per day. Calculate the mass of the Sun in kilograms and in masses of the Earth.\nThe radius of the Earth's orbit is $a_\\oplus = 1.0000$ AU, the radius of the Earth is $R_\\oplus = 6378.1$ km, $g_\\oplus = 9.8067$ m/s$^2$, $G = 6.672 \\cdot 10^{-11}$ N·m$^2$/kg$^2$, the astronomical unit is 1 AU $= 1.496 \\cdot 10^8$ km.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Масса Солнца**\nСредняя угловая скорость движения Земли по орбите равна $0^\\circ{,}98$ в сутки. Вычислите массу Солнца в килограммах и массах Земли.\nРадиус орбиты Земли $a_\\oplus = 1{,}0000$ а.е., радиус Земли $R_\\oplus = 6378{,}1$ км, $g_\\oplus = 9{,}8067$ м/с$^2$, $G = 6{,}672 \\cdot 10^{-11}$ Н·м$^2$/кг$^2$, астрономическая единица 1 а.е. $= 1{,}496 \\cdot 10^8$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 2,
+     "problem": "**Mountains on the Moon**\nThe top of a mountain on the Moon, located in the unlit hemisphere at a certain distance $D$ from the terminator (see the figure), is lit by the Sun earlier than the foot of the mountain and is visible as a bright point against the background of the dark hemisphere. Determine the height of a mountain on the Moon, if the lit peak of the mountain is at a distance of 166 km from the terminator.\nThe radius of the Moon is 1738 km.\n[Labels in the figure: солнечные лучи – sun rays, лунный терминатор – lunar terminator, темное полушарие – dark hemisphere, освещенное Солнцем полушарие – hemisphere lit by the Sun; $H$ is the height of the mountain.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2025-11-2-1.png",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Горы на Луне**\nВершина горы на Луне, расположенная на неосвещенном полушарии на некотором расстоянии $D$ от терминатора (см. рис.), освещается Солнцем раньше, чем подножие горы и видна как светлая точка на фоне темного полушария. Определите высоту горы на Луне, если освещенный пик горы находится на расстоянии 166 км от терминатора.\nРадиус Луны 1738 км.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-tula-2025-11-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 3,
+     "problem": "**Sirius**\nThe companion of Sirius ($\\alpha$ Canis Majoris) revolves around it in 50 years in an orbit with a semi-major axis $a'' = 7''.57$. Determine the masses of the components of the binary star, Sirius and its companion (in solar masses), if the ratio of the distances of the two stars from their common centre of mass is 7 : 3 and the parallax is $\\pi'' = 0''.377$.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Сириус**\nСпутник Сириуса ($\\alpha$ Большого Пса) обращается вокруг него за 50 лет по орбите с большой полуосью в $a'' = 7''{,}57$. Определить массы компонентов двойной звезды, Сириуса и его спутника (в массах Солнца), если отношение расстояний обеих звезд от их общего центра масс составляет 7 : 3, а параллакс равен $\\pi'' = 0''{,}377$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 4,
+     "problem": "**The Earth's orbit**\nThe diameter of the solar disc seen from the Earth varies within the limits from $31'27''$ (4 July) to $32'31''$ (3 January). Determine the eccentricity of the Earth's orbit, and the perihelion and aphelion distances of the Earth (in AU). State the dates when the Earth passes perihelion and aphelion.\nThe semi-major axis of the Earth's orbit is $a_\\oplus = 1.0000$ AU.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Орбита Земли**\nДиаметр солнечного диска, видимый с Земли, меняется в пределах от $31'27''$ (4 июля) до $32'31''$ (3 января). Определите эксцентриситет земной орбиты, перигелийное и афелийное расстояния Земли (в а.е.). Укажите даты прохождения Землей перигелия и афелия.\nБольшая полуось орбиты Земли $a_\\oplus = 1{,}0000$ а.е.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 5,
+     "problem": "**Arcturus and the \"tortoise\"**\nThe apparent magnitude of Arcturus ($\\alpha$ Boötis) is $+0^m.24$, and that of Sulafat ($\\gamma$ Lyrae) is $+3^m.30$. Which of the two stars appears brighter, and by what factor?",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Арктур и «черепаха»**\nВидимая звездная величина Арктура ($\\alpha$ Волопаса) равна $+0^m{,}24$, а Сулафата ($\\gamma$ Лиры) $+3^m{,}30$. Какая из двух звезд наблюдается ярче и во сколько раз?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 70,
+     "number": 6,
+     "problem": "**Landing on Mars**\nA spacecraft enters the lower layers of the atmosphere of Mars at an angle $z = 15^\\circ$ to the plumb line (the vertical) with a speed of 6 km/s and experiences the action of the drag force of the medium, determined by the expression $F_d = 4\\rho v^2$ (in SI, $\\rho$ is the density of the atmosphere). Determine the g-load experienced by the scientific equipment of the spacecraft, whose mass is 40 t.\nThe mean temperature at the surface of Mars is 200 K, the atmospheric pressure is 0.6 kPa, the atmosphere consists mainly of carbon dioxide, $\\mu = 44$ g/mol. The mass of Mars is $0.10745\\,M_\\oplus$, its radius is $0.5326\\,R_\\oplus$, $g_\\oplus = 9.8067$ m/s$^2$.",
+     "paper_label": "Tula region, municipal stage (grade 11)",
+     "problem_orig": "**Посадка на Марс**\nКосмический аппарат (КА) входит под углом $z = 15^\\circ$ к линии отвеса (вертикали) в нижние слои атмосферы Марса со скоростью 6 км/с и испытывает действие силы сопротивления среды, определяемой выражением $F_c = 4\\rho v^2$ (в СИ, $\\rho$ – плотность атмосферы). Определите перегрузку, испытываемую научным оборудованием КА, массой 40 т.\nСредняя температура у поверхности Марса 200 К, атмосферное давление 0,6 кПа, атмосфера состоит преимущественно из углекислого газа, $\\mu = 44$ г/моль. Масса Марса $0{,}10745\\,M_\\oplus$, радиус Марса $0{,}5326\\,R_\\oplus$, $g_\\oplus = 9{,}8067$ м/с$^2$.",
      "orig_lang": "ru"
     }
    ]
