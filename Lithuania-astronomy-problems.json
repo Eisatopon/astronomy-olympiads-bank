@@ -2,6 +2,91 @@
  "competition": "Lithuanian Pupils' Astronomy Olympiad (Lietuvos mokinių astronomijos olimpiada, LAO) — selection round and final",
  "years": [
   {
+   "year": 2003,
+   "problems": [
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "An astronomer observed the Andromeda galaxy every evening for a whole month. Once the astronomer noticed a star that had flared up in the galaxy. Estimate how long ago this star really flared up, if the distance to the Andromeda galaxy is 140 billion AU (astronomical units).",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "Astronomas visą mėnesį kiekvieną vakarą stebėjo Andromedos galaktiką. Kartą jis pastebėjo galaktikoje sužibusią žvaigždę. Įvertinkite, prieš kiek laiko iš tikrųjų sužibo ši žvaigždė, jeigu atstumas iki Andromedos galaktikos yra 140 milijardų AU (astronominių vienetų).",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "What is the angular diameter of the Sun equal to as seen from Pluto? If we were on Pluto, could we make out the disc of the Sun with the naked eye?\nInitial data:\nThe distance of Pluto from the Sun when Pluto is at perihelion: $R_P = 4.4 \\times 10^9$ km\nThe distance of Pluto from the Sun when Pluto is at aphelion: $R_A = 7.3 \\times 10^9$ km\nThe radius of the Sun: $R = 7.0 \\times 10^5$ km",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "Kam lygus Saulės kampinis skersmuo žiūrint iš Plutono? Ar būdami Plutone galėtume plika akimi įžiūrėti Saulės diską?\nIšeities duomenys:\nPlutono nuotolis nuo Saulės, kai Plutonas yra perihelyje: $R_P = 4{,}4 \\times 10^9$ km\nPlutono nuotolis nuo Saulės, kai Plutonas yra afelyje: $R_A = 7{,}3 \\times 10^9$ km\nSaulės spindulys: $R = 7{,}0 \\times 10^5$ km",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "Barnard's star travels fastest across the sky. In 180 years it shifts over the vault of heaven by the diameter of the full Moon. The proper motion of Barnard's star is 10.37 arcseconds per year, the distance to it is 6 light years, and its radial velocity is $V_R = -106.8$ km/s. Calculate the space velocity of Barnard's star.",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "Greičiausiai dangumi keliauja Barnardo žvaigždė. Per 180 metų dangaus skliautu ji pasislenka per Mėnulio pilnaties skersmenį. Barnardo žvaigždės savasis judėjimas 10,37 lanko sekundžių per metus, atstumas iki jos 6 šviesmečiai, radialinis greitis $V_R = -106{,}8$ km/s. Apskaičiuokite Barnardo žvaigždės erdvinį greitį.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "What mistakes did the artist make in drawing a landscape of Lithuania (see the picture)? What season is shown in the drawing?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2003-tV-1-1.png",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Kokias klaidas padarė dailininkas piešdamas Lietuvos peizažą (žr. paveikslą)? Koks metų laikas pavaizduotas piešinyje?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2003-tV-1-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "Suppose that our Galaxy is a disc 30 kpc in diameter and 600 pc thick, in which the density and the variety of the stars are the same everywhere. In 100 years 5 supernovae on average explode in the Galaxy. How many explosions of supernovae dangerous to the Earth will take place in the surroundings of the Sun (nearer than at a distance of 100 light years) during one revolution of the Sun around the centre of the Galaxy?\nInitial data:\nThe period of revolution of the Sun around the centre of the Galaxy: $P \\approx 2.3 \\times 10^8$ years",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Tarkime, kad mūsų Galaktika yra 30 kpc skersmens ir 600 pc storio diskas, kuriame žvaigždžių tankis ir įvairovė visur vienodi. Per 100 metų Galaktikoje sprogsta vidutiniškai 5 supernovos. Kiek Žemei pavojingų supernovų sprogimų įvyks Saulės aplinkoje (arčiau negu 100 šviesmečių atstumu) per vieną Saulės apsisukimą apie Galaktikos centrą?\nIšeities duomenys:\nSaulės apskriejimo apie Galaktikos centrą periodas: $P \\approx 2{,}3 \\times 10^8$ metų",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "We observe a galaxy whose angular diameter is 30 arcseconds. The wavelengths of the K and H lines of Ca II measured in the spectrum of the galaxy are 408.6 nm and 412.1 nm respectively. Compare the sizes of this galaxy and of our Galaxy.\nInitial data:\nThe wavelength of the K line of a source at rest: $\\lambda_{0K} = 393.4$ nm\nThe wavelength of the H line of a source at rest: $\\lambda_{0H} = 396.8$ nm",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Stebime galaktiką, kurios kampinis skersmuo yra 30 lanko sekundžių. Galaktikos spektre išmatuoti Ca II K ir H linijų bangų ilgiai yra 408,6 nm ir 412,1 nm, atitinkamai. Palyginkite šios galaktikos ir mūsų Galaktikos dydžius.\nIšeities duomenys:\nNejudančio šaltinio K linijos bangos ilgis: $\\lambda_{0K} = 393{,}4$ nm\nNejudančio šaltinio H linijos bangos ilgis: $\\lambda_{0H} = 396{,}8$ nm",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The proper motion of Barnard's star is $\\mu = 10.369 \\pm 0.002$ arcseconds per year, its parallax is $\\pi = 0.549 \\pm 0.002$ arcseconds and its radial velocity is $V_R = -106.8 \\pm 1.3$ km/s. Calculate the space velocity of Barnard's star. The error of measurement of which of the quantities influences most the error of the determination of the space velocity? The present apparent magnitude of Barnard's star is $9^m.540$. Determine what it will be in 1000 years.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Barnardo žvaigždės savasis judėjimas $\\mu = 10{,}369 \\pm 0{,}002$ lanko sekundžių per metus, paralaksas $\\pi = 0{,}549 \\pm 0{,}002$ lanko sekundžių, radialinis greitis $V_R = -106{,}8 \\pm 1{,}3$ km/s. Apskaičiuokite Barnardo žvaigždės erdvinį greitį. Kurio iš dydžių matavimo paklaida labiausiai įtakoja erdvinio greičio nustatymo paklaidą? Dabar Barnardo žvaigždės regimasis ryškis $9^m{,}540$. Nustatykite koks jis bus po 1000 metų.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "A spacecraft started from the Kennedy Space Center (geographical coordinates: $81^\\circ$ of western longitude; $28.5^\\circ$ of northern latitude; height above sea level 1.5 m) and nine months later landed on Mars, on the mountain Olympus Mons (coordinates: $133^\\circ$ of western longitude, $18.5^\\circ$ of northern latitude, height of the mountain $h = 25$ km). In it there is a pendulum clock, which showed the exact time in the spacecraft at the launch site. Determine by how much this clock will gain or lose on Mars in a day. Describe in detail how, without getting out of the spacecraft, the mechanism of the clock should be adjusted for it to show the exact time again.\nInitial data:\nThe gravitational constant $G = 6.67 \\cdot 10^{-11}$ m$^2$ N/kg$^2$.\nThe (mean) radius of the Earth $R_E = 6.378 \\cdot 10^6$ m.\nThe mass of the Earth $M_E = 5.97 \\cdot 10^{24}$ kg.\nThe period of rotation of the Earth about its axis $P_E = 23.93$ h.\nThe (mean) radius of Mars $R_M = 3.397 \\cdot 10^6$ m.\nThe mass of Mars $M_M = 6.4 \\cdot 10^{23}$ kg.\nThe period of rotation of Mars about its axis $P_M = 24.62$ h.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Erdvėlaivis startavo iš Kenedžio kosmoso centro (geografinės koordinatės: 81° vakarų ilgumos; 28,5° šiaurės platumos; aukštis virš jūros lygio 1,5 m) ir po devynių mėnesių nusileido Marse ant Olimpo kalno (koordinatės: 133° vakarų ilgumos, 18,5° šiaurės platumos, kalno aukštis $h$ = 25 km). Jame yra švytuoklinis laikrodis, kuris rodė tikslų laiką erdvėlaivyje starto aikštelėje. Nustatykite kiek šis laikrodis užskubės arba atsiliks Marse per parą. Detaliai aprašykite, kaip, neišlipant iš erdvėlaivio, reikėtų sureguliuoti laikrodžio mechanizmą, kad jis vėl rodytų tikslų laiką?\nIšeities duomenys:\nGravitacijos konstanta $G = 6{,}67 \\cdot 10^{-11}$ m$^2$ N/kg$^2$.\nŽemės (vidutinis) spindulys $R_{\\text{Ž}} = 6{,}378 \\cdot 10^6$ m.\nŽemės masė $M_{\\text{Ž}} = 5{,}97 \\cdot 10^{24}$ kg.\nŽemės apsisukimo aplink ašį periodas $P_{\\text{Ž}} = 23{,}93$ h.\nMarso (vidutinis) spindulys $R_M = 3{,}397 \\cdot 10^6$ m.\nMarso masė $M_M = 6{,}4 \\cdot 10^{23}$ kg.\nMarso apsisukimo aplink ašį periodas $P_M = 24{,}62$ h.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "problem": "Explain how the apparent motion of celestial bodies differs when they are observed from the surface of the Moon and of the Earth. List in as much detail and describe as thoroughly as possible what phenomena can be observed in the sky of the Moon and of the Earth.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Paaiškinkite, kuo skiriasi regimasis dangaus šviesulių judėjimas stebint nuo Mėnulio ir Žemės paviršiaus? Kuo detaliau išvardinkite ir kuo išsamiau apibūdinkite, kokie reiškiniai gali būti stebimi Mėnulio ir Žemės danguje.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 7,
+     "problem": "Over the last 500 million years life on the Earth has been almost destroyed as many as several times. List and justify what cosmic factors could pose a threat to all life on the Earth.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Per pastaruosius 500 mln. metų gyvybė Žemėje buvo beveik išnaikinta net keletą kartų. Išvardinkite ir pagrįskite, kokie kosminiai veiksniai galėtų kelti grėsmę visos Žemės gyvybei.",
+     "orig_lang": "lt"
+    }
+   ]
+  },
+  {
    "year": 2004,
    "problems": [
     {
@@ -31,17 +116,49 @@
     {
      "day": 4,
      "number": 4,
-     "problem": "By what arguments can the proposal of astronomers to look for traces of life only around stars similar to the Sun be supported?",
-     "paper_label": "Final, theory (grades 9 and younger)",
-     "problem_orig": "Kokiais argumentais galima pagrįsti astronomų siūlymą gyvybės pėdsakų ieškoti tik apie panašias į Saulę žvaigždes?",
-     "orig_lang": "lt"
-    },
-    {
-     "day": 4,
-     "number": 5,
      "problem": "Find the astronomical mistakes:\nIt was a clear, calm summer night. Somewhere in the distance, in the direction of Utena, the bonfires of St John's Eve were burning out. In the east, in a sky black as coal, the Morning Star was shining. But the young astronomer Kazelis did not care about it. His eyes were looking longingly at the setting Tikutis [Capella]. Another minute or two, and the brightest star of Auriga hid behind the horizon. Then the gaze of the young observer paused at the constellation of the Haymakers [the Belt of Orion]. It is culminating, so haymaking will soon begin, thought Kazelis, looking at Betelgeuse, one of the brightest stars of Orion. Soon the young Moon appeared in the east. Dawn is already breaking, the astronomer said to himself and unhurriedly began to get ready to go home.",
      "paper_label": "Final, theory (grades 9 and younger)",
      "problem_orig": "Suraskite astronomines klaidas:\nBuvo giedra, rami vasaros naktis. Kažkur tolumoje, Utenos pusėje, baigė degti Joninių laužai. Rytuose, juodame kaip anglis danguje, švietė Aušrinė. Bet jaunajam astronomui Kazeliui ji nerūpėjo. Jo akys ilgesingai žvelgė į besileidžiantį Tikutį. Dar minutė, kita, ir ryškiausia Vežėjo žvaigždė pasislėpė už horizonto. Tada jaunojo stebėtojo žvilgsnis stabtelėjo ties Šienpjovių žvaigždynu. Kulminuoja, vadinasi greitai prasidės šienapjūtė – pagalvojo Kazelis, žvelgdamas į Betelgeizę, vieną šviesiausių Oriono žvaigždžių. Netrukus rytuose pasirodė jaunas Mėnulis. Jau švinta, – tarė sau astronomas, ir neskubėdamas ėmė ruoštis namo.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "A stony asteroid of an ideal spherical shape with a diameter of 100 km rotates about its axis in 1 h. Imagine that the Mars rover \"Spirit\" has landed at its north pole. It started to move towards the south pole with a speed of 2 m/s. At what latitude of the asteroid will it be after an hour? When will it find itself at the south pole?",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "100 km skersmens idealaus rutulio formos akmeninis asteroidas apsisuka aplink savo ašį per 1 val. Įsivaizduokite, kad marsoeigis „Spirit“ nusileido į šiaurinį jo ašigalį. 2 m/s greičiu jis ėmė judėti link pietų ašigalio. Kokioje asteroido platumoje jis bus po valandos? Kada jis atsidurs pietų ašigalyje?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "The source of the energy of the Sun is the thermonuclear reactions taking place in its interior, during which the energy produced is radiated into the surroundings. Suppose that only proton–proton reactions take place in the Sun, whose total equation can be written in the form\n$$4\\,^{1}\\text{H} \\rightarrow {}^{4}\\text{He} + \\text{\"particles\"} + \\gamma$$\nwhere γ is electromagnetic waves. Assume that all the energy released during the reactions is radiated into the surroundings in the form of electromagnetic waves. The electromagnetic radiation is recorded near the surface of the Earth and is expressed by the solar constant, whose value is $S = 1.37$ kW·m$^{-2}$.\nQuestions\n1) What particles are emitted during proton–proton reactions?\n2) How much energy does the Sun produce in 1 s?\n3) What number of protons turns into helium every second and how many tonnes of matter does this make up?\n4) If the Sun shines at the present rate for another 5 billion years, what part of the present mass of the Sun will the change of its mass make up?",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Saulės energijos šaltinis – jos gelmėse vykstančios termobranduolinės reakcijos, kurių metu pagaminta energija išspinduliuojama į aplinką. Tarkime, kad Saulėje vyksta tik protoninės protoninės reakcijos, kurių suminę lygtį galima užrašyti tokiu pavidalu\n$$4\\,^{1}\\text{H} \\rightarrow {}^{4}\\text{He} + \\text{„dalelės“} + \\gamma$$\nčia γ – elektromagnetinės bangos. Tarkime, kad visa reakcijų metu išsiskyrusi energija išspinduliuojama į aplinką elektromagnetinių bangų pavidalu. Elektromagnetinė spinduliuotė registruojama ties Žemės paviršiumi ir išreiškiama Saulės konstanta, kurios vertė $S = 1{,}37$ kW·m$^{-2}$.\nKlausimai\n1) Kokios dalelės išspinduliuojamos protoninių protoninių reakcijų metu?\n2) Kiek energijos Saulė pagamina per 1 s?\n3) Koks skaičius protonų virsta heliu kas sekundę ir kiek tonų medžiagos tai sudaro?\n4) Jei Saulė dabartiniu tempu švies dar 5 milijardus metų, kokią dalį dabartinės Saulės masės sudarys jos masės pokytis?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "According to one of the hypotheses a star of small mass, Nemesis, revolves around the Sun in a very elongated elliptical orbit. It is believed that Nemesis, crossing the Oort cloud of cometary bodies surrounding the Solar System, directs cometary bodies towards the Sun. Some of them collide with the Earth, poison the atmosphere and cause the extinction of many species of animals. Such catastrophes are repeated every 26 million years and last about 6 million years. Assuming that approximately half of the orbit of Nemesis lies inside the Oort cloud, calculate the greatest and the smallest distance of Nemesis from the Sun.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Remiantis viena iš hipotezių aplink Saulę labai ištęsta elipsine orbita skrieja mažos masės žvaigždė Nemezidė. Manoma, kad Nemezidė, kirsdama Saulės sistemą supantį Orto kometoidų debesį, nukreipia Saulės link kometoidus. Dalis jų susiduria su Žeme, užnuodija atmosferą ir sukelia daugybės gyvūnų rūšių išmirimą. Tokios katastrofos kartojasi kas 26 milijonus metų ir trunka apie 6 milijonus metų. Tarus, kad apytikriai pusė Nemezidės orbitos skendi Orto debesyje, apskaičiuokite, koks didžiausias ir mažiausias Nemezidės nuotolis nuo Saulės.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "Looking for interstellar clouds of hydrogen, an astronomer measured the radio emission at the galactic coordinates $l = 30^\\circ$, $b = 0^\\circ$ (in the plane of the disc of the Galaxy, $30^\\circ$ from the centre of the Galaxy in the direction of the revolution of the Sun around the centre of the Galaxy). Fig. 1 shows the dependence of the strength of the recorded signal on the frequency. From the maxima A, B and C of the curve the astronomer determined that at least 3 clouds of hydrogen were observed. On the basis of these observations and the curve of the speed of revolution around the centre of the Galaxy (Fig. 2) estimate the distances to the clouds observed. Assume that these clouds move in the plane of the disc of the Galaxy in circular orbits.\nAt the time of the observations the heliocentric speed of the radio telescope in the direction indicated was $v_0 \\approx 20$ km/s.\nAt the distance of the Sun from the centre of the Galaxy ($R_0 \\approx 8.5$ kpc) the mean motion of the stars around the centre of the Galaxy is ~220 km/s (Fig. 2). It has been established that with respect to these stars (the local standard of rest, LSR) the Sun moves towards the centre of the Galaxy with a speed $v_1 \\approx 10$ km/s, in the direction of the revolution around the centre of the Galaxy with a speed $v_2 \\approx 5$ km/s, and in the direction of the north pole of the Galaxy ($b = 90^\\circ$) with a speed $v_3 \\approx 7$ km/s.\nThe laboratory frequency of the radiation of neutral hydrogen is 1420.40575 MHz.\nFig. 1. The measured profile of the HI line.\nFig. 2. The rotation curve of the Galaxy.\n[In the figure: Antenos temperatūra – antenna temperature.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2004-tV-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2004-tV-4-2.png",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Ieškodamas tarpžvaigždinių vandenilio debesų, astronomas išmatavo radijo spinduliavimą Galaktinėse koordinatėse $l = 30^\\circ$, $b = 0^\\circ$ (Galaktikos disko plokštumoje $30^\\circ$ nuo Galaktikos centro Saulės sukimosi apie Galaktikos centrą kryptimi). 1 paveiksle pavaizduota užregistruoto signalo stiprio priklausomybė nuo dažnio. Pagal kreivės maksimumus A, B ir C astronomas nustatė, kad buvo stebimi mažiausiai 3 vandenilio debesys. Remdamiesi šiais stebėjimais bei sukimosi apie Galaktikos centrą greičio kreive (2 pav.) įvertinkite atstumus iki stebėtų debesų. Tarkite, kad šie debesys juda Galaktikos disko plokštumoje apskritiminėmis orbitomis.\nStebėjimų metu radioteleskopo heliocentrinis greitis nurodyta kryptimi buvo $v_0 \\approx 20$ km/s.\nSaulės atstumu nuo Galaktikos centro ($R_0 \\approx 8{,}5$ kpc) vidutinis žvaigždžių judėjimas apie Galaktikos centrą yra ~220 km/s (2 pav.). Nustatyta, kad šių žvaigždžių (vietinio rimties standarto – VRS) atžvilgiu Saulė juda link Galaktikos centro $v_1 \\approx 10$ km/s greičiu, sukimosi apie Galaktikos centrą kryptimi $v_2 \\approx 5$ km/s greičiu, o Galaktikos šiaurinio poliaus ($b = 90^\\circ$) kryptimi $v_3 \\approx 7$ km/s greičiu.\nNeutralaus vandenilio spinduliavimo laboratorinis dažnis yra 1420,40575 MHz.\n1 pav. Išmatuotas HI linijos profilis.\n2 pav. Galaktikos sukimosi kreivė.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2004-tV-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2004-tV-4-2.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "By what arguments can the proposal of astronomers to look for traces of life only around stars similar to the Sun be supported?",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Kokiais argumentais galima pagrįsti astronomų siūlymą gyvybės pėdsakų ieškoti tik apie panašias į Saulę žvaigždes?",
      "orig_lang": "lt"
     }
    ]
@@ -116,6 +233,59 @@
    ]
   },
   {
+   "year": 2006,
+   "problems": [
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "On 22 September 2006 an annular eclipse of the Sun not visible in Lithuania will take place. Estimate approximately at what altitude (measuring the angle in degrees) above the horizon the Moon will culminate on that day.\nThe geographical coordinates of Vilnius: northern latitude $54^\\circ 41'$, eastern longitude $1^h\\,41.1^m$.",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "2006 m. rugsėjo 22 d. įvyks Lietuvoje nematomas žiedinis Saulės užtemimas. Apytikriai įvertinkite, kokiame aukštyje (kampą matuojant laipsniais) virš horizonto tą dieną kulminuos Mėnulis.\nVilniaus geografinės koordinatės: geografinė šiaurės platuma $54^\\circ 41'$, geografinė rytų ilguma $1^h\\,41{,}1^m$.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "On the basis of the variation detected in the radial velocity of the star ε Eridani it is believed that a planet revolves around it. The apparent magnitude of this star is $m = 3.23$, its absolute magnitude is $M = 5.70$, and its coordinates are: right ascension $3^h\\,33^m$, declination $-9^\\circ 27'$.\na. Mark on a star map the point where an observer on the planet of ε Eridani would see the Sun.\nb. Calculate the apparent magnitude of the Sun observed from the planet of ε Eridani.",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "Remiantis aptiktu žvaigždės Eridani ε radialinio greičio kitimu manoma, kad aplink ją sukasi planeta. Šios žvaigždės regimasis ryškis $m = 3{,}23$ ryškio, absoliutinis ryškis $M = 5{,}70$ ryškio ir koordinatės: rektascensija yra $3^h\\,33^m$, deklinacija yra $-9^\\circ 27'$.\na. Žvaigždėlapyje pažymėkite tašką, kur stebėtojas iš Eridani ε planetos matytų Saulę.\nb. Apskaičiuokite Saulės regimąjį ryškį, stebint ją iš Eridani ε planetos.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "It is known that the Moon is receding from the Earth with a speed of 3.8 cm per year, and that the Sun is gradually expanding. Assuming that the speed of recession of the Moon is constant, calculate in how many years, because of the reasons listed above, we shall not see total eclipses of the Sun on the Earth.\nTable 1. The predicted scenario of the evolution of the Sun.\n$\\begin{array}{|c|c|c|c||c|c|c|c|} \\hline \\text{No.} & t & L/L_S & T, \\text{K} & \\text{No.} & t & L/L_S & T, \\text{K} \\\\ \\hline 1 & 0.06 & 1.007 & 5771 & 10 & 0.59 & 1.054 & 5784 \\\\ 2 & 0.12 & 1.011 & 5772 & 11 & 0.65 & 1.059 & 5785 \\\\ 3 & 0.18 & 1.019 & 5774 & 12 & 0.71 & 1.064 & 5786 \\\\ 4 & 0.24 & 1.023 & 5776 & 13 & 0.76 & 1.071 & 5787 \\\\ 5 & 0.30 & 1.028 & 5778 & 14 & 0.82 & 1.076 & 5788 \\\\ 6 & 0.36 & 1.033 & 5780 & 15 & 0.87 & 1.081 & 5789 \\\\ 7 & 0.42 & 1.037 & 5781 & 16 & 0.93 & 1.086 & 5790 \\\\ 8 & 0.48 & 1.045 & 5782 & 17 & 0.98 & 1.094 & 5792 \\\\ 9 & 0.53 & 1.049 & 5783 & 18 & 1.04 & 1.099 & 5794 \\\\ \\hline \\end{array}$\nExplanations:\nt – the age in billions of years counted from the present day.\n$L$ – the luminosity of the Sun.\n$L_S$ – the present luminosity of the Sun.\nT – the temperature of the Sun.\nThe present temperature of the Sun is 5770 K.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Žinoma, kad Mėnulis tolsta nuo Žemės 3,8 cm per metus greičiu, o Saulė palaipsniui plečiasi. Tardami, kad Mėnulio tolimo greitis yra pastovus, apskaičiuokite, po kiek metų, dėl anksčiau išvardintų priežasčių, Žemėje nematysime visiškų Saulės užtemimų.\n1 lentelė. Prognozuojamas Saulės evoliucijos scenarijus.\n$\\begin{array}{|c|c|c|c||c|c|c|c|} \\hline \\text{Nr.} & t & L/L_S & T, \\text{K} & \\text{Nr.} & t & L/L_S & T, \\text{K} \\\\ \\hline 1 & 0{,}06 & 1{,}007 & 5771 & 10 & 0{,}59 & 1{,}054 & 5784 \\\\ 2 & 0{,}12 & 1{,}011 & 5772 & 11 & 0{,}65 & 1{,}059 & 5785 \\\\ 3 & 0{,}18 & 1{,}019 & 5774 & 12 & 0{,}71 & 1{,}064 & 5786 \\\\ 4 & 0{,}24 & 1{,}023 & 5776 & 13 & 0{,}76 & 1{,}071 & 5787 \\\\ 5 & 0{,}30 & 1{,}028 & 5778 & 14 & 0{,}82 & 1{,}076 & 5788 \\\\ 6 & 0{,}36 & 1{,}033 & 5780 & 15 & 0{,}87 & 1{,}081 & 5789 \\\\ 7 & 0{,}42 & 1{,}037 & 5781 & 16 & 0{,}93 & 1{,}086 & 5790 \\\\ 8 & 0{,}48 & 1{,}045 & 5782 & 17 & 0{,}98 & 1{,}094 & 5792 \\\\ 9 & 0{,}53 & 1{,}049 & 5783 & 18 & 1{,}04 & 1{,}099 & 5794 \\\\ \\hline \\end{array}$\nPaaiškinimai:\nt – amžius milijardais metų skaičiuojant nuo šių dienų.\n$L$ – Saulės šviesis.\n$L_S$ – dabartinis Saulės šviesis.\nT – Saulės temperatūra.\nDabartinė Saulės temperatūra 5770 K.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "We have the common light curve of both components of the star V448 Cyg, which is an eclipsing binary of the β Lyrae type, and the curves of the variation of the radial velocity of each component separately. Assuming that the larger star in this system completely eclipses the smaller one, calculate the ratios of the radii and of the masses of the two stars.\nDetermine whether the star of greater mass in this system is also of greater diameter, if it is known that the temperature of the star of greater diameter is lower than the temperature of the other star.\nFig. 1. The light curve of V448 Cyg.\nFig. 2. The curves of the variation of the radial velocities of the components of V448 Cyg.\n[In the figures: ryškis + const. – magnitude + const.; fazė – phase.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-2-2.png",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Turime žvaigždės V448 Cyg, kuri yra β Lyr tipo užtemdoma dvinarė, bendrą abiejų komponentų spindesio kreivę ir kiekvieno komponento atskirai radialinio greičio kitimo kreives. Tardami, kad didesnė žvaigždė šioje sistemoje visiškai užtemdo mažesniąją, apskaičiuokite abiejų žvaigždžių spindulių ir masių santykius.\nNustatykite, ar didesnės masės žvaigždė šioje sistemoje yra ir didesnio skersmens, jei žinoma, kad didesnio skersmens žvaigždės temperatūra mažesnė už kitos žvaigždės temperatūrą.\n1 pav. V448 Cyg spindesio kitimo kreivė.\n2 pav. V448 Cyg komponentų radialinių greičių kitimo kreivė.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-2-2.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "Three different spectra of quasars are given below. The first is a standard spectrum of a quasar, which we would record if we were next to the quasar. The other two are measured spectra of different quasars. Assuming that these two quasars formed at the same time, determine:\n1. Which of these quasars is more distant?\n2. Which of them is observed younger?\n3. Using the relation between the age of the universe and the redshift, estimate the apparent difference of age between these quasars.\nFig. 1. Standard spectrum of a quasar.\nFig. 2. Spectrum of the first quasar.\nFig. 3. Spectrum of the second quasar.\nFig. 4. The relation between the age of the universe and the redshift.\n[In the figures: Spinduliuotės srautas (santykiniais vienetais) – flux of radiation (in relative units); Bangos ilgis – wavelength; Visatos amžius (mlrd. metų) – age of the universe (billion years); Raudonasis poslinkis – redshift.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-4.png",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Žemiau pateikti trys skirtingi kvazarų spektrai. Pirmasis – standartinis kvazaro spektras, kurį mes užregistruotume būdami šalia kvazaro. Kiti du – išmatuoti skirtingų kvazarų spektrai. Tardami, kad šie du kvazarai susiformavo tuo pačiu metu, nustatykite:\n1. Kuris šių kvazarų yra tolimesnis?\n2. Kuris iš jų stebimas jaunesnis?\n3. Naudodamiesi visatos amžiaus ir raudonojo poslinkio sąryšiu, įvertinkite regimąjį amžiaus skirtumą tarp šių kvazarų.\n1 pav. Standartinis kvazaro spektras.\n2 pav. Pirmojo kvazaro spektras.\n3 pav. Antrojo kvazaro spektras.\n4 pav. Visatos amžiaus ir raudonojo poslinkio sąryšis.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2006-tV-3-4.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "Describe what bodies of the Solar System, and in what way (justify), could have had an influence on the appearance of intelligent life on the Earth. Do not consider the properties of the Earth itself (e.g. its orbit, magnetic field, chemical composition, geological, tectonic and similar processes).",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Apibūdinkite, kokie Saulės sistemos kūnai ir kokiu būdu (pagrįskite) galėjo turėti įtakos protingos gyvybės atsiradimui Žemėje. Pačios Žemės savybių (pvz.: orbitos, magnetinio lauko, cheminės sudėties, geologinių, tektoninių ir pan. procesų) nenagrinėkite.",
+     "orig_lang": "lt"
+    }
+   ]
+  },
+  {
    "year": 2007,
    "problems": [
     {
@@ -148,6 +318,62 @@
      "problem": "**Dwarfs and giants**\nThe parallax of a star redder than the Sun is equal to 0.083 arcseconds. Its measured apparent magnitude is V = 0.05. Determine whether this star is a giant or a dwarf.",
      "paper_label": "Selection round (grades 5–12)",
      "problem_orig": "**Nykštukės ir milžinės**\nRaudonesnės už Saulę žvaigždės paralaksas yra lygus 0,083 kampinių sekundžių. Išmatuotas jos regimasis ryškis, V = 0,05 ryškio. Nustatykite, ar ši žvaigždė yra milžinė ar nykštukė?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "In a district of Vilnius a new house is being built in front of an old house, to the south of it. At what nearest distance can the new house be built, if it is desired that on the very shortest day of the year, at true noon, the Sun should still illuminate a flower in a pot standing on the window sill of the ground floor?\nThe height of the house being built is 18 metres. The height of the window sill of the ground floor above the surface of the Earth is 2.5 metres. The windows of the old house face directly south.",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "Viename Vilniaus rajone priešais seną namą pietuose statomas naujas namas. Kokiame artimiausiame nuotolyje galima statyti naują namą, norint, kad pačią trumpiausią metų dieną Saulė tikrąjį vidurdienį dar apšviestų gėlę vazonėlyje, stovinčiame ant pirmo aukšto palangės?\nStatomo namo aukštis 18 metrų. Pirmo aukšto lango palangės aukštis virš Žemės paviršiaus 2,5 metro. Senojo namo langai nukreipti tiesiai į pietus.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "Petriukas bought a telescope of 23 cm diameter and a CCD camera whose mean quantum efficiency is equal to 75%. Kazelis bought a more expensive telescope of 28 cm diameter with the same focal length and a similar but cheaper CCD camera whose mean quantum efficiency is 35%. On a dark moonless night they photographed the same area of the sky, and exactly the same number of stars is seen in both photographs. How many times did the durations of the exposures of the photographs of Petriukas and Kazelis differ?\n(The quantum efficiency shows what percentage of the photons falling on the CCD is recorded.)",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "Petriukas nusipirko 23 cm skersmens teleskopą ir CCD kamerą, kurios vidutinis kvantinis našumas lygus 75%. O Kazelis nusipirko brangesnį 28 cm skersmens tokio paties židinio ilgio teleskopą ir tokią pačią, bet pigesnę, CCD kamerą, kurios vidutinis kvantinis našumas – 35%. Tamsią be Mėnulio naktį jie fotografavo tą patį dangaus plotelį ir abiejų nuotraukose matosi tiksliai tiek pat žvaigždžių. Kiek kartų skyrėsi Petriuko ir Kazelio nuotraukų ekspozicijų trukmės?\n(Kvantinis našumas parodo, kiek procentų į CCD krentančių fotonų užregistruojama.)",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "Calculate the maximum duration of a transit of the Earth across the disc of the Sun observed from Mars. Assume that the orbits of Mars and the Earth are circular and that the observer is at the centre of Mars. Do not take the dimensions of the Earth into account.",
+     "paper_label": "Final, theory (grades 9 and younger)",
+     "problem_orig": "Apskaičiuokite maksimalią Žemės tranzito per Saulės diską trukmę stebint iš Marso. Tarkite, kad Marso ir Žemės orbitos yra apskritiminės, o stebėtojas yra Marso centre. Į Žemės matmenis neatsižvelkite.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "The mass of the nucleus of a comet is $10^{15}$ kg. The distance of the comet from the Sun at perihelion is 0.5 AU, and the eccentricity of the orbit is 0.99. The mean rate of sublimation is $10^4$ kg/s, and the sublimation begins at 1 AU. What percentage of its mass will the comet lose in one revolution around the Sun?\n(Sublimation is a process during which particles pass from the solid state of aggregation into the gaseous one, bypassing the intermediate liquid phase.)",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Kometos branduolio masė $10^{15}$ kg. Kometos atstumas nuo Saulės perihelyje yra 0,5 AU, orbitos ekscentricitetas 0,99. Vidutinis sublimacijos greitis $10^4$ kg/s, o sublimacija prasideda ties 1 AU. Kiek procentų masės praras kometa po vieno apskriejimo aplink Saulę?\n(Sublimacija – procesas, kurio metu dalelės iš kietos agregatinės būsenos pereina į dujinę, aplenkdamos tarpinę skysčio fazę.)",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "A planet the same as the Earth revolves in a circular orbit around a star located at a distance of 20 pc from the Sun. The apparent magnitude of the star is V = 5.1. At what distance from the star must the planet be for the apparent brightness of the star on it in the visual region of the spectrum (V) to be the same as the apparent brightness of the Sun on the Earth?",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Aplink 20 pc atstumu nuo Saulės esančią žvaigždę apskritimine orbita skrieja tokia pati kaip Žemė planeta. Žvaigždės regimasis ryškis V = 5,1. Kokiu atstumu nuo žvaigždės turi būti planeta, kad joje žvaigždės regimasis spindesys vizualinėje spektro srityje (V) būtų toks pat, kaip Saulės regimasis spindesys Žemėje?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The planetary nebula observed is of the shape of a ring. Spectra of several places of the nebula were obtained. In the spectrum of a region at the edge of the nebula a spectral line is observed whose wavelength is 500.70 nm. In the spectrum of the central part of the nebula this line is split into two lines whose wavelengths are 500.53 nm and 500.87 nm.\nThe radius of the nebula is 182 arcseconds. In a photograph obtained ten years ago the radius of the nebula was 180 arcseconds.\nCalculate the distance of the planetary nebula. Assume that the planetary nebula is expanding equally in all directions.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Stebimas planetiškasis ūkas yra žiedo formos. Gauti kelių ūko vietų spektrai. Ūko pakraštyje esančios srities spektre stebima spektrinė linija, kurios bangos ilgis 500,70 nm. Centrinės ūko dalies spektre ši linija suskilusi į dvi linijas, kurių bangų ilgiai yra 500,53 nm ir 500,87 nm.\nŪko spindulys 182 lanko sekundės. Prieš dešimt metų gautoje nuotraukoje ūko spindulys buvo 180 lanko sekundžių.\nApskaičiuokite planetiškojo ūko nuotolį. Tarkite, kad planetiškasis ūkas plečiasi vienodai visomis kryptimis.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "At the spring equinox a partial eclipse of the Sun was visible in the northern hemisphere of the Earth.\nTasks:\na) Draw what the Sun looked like in the middle of the eclipse for an observer at the place where the greatest phase of the eclipse was visible. Justify your answer.\nb) Calculate at what geographical latitude the greatest phase of the eclipse was observed.\nAt the time of the eclipse the Moon was near the ascending node of its orbit.",
+     "paper_label": "Final, theory (grades 10–12)",
+     "problem_orig": "Per pavasario lygiadienį dalinis Saulės užtemimas buvo matomas Žemės šiauriniame pusrutulyje.\nUžduotys:\na) Nupieškite, kaip atrodė Saulė užtemimo viduryje stebėtojui esančiam vietovėje, kur buvo matoma didžiausia užtemimo fazė. Atsakymą pagrįskite.\nb) Apskaičiuokite, kokioje geografinėje platumoje buvo stebima didžiausia užtemimo fazė?\nUžtemimo metu Mėnulis buvo arti savo orbitos kilimo mazgo.",
      "orig_lang": "lt"
     }
    ]
@@ -1789,6 +2015,54 @@
      "problem": "It is known that the peculiar velocities of galaxies (those of their chaotic motion) can reach up to thousands of kilometres per second.\nFind:\na) What the minimum apparent magnitude should be of a spiral galaxy whose distance could be calculated with sufficient accuracy using observations of its spectrum and the Hubble–Lemaître law (formerly called the Hubble law).\nb) What the shift of a line of the spectrum of the galaxy would be in this case, if the line of ionised calcium $\\lambda_0 = 393.37$ nm were measured.\nAssume that the characteristic peculiar velocity of galaxies is $v_p = 1000$ km·s$^{-1}$, the absolute magnitude of the spiral galaxy is $M_V = -21.5$, and the Hubble constant is $H_0 = 74$ km·s$^{-1}$·Mpc$^{-1}$.",
      "paper_label": "Selection round (grades 11–12)",
      "problem_orig": "Žinoma, kad galaktikų pekuliariniai (chaotiško judėjimo) greičiai gali siekti iki tūkstančių kilometrų per sekundę.\nRaskite:\na) Koks turėtų būti minimalus regimasis ryškis spiralinės galaktikos, kurios atstumą pakankamai tiksliai galima būtų apskaičiuoti panaudojant jos spektro stebėjimus bei Hubble ir Lemaître dėsnį (anksčiau vadintas Hubble dėsniu).\nb) Koks šiuo atveju būtų galaktikos spektro linijos poslinkis, jei būtų matuojama jonizuoto kalcio linija $\\lambda_{0}$ = 393,37 nm.\nTarkime, kad charakteringas galaktikų pekuliarinis greitis $v_{p}$ = 1000 km · s$^{-1}$, spiralinės galaktikos absoliutusis ryškis $M_{V}$ = −21,5, Hubble konstanta $H_{0}$ = 74 km · s$^{-1}$ · Mpc$^{-1}$.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "This year the Sun passed the point of the spring equinox on 20 March at 3 h 50 min universal time. Compare what the length of the daytime of 20 March was in the city of Lviv in Ukraine (latitude about 50 degrees to the north, longitude about 24 degrees to the east of Greenwich) and in the city of Winnipeg in Canada (latitude about 50 degrees to the north, longitude about 97 degrees to the west of Greenwich). Explain why.",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Šiais metais pavasario lygiadienio tašką Saulė perėjo kovo 20 d. 3 val. 50 min pasauliniu laiku. Palyginkite, kokia buvo kovo 20 dienos trukmė Ukrainos mieste Lvove (platuma: apie 50 laipsnių į šiaurę, ilguma: apie 24 laipsnius į rytus nuo Grinvičo) ir Kanados mieste Vinipege (platuma: apie 50 laipsnių į šiaurę, ilguma: apie 97 laipsnius į vakarus nuo Grinvičo). Paaiškinkite, kodėl?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "Consider the following description of the sky by a romantic writer living somewhere in Europe at a middle latitude: \"Above me in the blue sky one little star is shining, on the right there is a dark red evening glow, and on the left the Moon, so near, is shining.\" Answer the following questions:\na) Towards which side of the horizon was the writer facing? (State the correct answer: east, south, west, north)\nb) What time of the day was it? (State the correct answer: morning, noon, evening, midnight)\nc) What was the phase of the Moon? (State the correct answer: new Moon, gibbous (waxing) Moon, full Moon, waning crescent)\nd) Why could the Moon be called near? Explain.\ne) What star could the writer have seen? (State the correct answer: Venus, Canopus, Sirius, Vega, Arcturus)",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Panagrinėkite tokį romantiško rašytojo, gyvenančio kažkur Europoje vidutinėje platumoje, dangaus aprašą: „Virš manęs žydrame danguje šviečia viena žvaigždutė, dešinėje tamsiai raudoni vakarai, o kairėje šviečia toks artimas Mėnulis.“ Atsakykite į šiuos klausimus:\na) Į kurią horizonto pusę veidu buvo pasisukęs rašytojas? (Nurodykite teisingą atsakymą: rytai, pietūs, vakarai, šiaurė)\nb) Koks tai buvo paros laikas? (Nurodykite teisingą atsakymą: rytas, vidurdienis, vakaras, vidurnaktis)\nc) Kokia buvo Mėnulio fazė? (Nurodykite teisingą atsakymą: jaunatis, priešpilnis, pilnatis, delčia)\nd) Kodėl Mėnulis galėjo būti pavadintas artimu? Paaiškinkite.\ne) Kokią žvaigždę jis galėjo matyti? (Nurodykite teisingą atsakymą: Venera, Kanopas, Sirijus, Vega, Arktūras)",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "Suppose that from a certain point of the equator of the Earth one can go round the whole globe without obstacles, walking exactly along the equator or walking exactly along one meridian. Suppose that two travellers set out from this point at the same time and with the same speed: one of them travelled along the equator of the Earth, and the other along one meridian. Will both travellers come to the place of departure at the same time? Explain why.",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Tarkime, kad iš tam tikro Žemės pusiaujo taško galima be kliūčių apkeliauti visą Žemės rutulį einant tiksliai pusiauju arba einant tiksliai vienu dienovidiniu. Tarkime, kad iš šio taško vienu metu ir vienodu greičiu iškeliavo du keliautojai – vienas iš jų keliavo Žemės pusiauju, o kitas – vienu dienovidiniu. Ar abu keliautojai ateis į išvykimo vietą tuo pačiu metu? Paaiškinkite, kodėl?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "Where would it be easier for a person to float in water: in a swimming pool on the Earth or in a swimming pool on Mars? The acceleration of gravity is 9.8 m/s$^2$ on the Earth and 3.7 m/s$^2$ on Mars. Explain and support your answer with calculations.",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Kur būtų žmogui lengviau plaukioti vandenyje: ar baseine Žemėje, ar baseine Marse? Sunkio jėgos pagreitis Žemėje 9,8 m/s$^2$, Marse 3,7 m/s$^2$. Paaiškinkite ir atsakymą pagrįskite skaičiavimais.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "problem": "The present distance of Vega is equal to 7.7 pc. It is known that this star is approaching us with a speed of 14 km/s. Calculate in how many years Vega will have come so near to us that its brightness, compared with the present one, will have increased two times.",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Dabartinis Vegos atstumas lygus 7,7 pc. Žinoma, kad ši žvaigždė artėja link mūsų 14 km/s greičiu. Apskaičiuokite, po kiek metų Vega bus priartėjusi prie mūsų tiek, kad jos spindesys palyginus su dabartiniu bus padidėjęs du kartus.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "problem": "On average about 50 tonnes of meteoritic matter fall on the Earth in one day. Calculate how much meteoritic matter has fallen on the present territory of Lithuania in 1000 years. The area of present-day Lithuania is equal to 65300 square kilometres.",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Per vieną parą į Žemę nukrenta vidutiniškai apie 50 tonų meteoritinės medžiagos. Apskaičiuokite, kiek meteoritinės medžiagos nukrito į dabartinę Lietuvos teritoriją per 1000 metų. Dabartinės Lietuvos plotas lygus 65300 kvadratinių kilometrų.",
      "orig_lang": "lt"
     }
    ]
