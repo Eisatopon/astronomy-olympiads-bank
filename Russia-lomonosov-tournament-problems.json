@@ -2,6 +2,835 @@
  "competition": "Lomonosov Tournament (Турнир имени М. В. Ломоносова), Russia — contest in astronomy and Earth sciences",
  "years": [
   {
+   "year": 1991,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "What advantage does a telescope have over the eye?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "В чем преимущество телескопа перед глазом?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "How many stars are there in the bowl of the Big Dipper?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Сколько звезд в ковше Большой Медведицы?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Which planets have no satellites?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "У каких планет нет спутников?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "You have glanced at the sky. How can you tell a star from a planet?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Вы заглянули на небо. Как отличить звезду от планеты?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Why does the Sun look flattened near the horizon?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Почему солнце у горизонта сплюснутое?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Why is the sky blue in the daytime?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Почему небо днем голубое?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which constellation takes up the most space in the sky?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Какое созвездие занимает на небе больше всего места?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Which galaxies are visible to the naked eye?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Какие галактики видны невооружённым глазом?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "In the direction of which constellation is the centre of our Galaxy located, and why do we not see it?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "В направлении какого созвездия находится центр нашей Галактики и почему мы его не видим?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "What is the Hubble telescope, and what is its significance in astronomy?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Что такое телескоп Хаббла и какое он имеет значение в астрономии?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Why do astronomers try to detect black holes?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Почему астрономы пытаются обнаружить черные дыры?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Can the Universe be a black hole? Why?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Может ли Вселенная быть черной дырой? Почему?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "On which day did the Lord create the sky?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "На какой день господь сотворил небо?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "Which institute accepts students without examinations?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "В какой институт принимают без экзаменов?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 1993,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "When did people build the most ancient observatories? Why did they need them?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Когда люди построили самые древние обсерватории? Зачем это им понадобилось?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Eratosthenes, in the 2nd century BC, knowing nothing about other countries, measured the size of the Earth. How did he manage to do this?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Эратосфен во 2 веке до н.э., ничего не зная о других странах, измерил размеры Земли. Как это ему удалось?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "How will the speed of a satellite change if it begins to brake?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Как изменится скорость спутника, если он начнет тормозить?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "People say: \"It shines but does not warm.\" About what can one say this, and why? And does the opposite ever happen?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Говорят: \"Светит, а не греет\". Про что можно так сказать и почему? А бывает ли наоборот?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Why do the planets follow the Sun across the sky?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Почему планеты по небу вслед за Солнцем ходят?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Who in the sky wants to make a ve-e-ery big impression on everybody, but is in fact quite small and plain?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Кто на небе хочет произвести на всех ну оч-чень большое впечатление, а на самом деле совсем маленький и невзрачненький?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which constellations in the sky are the most ancient? Do you know why they were named so?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Какие созвездия на небе самые древние? Знаете, почему их так назвали?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Why do we not see how stars are born? Can we see how they die?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Почему мы не видим, как рождаются звезды? Можем ли мы видеть, как они умирают?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "When humankind begins to travel to other planets, what will interest us there?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Когда человечество начнет путешествовать на другие планеты, что нас там будет интересовать?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "What do the Universe and candyfloss have in common?",
+     "paper_label": "Astronomy contest",
+     "problem_orig": "Что общего между Вселенной и сахарной ватой?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 1998,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Flying past Pluto, a cosmonaut decided to take a little walk in open space and at the same time to read the evening newspaper. Will the cosmonaut be able to do this?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Пролетая мимо Плутона, космонавт решил немного прогуляться в открытом космосе и заодно почитать вечернюю газету. Сможет ли он это сделать?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Are there seas and oceans on other planets? And volcanoes?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Есть ли на других планетах моря и океаны? А вулканы?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "During the assembly of the orbital station \"Mir\" one fitter threw a spanner to another, but missed. What is the further dynamical fate of the spanner, the station and the fitter?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Во время сборки орбитальной станции \"Мир\" один монтажник бросил другому гаечный ключ, но промахнулся. Какова дальнейшая динамическая судьба ключа, станции и монтажника?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Why is it so difficult to predict earthquakes?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему так трудно предсказывать землетрясения?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "On 20 June 1998 a powerful hurricane swept over Moscow. Why were the broken trees not felled everywhere, but in some places in strips? Why did such a hurricane form, and what were its width at the surface and its wind speed? How did it differ from tropical typhoons?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "20 июня 1998 года над Москвой пронёсся сильный ураган. Почему сломанные деревья были повалены не везде, а в некоторых местах в виде полос? Почему образовался подобный ураган, каковы были его ширина у поверхности и скорость ветра? Чем он отличался от тропических тайфунов?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "On 23 September astronomers mark the day of the autumnal equinox. Why does the vernal equinox (21 March) occur 2 days earlier?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "23 сентября астрономы отмечают день осеннего равноденствия. Почему весеннее равноденствие (21 марта) происходит на 2 дня раньше?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "It is not difficult to calculate that at the surface of the Earth the force of attraction to the Sun is much larger than that to the Moon. Why then are the lunar tides higher than the solar ones?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Нетрудно подсчитать, что на поверхности Земли сила притяжения к Солнцу намного больше, чем к Луне. Почему же лунные приливы выше солнечных?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "The most beautiful places in Moscow, and the most convenient for the view (Krylatskoye, Poklonnaya Hill, the Sparrow Hills, Kolomenskoye), are located on the right bank of the Moskva River. Is this a coincidence?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Наиболее красивые и удобные для обзора места в Москве (Крылатское, Поклонная гора, Воробьёвы горы, Коломенское) расположены на правом берегу Москвы-реки. Случайно ли это?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "It is known that the cardinal directions can be determined with the hour hand of a watch. How can this be done if you are in Ethiopia? And in New Zealand?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Известно, что можно определить стороны света по часовой стрелке. Каким образом это можно сделать, находясь в Эфиопии? А в Новой Зеландии?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Will the inhabitants of lunar settlements be able to observe the corona of the Sun during eclipses?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Смогут ли жители лунных поселений наблюдать корону Солнца во время затмений?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 1999,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "What is the maximum possible wind speed on the Earth? And on other planets (Mars, Venus, Jupiter)?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Какова максимально возможная на Земле скорость ветра? А на других планетах (Марс, Венера, Юпитер)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Why is a rainbow round?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему радуга круглая?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "In a large hall with 1000 seats one ill-mannered person smoked 1 (only one!) cigarette. How many particles of smoke and ash then enter the lungs of each of those present with each breath?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В большом зале на 1000 мест один невоспитанный товарищ выкурил 1 (всего одну!) сигарету. Сколько частиц дыма и пепла после этого попадает в легкие каждого из присутствующих при каждом вдохе?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Two continents collide. To what height can mountains grow in this process? And in what time?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Сталкиваются два материка. До какой высоты при этом могут вырасти горы? А за какое время?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "How could you, in your own home, demonstrate clearly to a friend what weightlessness is?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Как бы Вы у себя дома смогли наглядно показать своему приятелю, что такое невесомость?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Two identical satellites were launched into space in an identical way: one of them absorbs all radiation (absolutely black), and the other reflects all of it (white or mirror-like). How will they differ later on?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В космос одинаковым образом запустили два одинаковых спутника: один из них всё излучение поглощает (абсолютно чёрный), а другой — всё отражает (белый или зеркальный). Как они будут отличаться в дальнейшем?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "How can a meteorite be told from an ordinary \"terrestrial\" stone?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Как отличить метеорит от простого \"земного\" камня?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Near a certain star there are two planets: Tumania (\"Fogland\"), completely covered with clouds, and Yasnia (\"Clearland\"), whose atmosphere is completely transparent. How can the Yasnians measure the rotation of Tumania? How can the Tumanians measure the length of their day and year, and also establish the existence of Yasnia?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Около некоторой звезды есть две планеты: Тумания, полностью покрытая облаками, и Ясния, атмосфера которой полностью прозрачна. Каким образом яснианцы могут измерить вращение Тумании? Каким образом туманцы могут измерить продолжительность своих суток и года, а также установить существование Яснии?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "If one more Sun of the same kind is added to our Sun (from inside), what will happen? And one more? And another?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Если к нашему Солнцу добавить ещё одно такое же (изнутри), что будет? А ещё одно? А ещё?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "All stars are very diverse: there are red and blue giants, yellow and brown dwarfs, and all sorts of others. What does this depend on? Are there green, lilac or, for example, spotted-and-striped stars?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Все звёзды очень разнообразные: бывают красные и голубые гиганты, жёлтые и коричневые карлики, и всякие другие. Отчего это зависит? Бывают ли зелёные, сиреневые, или, например, пятнисто-полосатые звёзды?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "When and where will the 3rd millennium begin? Can this event be \"seen\"?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Когда и где начнётся 3-е тысячелетие? Можно ли это событие \"увидеть\"?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2000,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The circle of the Zodiac was established in Ancient Babylon about 40 centuries ago, and in this time the constellations have \"slid off\" their former places. Why does this happen? Where was the Sun at the vernal equinox then, and where is it now, in the year 2000?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Круг Зодиака был установлен в Древнем Вавилоне около 40 веков назад, и за это время созвездия \"съехали\" со своих прежних мест. Почему это происходит? Где находилось Солнце во время весеннего равноденствия тогда и где теперь, в 2000 году?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "What natural (astronomical) phenomenon could be suited to the role of the \"Christmas star\" 2000 years ago?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Какое природное (астрономическое) явление могло бы подойти на роль \"рождественской звезды\" 2000 лет назад?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "How many days are there in the year 2000? And how many days can there be in a year?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Сколько дней в 2000 году? А сколько дней в году может быть?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "On average, in 2000 years all the free oxygen of the Earth's atmosphere passes through the cycle of photosynthesis. How many times (approximately) have plants on our planet reproduced molecules of $\\text{O}_2$ similar to those that you are breathing at this moment?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В среднем за 2000 лет весь свободный кислород атмосферы Земли проходит через цикл фотосинтеза. Сколько (примерно) раз на нашей планете растениями воспроизводились молекулы $\\text{O}_2$, аналогичные тем, которыми Вы в данный момент дышите?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Can 2000 planets exist in the Solar System? Can planets be at an arbitrary distance? Can their order change?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Может ли в Солнечной системе существовать 2000 планет? Могут ли планеты быть на произвольном расстоянии? Может ли измениться их порядок?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Various chemical elements, and even some molecules, are found on stars from their dark spectral lines. Where do these dark lines (with a temperature of up to 2000 K) come from? Can atoms of different chemical elements in a star have different temperatures (the temperature of the surface of the Sun is about 6000 K)?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "На звёздах обнаруживают различные химические элементы, и даже некоторые молекулы, по их тёмным спектральным линиям. Откуда возникают эти темные линии (с температурой до 2000 К)? Могут ли в звезде атомы разных химических элементов иметь разные температуры (температура поверхности Солнца — около 6000 К)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Fossil fuels (oil and coal) were formed from plants and other organic remains that were obviously located on the surface of the Earth. Why then do they now lie so deep (down to 2000 m), and why do limestone mountains often rise above them?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Ископаемое топливо (нефть и уголь) образовались из растений и других органических остатков, которые находились, очевидно, на поверхности Земли. Почему же сейчас они лежат так глубоко (до 2000 м), а над ними нередко возвышаются известняковые горы?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "When the dinosaurs lived, it was hot and humid on the Earth, and then there was a great glaciation. Then it became warmer again: there were subtropics in Europe and lions lived there, while the Sahara turned into a desert. In the Middle Ages there was again a strong cooling (even the Nile froze), and now people speak of global warming. Why do such jumps occur, and what shall we need more in the future: a sheepskin coat or a sun hat?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Когда жили динозавры, на Земле было жарко и влажно, а затем было великое оледенение. Потом опять потеплело: в Европе были субтропики и жили львы, а Сахара превратилась в пустыню. В средневековье вновь было сильное похолодание (даже замерзал Нил), а сейчас говорят о глобальном потеплении. Отчего происходят такие скачки, и что нам в будущем нужнее: дублёнка или панамка?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "During the voyage of Columbus (1492) the compass needle, which (as everyone then knew) is attracted by the Pole Star, unexpectedly deviated from its normal position. What caused this phenomenon? By how much did it deviate? And can a compass needle point to the south?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Во время плавания Колумба (1492 год) стрелка компаса, которая (как всем тогда было известно) притягивается Полярной звездой, неожиданно отклонилась от своего нормального положения. Чем было вызвано это явление? На какую величину она отклонилась? А может ли стрелка компаса показывать на юг?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "The \"Titanic\" was at the time of its construction (1912) the largest passenger steamship in the world and was going for a speed record. Why did such enormous ships become necessary? Why did the captain deflect the course of the ship to the north, although New York is located 10° of latitude south of London? What, in your opinion, were the most important consequences of this transport strategy, and what ships of even larger size do you know?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "\"Титаник\" был на момент постройки (1912 год) самым большим пассажирским пароходом в мире и шёл на побитие рекорда по скорости. Почему столь огромные суда стали нужны? Почему капитан отклонял курс корабля к северу, хотя Нью-Йорк расположен на 10° широты южнее Лондона? Какие самые важные, на Ваш взгляд, последствия имела данная транспортная стратегия и какие суда ещё бо́льших размеров Вы знаете?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "You have been \"offered\" the task of settling a certain other planet. What conditions, necessary in principle, will you need for this? What main stages of this work will you envisage?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Вам \"предложили\" заселить некоторую иную планету. Какие принципиально необходимые условия Вам для этого потребуются? Какие основные этапы этой работы Вы предусмотрите?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "You have decided to travel around the Solar System and for this purpose have mounted Halley's Comet. Describe your further impressions.",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Вы решили попутешествовать по Солнечной системе и для этого сели верхом на комету Галлея. Опишите Ваши дальнейшие впечатления.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Can different parts of one celestial body rotate in different directions?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Могут ли разные части одного небесного тела вращаться в разные стороны?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "K. Chukovsky: \"And then there was a task: to dive into the swamp for the Moon and nail it to the heavens.\" But indeed, can the Moon stop in the sky? Does the Sun stand in one place? How motionless are the \"motionless\" (fixed) stars?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "К. Чуковский: \"Вот была потом забота: за Луной нырять в болото и гвоздями к небесам приколачивать\". А и впрямь, может ли Луна на небе остановиться? Стоит ли на одном месте Солнце? Насколько неподвижны \"неподвижные\" звёзды?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Humankind, as they say, has already become a factor on a planetary scale. What examples can you give of cases where the influence of modern industrial civilisation on some processes on the Earth is comparable with natural causes or exceeds them?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Как говорят, Человечество уже стало фактором планетарного масштаба. Какие Вы можете привести примеры, когда воздействие современной индустриальной цивилизации на те или иные процессы на Земле сопоставимо с естественными причинами или превосходит их?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Why do grains of sand, droplets, round buns, pelmeni, soap bubbles, balloons, the Moon and the Sun have a round shape? Does the Earth have the shape of a sphere? Are all celestial bodies round?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему круглую форму имеют песчинки, капельки, колобки, пельмени, мыльные пузыри, воздушные шары, Луна, Солнце? Имеет ли Земля форму шара? Все ли небесные тела круглые?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "The names of which people can be met in the astronomical sky? Which astronomical anniversary falls in 2001? What names of \"sponsors\" of astronomy do you know?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Имена каких людей можно встретить на астрономическом небе? Какой в 2001 г. астрономический юбилей? Какие Вы знаете имена \"спонсоров\" астрономии?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Towards which cardinal direction are the following structures oriented (not necessarily all of them, at least some), and why:\nthe Great Sphinx (Egypt, about 2700 BC),\nStonehenge (Britain, about 2000 BC),\nSolomon's Temple (Jerusalem, 950 BC),\nthe Colosseum (Rome, AD 80),\nHagia Sophia (Istanbul, 565),\nBorobudur (the island of Java, about 800),\nthe Temple of the Warriors (Chichen Itza, 10th-16th centuries),\nUlugh Beg's quadrant (Samarkand, 1425),\nSaint Peter's Basilica (Rome, 1506-1612),\nPulkovo Observatory (Saint Petersburg, 1839),\nthe Main Building of Lomonosov Moscow State University (Moscow, 1953),\nthe mosque on Poklonnaya Hill (Moscow, 1995)?\nAnd in which direction does the Great Odessa (\"Potemkin\") Stairway (1826-1841) descend?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В какую сторону света ориентированы следующие сооружения (не обязательно все, хотя бы некоторые) и почему:\nБольшой Сфинкс (Египет, около 2700 г. до н. э.),\nСтоунхендж (Британия, около 2000 г. до н. э.),\nхрам Соломона (Иерусалим, 950 г. до н. э.),\nКолизей (Рим, 80 г.),\nАйя-София (Стамбул, 565 г.),\nБоробудур (остров Ява, около 800 г.),\nхрам Воинов (Чичен-Ица, 10-16 века),\nквадрант Улугбека (Самарканд, 1425 г.),\nсобор Святого Петра (Рим, 1506-1612 г.),\nПулковская обсерватория (Санкт-Петербург, 1839 г.),\nГлавное здание МГУ им. М. В. Ломоносова (Москва, 1953 г.),\nмечеть на Поклонной горе (Москва, 1995 г.)?\nА в какую сторону спускается Большая Одесская (\"Потёмкинская\") лестница (1826-1841 г.)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "In 1483 Columbus met with a very sceptical (to put it mildly) attitude to his proposal from King John 2 of Portugal. What was, from the beginning, the main mistake of Columbus? What was the true reason for the accusation and arrest of Columbus after his return from America? What fundamentally important astronomical measurements did Columbus and Cook make during their voyages?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "У короля Португалии Жуана 2 в 1483 г. Колумб встретил весьма скептическое (и это мягко сказано) отношение к своему предложению. В чём изначально состояла главная ошибка Колумба? В чём заключалась истинная причина обвинения и ареста Колумба после его возвращения из Америки? Какие принципиально важные астрономические измерения выполнили во время своих путешествий Колумб и Кук?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Since 1998 a space interferometer has been working successfully, in which one radio telescope with a diameter of 64 m is located near Moscow (the town of Kalyazin), and the other is on board the high-orbit satellite VSOP (Japan, 8 m). Estimate the longitudinal and transverse dimensions of the quanta of radiation that this interferometer receives at a wavelength of 18 cm from distant quasars.",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "С 1998 г. успешно работает космический интерферометр, у которого один радиотелескоп диаметром 64 м находится под Москвой (город Калязин), а другой — на борту высокоорбитального спутника VSOP (Япония, 8 м). Оцените продольные и поперечные размеры квантов излучения, которые данный интерферометр принимает на длине волны 18 см от далёких квазаров.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Astronomers are actively discussing the problem of the \"hidden mass in the Universe\" and the fundamental discoveries made in 2001. What is being \"hidden\" from us, where and why? What does this mean for the Universe as a whole?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Астрономы активно обсуждают проблему \"скрытой массы во Вселенной\" и фундаментальные открытия, сделанные в 2001 г. Что, где и почему от нас \"скрывают\"? Что это означает для Вселенной в целом?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "In a certain galactic civilisation the following method of interstellar flight has been devised: at the start the cosmonaut is \"scanned\" atom by atom, and at the destination is \"assembled\" again from the atoms available there. This makes it possible to avoid transporting the matter itself, and to transmit only information about all the structures found (\"read\"). How many atoms, and of what kinds, will be needed for such a procedure? What main problems of such a technology can you point out?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В некой галактической цивилизации придумали такой способ межзвёздных перелетов: на старте космонавта \"сканируют\" по отдельным атомам, а на конечном пункте его вновь \"собирают\" из атомов, имеющихся в наличии. Это позволяет избежать транспортировки самого вещества, а только передавать информацию обо всех найденных (\"считанных\") структурах. Сколько и каких потребуется атомов для такой процедуры? Какие основные проблемы такой технологии Вы можете указать?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "The Inquisition accused Giordano Bruno of heresy (dissent) and burned him at the stake on 17 February 1600. Which of his ideas have been confirmed over the past 400 years, and which, in your opinion, turned out to be mistaken?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Инквизиция обвинила в ереси (инакомыслии) и 17 февраля 1600 г. сожгла на костре Джордано Бруно. Какие его идеи нашли своё подтверждение за прошедшие 400 лет, а какие, на Ваш взгляд, оказались ошибочными?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2002,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "On the flags of which countries can constellations be seen? Which countries (and there are very many of them!) have other astronomical symbols on their flags? And on whose flag is the binary number system depicted?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "На флагах каких стран можно увидеть созвездия? Какие страны (а их очень много!) имеют на своих флагах иную астрономическую символику? А на чьём флаге изображена двоичная система исчисления?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Suggest the simplest method of measuring the height (with an error of not more than 10%) of the Main Building of Moscow State University on the Sparrow Hills (or, if you have never seen the Main Building of the University, of any other tall building). Suggest the greatest number of methods of measuring the height of a building that are based on different physical principles. Try to compare the accuracy of the different methods.",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Предложите наиболее простой способ измерения высоты (с ошибкой не более 10%) Главного здания МГУ на Воробьёвых горах (или, если вы никогда не видели Главное здание МГУ, любого другого высотного здания). Предложите наибольшее число способов измерения высоты здания, основанных на разных физических принципах. Попробуйте сопоставить точность разных методов.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "If the Earth is round, why do we as a rule not notice this in everyday life? What is the simplest way to \"see\" the curvature of the globe? Is it possible to look beyond the horizon? How far away is the horizon on other planets?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Если Земля круглая, то почему же мы этого в повседневной жизни, как правило, не замечаем? Как проще всего \"увидеть\" закругление земного шара? Можно ли заглянуть за горизонт? Далеко ли горизонт на других планетах?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Near New Zealand there are the Antipodes Islands. What are the antipodes so famous for that islands were named in their honour, and where else are these antipodes to be found?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Около Новой Зеландии есть острова Антиподов. Чем они так знамениты, что острова назвали в их честь, и где ещё эти самые антиподы встречаются?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "People say: \"Ah, cosmic speeds!\" And with which celestial bodies could you yourself compete in speed, or even overtake them?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Говорят: \"ах, космические скорости!\" А с какими небесными телами Вы сами могли бы посоревноваться в скорости или даже их обогнать?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Which \"astronomical\" units and counting systems do we constantly use in everyday life? Which monetary system, based on astronomical principles, existed until 2002?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Какими \"астрономическими\" единицами и системами счёта мы постоянно пользуемся в повседневной жизни? Какая денежная система, основанная на астрономических принципах, просуществовала до 2002 года?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "M. V. Lomonosov, \"Morning Meditation on the Majesty of God\" (1743):\n*\"...If it were possible for mortals / to fly up so high / that our perishable eye, / drawing near to the Sun, could behold it, / then from all sides there would open / an eternally burning Ocean. / There fiery billows rush / and find no shores; / there flaming whirlwinds spin, / struggling for many centuries; / there stones boil like water, / burning rains roar there...\"*\nAnd why does the Sun seethe? Do you agree with Lomonosov?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "М. В. Ломоносов, \"Утреннее размышление о Божием величии\" (1743 год):\n*\"...Когда бы смертным столь высоко / Возможно было возлететь, / Чтоб к солнцу наше бренно око / Могло, приближившись, воззреть, / Тогда б со всех открылся стран / Горящий вечно Океан. / Там огненны валы стремятся / И не находят берегов; / Там вихри пламенны крутятся, / Борющись множество веков; / Там камни, как вода, кипят, / Горящи там дожди шумят...\"*\nА почему Солнце бурлит? Согласны ли Вы с Ломоносовым?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "The converging property of a lens was known already to the ancients; the grinding of spectacle lenses has been known in Europe since 1280 at the latest; and even the patron saint of scholars, St Jerome (348-420), is usually depicted reading in spectacles. Why then did the invention of the telescope take more than 300 years more? Why did Galileo believe and insist that his astronomical discoveries were reality, while everybody else thought that this was simply an optical illusion (\"pulling spectacles over the eyes\")? Why, having seen the \"retinue\" of Jupiter on 7 January 1610, did he publish his discovery at once and as widely as possible, while he concealed the results of his observations of Saturn behind an anagram, which he did not decipher for many years? Nevertheless, without having solved this celestial riddle, he made a successful prediction about Saturn. What was it?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Собирающее свойство линзы было известно ещё древним; шлифовка очковых линз известна в Европе не позднее 1280 года; и даже покровитель учёных св. Иероним (348-420) обычно изображается читающим в очках. Почему же для изобретения телескопа потребовалось ещё более 300 лет? Почему Галилей верил и настаивал, что его астрономические открытия — реальность, в то время как все прочие думали, что это просто оптический обман (\"втирание очков\")? Почему, увидев 7 января 1610 г. \"свиту\" Юпитера, он опубликовал своё открытие сразу же и самым широким образом, а вот результаты наблюдений Сатурна скрыл за анаграммой, которую много лет не расшифровывал? Тем не менее, так и не разгадав этой небесной загадки, он сделал о Сатурне удачное предсказание. Какое же?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "\"Is there life on Mars, is there no life on Mars – science does not know.\" When and by whom was this said? What has essentially changed by the present time? From a song: \"Cosmonauts and dreamers assert that apple trees will bloom on Mars.\" What do you think, will they?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "\"Есть ли жизнь на Марсе, нет ли жизни на Марсе, — наука не в курсе дела\". Когда и кем это сказано? Что изменилось по существу к настоящему времени? Из песни: \"Утверждают космонавты и мечтатели, что на Марсе будут яблони цвести\". Как Вы полагаете, будут?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "You have received a \"mysterious\" cipher message in the form of an anagram: /SMVEMAJSUNPKO/. Can you read it?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Вы получили \"загадочную\" шифровку в виде анаграммы: /SMVEMAJSUNPKO/. Сможете её прочитать?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2003,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Many people think that summer comes when the Earth comes closer to the Sun, and autumn and winter when it moves away from it. How true is this?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Многие думают, что лето наступает тогда, когда Земля подходит ближе к Солнцу, а осень и зима, — когда отодвигается от него. Насколько это верно?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "A huge number of fragments of old satellites and exploded rockets fly in space: about 10 000 pieces larger than 10 cm, up to 150 000 pieces about 1 cm in size, and several million smaller than 1 cm. Suggest methods of clearing away the \"space debris\".",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В космосе летает огромное количество обломков старых спутников и взорвавшихся ракет: около 10 000 шт. размером больше 10 см, до 150 000 шт. размером около 1 см, несколько миллионов — меньше 1 см. Предложите способы очистки от «космического мусора».",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Which celestial body is at present in Great Opposition? What does it stand \"opposite\" to, and in what does its \"greatness\" consist? What \"services\" of this body to science and humankind do you remember? Which star was given its name in honour of opposition?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Какое небесное светило в настоящее время совершает Великое противостояние? «Против» чего оно выступает, и в чём состоит его «величие»? Какие Вы помните «заслуги» этого светила перед наукой и человечеством? Какой звезде присвоили имя в честь противостояния?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Which geographical mystery of the Earth was solved almost 6000 years after it was first recognised?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Какая географическая тайна Земли была решена через почти 6000 лет после её первого осознания?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Why do the climatic zones on the surface of the Earth not move? What is the connection between the meaning of the word climate and the Greek klima (inclination)? Some people say that the Earth may turn over because of large polar caps, and the north and the south will change places. Is this possible?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему климатические зоны на поверхности Земли не перемещаются? Какая связь между значением слова климат и греческим klima (наклон)? Некоторые говорят, что от больших полярных шапок Земля может перевернуться, и север с югом поменяются местами. Возможно ли это?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Does the temperature increase or decrease when one goes up (or, on the contrary, down) in the atmosphere, in the ocean, in the depths of the Earth?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Увеличивается или уменьшается температура при подъёме (или, наоборот, при опускании) в атмосфере, в океане, в толще земли?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Why is sea water salty? The ocean is a liquid medium and is constantly being mixed. Are its waters homogeneous? Can there be flows of fresh water in the ocean or, on the contrary, of very salty water? Were the seas and oceans ever fresh in the past? And in the future?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему морская вода солёная? Океан — среда жидкая и постоянно перемешивается. Однородны ли его воды? Могут ли в океане быть потоки пресной воды или наоборот, очень солёной? Были ли моря и океаны когда-нибудь в прошлом пресными? А в будущем?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "How were planets discovered in the past? How are they discovered now? What is the longest interval of time between discoveries of new planets? How much time did humankind need from the first scientific formulation of the problem of searching for planets around other stars to the actual discovery of the first exoplanet (outside the Solar System)?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Как открывали планеты раньше? Как их открывают теперь? Каков наибольший временной перерыв в открытиях новых планет? Сколько времени потребовалось человечеству от первой научной постановки задачи поиска планет около других звёзд до реального открытия первой экзопланеты (вне Солнечной системы)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Which eclipses can you name that had theatrical, literary or historical consequences?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Какие Вы можете назвать затмения, имевшие театральные, литературные или исторические последствия?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "In the old days people lived \"by the Sun\"; and then they began to build mechanical clocks and gave up the Sun. Why? (The Parisian clockmakers even had their own motto: \"The Sun shows the time deceptively\".) When were the \"services\" of the stars given up in timekeeping? Which celestial objects can be used as standard clocks, which cannot, and why? Why do we need uniform time? Which physical processes are actually used for measuring and keeping time? (Try to suggest several technologies for uniform accurate time.)",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В старину люди жили «по солнцу»; а потом стали строить себе механические часы и от солнца отказались. Почему? (У парижских часовщиков был даже свой девиз: «Солнце показывает время обманчиво».) Когда в счёте времени отказались от «услуг» звёзд? Какие небесные объекты можно использовать в качестве эталонных часов, какие нельзя и почему? Зачем нам нужно равномерное время? Какие физические процессы реально используются для измерения и хранения времени? (Попробуйте предложить несколько технологий равномерного точного времени).",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Why do cyclones come from the west, and typhoons from the east?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему циклоны идут с запада, а тайфуны — с востока?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Why are colours different, and flowers of many colours? And on other planets, will the colours be the same or different?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему цвета разные, а цветы — разноцветные? А на других планетах цвета будут такие же или другие?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Somebody goes to bed near the far wall of a room whose window faces exactly east, and wakes up when the Sun begins to shine into their eyes in the morning. Will they always wake up at one and the same time? Is this true for any city?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Некто ложится спать около дальней стены комнаты, окно которой смотрит точно на восток, и просыпается, когда солнце утром начинает светить ему в глаза. Всегда ли он будет просыпаться в одно и то же время? Справедливо ли это для любого города?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Where do chemical reactions not take place?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Где химические реакции не происходят?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Archimedes: \"Give me a point of support, and I shall move the Earth.\" How much time will Archimedes need in order to move the globe noticeably? Who was the first to \"move\" the Earth? Who was the first to measure the Earth? Who was the first to weigh the Earth? Who was the first to \"go around\" the Earth? Who was the first to fly around the Earth? Who was the first to look at the Earth \"from outside\"? (Note: knowledge of specific names is desirable but not obligatory; answers can also be given to the questions \"when?\" or \"in what way?\".)",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Архимед: «Дайте мне точку опоры, и я сдвину Землю». Сколько времени потребуется Архимеду, чтобы заметно сдвинуть земной шар? Кто впервые «сдвинул» Землю? Кто впервые Землю измерил? Кто впервые Землю взвесил? Кто впервые Землю «обошёл»? Кто впервые Землю облетел? Кто впервые на Землю взглянул «со стороны»? (Примечание: знание конкретных имен желательно, но не обязательно; ответ можно давать также и на вопросы «когда?» или «каким образом?»).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Why did Horace and Ovid call the Moon a \"three-faced luminary\"? Why did the Moon receive the nickname Luna Fallax (\"the deceiver\") among the Romans? What symbol for the young Moon did the ancient Egyptians use?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Почему Гораций и Овидий называли Луну «трёхликое светило»? Почему у римлян Луна получила прозвище Luna Fallax («обманщица»)? Какой символ для молодой луны применяли древние египтяне?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Arrange the following concepts in a logical relation of cause and effect: the 7 days of each phase of the Moon, the 7 stars in the Big Dipper, the 7 visible planets, the 7 days of the creation of the world, the 7 principal metals, the 7 colours of the rainbow, the 7 celestial spheres. When did the 7-day week arise? Is it true that Julius Caesar introduced a new calendar (the Julian calendar) so that religious holidays would fall on certain days of the week (preferably Saturday or Sunday)?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Расставьте следующие понятия в логическую причинно-следственную зависимость: 7 дней каждой фазы Луны, 7 звёзд в Ковше Большой Медведицы, 7 видимых планет, 7 дней творения мира, 7 основных металлов, 7 цветов радуги, 7 небесных сфер. Когда возникла 7-дневная неделя? Правда ли, что Юлий Цезарь ввёл новый календарь (юлианский) для того, чтобы религиозные праздники приходились на определённые дни недели (желательно на субботу или воскресенье)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "How can the distances to planets, stars and galaxies be found? Who did this for the first time? Who \"pushed apart\" our Universe most widely?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "Как можно узнать расстояния до планет, звезд и галактик? Кто это сделал впервые? Кто наиболее широко «раздвинул» нашу Вселенную?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "In Saint Petersburg, at exactly 12 noon, a cannon shot is fired from the walls of the Peter and Paul Fortress. Now this is merely a tribute to a tradition preserved from long ago (similar shots are traditionally fired in some other cities of Russia as well). But why was it necessary to introduce this in its time? Where else do such events exist? How was the time established in urban and rural settlements in ancient times? On what physical principles was the working of clocks based in ancient times?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "В Санкт-Петербурге ровно в 12 часов дня со стен Петропавловской крепости раздается выстрел из пушки. Теперь это всего лишь дань традиции, сохраняющейся с давнего времени (аналогичные выстрелы традиционно выполняются и в некоторых других городах России). А зачем в свое время понадобилось это вводить? Где ещё существуют подобные мероприятия? Как осуществлялось установление времени в городских и сельских поселениях в древности? На каких физических принципах основывалось действие часов в древности?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "After Athens–2004 it was decided to hold the next Olympic Games on the Moon (running, jumping, throwing, swimming, etc.). Which lunar records will surpass the corresponding achievements on Earth, and by how much? In which sports is no progress to be expected? And what do you think of the idea of holding the football World Cup on the Moon?",
+     "paper_label": "Astronomy and Earth sciences contest",
+     "problem_orig": "После Афин–2004 очередную Олимпиаду решили провести на Луне (бег, прыжки, метание, плавание, и т. д.). Какие лунные рекорды превзойдут аналогичные земные достижения и на сколько? В каких видах спорта прогресса не ждать? А как Вы отнесётесь к идее провести на Луне чемпионат мира по футболу?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
    "year": 2005,
    "problems": [
     {
