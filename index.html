@@ -39,7 +39,7 @@
    "@type": "Dataset",
    "@id": "https://hipparchus.eisatopon.gr/#dataset",
    "name": "Hipparchus – World Astronomy & Astrophysics Olympiads Bank",
-   "description": "12809 astronomy and astrophysics olympiad problems from 61 competition series, 1991–2026, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Nepal (2019); Belgium (Flanders) (2008–2026); Lithuania (2003–2026); Netherlands (2023); Costa Rica (2021–2022); Japan (2023–2026); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Municipal (Moscow) (2012–2026); Russia Municipal (regions) (2019–2025); Russia Municipal (regions 2) (2019–2025); Russia School stage (Moscow) (2013–2026); Russia Invitational stage (Moscow) (2020–2026); Russia Struve (2022–2025); Russia Lomonosov Tournament (1991–2026); Russia St Petersburg (2012–2026); Russia St Petersburg 5-11 (2024–2025); Russia Moscow (2006–2026); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2026); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Bolivia (2012–2014); Brazil (2004–2026); Brazil Level 3 (2004–2026); Brazil Levels 1-2 (2004–2026); Belarus (2000–2025); Belarus Regional (2005–2025); Belarus District (2005–2023); Belarus School (2009–2022); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
+   "description": "12900 astronomy and astrophysics olympiad problems from 62 competition series, 1991–2026, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Nepal (2019); Belgium (Flanders) (2008–2026); Lithuania (2003–2026); Netherlands (2023); Costa Rica (2021–2022); Japan (2023–2026); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Municipal (Moscow) (2012–2026); Russia Municipal (regions) (2019–2025); Russia Municipal (regions 2) (2019–2025); Russia School stage (Moscow) (2013–2026); Russia Invitational stage (Moscow) (2020–2026); Russia Struve (2022–2025); Russia Lomonosov Tournament (1991–2026); Russia St Petersburg (2012–2026); Russia St Petersburg 5-11 (2024–2025); Russia Moscow (2006–2026); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2026); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Bolivia (2012–2014); Brazil (2004–2026); Brazil Level 3 (2004–2026); Brazil Levels 1-2 (2004–2026); Belarus (2000–2025); Belarus Regional (2005–2025); Belarus District (2005–2023); Belarus School (2009–2022); Bulgaria (2005–2013); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
    "url": "https://hipparchus.eisatopon.gr/",
    "keywords": [
     "astronomy",
@@ -99,6 +99,7 @@
     "Belarus Regional",
     "Belarus District",
     "Belarus School",
+    "Bulgaria",
     "Serbia",
     "Croatia",
     "Italy",
@@ -160,6 +161,7 @@
     "https://site.oba.org.br/provas-e-gabaritos",
     "https://adu.by/ru/uchenikam/respublikanskaya-olimpiada-po-uchebnym-predmetam/astronomiya.html",
     "https://belastro.org/",
+    "http://astro-olymp.314c.com/bgarchive.html",
     "https://www.das.org.rs/naoc.html",
     "https://zvjezdarnica.hr/",
     "https://www.campionatiastronomia.it/per-prepararsi/esercizi-e-problemi-di-gara/",
@@ -489,6 +491,12 @@
      "name": "Belarus Republican Olympiad in Astronomy — 1st (school) stage (theoretical and practical rounds)",
      "encodingFormat": "application/json",
      "contentUrl": "https://hipparchus.eisatopon.gr/Belarus-astronomy-school-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Bulgarian National Astronomy Olympiad — national (3rd) round (grades 7–12; theory and practical problems)",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://hipparchus.eisatopon.gr/Bulgaria-astronomy-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1282,7 +1290,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 // Local copies (python -m http.server) read the files next to the page; the published site reads the raw files.
 const BASE = /^(localhost|127\.)/.test(location.hostname) ? './' : 'https://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261225-by-dis';
+const DATA_VERSION = '20261225-bg-1';
 const FIRST = 1990, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -1342,6 +1350,7 @@ const REGION_OF = {
     by2: 'europe',
     by1: 'europe',
     rs: 'europe',
+    bg: 'europe',
     hr: 'europe',
     ru910: 'europe',
     it: 'europe',
@@ -1407,6 +1416,7 @@ const COUNTRIES = [
     { key: 'by3', name: 'Belarus Regional', flag: '🇧🇾', file: 'Belarus-astronomy-regional-problems.json', kind: 'years', full: 'Belarus Republican Olympiad in Astronomy, 3rd (regional) stage — translated from the official Russian papers' },
     { key: 'by2', name: 'Belarus District', flag: '🇧🇾', file: 'Belarus-astronomy-district-problems.json', kind: 'years', full: 'Belarus Republican Olympiad in Astronomy, 2nd (district) stage — translated from the official Russian papers' },
     { key: 'by1', name: 'Belarus School', flag: '🇧🇾', file: 'Belarus-astronomy-school-problems.json', kind: 'years', full: 'Belarus Republican Olympiad in Astronomy, 1st (school) stage — translated from the official Russian papers' },
+    { key: 'bg', name: 'Bulgaria', flag: '🇧🇬', file: 'Bulgaria-astronomy-problems.json', kind: 'years', full: 'Bulgarian National Astronomy Olympiad, national (3rd) round, grades 7–12 (theory and practical problems) — translated from the official Bulgarian papers' },
     { key: 'rs', name: 'Serbia', flag: '🇷🇸', file: 'Serbia-astronomy-problems.json', kind: 'years', full: 'Republic Competition in Astronomy of the Serbian Astronomical Society (national final, secondary schools): theory, data analysis and observation — translated from the official Serbian papers' },
     { key: 'hr', name: 'Croatia', flag: '🇭🇷', file: 'Croatia-astronomy-problems.json', kind: 'years', full: 'Olympiad Qualifying Test in astronomy (selection for the IOAA team; Zvjezdarnica Zagreb, Croatian Astronomical Society, Ministry of Science and Education) — translated from the official Croatian papers' },
     { key: 'it', name: 'Italy', flag: '🇮🇹', file: 'Italy-astronomy-problems.json', kind: 'years', full: 'Campionati Italiani di Astronomia (formerly Olimpiadi Italiane di Astronomia), National Final, Senior category and (from 2023) Master category: theory and practical tests — translated from the official Italian papers' },
@@ -2624,6 +2634,7 @@ const ORGANISERS = {
     by3: {comp: 'Belarus Republican Olympiad in Astronomy, 3rd (regional) stage', org: 'the Republican Olympiad of Belarus; papers published by the National Institute of Education (adu.by) and in the archive of the Belarusian Astronomy Olympiads association (belastro.org)', rights: 'the organisers of the olympiad (adu.by, belastro.org)', short: 'the National Institute of Education of Belarus or BelAstro', lang: () => 'Russian'},
     by2: {comp: 'Belarus Republican Olympiad in Astronomy, 2nd (district) stage', org: 'the Republican Olympiad of Belarus; papers published in the archive of the Belarusian Astronomy Olympiads association (belastro.org)', rights: 'the organisers of the olympiad (belastro.org)', short: 'BelAstro', lang: () => 'Russian'},
     by1: {comp: 'Belarus Republican Olympiad in Astronomy, 1st (school) stage', org: 'the Republican Olympiad of Belarus; papers published in the archive of the Belarusian Astronomy Olympiads association (belastro.org)', rights: 'the organisers of the olympiad (belastro.org)', short: 'BelAstro', lang: () => 'Russian'},
+    bg: {comp: 'Bulgarian National Astronomy Olympiad, national round', org: 'the National Astronomy Olympiad of Bulgaria (National Commission of the Ministry of Education and Science); papers in the archive linked from the site of the olympiad, astro-olymp.org', rights: 'the organisers of the olympiad (astro-olymp.org)', short: 'the National Astronomy Olympiad of Bulgaria', lang: () => 'Bulgarian'},
     rs: {comp: 'Serbia Republic Competition in Astronomy', org: 'the Serbian Astronomical Society (Društvo astronoma Srbije, das.org.rs), which organises the secondary-school astronomy competitions', rights: 'the Serbian Astronomical Society', short: 'the Serbian Astronomical Society', lang: () => 'Serbian'},
     hr: {comp: 'Croatia Olympiad Qualifying Test in astronomy', org: 'Zvjezdarnica Zagreb (Zagreb Astronomical Union, zvjezdarnica.hr) with the Croatian Astronomical Society and the Ministry of Science and Education', rights: 'Zvjezdarnica Zagreb', short: 'Zvjezdarnica Zagreb', lang: () => 'Croatian'},
     it: {comp: 'Campionati Italiani di Astronomia', org: 'the Campionati Italiani di Astronomia (campionatiastronomia.it), run by the Societa Astronomica Italiana and INAF for the Italian Ministry of Education', rights: 'the Campionati Italiani di Astronomia (SAIt / INAF)', short: 'the organisers of the Campionati Italiani di Astronomia', lang: () => 'Italian'},
