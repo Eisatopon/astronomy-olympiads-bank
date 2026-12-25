@@ -520,6 +520,134 @@
      "paper_label": "Perm region, municipal stage (grade 11)",
      "problem_orig": "Первый квазар 3С 273 был открыт в созвездии Девы и достаточно исследован. Его светимость достигает $10^{12}$ светимостей Солнца. Он удалён от Солнечной системы примерно на 2,44 миллиарда световых лет. Оцените его звёздную величину.",
      "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "**\"In search of exoplanets\"**\nModern astronomy makes it possible to detect planets around other stars. For this the method of transit photometry is used, a way of detecting exoplanets based on observing the passage of a planet against the background of its star. During the transit the planet hides part of its parent star from the observer, so the brightness of the star decreases during the transit. In the course of a search for an exoplanet by the transit method, a graph of the dependence of the star's brightness on time was obtained (see the figure). Assuming that the planet is located very close to the star and that its trajectory is a circle, determine the mean density of the star under study. The constants needed for the solution can be found in the reference materials.\n[The horizontal axis of the figure is the time $t$ in minutes.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2020-9-1-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«В поисках экзопланет»**\nСовременная астрономия позволяет обнаруживать планеты у других звезд. Для этого используется метод транзитной фотометрии — способ обнаружения экзопланет, основанный на наблюдениях за прохождением планеты на фоне звезды. Во время транзита планета скрывает часть своей родительской звезды для наблюдателя, так что яркость звезды уменьшается во время транзита. В ходе поиска экзопланеты транзитным методом был получен график зависимости блеска звезды от времени (см. рисунок). Предполагая, что планета располагается очень близко к звезде и её траектория представляет собой окружность, определите среднюю плотность исследуемой звезды. Необходимые для решения константы можно найти в справочных материалах.\n[По горизонтальной оси отложено время $t$ в минутах.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2020-9-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "**\"From the astronomical works of P. S. Laplace\"**\nPierre-Simon, marquis de Laplace, was a French mathematician, mechanician, physicist and astronomer; he is known for his works in the field of celestial mechanics and differential equations, and is one of the creators of probability theory. The merits of Laplace in the field of pure and applied mathematics, and especially in astronomy, are enormous: he improved almost all the branches of these sciences. At the end of the 18th century P. S. Laplace found that the periods of revolution around the Sun of two planets of the Solar System are in the ratio 5:2. One of these planets is Jupiter. Determine the second planet. The constants needed for the solution can be found in the reference materials.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Из астрономических работ П.С. Лапласа»**\nПьер Симон, маркиз де Лаплас – французский математик, механик, физик и астроном; известен работами в области небесной механики, дифференциальных уравнений, один из создателей теории вероятностей. Заслуги Лапласа в области чистой и прикладной математики и особенно в астрономии громадны: он усовершенствовал почти все разделы этих наук. В конце 18 века П.С. Лаплас обнаружил, что периоды обращения вокруг Солнца у двух планет Солнечной системы относятся как 5:2. Одна из этих планет — Юпитер. Определите вторую планету. Необходимые для решения константы можно найти в справочных материалах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "**\"Tides\"**\nThe inhabitants of ocean coasts know that the highest tides occur at full moon and new moon. Explain: 1) What is the nature of the tides? 2) Why are the tides stronger at full moon and new moon? 3) Where is it important to take the tides into account? 4) Is it possible to detect tides while being, for example, on the summit of Aleksandrovskaya Sopka (a mountain in the Southern Urals)? Explain your answer.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Приливы и отливы»**\nЖители океанских побережий знают, что самые высокие приливы бывают в полнолуние и новолуние. Объясните: 1) Какова природа приливов и отливов? 2) Почему в полнолуние и новолуние приливы бывают сильнее? 3) Где важно учитывать приливы и отливы? 4) Можно ли обнаружить приливы находясь, например, на вершине Александровской сопки? Ответ поясните.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "**\"A lunar observer\"**\nAn ordinary street lamp, shining uniformly in all directions, is visible from a distance of 20 km. Can an observer on the Moon notice with the naked eye the night illumination of the city of Chelyabinsk, if $10^5$ lamps shine there at night? How will the situation with observing the night illumination of Chelyabinsk change if the observer on the Moon finds a telescope with an aperture of 60 cm? Explain your answer. The constants needed for the solution can be found in the reference materials. Take the maximum pupil diameter of the lunar observer to be 6 mm.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Лунный наблюдатель»**\nОбычный уличный фонарь, светящий во все сторон равномерно, виден с расстояния 20 км. Может ли наблюдатель, находящийся на Луне, невооруженным глазом заметить ночное освещение г. Челябинска, если в нем по ночам светит $10^5$ фонарей? Как изменится ситуация с наблюдением ночного освещения г. Челябинска, если наблюдатель на Луне найдет телескоп с апертурой 60 см? Ответ поясните. Необходимые для решения константы можно найти в справочных материалах. Максимальный диаметр зрачка лунного наблюдателя принять равным 6 мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 5,
+     "problem": "**\"Observing Venus…\"**\nVenus, which is at its greatest eastern elongation, is observed with a telescope at the equal-pupil magnification (exit pupil equal to the pupil of the eye). The angular size of Venus when observed with such a telescope turns out to be equal to the angular size of the Moon when it is observed with the naked eye. Find the diameter of the objective of the telescope that is used for the observation. Assume that the diameter of the observer's pupil is 8 mm. The constants needed for the solution can be found in the reference materials. Draw a diagram of the configuration.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Наблюдая Венеру…»**\nВ телескоп с равнозрачковым увеличением проводится наблюдение Венеры, находящейся в наибольшей восточной элонгации. Угловой размер Венеры при наблюдении в такой телескоп оказывается равным угловому размеру Луны при ее наблюдении невооруженным глазом. Найти диаметр объектива телескопа, который используется для наблюдения. Считайте, что диаметр зрачка наблюдателя составляет 8 мм. Необходимые для решения константы можно найти в справочных материалах. Нарисуйте схему конфигурации.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 1,
+     "problem": "**\"All about stars…\"**\nDetermine the effective temperature and the radius of a certain star, if its angular diameter is $0.0035''$, its annual parallax is $0.130''$, and its apparent magnitude is $-0.54^m$. The constants needed for the solution can be found in the reference materials.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Все о звездах…»**\nОпределите эффективную температуру и радиус некоторой звезды, если ее угловой диаметр равен $0{,}0035''$, годичный параллакс $0{,}130''$, а видимая звездная величина $-0{,}54^m$. Необходимые для решения константы можно найти в справочных материалах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 2,
+     "problem": "**\"There are spots even on the Sun…\"**\nGalileo discovered sunspots. From the results of observing them Galileo concluded that the Sun rotates about its axis, and estimated the period of this rotation and the position of the Sun's axis. He found that two sunspots appeared simultaneously at the edge of the Sun's disc visible from the Earth, one of them being on the Sun's equator and the other at a heliographic latitude of 45°. Galileo noticed that the speed of rotation of the sunspots depends on their position on the solar disc. The angular speed of rotation of the spots changes according to the law $\\omega = \\omega_0(1 - b\\sin^2\\varphi)$, where $\\omega_0 = 2.9 \\cdot 10^{-6}$ Hz, $b = 0.19$, $\\varphi$ is the heliographic latitude. Find the angular distance between the spots (for an observer on the Earth) at the moment when the first of them reaches the central meridian on the Sun's disc. The constants needed for the solution can be found in the reference materials.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«И на Солнце есть пятна…»**\nГалилей открыл солнечные пятна. По результатам их наблюдений Галилей сделал вывод, что Солнце вращается вокруг своей оси, оценил период этого вращения и положение оси Солнца. Он обнаружил, что на краю видимого с Земли диска Солнца одновременно появились два солнечных пятна, причем одно находилось на экваторе Солнца, а другое на гелиографической широте 45°. Галилей заметил, что скорость вращения солнечные пятен зависит от их положения на солнечном диске. Угловая скорость вращения пятен изменяется по закону $\\omega = \\omega_0(1 - b\\sin^2\\varphi)$, где $\\omega_0 = 2.9 \\cdot 10^{-6}$ Гц, $b = 0.19$, $\\varphi$ — гелиографическая широта. Найдите угловое расстояние между пятнами (для земного наблюдателя) в тот момент, когда первое из них достигнет центрального меридиана на диске Солнца. Необходимые для решения константы можно найти в справочных материалах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 3,
+     "problem": "**\"Stars also move…\"**\nDetermine the total space velocity of a star, if it is known that its annual parallax is $0.05''$, its proper motion is $0.15''$ per year, and a spectral line with a wavelength of 600 nm is shifted towards the red end of the spectrum by 0.03 nm. The constants needed for the solution can be found in the reference materials.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Звезды тоже движутся…»**\nОпределите полную пространственную скорость звезды, если известно, что её годичный параллакс составляет $0{,}05''$, собственное движение составляет $0{,}15''$ в год, а спектральная линия с длиной волны 600 нм смещена к красному концу спектра на 0,03 нм. Необходимые для решения константы можно найти в справочных материалах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 4,
+     "problem": "**\"Binary stars\"**\nThe figure shows the light curve of a binary star, i.e. the dependence of the apparent magnitude on time. It is known that the orbits of the stars are circles and that the eclipses are central. The heliocentric radial velocities were measured for both stars. For the first it varies within $\\pm 30$ km/s, for the second within $\\pm 60$ km/s. Determine the radii of the stars and the radii of their orbits. Determine the temperature of the second, cooler, star, if it is known that the temperature of the first is 9 000 K.\n[The horizontal axis is the time $t$ in days.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2020-10-4-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Двойные звезды»**\nНа рисунке приведена кривая блеска двойной звезды, т.е. зависимость видимой звездной величины от времени. Известно, что орбиты звезд являются окружностями, затмения – центральные. Для обеих звезд были измерены гелиоцентрические лучевые скорости. У первой она меняется в пределах $\\pm 30$ км/с, у второй – $\\pm 60$ км/с. Определите радиусы звезд и радиусы их орбит. Определите температуру второй более холодной звезды, если известно, что температура первой равна 9 000 К.\n[По горизонтальной оси отложено время $t$ в сутках.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2020-10-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 5,
+     "problem": "**\"Binary stars again\"**\nA binary star consists of components with masses of 4.0 and 2.4 solar masses, revolving around each other in circular orbits. The orbital period of the system is 100 years, and the distance to it is 20 pc. Estimate the diameter of the objective of a telescope in which both components of the binary system can be seen as separate objects.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«И снова двойные звезды»**\nДвойная звезда состоит из компонент с массами, равными 4.0 и 2.4 масс Солнца, обращающихся друг вокруг друга по круговым орбитам. Орбитальный период системы составляет 100 лет, а расстояние до нее — 20 пк. Оцените диаметр объектива телескопа, в который можно будет увидеть обе компоненты двойной системы как отдельные объекты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "**\"Small bodies of the Solar System\"**\nThe following information is known about a nameless asteroid located in the asteroid belt. Its minimum distance from the Sun is 2 AU, and by the moment when the angle of rotation of the asteroid in its motion around the Sun, measured from perihelion, is $90^\\circ$, its distance from the Sun grows to 3.5 AU. Determine the period of revolution of this asteroid. The constants needed for the solution can be found in the reference materials.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Малые тела Солнечной системы»**\nДля безымянного астероида, находящегося в поясе астероидов, известна следующая информация. Минимальное расстояние от него до Солнца равно 2 а.е., а к моменту времени, когда угол поворота астероида при его движении вокруг Солнца, отсчитываемый от перигелия, составит $90^\\circ$, расстояние от него до Солнца вырастает до 3,5 а.е. Определите период обращения данного астероида. Необходимые для решения константы можно найти в справочных материалах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "**\"Interplanetary flights\"**\n\"Mars\" were automatic interplanetary stations launched by the USSR from 1960 to 1973 with the aim of studying the planet Mars and the space around it. In one of the launches from the Earth to Mars the automatic interplanetary station was launched along the most economical orbit. What was the angular distance of Mars from the Sun at the moment of launch for an observer on the Earth? Consider the orbits of Mars and the Earth to be circular and lying in the same plane; the radius of the orbit of Mars is 1.5 AU. Make a drawing explaining your solution.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Межпланетные перелеты»**\n«Марс» — автоматические межпланетные станции, которые запускались СССР с 1960 по 1973 с целью изучения планеты Марс и околопланетного пространства. В одном из запусков с Земли на Марс автоматическая межпланетная станция была запущена по наиболее экономичной орбите. Каково было угловое расстояние Марса от Солнца в момент запуска для земного наблюдателя? Орбиты Марса и Земли считать круговыми и лежащими в одной плоскости, радиус орбиты Марса равен 1.5 а.е. Сделайте рисунок, поясняющий Ваше решение.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "**\"The motion of stars\"**\nIn the central part of a spherical elliptical galaxy two stars revolve around its centre. The orbits of both stars are circular and lie in the same plane, the directions of revolution coincide, the radius of the orbit of the first star is 100 pc and that of the second is 50 pc. Find the synodic period of these two stars (i.e. the period between repetitions of the same relative position of the two stars and the centre of the galaxy), if it is known that in the central part of the galaxy all the stars are distributed approximately uniformly and the concentration of the stars is about $10^4\\,M_\\odot/\\text{pc}^3$, where $M_\\odot$ is the mass of the Sun. The constants needed for the solution can be found in the reference materials.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Движение звезд»**\nВ центральной части шарообразной эллиптической галактики вокруг ее центра обращаются две звезды. Орбиты обеих звезд круговые, лежат в одной плоскости, направления вращения совпадают, радиус орбиты первой звезды составляет 100 пк, а второй - 50 пк. Найдите синодический период этих двух звезд (т.е. период между повторением одинакового взаимного расположения двух звезд и центра галактики), если известно, что в центральной части галактики все звезды расположены примерно однородно, концентрация звезд составляет около $10^4\\,M_\\odot/\\text{пк}^3$, где $M_\\odot$ – масса Солнца. Необходимые для решения константы можно найти в справочных материалах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "**\"A little geography…\"**\nIn a secret bunker on the Earth, on the night of 1 December 2020, the sidereal time will coincide with Moscow time. What is the geographical longitude of this bunker? Neglect the equation of time. And a question for the most erudite amateur astronomers: who was the first to give the correct explanation of the apparent yearly motion of the Sun along the celestial sphere?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Немного географии…»**\nВ секретном бункере на Земле в ночь на 1 декабря 2020 года звездное время совпадет с московским. Какова географическая долгота этого бункера? Уравнением времени пренебречь. И вопрос для самых эрудированных любителей астрономии: кто впервые дал правильное объяснение видимого годового движения Солнца по небесной сфере?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "**\"Our Galaxy\"**\nThere are two types of star clusters in our Galaxy: open clusters, each of which contains about a thousand stars, and globular clusters, each of which contains about a million stars. The open clusters are located in the plane of the disc of the Galaxy, the globular ones are distributed spherically symmetrically about the centre of the Galaxy. How are the open clusters arranged in the sky for an observer on the Earth? And the globular ones? Explain your answer.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Наша галактика»**\nВ нашей Галактике есть два типа звездных скоплений: рассеянные скопления, в каждом из которых около тысячи звезд, и шаровые скопления, в каждом из которых около миллиона звезд. Рассеянные скопления находятся в плоскости диска Галактики, шаровые распределены сферически-симметрично относительно центра Галактики. Как для наблюдателя с Земли расположены рассеянные скопления на небе? А шаровые? Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 6,
+     "problem": "**\"Observing the starry sky\"**\nThe attached figure shows a fragment of a star map. Which constellation (constellations) is shown on it? List below the figure, draw and label on the map the astronomical objects known to you that are located in this region. Connect the main stars to obtain the figure of the constellation. Draw the approximate boundaries of the constellations.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2020-11-6-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Наблюдая звездное небо»**\nНа приложенном рисунке приведен фрагмент звездной карты. Какое созвездие (созвездия) на нем изображено? Перечислите под рисунком, нарисуйте и подпишите на карте известные вам астрономические объекты, расположенные в указанной области. Соедините основные звезды, чтобы получить фигуру созвездия. Нарисуйте примерные границы созвездий.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2020-11-6-1.png",
+     "orig_lang": "ru"
     }
    ]
   },
@@ -788,6 +916,182 @@
      "problem": "The discoverer of Pluto, Clyde Tombaugh, had an amateur telescope he had built with his own hands, with a mirror 23 cm (9 inches) in diameter. Could Tombaugh have seen Pluto in his telescope, if at the moment of discovery it had an apparent magnitude of 15?",
      "paper_label": "Leningrad region, municipal stage (grade 11)",
      "problem_orig": "У первооткрывателя Плутона Клайда Томбо был собственноручно изготовленный любительский телескоп с зеркалом диаметром 23 см (9 дюймов). Смог бы Томбо увидеть в свой телескоп Плутон, если в момент открытия тот имел 15 видимую звездную величину?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 1,
+     "problem": "**\"Observing the starry sky\"**\nA young astronomer on the Earth observes the Moon in the constellation Cancer. At the same time an astronaut on the Moon looks at the Earth. The stars of which constellation surround the Earth for the astronaut? Justify your answer.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Наблюдение звездного неба»**\nЮный астроном на Земле наблюдает Луну в созвездии Рака. В это же время астронавт, находящийся на Луне, смотрит на Землю. Звезды какого созвездия окружают Землю для астронавта? Ответ обоснуйте.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 2,
+     "problem": "**\"Barnard's Star\"**\nThe characters of one of the stories by Sergei Lukyanenko travel to Barnard's Star with the help of a fantastic technology, a pendulum starship.\n\"At the starting point the pendulum starship appears once every half a year. The air above the concrete field begins to quiver as if from heat, grows cloudy, and lattice supports, cylindrical living compartments and service rooms emerge. It does not look too much like a starship from a science-fiction film, rather like a space station.\n… The starship stays at the starting point for thirty-seven and a half minutes. As a rule, less than half an hour is enough for the staff. Five minutes before departure the hatches are battened down and the technicians move away to a safe distance.\n... In another five minutes the starship becomes transparent and disappears. At Barnard's Star it will appear after almost three months of flight, for the same thirty-seven and a half minutes. And everything will be repeated. Pendulum starships never wait for anyone; their path is determined not by a timetable but by the laws of physics.\"\nWhat equatorial coordinates of the Sun are recorded by astronomers located at Barnard's Star? Justify your answer. What is remarkable in reality about each of the stars mentioned in the story? The right ascension of Barnard's Star is $17^h57^m$, its declination is $+04^\\circ41'$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Звезда Барнарда»**\nПерсонажи одного из рассказов Сергея Лукьяненко путешествуют к звезде Барнарда с помощью фантастической технологии - маятникового звездолета.\n«В точке старта маятниковый звездолет появляется раз в полгода. Воздух над бетонным полем начинает дрожать будто от жара, мутнеет, возникают решетчатые опоры, цилиндрические жилые отсеки и служебные помещения. Он не слишком походит на звездолет из фантастического фильма, скорее – на космическую станцию.\n… Звездолет находится в точке старта тридцать семь с половиной минут. Как правило, персоналу хватает менее получаса. За пять минут до отправления люки задраивают, техники удаляются на безопасное расстояние.\n... Еще через пять минут звездолет становится прозрачным и исчезает. У звезды Барнарда он появится почти через три месяца полета, на те же самые тридцать семь с половиной минут. И все повторится. Маятниковые звездолеты никого и никогда не ждут, их путь определен не расписанием, а законами физики».\nКакие экваториальные координаты Солнца фиксируют астрономы, находящиеся у звезды Барнарда? Ответ обосновать. Чем примечательна каждая из звезд, упомянутых в рассказе, в реальности? Прямое восхождение звезды Барнарда $17^h57^m$, склонение $+04^\\circ41'$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 3,
+     "problem": "**\"A hundred years ahead…\"**\nOn what day of the week will 21 September 2121 fall, if in 2021 it was a Tuesday?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Сто лет тому вперед…»**\nНа какой день недели выпадет 21 сентября 2121 года, если в 2021 году это был вторник?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 4,
+     "problem": "**\"Conditions of visibility of the planets\"**\nJupiter is one of the planets of the Solar System that are outer with respect to the Earth's orbit. Moving around the Sun, Jupiter takes characteristic positions relative to the Earth and the Sun. For example, Jupiter can be observed from the Earth at quadrature (when the angle Jupiter–Earth–Sun is a right angle) and at opposition (when the Earth is between the Sun and Jupiter on the same straight line with them). Prove that the apparent brightness of Jupiter at quadrature will be less than at opposition.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Условия видимости планет»**\nЮпитер – одна из внешних, по отношению к земной орбите, планет Солнечной системы. Юпитер, двигаясь вокруг Солнца, занимает характерные взаимные положения относительно Земли и Солнца. Например, наблюдать Юпитера с Земли можно в квадратуре (когда угол «Юпитер-Земля-Солнце» прямой) и в противостоянии (когда Земля находится между Солнцем и Юпитер на одной прямой с ними). Докажите, что видимая яркость Юпитера в квадратуре будет меньше, чем в противостоянии.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 5,
+     "problem": "**\"The Moon\"**\nAn observer sees the full Moon in the constellation Virgo. In which month does this happen?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Луна»**\nНаблюдатель видит полную Луну в созвездии Дева. В каком месяце это происходит?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "**\"Distant worlds\"**\nHD 69830 d is an exoplanet discovered in 2006; it revolves around the orange dwarf HD 69830 in the constellation Puppis and is potentially located in the habitable zone. According to observational data its period of revolution is 197 days, and the distance to its parent star is 94.5 million km. From the data given determine the mass of the parent star.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Далекие миры»**\nHD 69830 d — экзопланета, открытая в 2006 году вращается вокруг оранжевого карлика HD 69830 в созвездии Корма и, потенциально, находится в обитаемой зоне. По данным наблюдений её период обращения составляет 197 дней, а расстояние до родительской звезды 94,5 млн км. По предложенным данным определите массу родительской звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "**\"Observing distant objects\"**\nIn the archive of photographs taken by the Hubble telescope two photographs of the same planetary nebula were found, taken 5 years apart. It turned out that during this time the angular diameter of the nebula had increased by $0''.05$. Measurements showed that the speed of recession of the edges of the nebula from its centre is 50 km/s. Estimate at what distance the observed nebula is located.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Наблюдение далеких объектов»**\nВ архиве фотографий, сделанных телескопом «Хаббл», были обнаружены две фотографии одной и той же планетарной туманности, сделанные с интервалом 5 лет. Оказалось, что за это время угловой диаметр туманности увеличился на $0''{,}05$. Измерения показали, что скорость удаления краев туманности от ее центра составляет 50 км/с. Оцените, на каком расстоянии находится наблюдаемая туманность.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "**\"Celestial visitors\"**\nThe name of Edmond Halley is associated with a radical change in the ideas about comets. Halley calculated and published in 1705 the orbits of 24 comets and drew attention to the similarity of the orbital parameters of several of them, observed in the 16th and 17th centuries, to the parameters of the comet of 1682. The table gives some elements of the orbits of the comets of 1531, 1607 and 1682, obtained by Halley. From the data given determine the period of revolution of the comet, the eccentricity and the semi-minor axis of its orbit.\n[Columns of the table: perihelion passage (day.month.year), inclination, longitude of the node, longitude of perihelion, perihelion in AU.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-9-3-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Небесные гостьи»**\nС именем Эдмунда Галлея связан коренной перелом в представлениях о кометах. Галлей рассчитал и опубликовал в 1705 году орбиты 24 комет и обратил внимание на сходство параметров орбит у нескольких из них, наблюдавшихся в 16—17 веках, с параметрами кометы 1682 года. В таблице представлены некоторые элементы орбиты комет 1531, 1607 и 1682 гг., полученные Галлеем. По приведенным данным определите: период обращения кометы, эксцентриситет и малую полуось ее орбиты.\n[Таблица приведена на рисунке.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-9-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "**\"Observing the Moon\"**\nHow will the view of the full Moon in a photograph change if the right half of the telescope's objective is covered? Why, when the Moon is viewed in the same telescope, does its brightness grow weaker and weaker as the magnification becomes greater and greater?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Наблюдаем Луну»**\nКак изменится на фотографии вид полной Луны, если закрыть правую половину объектива телескопа? Почему при рассматривании в один и тот же телескоп Луны ее яркость по мере все большего и большего увеличения все более и более ослабевает?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 5,
+     "problem": "**\"Around the Earth…\"**\nA satellite is moving in the retrograde direction in a circular equatorial orbit at an altitude of 5000 km. Determine the apparent angular speed of the satellite at the moment when it is on the horizon for an observer on the Earth's equator.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Вокруг Земли…»**\nСпутник движется в обратном направлении по круговой экваториальной орбите на высоте 5000 км. Определите видимую угловую скорость спутника в тот момент, когда он находится на горизонте для наблюдателя на экваторе Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 6,
+     "problem": "**\"Visitors with tails\"**\nIn this problem you have to answer questions that are not related to each other.\nA) The photograph (Fig. 1) shows one of the famous comets of the 20th century. What is this comet called? As you can see, the comet has 2 tails. What makes this possible? What does each of these tails consist of?\nB) And this is an image of Comet McNaught (Fig. 2), which was visible in 2007 and became the brightest in the last 40 years. How can such an unusual shape of the tail be explained?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-9-6-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-9-6-2.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Хвостатые гостьи»**\nВ этой задаче Вам нужно ответить на несвязанных между собой вопросов.\nА) На фотографии (рис. 1) изображена одна из известных комет 20 века. Как называется эта комета? Как Вы можете заметить, у кометы наблюдается 2 хвоста. Благодаря чему такое возможно? Из чего состоит каждый из этих хвостов?\nБ) А это изображение кометы Макнота (рис. 2), которая была видна в 2007 году и стала самой яркой за последние 40 лет. Чем можно объяснить такую необычную форму хвоста?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-9-6-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-9-6-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 1,
+     "problem": "**\"Somewhere in Ursa Minor…\"**\nThe absolute magnitude of the Pole Star is $-3.6^m$. Estimate the maximum distance from which this star can be observed with the naked eye.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Где-то в Малой Медведице…»**\nАбсолютная звездная величина Полярной звезды составляет $-3{,}6^m$. Оцените максимальное расстояние, с которого эту звезду можно наблюдать невооруженным глазом?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 2,
+     "problem": "**\"Around the Sun\"**\nA perfectly black spherical dust grain is moving around the Sun in a circular orbit of radius $R$. What is its temperature?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Вокруг Солнца»**\nВокруг Солнца по круговой орбите радиуса $R$ движется абсолютно черная сферическая пылинка. Какова ее температура?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 3,
+     "problem": "**\"The motion of stars\"**\nOne of the stars nearest to our Sun is Barnard's Star. Its observational data are: right ascension $\\alpha = 18^h$, declination $\\delta = +4^\\circ41'$. The parameters of its proper motion are: in right ascension $\\mu_\\alpha = -798$ mas/year, in declination 10327 mas/year. With a parallax $\\pi = 547$ mas its radial velocity is $v_r = -111$ km/s. Calculate the total space velocity (in km/s) of the star relative to the Solar System.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Движение звезд»**\nОдной из ближайших звезд к нашему Солнцу является звезда Барнарда. Её наблюдательные данные: прямое восхождение $\\alpha = 18^h$, склонение $\\delta = +4^\\circ41'$. Параметры собственного движения: прямое восхождение $\\mu_\\alpha = -798$ мс/год, склонение 10327 мс/год. При параллаксе $\\pi = 547$ мс её лучевая скорость составляет $v_r = -111$ км/с. Вычислите полную пространственную скорость (в км/с) звезды относительно Солнечной системы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 4,
+     "problem": "**\"Binary stars\"**\nThe distance between the stars in a binary system is 5 AU. What must be the diameter of a telescope for an observer to be able to distinguish the stars with it? The distance to the system is 23 parsecs. Express the answer in mm and round it to a whole number.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Двойные звезды»**\nРасстояние между звездами в двойной системе 5 а.е. Каким должен быть диаметр телескопа, чтобы наблюдатель с его помощью мог различить звезды? Расстояние до системы 23 парсек. Ответ выразить в мм и округлить до целых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 5,
+     "problem": "**\"Star clusters\"**\nThe photograph shows (on the left) an object from the Messier catalogue and its negative (on the right). What is this type of object called? The object is remarkable for the fact that in it individual stars were distinguished for the first time in structures of this kind in the sky. According to theoretical models this object contains about 100 thousand stars. The radius of the core of this object is 1.8 light years. About half of the mass of the object is concentrated in the core. Assuming that the stars of the core are distributed uniformly in space, estimate the mean distance between them.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-10-6-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Звездные скопления»**\nНа фотографии (слева) объект из каталога Мессье и его негатив (справа). Как называется данный тип объекта? Объект примечателен тем, что в нем удалось впервые различить отдельные звезды для подобных структур на небе. В этом объекте по теоретическим моделям насчитывается порядка 100 тысяч звезд. Радиус ядра этого объекта — 1,8 светового года. В ядре сосредоточено порядка половины массы объекта. Считая, что звезды ядра распределены равномерно в пространстве, оцените среднее расстояние между ними.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-10-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "**\"The Solar System\"**\nUsing only the reference data given in the statement of the problem, determine the mass of Uranus. It is known that its satellite Titania is at a distance of 438000 km from Uranus and that its period of revolution around Uranus is 8.7 days. It is known that the Moon is at a distance of 384000 km from the Earth, and its period of revolution around the Earth is 27.3 days. The mass of the Earth is $6 \\cdot 10^{24}$ kg.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Солнечная система»**\nИспользуя только справочные данные, приведенные в условии задачи, определите массу Урана. Известно, что его спутник Титания находится на расстоянии 438000 км от Урана и его период обращения вокруг Урана составляет 8,7 дня. Известно, что Луна располагается на расстоянии 384000 км от Земли, и период обращения ее вокруг Земли равен 27,3 дням. Масса Земли – $6 \\cdot 10^{24}$ кг.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "**\"Geometry in the Solar System\"**\nThe orbit of Mercury is an ellipse with its perihelion at 0.31 AU and its aphelion at 0.47 AU. The inclination of Mercury's orbit to the ecliptic is $7^\\circ$. To what maximum angular distance from the ecliptic can Mercury move away for an observer on the Earth?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Геометрия в Солнечной системе»**\nОрбита Меркурия представляет собой эллипс, перигелий которого 0,31 а.е., а афелий – 0,47 а.е. Наклон орбиты Меркурия к эклиптике равен $7^\\circ$. На какое максимальное угловое расстояние может удаляться от эклиптики Меркурий для земного наблюдателя?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "**\"A stellar eclipse\"**\nAn eclipsing variable star has a brightness of $6^m$ at maximum and $8^m$ at minimum. Assuming that the eclipse is central and the companion is dark, find the ratio of the volumes of the components of this pair.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Звездное затмение»**\nВ максимуме затменная переменная звезда имеет блеск $6^m$, а минимуме $8^m$. Считая затмение центральным и спутник темным, найти отношение объемов компонентов этой пары.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "**\"Precession\"**\nWould precession be faster or slower if the Earth were more flattened at the poles? If the Moon were closer? If the Earth were denser? If the Earth rotated more slowly about its axis?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Прецессия»**\nБыла бы прецессия более быстрой или медленной, если Земля была бы более сплюснутой с полюсов? Если Луна находилась бы ближе? Если Земля была бы более плотной? Если бы Земля вращалась вокруг своей оси медленнее?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "**\"A stellar eclipse\"**\nIn the paper \"Kepler-6b: A Transiting Hot Jupiter Orbiting a Metal-Rich Star\", devoted to the discovery of one of the first 5 planets by the Kepler spacecraft, there is an interesting graph on which the lower curve is the intensity of one of the stars, summed over several measuring sessions (the left scale on the graph). Estimate the change of the magnitude recorded by the telescope. What is an exoplanet? By what method could the Kepler spacecraft find exoplanets? What other methods of finding exoplanets do you know?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-11-5-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Звездное затмение»**\nВ статье “Kepler-6b: A Transiting Hot Jupiter Orbiting a Metal-Rich Star”, посвященной открытию одной из первых 5 планет космическим аппаратом Кеплер есть занимательный график, на котором нижняя кривая является просуммированной за несколько сеансов измерений интенсивностью одной из звезд (Левая шкала на графике). Оцените изменения звездной величины, зафиксированное телескопом? Что такое экзопланета? Каким методом аппарат Кеплер мог находить экзопланеты? Какие еще методы нахождения экзопланет вы знаете?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2021-11-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 6,
+     "problem": "**\"Earth–Moon\"**\nAn astronomer observes the Moon, whose phase is 0.56. Determine the phase of the Earth for an astronaut on the visible side of the Moon.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Земля-Луна»**\nАстроном наблюдает за Луной, у которой фаза 0,56. Определите, какая фаза Земли для астронавта на видимой стороне Луны.",
      "orig_lang": "ru"
     }
    ]
@@ -1241,6 +1545,166 @@
      "problem": "A quasar has an angular size of $0''.03$. The hydrogen emission line of the quasar with a wavelength of 486.1 nm, when measured on the Earth, is at 522.1 nm. Determine the radial velocity of the quasar, the distance to it and its linear size. Take the Hubble constant to be 70 (km/s)/Mpc.",
      "paper_label": "Perm region, municipal stage (grade 11)",
      "problem_orig": "Квазар имеет угловой размер $0''{,}03$. Линия излучения водорода квазара с длиной волны 486,1 нм при измерениях на Земле равна 522,1 нм. Определите лучевую скорость квазара, расстояние до него и линейный размер. Постоянную Хабла принять равной 70 (км/с)/Мпк.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 1,
+     "problem": "**\"Observing the starry sky\"**\nThe apparent yearly path of the Sun among the stars passes through the so-called zodiacal constellations. It is known that on 16 September 2022 the Sun entered the constellation Virgo. Taking into account that the width of this constellation along the ecliptic is $44.38^\\circ$, determine the day when the Sun will leave the constellation.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Наблюдение звездного неба»**\nВидимый годовой путь Солнца среди звезд проходит через, так называемые, зодиакальные созвездия. Известно, что 16 сентября 2022 года Солнце вошло в созвездие Девы. С учетом того, что ширина этого созвездия вдоль эклиптики составляет $44{,}38^\\circ$, определите день, когда Солнце выйдет из созвездия.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 2,
+     "problem": "**\"The star $\\varepsilon$ Eridani\"**\nThe star $\\varepsilon$ Eridani is one of the nearest stars visible without a telescope and has a parallax of $0.31''$. Determine: a) the distance to the star in parsecs; b) the maximum angular distance between the Earth and Mars as observed from this star.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Звезда $\\varepsilon$ Эридана»**\nЗвезда $\\varepsilon$ Эридана является одной из ближайших звезд, видимых без телескопа, и имеет параллакс $0{,}31''$. Определите: а) расстояние до звезды в парсеках; б) максимальное угловое расстояние между Землей и Марсом при наблюдении с этой звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 3,
+     "problem": "**\"The celestial sphere\"**\nDetermine the coordinates of the point on the Earth's surface that is diametrically opposite to the point with the coordinates $40^\\circ$ E, $40^\\circ$ N.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Небесная сфера»**\nОпределите координаты точки на поверхности Земли, которая диаметрально противоположна точке с координатами $40^\\circ$ в.д., $40^\\circ$ с.ш.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 4,
+     "problem": "**\"The altitude of the Sun\"**\nDetermine the altitude of the Sun above the horizon in Chelyabinsk on 23 September 2022 at true noon. The coordinates of Chelyabinsk are $55^\\circ09'44''$ N, $61^\\circ24'11''$ E.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Высота Солнца»**\nОпределите высоту Солнца над горизонтом в Челябинске 23 сентября 2022 года в истинный полдень? Координаты Челябинска: $55^\\circ09'44''$ с.ш., $61^\\circ24'11''$ в.д.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 5,
+     "problem": "**\"Reckoning of time\"**\nIn 1922 a noticeable arch was built in Raboche-Krestyanskaya Street (now Kirov Street) in the city of Chelyabinsk. Determine how many leap years have passed from the moment the arch was installed until today.\n\n[Editorial note, not printed in this question: the paper is of the 2022–2023 school year.]",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Счет времени»**\nВ 1922 году на Рабоче-Крестьянской улице (ныне улица Кирова) в г. Челябинске была построена приметная арка. Определите, сколько високосных лет прошло с момента установки арки по сегодняшний день?\n\n[Примечание редакции, в условии отсутствует: работа 2022–2023 учебного года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "**\"Opposition of Jupiter\"**\nThe Earth completes one full revolution around the Sun in 365.25 days. Jupiter completes one full revolution around the Sun in 4332.589 days. On 26 September 2022 another opposition of Jupiter took place. Determine the date of the next opposition.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Противостояние Юпитера»**\nЗемля совершает один полный оборот вокруг Солнца за 365,25 суток. Юпитер совершает один полный оборот вокруг Солнца за 4332,589 дня. 26 сентября 2022 года состоялось очередное противостояние Земли с Юпитером. Определите дату следующего противостояния?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "**\"Observing distant objects\"**\nThe distance between the stars in a binary system is 3 AU. What must be the diameter of an observer's telescope for the stars to be distinguishable in this telescope? The distance to the system is 21 pc.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Наблюдение далеких объектов»**\nРасстояние между звездами в двойной системе 3 а.е. Какой должен быть диаметр телескопа у наблюдателя, чтобы звезды можно было различить в этот телескоп. Расстояние до системы 21 пк.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "**\"A satellite of Jupiter\"**\nFind the semi-major axis of the orbit and the mean speed of Io, a satellite of Jupiter that revolves around the planet with a period of 1 day 18.5 hours. The mass of Jupiter is 318 times greater than the mass of the Earth.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Спутник Юпитера»**\nНайти большую полуось орбиты и среднюю скорость Ио – спутника Юпитера, обращающегося вокруг планеты с периодом в 1 день 18,5 часов. Масса Юпитера в 318 раз больше массы Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "**\"The Sun\"**\nFind the acceleration of free fall on the surface of the Sun, if the length of the year on the Earth is $T$, the radius of the Earth's orbit is $R$, and the angle at which the diameter of the Sun is seen from the Earth is $\\alpha$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Солнце»**\nНайдите ускорение свободного падения на поверхности Солнца, если продолжительность года на Земле равна $T$, радиус земной орбиты $R$, а угол, под которым виден диаметр Солнца с Земли равен $\\alpha$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 5,
+     "problem": "**\"Ursa Minor\"**\nDetermine the declination of the Pole Star ($\\alpha$ Ursae Minoris) for the latitude of Chelyabinsk on 12.12.2022 at 12 hours 12 minutes. The coordinates of Chelyabinsk are $55^\\circ09'44''$ N, $61^\\circ24'11''$ E.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Малая Медведица»**\nОпределите склонение Полярной звезды ($\\alpha$ Малой Медведицы) для широты Челябинска на 12.12.2022 года в 12 часов 12 минут. Координаты Челябинска: $55^\\circ09'44''$ с.ш. $61^\\circ24'11''$ в.д.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 1,
+     "problem": "**\"The constellation Lyra\"**\nVega is one of the brightest stars on the celestial sphere. The distance to Vega is 7.7 pc, and it decreases by 20.6 km every second. If such a speed of approach remained unchanged, in how many years would the brightness of Vega increase threefold?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Созвездие Лиры»**\nВега – одна из самых ярких звезд на небесной сфере. Расстояние до Веги равно 7,7 пк, при этом оно уменьшается на 20,6 км ежесекундно. Если подобная скорость сближения оставалась бы неизменной, то через сколько лет блеск Веги возрос бы втрое?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 2,
+     "problem": "**\"The motion of stars\"**\nBarnard's Star in the constellation Ophiuchus has the greatest speed of displacement across the celestial sphere among the known stars (except the Sun). In 174 years it moves across the celestial sphere by half a degree (the apparent angular size of the Sun and the Moon). Determine the total space velocity of the star, if it is known that its annual parallax is $0.547''$, its proper motion is $10.35''$ per year, and a spectral line with a wavelength of 600 nm is shifted towards the violet end of the spectrum by 0.222 nm.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Движение звезд»**\nЗвезда Барнарда в созвездии Змееносца обладает самой большой среди известных звезд (кроме Солнца) скоростью перемещения по небесной сфере. За 174 года она смещается по небесной сфере на полградуса (видимые угловые размеры Солнца и Луны). Определите полную пространственную скорость звезды, если известно, что её годичный параллакс $0{,}547''$, собственное движение составляет $10{,}35''$ в год, а спектральная линия с длиной волны 600 нм смещена к фиолетовому концу спектра на 0,222 нм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 3,
+     "problem": "**\"Collapse of the Sun\"**\nThe radius of the Sun is $6.96 \\cdot 10^8$ m, and it rotates about its axis, completing one rotation in 25.3 days. What will be the period of rotation of the Sun if, without loss of mass, it collapses into a neutron star with a radius of 5 km?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Коллапс Солнца»**\nРадиус Солнца $6{,}96 \\cdot 10^8$ м и оно вращается вокруг своей оси, совершая один оборот за 25,3 сут. Каков будет период вращения Солнца, если оно без потери массы сколлапсирует в нейтронную звезду радиусом 5 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 4,
+     "problem": "**\"Star clusters\"**\nThere are 2022 stars in a star cluster. The apparent magnitude of the stars in the cluster is the same and equals $6.5^m$ for each. Find the total magnitude of the cluster.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2022-10-4-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Звездные скопления»**\nВ звездном скоплении 2022 звезды. Видимая звездная величина звезд в скоплении одинакова и равна $6{,}5^m$ для каждой. Найти суммарную звездную величину скопления.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2022-10-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 5,
+     "problem": "**\"Observing stars\"**\nA telescope has an objective diameter of 50 cm and a focal length of 3 m. What element size of the detector would you prefer for observations with this telescope, if the observation is carried out at a wavelength of 653.5 nm?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Наблюдаем звезды»**\nТелескоп имеет диаметр объектива 50 см и фокусное расстояние 3 м. Приемник с каким размером элементов вы бы предпочли для наблюдений с этим телескопом, если наблюдение осуществляется на длине волны 653,5 нм?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "**\"Precession\"**\nIn how many years will the North Celestial Pole describe an arc of $5^\\circ$?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Прецессия»**\nЗа сколько лет Северный полюс мира опишет дугу в $5^\\circ$?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "**\"And longer than a century…\"**\nA cosmonaut jumped vertically upwards with an initial speed of 1 m/s on a non-rotating iron asteroid with a radius of 500 metres. How long after the jump will the cosmonaut return to the former place? Take the volume of a sphere by the formula $V = \\frac{4}{3}\\pi R^3$, the density of iron is 7800 kg/m$^3$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«И дольше века…»**\nКосмонавт подпрыгнул на железном не вращающемся астероиде радиусом 500 метров с начальной скоростью 1 м/с вертикально вверх. Через какое время после прыжка он вернется на прежнее место? Объем шара считаем по формуле $V = \\frac{4}{3}\\pi R^3$, плотность железа 7800 кг/м$^3$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "**\"The equation of time\"**\nThe equation of time ($\\eta$) is the difference between the mean solar time and the true solar time at the same moment. The equation of time can be approximated by the following expression: $\\eta = 7.53\\cos(B) + 1.5\\sin(B) - 9.87\\sin(2B)$, where $B = 360^\\circ(N - 81)/365$ and $N$ is the ordinal number of the day, beginning from 1 January. What is the reason for such a complicated dependence?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Уравнение времени»**\nУравнение времени ($\\eta$) – это разница между средним солнечным временем и истинным солнечным временем в один и тот же момент. Уравнение времени можно аппроксимировать следующим выражением $\\eta = 7{,}53\\cos(B) + 1{,}5\\sin(B) - 9{,}87\\sin(2B)$, где $B = 360^\\circ(N - 81)/365$, $N$ – порядковый номер дня, начиная с 1 января. С чем связана такая сложная зависимость?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "**\"Earth, Moon, Sun\"**\nIt is known that the Moon makes 13 revolutions around the Earth during an Earth year. Besides, the Sun is approximately 330 thousand times heavier than the Earth. By what factor is the distance from the Earth to the Sun greater than the distance from the Earth to the Moon?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Земля, Луна, Солнце»**\nИзвестно, что Луна совершает 13 оборотов вокруг Земли в течение земного года. Кроме того, Солнце примерно в 330 тыс. раз тяжелее Земли. Во сколько раз расстояние от Земли до Солнца больше расстояния от Земли до Луны?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "**\"Binary stars\"**\nDetermine the period of revolution of the components of a binary star relative to each other, if the following parameters of this system are known: their total mass is approximately 4.1 solar masses, the annual parallax of the binary star is $0.379''$, and the angular size of the semi-major axis of the apparent orbit is $7.56''$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Двойные звезды»**\nОпределите период обращения компонентов двойной звезды друг относительно друга, если известны следующие параметры данной системы: их суммарная масса примерно 4,1 массы Солнца, годичный параллакс двойной звезды $0{,}379''$, угловой размер большой полуоси видимой орбиты $7{,}56''$",
      "orig_lang": "ru"
     }
    ]
@@ -1726,6 +2190,190 @@
      "problem": "Imagine that an extremely rare phenomenon is observed from the Earth: a simultaneous transit of Venus and Mercury across the visible disc of the Sun. Describe the observed trajectories of the planets across the disc of the Sun and estimate the duration of the phenomenon in the following simplified model:\n• the orbits of the planets are circles whose planes lie in the plane of the ecliptic;\n• the radii of the orbits are equal to the mean distance of the planets from the Sun;\n• the observed transits of Venus and Mercury across the visible disc of the Sun begin at the same time.",
      "paper_label": "Perm region, municipal stage (grade 11)",
      "problem_orig": "Представьте, что с Земли наблюдается чрезвычайно редкое явление одновременного прохождения Венеры и Меркурия по видимому диску Солнца. Опишите наблюдаемые траектории движения планет по диску Солнца и оцените время явления в следующей упрощенной модели:\n• орбиты планет являются окружностями, плоскости которых лежат в плоскости эклиптики;\n• радиусы орбит равны среднему расстоянию планет от Солнца;\n• наблюдаемые прохождения Венеры и Меркурия по видимому диску Солнца начинаются одновременно.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 1,
+     "problem": "**\"Observing the starry sky\"**\nOne evening the Moon was visible in the sky near Saturn, at a certain angular distance from it. Exactly one day later the Moon was again near Saturn, but on the opposite side and at exactly the same angular distance as a day before. Estimate what this angular distance is.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Наблюдение звездного неба»**\nОднажды вечером Луна на небе была видна рядом с Сатурном на некотором угловом расстоянии от него. Ровно через сутки Луна вновь находилась рядом с Сатурном, но уже с противоположной стороны и на точно таком же угловом расстоянии, как и сутками ранее. Оцените, чему равно это угловое расстояние.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 2,
+     "problem": "**\"A flying object\"**\nThe annual parallax of a certain body was $1''$ and in 10 years it decreased by 1/206265 of its value. State in which direction the object is moving. Determine the radial velocity of this body.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Летящий объект»**\nГодичный параллакс некого тела составлял $1''$ и за 10 лет уменьшился на 1/206265 часть. Укажите в каком направлении движется объект. Определите лучевую скорость этого тела.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 3,
+     "problem": "**\"How far…\"**\nArrange the objects listed below, observed in the night sky, in order of their distance from an observer on the Earth: the Moon, noctilucent clouds, Jupiter, the automatic interplanetary station Voyager 2, the Andromeda Nebula, the Large Magellanic Cloud, Betelgeuse. Justify your choice by indicating the characteristic distances to the objects.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Как далеко…»**\nРасположите перечисленные ниже объекты, наблюдаемые в ночном небе, в порядке их удаления земного наблюдателя: Луна, серебристые облака, Юпитер, автоматическая межпланетная станция «Вояджер-2», туманность Андромеды, Большое Магелланово Облако, Бетельгейзе. Обоснуйте свой выбор, указав характерные расстояния до объектов.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 4,
+     "problem": "**\"Where is 'monortsa' located?\"**\nAn astronomer in Chelyabinsk observes a certain star at the zenith. Another astronomer, in another place, at the same moment observes the same star near the horizon. Estimate the distance between Chelyabinsk and the other place of observation. Where can the place of observation of the second astronomer be located?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Где находится «монортса»**\n?». Астроном, находящийся в Челябинске, наблюдает некоторую звезду в зените. Другой астроном, в другом месте, в тот же момент наблюдает ту же звезду около горизонта. Оцените расстояние между Челябинском и другим местом наблюдения. Где может находится место наблюдения второго астронома?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 5,
+     "problem": "**\"Reckoning of time\"**\nA cargo ship left London (UTC+0) on 30 December 1917 at 12 hours 15 minutes in the afternoon, local time, and arrived in Murmansk (UTC+3) on 1 March 1918 at 18 hours 30 minutes, local time. How long was the cargo ship on its way?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "**«Счет времени»**\nГрузовой корабль отбыл из Лондона (UTC+0) 30 декабря 1917 года в 12 часов 15 минут дня по местному времени и прибыл во Мурманск (UTC+3) 1 марта 1918 года в 18 часов 30 минут по местному времени. Сколько времени находился грузовой корабль в пути?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "**\"Mysterious Venus\"**\nGalileo found convincing proof that Copernicus was right by observing the complete sequence of the phases of Venus. Estimate the minimum time that these observations must have taken him.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Загадочная Венера»**\nГалилей нашел убедительные доказательства правоты Коперника, пронаблюдав полную последовательность фаз Венеры. Оцените, какое минимальное время должны были у него занять эти наблюдения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "**\"Observing the starry sky\"**\nWith what angular speed does the tube of a telescope on an equatorial mounting rotate when stars are observed?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Наблюдаем звездное небо»**\nС какой угловой скоростью вращается труба телескопа на экваториальной монтировке при наблюдении звезд?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "**\"How far…\"**\nEstimate at what distance from the surface of Mars its satellite Phobos revolves, if, when the planet is observed from the Earth at opposition, the satellite is $24.7''$ away from the centre of the observed disc. We assume that the planets move in circular orbits.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Как далеко…»**\nОцените, на каком расстоянии от поверхности Марса обращается его спутник Фобос, если при наблюдении планеты с Земли в противостоянии спутник удален от центра наблюдаемого диска на $24{,}7''$? Считаем, что планеты движутся по круговым орбитам.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "**\"The sizes of exoplanets\"**\nScientists are looking for planets to colonise in the future. For this purpose they select only those on which the acceleration of free fall at all points of the surface does not exceed the acceleration of gravity on the surface of the Earth, and the day is equal to the Earth's day. Find the maximum possible radius of such a planet. We consider the planet to be a homogeneous sphere.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Размеры экзопланет»**\nУченые ищут планеты для колонизации в будущем. Для этих целей они отбирают лишь те, на которых ускорение свободного падения во всех точках поверхности не превышает ускорение силы тяжести на поверхности Земли, а сутки равны земным. Найдите максимальный возможный радиус такой планеты. Планету считаем однородным шаром.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 5,
+     "problem": "**\"Running away twilight\"**\nThe coordinates of the city of Macapá (Brazil) are $01'59''$ N, $51^\\circ03'$ W, and the coordinates of the city of Quito (Ecuador) are $13'00''$ S, $78^\\circ30'00''$ W. Determine in which city and by how much earlier astronomical twilight begins.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Убегающие сумерки»**\nКоординаты города Макапа (Бразилия) $01'59''$ с.ш. $51^\\circ03'$ з.д. и координаты города Кито (Эквадор) $13'00''$ ю.ш. $78^\\circ30'00''$ з.д. Определите в каком городе и на сколько раньше наступают астрономические сумерки.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 6,
+     "problem": "**\"Star maps\"**\nIndicate in the figure the approximate boundaries of the constellations known to you. Give their names. Mark in the figure and name the stars, asterisms and deep-space objects known to you. In the figure you may write only the number of the object, and on the squared sheet the name of the object and its number.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2023-9-6-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "**«Звездные карты»**\nУкажите на рисунке примерные границы известных Вам созвездий. Укажите их названия. Отметьте на рисунке и назовите известные Вам звезды, астеризмы и объекты дальнего космоса. На рисунке можно указать только номер объекта, а на листе в клеточку указать название объекта и его номер.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2023-9-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 1,
+     "problem": "**\"Cold Neptune\"**\nBy what factor does Neptune receive less energy from the Sun than the Earth?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Холодный Нептун»**\nВо сколько раз Нептун получает от Солнца энергии меньше, чем Земля?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 2,
+     "problem": "**\"Binary stars\"**\nStars with masses of 3 and 5 solar masses that form a binary system revolve around each other so that the distance between them remains constant and equal to 2 AU. Find the orbital period of revolution of such a binary system.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Двойные звезды»**\nВходящие в состав двойной системы звезды с массами 3 и 5 масс Солнца вращаются друг вокруг друга так, что расстояние между ними остается постоянным и равным 2 а.е. Найдите орбитальный период обращения такой двойной системы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 3,
+     "problem": "**\"Exoplanets\"**\nDuring the study of an exoplanet of the star HD17560 it was found that during the transit of the planet across the disc of the star its brightness falls by 0.04 %. Knowing that the radius of the star is 0.5 of the solar one, determine the radius of the planet.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Экзопланеты»**\nВо время исследования экзопланеты у звезды HD17560 обнаружили, что во время транзита планеты по диску звезды её блеск падает на 0,04 %. Зная, что радиус звезды составляет 0,5 солнечного, определите радиус планеты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 4,
+     "problem": "**\"A distant galaxy\"**\nFind the distance to a galaxy and its linear size, if it is known that the wavelengths of all the spectral lines are increased by 1% because of the Doppler effect. The angular size of the galaxy is $1'$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Далекая галактика»**\nНайти расстояние до галактики и её линейный размер, если известно, что длины волн всех спектральных линий из-за эффекта Доплера увеличены на 1%. Угловой размер галактики составляет $1'$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 5,
+     "problem": "**\"I see it!\"**\nWhat eyepiece must be used in a telescope with an objective focal length of 600 mm in order to see the Andromeda Nebula completely in the field of view of the telescope? The apparent diameter of the Andromeda Nebula (also known as the spiral galaxy M31 of the Messier catalogue) is 2.5 degrees.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Я ее вижу!»**\nКакой окуляр нужно использовать в телескопе с фокусным расстоянием объектива 600 мм что бы увидеть туманность Андромеды в поле зрения телескопа полностью. Видимый диаметр туманности Андромеды (она же спиральная галактика по каталогу Месье М31) составляет 2,5 градуса.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 6,
+     "problem": "**\"Photo collages\"**\nThe photograph shows 12 images of the Sun with an interval of 1 hour (the daily track). The points of sunrise and sunset are marked with arrows. The first image of the Sun was taken 30 minutes after sunrise, the last one 30 minutes before sunset. Using the photograph, answer the following questions:\n1. What is the length of the day?\n2. What is the date of the picture (approximately)?\n3. Mark the cardinal points in the figure.\n4. Determine (approximately) the latitude of the place where the photograph was taken.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2023-10-6-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "**«Фотоколлажи»**\nНа фото представлены 12 изображений Солнца с интервалом 1 час (суточный трек). Точки восхода и захода отмечены стрелками. Первое изображение Солнца снято через 30 минут после восхода, последнее – за 30 минут до заката. Используя фотографию, ответьте на следующие вопросы:\n1. Какова продолжительность дня?\n2. Какова дата съемки (примерно)?\n3. На рисунке отметьте стороны света.\n4. Определите (примерно) широту места съемки фотографии.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2023-10-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "**\"The precession of the Earth's axis\"**\nThe precession of the Earth's axis was historically the third of the discovered motions of the Earth (the period of precession is ~26000 years). Estimate the contribution of the precession of the Earth's axis to the change of the climate in Antarctica in the long term.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Прецессия земной оси»**\nПрецессия земной оси исторически была третьим из открытых движений Земли (период прецессии ~26000 лет). Оцените вклад прецессии земной оси в изменение климата в Антарктиде в долгосрочной перспективе?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "**\"A flying comet\"**\nA comet moves in such a way that its orbit touches the orbits of the Earth and Jupiter (without crossing them). Determine the period of revolution of the comet around the Sun.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Летящая комета»**\nКомета движется таким образом, что ее орбита касается орбит Земли и Юпитера (не пересекая их). Определите период обращения кометы вокруг Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "**\"The Solar System again\"**\nDetermine the mass of Uranus, if it is known from observations of its satellite Titania that its period of revolution around the planet is 8.7 days and the radius of the satellite's orbit is 438 000 km.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«И снова Солнечная система»**\nОпределите массу Урана, если из наблюдений за его спутником Титанией известно, что период его обращения вокруг планеты составляет 8,7 дня, а радиус орбиты спутника равен 438 000 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "**\"From the archive of observations\"**\nOn 9 October 2015 it was possible to observe at sunrise, at the same time, Venus (it was at maximum elongation), Mars, Jupiter and the waning crescent Moon. Assuming that the orbits of the planets lie in the plane of the ecliptic, determine the distance from the Earth to Jupiter.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Из архива наблюдений»**\n9 октября 2015 года на восходе можно было наблюдать одновременно Венеру (она находилась в максимальной элонгации), Марс, Юпитер и стареющий месяц. Считая, что орбиты планет лежат в плоскости эклиптики, определите расстояние от Земли до Юпитера.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "**\"The Pleiadian reflector\"**\nCan the Sun be seen from the Pleiades in a 60 mm reflector? Take the distance to the Pleiades to be 130 pc; the absolute magnitude of the Sun is $4.83^m$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Плеядинский рефлектор»**\nМожно ли увидеть Солнце с Плеяд в 60 мм рефлектор. Принять расстояние до Плеяд 130 Пк, Абсолютная звездная величина Солнца $4{,}83^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 6,
+     "problem": "**\"The analemma\"**\nThe photograph shows an analemma (a photograph of the Sun from one place with a fixed camera, 1 frame a day at the same time throughout a year). The photographs were taken in the Northern Hemisphere. From the photograph determine the approximate true solar time of the picture. Mark on the photograph the dates of the characteristic points of the analemma, and name these points. Explain the vertical and horizontal asymmetry of the analemma. Determine the approximate latitude of the place where the pictures were taken.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2023-11-6-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "**«Аналемма»**\nНа фотографии изображена аналемма (фотография Солнца с одного места неподвижной камерой по 1 кадру в день в одно и то же время в течении года). Фотографии были сделаны в Северном полушарии. По фотографии определите примерное истинное солнечное время снимка. Расставьте на фотографии даты характерных точек аналеммы, назовите эти точки. Объясните вертикальную и горизонтальную несимметричность аналеммы. Определите примерную широту места съемки.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2023-11-6-1.png",
      "orig_lang": "ru"
     }
    ]
@@ -2219,6 +2867,126 @@
      "problem": "Light curves are one of the main tools for studying astrophysical objects. In essence, they represent the dependence of the intensity of radiation on time. With their help both variable stars and supernova outbursts, and eclipses of distant stars, are studied. If, for example, a star has a companion (another star or an exoplanet) whose orbit crosses the line of sight, the intensity of the star's radiation will change periodically for the observer. From these changes, even without being able to resolve the images of the objects themselves in a telescope, one can extract information about the parameters of such a system: the size and mass of both bodies, and also the distance between the star and its companion.\nFig. 3 shows the light curve of the star HD 189733 during the transit across it of its companion, the exoplanet HD 189733b. The period of revolution of this exoplanet is $P = 2.22$ days. It is known that the radius of the star is approximately equal to the radius of the Sun. On the basis of these data try to estimate the radius of the exoplanet.\n*Fig. 3. The light curve of the star HD 189733*\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-perm-2024-11-6-1.png",
      "paper_label": "Perm region, municipal stage (grade 11)",
      "problem_orig": "Кривые блеска – один из основных инструментов изучения астрофизических объектов. По сути, они представляют собой зависимость интенсивности излучения от времени. С их помощью изучают как переменные звезды и вспышки сверхновых, так и затмения далеких звезд. Если, например, у звезды есть спутник (другая звезда или экзопланета), орбита которого пересекает луч зрения, то интенсивность излучения звезды для наблюдателя будет периодически меняться. Из этих изменений, даже не имея возможности разрешить изображения самих объектов в телескоп, можно извлечь информацию о параметрах такой системы – о размере и массе обоих тел, а также о расстоянии между звездой и спутником.\nНа рис. 3 показана кривая блеска звезды HD 189733 во время прохождения по ней ее спутника – экзопланеты HD 189733b. Период обращения этой экзопланеты $P = 2{,}22$ дня. Известно, что радиус звезды примерно равен радиусу Солнца. На основе этих данных попробуйте оценить радиус экзопланеты.\n*Рис. 3. Кривая блеска звезды HD 189733*\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-perm-2024-11-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 1,
+     "problem": "The eye of an ordinary person has an angular resolution of approximately $1'$. From which planets of the Solar System can the disc of the Sun be seen?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "Глаз обычного человека имеет угловое разрешение примерно $1'$. С каких планет Солнечной системы можно увидеть диск Солнца?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 2,
+     "problem": "Match each of the pictures with the name of the cosmic object. Write the answer in the form: number of the picture – letter of the answer.\nA. Andromeda Galaxy\nB. Large Magellanic Cloud galaxy\nC. Triangulum Galaxy\nD. Helix planetary nebula\nE. Pleiades\nF. Orion's Belt\nG. Horsehead Nebula\nH. Eagle Nebula\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2024-8-2-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "Сопоставьте каждой из картинок название космического объекта. Ответ запишите в виде: номер картинки – буква ответа.\nА. Галактика Андромеда\nБ. Галактика Большое Магелланово облако\nВ. Галактика Треугольника\nГ. Планетарная туманность Улитка\nД. Плеяды\nЕ. Пояс Ориона\nЖ. Туманность Конская голова\nЗ. Туманность Орла\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2024-8-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 3,
+     "problem": "Determine the length of daylight today, on the day of the olympiad, at the latitudes of 0 degrees, 90 degrees and -80 degrees. Explain your answer.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "Определите продолжительность светового дня сегодня, в день проведения олимпиады на широтах 0 градусов, 90 градусов и -80 градусов. Поясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 4,
+     "problem": "Cheburashka decided to celebrate his birthday every 1000 days. On which day of the week will Cheburashka celebrate his tenth anniversary? Cheburashka's birthday is considered to be 20 August 1966 (Saturday).",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "Чебурашка решил праздновать свой День Рождение каждые 1000 дней. В какой день недели Чебурашка отметит свое десятилетие? День рождения Чебурашки считается 20 августа 1966 года (суббота).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 5,
+     "problem": "The existence of the satellites of this planet was predicted in a work of fiction 150 years before their discovery. What is the title of this work of fiction? Which planet is meant? What are these satellites called?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 8)",
+     "problem_orig": "Существование спутников этой планеты было предсказано в художественном произведении за 150 лет до их открытия. Как называется это художественное произведение? О какой планете идет речь? Как называются эти спутники?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "What must the mass of the Sun become for the Earth to revolve around it with the present period but at a distance three times greater? What will the period of revolution of Mars then become, if its distance remains unchanged?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Какой должна стать масса Солнца, чтобы Земля обращалась вокруг него с современным периодом, но на втрое большем расстоянии? Каким станет при этом период обращения Марса, если его расстояние останется неизменным?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "During a total solar eclipse Jupiter and Neptune were at opposition. Determine approximately the angle between the Moon and these planets. Accompany your answer with explanations and a drawing.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Во время полного солнечного затмения Юпитер и Нептун находились в противостоянии. Определите примерно угол между Луной и этими планетами. Ответ сопроводите пояснениями и рисунком.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "The data are taken from the data of the Gaia mission, DR1 (Gaia Collaboration, 2016), https://vizier.cds.unistra.fr/viz-bin/VizieR. From the table given, choose:\n1. the data that are correct in your opinion,\n2. the stars brighter than magnitude 10.00,\n3. the stars within a radius of not more than 300 parsecs.\nIn the answer write the numbers of the stars in a line, separated by commas.\n$$\\begin{array}{|l|c|c|}\\hline \\text{Name} & \\text{Parallax (mas)} & \\text{Magnitude } m \\text{ (mag)} \\\\ \\hline \\text{Star No. 1} & 1.02 & 10.161 \\\\ \\hline \\text{Star No. 2} & 2.7 & 11.175 \\\\ \\hline \\text{Star No. 3} & 5.71 & 10.522 \\\\ \\hline \\text{Star No. 4} & -89.04 & 7.603 \\\\ \\hline \\text{Star No. 5} & 2.46 & 9.568 \\\\ \\hline \\text{Star No. 6} & 1.04 & 10.847 \\\\ \\hline \\text{Star No. 7} & -3.8 & 11.359 \\\\ \\hline \\text{Star No. 8} & 5.16 & 9.987 \\\\ \\hline \\text{Star No. 9} & 5.99 & 9.384 \\\\ \\hline \\text{Star No. 10} & 4.31 & 11.696 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Данные взяты из данных миссии Gaia DR1 (Gaia Collaboration, 2016), https://vizier.cds.unistra.fr/viz-bin/VizieR. Из представленной таблицы, выберите:\n1. корректные на ваш взгляд данные,\n2. выберите звезды ярче 10.00 звездной величины\n3. выберите звезды в радиусе не далее 300 парсек.\nВ ответе надо записать номера звезд, в строчку, через запятую.\n$$\\begin{array}{|l|c|c|}\\hline \\text{Название} & \\text{Параллакс (миллисекунды)} & \\text{Звездная величина } m \\text{ (mag)} \\\\ \\hline \\text{Звезда №1} & 1{,}02 & 10{,}161 \\\\ \\hline \\text{Звезда №2} & 2{,}7 & 11{,}175 \\\\ \\hline \\text{Звезда №3} & 5{,}71 & 10{,}522 \\\\ \\hline \\text{Звезда №4} & -89{,}04 & 7{,}603 \\\\ \\hline \\text{Звезда №5} & 2{,}46 & 9{,}568 \\\\ \\hline \\text{Звезда №6} & 1{,}04 & 10{,}847 \\\\ \\hline \\text{Звезда №7} & -3{,}8 & 11{,}359 \\\\ \\hline \\text{Звезда №8} & 5{,}16 & 9{,}987 \\\\ \\hline \\text{Звезда №9} & 5{,}99 & 9{,}384 \\\\ \\hline \\text{Звезда №10} & 4{,}31 & 11{,}696 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "The Moon rose on Tuesday at 23 hours 45 minutes. Determine when its next rising will take place.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Луна взошла во вторник в 23 часа 45 минут. Определите, когда произойдет ее следующий восход?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 5,
+     "problem": "The two brightest components of the eightfold star system Castor, alpha of Gemini (Latin $\\alpha$ Geminorum), are at an angular distance of 4 arcseconds. For a Dobsonian reflecting telescope with a mirror diameter of 256 mm and an objective focal length of 1200 mm choose an eyepiece with the necessary focal length. The resolving power of the eye is $2'$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Два самых ярких компонента восьмикратной звездной системы Кастор, альфа Близнецов (лат. $\\alpha$ Geminorum) находятся на угловом расстоянии 4 секунду дуги. Для телескопа рефлектора системы Добсон с диаметром зеркала 256 мм и фокусным расстоянием объектива 1200 мм подберите окуляр, с необходимым фокусным расстоянием. Разрешающая способность глаза составляет $2'$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "How many faint stars of $6^m$ can replace in brightness one star of $1^m$? One star of $2^m$? One star of $3^m$?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Сколько слабых звезд $6^m$ может заменить по блеску одну звезду $1^m$? одну звезду $2^m$? одну звезду $3^m$?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "State which of the statements are true and which are not:\n1. The greater the magnification of a telescope, the more the brightness of the observed object falls.\n2. The greater the diameter of the objective, the fainter the objects that can be observed.\n3. The greater the magnification of a telescope, the better for observations.\n4. In order to make out the observed object better, the exit pupil of the telescope must be larger than the pupil of the human eye.\n5. The resolution of a telescope is improved by increasing the aperture of the telescope.\n6. The field of view of a telescope depends on the diameter of the eyepiece.\n7. If the right half of the objective is covered with a hand, the left half of the image will not be visible.\n8. In order to see finer details in a telescope, the diameter of the telescope's objective must be increased.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Укажите, какие из утверждение верны, а какие нет:\n1. Чем больше увеличение (кратность) телескопа, тем больше падает яркость наблюдаемого объекта.\n2. Чем больше диаметр объектива, тем более тусклые объекты можно наблюдать\n3. Чем больше увеличение (кратность) телескопа, тем лучше для наблюдений.\n4. Что бы лучше разглядеть наблюдаемый объект, нужно что бы выходной зрачок телескопа был больше зрачка глаза человека.\n5. Улучшение разрешения телескопа достигается увеличением апертуры телескопа.\n6. Поле зрения телескопа зависит от диаметра окуляра.\n7. Если закрыть правую половину объектива рукой, то левая половина изображения будет не видна.\n8. Что бы увидеть в телескоп более мелкие детали, нужно увеличить диаметр объектива телескопа.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "Which planet, Venus or the Earth, covers a greater distance along its orbit in 1 Earth year, and by what factor? Which of these planets covers a greater distance in its own year, and by what factor? Consider the orbits to be circular. Justify your answers.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Какая планета и во сколько раз проходит большее расстояние по орбите за 1 земной год: Венера или Земля? Какая из этих планет и во сколько раз проходит большее расстояние за свой собственный год? Орбиты считать круговыми. Обоснуйте свои ответы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "The figure shows the light curve of the binary star $\\beta$ Lyrae. It is known that the orbits of the stars are circular, the eclipses are central, the temperature of the first star is 30000 K and it is hotter than the second. Moreover, the radius of the first star is 2.5 times smaller than that of the second. From the data given determine the temperature of the second star.\n[Vertical axis: magnitude; horizontal axis: time, days.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2024-11-4-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "На рисунке приведена кривая блеска двойной звезды $\\beta$ Лиры. Известно, что орбиты звезд круговые, затмения – центральные, температура первой звезды 30000 К и она горячее второй. Причем, радиус первой звезды в 2,5 раза меньше второй. Определите по предложенным данным температуру второй звезды.\n[По вертикали – звёздная величина, по горизонтали – время, сутки.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2024-11-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "The change of the brightness of a nova is 10 magnitudes at an approximately constant temperature of the expanding photosphere. By what factor does the radius of the star change?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Изменение яркости новой звезды составляет 10 звездных величин при примерно постоянной температуре расширяющейся фотосферы. Во сколько раз изменяется радиус звезды?",
      "orig_lang": "ru"
     }
    ]
@@ -2736,6 +3504,158 @@
      "problem": "Fig. 4 shows a view of the sunlit sky from a deep well. Try to estimate how many stars you will be able to see in the sky from this well if you look up on a clear night.\n*Fig. 4. The view of the Sun from the well in the daytime*\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-perm-2025-11-6-1.png",
      "paper_label": "Perm region, municipal stage (grade 11)",
      "problem_orig": "На рис. 4 представлен вид солнечного неба из глубокого колодца. Попробуйте оценить, сколько звезд Вы сможете увидеть на небе из этого колодца, если посмотрите вверх ясной ночью.\n*Рис. 4. Вид Солнца из колодца днем*\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-perm-2025-11-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 1,
+     "problem": "Match each of the pictures with the name of the constellation shown in it. Write the answer in the form: number of the picture – letter of the answer.\nA. Gemini\nB. Orion\nC. Leo\nD. Virgo\nE. Cassiopeia\nF. Taurus\nG. Ursa Major\nH. Scorpius\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2025-7-8-1-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grades 7–8)",
+     "problem_orig": "Сопоставьте каждой из картинок название созвездия, которое на ней изображено. Ответ запишите в виде: номер картинки – буква ответа.\nА. Близнецы\nБ. Орион\nВ. Лев\nГ. Дева\nД. Кассиопея\nЕ. Телец\nЖ. Большая Медведица\nЗ. Скорпион\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2025-7-8-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 2,
+     "problem": "The spacecraft Voyager 1, the most distant man-made object from the Earth, was at a distance of 168 AU from the Earth at the moment of the 48th anniversary of its mission (5 September 2025). Suppose that a powerful searchlight was switched on on board and its light was directed towards the Earth.\nEstimate how long after it is switched on astronomers on the Earth will be able to see this light signal, if the spacecraft directed it exactly at the Earth (give the answer in seconds, hours and days). Assume that the searchlight creates a perfectly parallel beam of light.",
+     "paper_label": "Chelyabinsk region, municipal stage (grades 7–8)",
+     "problem_orig": "Космический аппарат \"Вояджер-1\", самый далёкий рукотворный объект от Земли, на момент 48-летия своей миссии (5 сентября 2025 года) находился на расстоянии 168 а.е. от Земли. Предположим, что на его борту включили мощный прожектор, свет от которого направили в сторону Земли.\nОцените, через какое время после включения астрономы на Земле смогут увидеть этот световой сигнал, если аппарат направил его точно на Землю (ответ дайте в секундах, часах и сутках). Считайте, что прожектор создаёт идеально параллельный пучок света.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 3,
+     "problem": "The space probe \"Star Wanderer\" transmitted to the Earth unique data that make it possible to compare the sizes of various bodies of the Solar System to scale. However, as a result of a flare on the Sun, part of the data was lost. You, as a specialist in space metrology, have to restore the missing information and analyse it.\nInitial data: the probe's team measured not the absolute diameters of the bodies but their relative sizes in comparison with the diameter of the Sun, taken to be 1 390 000 km (or 100%). Here are the processed and partially restored data:\n$$\\begin{array}{|l|c|c|}\\hline \\text{Body of the Solar System} & \\text{Diameter (km)} & \\begin{array}{c}\\text{Diameter, }\\%\\text{ of}\\\\ \\text{the Sun's diameter}\\end{array} \\\\ \\hline \\text{Sun (star)} & 1\\,390\\,000 & 100\\% \\\\ \\hline \\text{Jupiter (planet)} & 139\\,820 & {\\sim}10.06\\% \\\\ \\hline \\text{Saturn (planet)} & 116\\,460 & \\\\ \\hline \\text{Earth (planet)} & 12\\,742 & {\\sim}0.916\\% \\\\ \\hline \\text{Ganymede (satellite of Jupiter)} & & {\\sim}0.379\\% \\\\ \\hline \\text{Titan (satellite of Saturn)} & 5\\,151 & {\\sim}0.371\\% \\\\ \\hline \\text{Pluto (dwarf planet)} & 2\\,376 & {\\sim}0.171\\% \\\\ \\hline \\text{Eris (dwarf planet)} & 2\\,326 & \\\\ \\hline \\text{Ceres (dwarf planet)} & & {\\sim}0.068\\% \\\\ \\hline \\begin{array}{l}\\text{Comet Churyumov–}\\\\ \\text{Gerasimenko (nucleus)}\\end{array} & {\\sim}4 & {\\sim}0.00029\\% \\\\ \\hline \\text{Tail of Comet Hyakutake} & {\\sim}570\\,000\\,000 & \\\\ \\hline \\end{array}$$\n1. Restoration of the data: calculate the data that are missing in the table for Saturn, Ganymede, Eris and the tail of Comet Hyakutake.\n2. Comparative analysis: determine by what factor the volume of Jupiter is greater than the volume of the Earth.",
+     "paper_label": "Chelyabinsk region, municipal stage (grades 7–8)",
+     "problem_orig": "Космический зонд «Звездный странник», передал на Землю уникальные данные, позволяющие сравнить размеры различных тел Солнечной системы в масштабе. Однако, в результате вспышки на Солнце, часть данных была утеряна. Вам, как специалисту по космической метрологии, предстоит восстановить недостающую информацию и проанализировать её.\nИсходные данные: Команда зонда измеряла не абсолютные диаметры тел, а их относительные размеры по сравнению с диаметром Солнца, принятым за 1 390 000 км (или 100%). Вот обработанные и частично восстановленные данные:\n$$\\begin{array}{|l|c|c|}\\hline \\text{Тело Солнечной системы} & \\text{Диаметр (в км)} & \\begin{array}{c}\\text{Диаметр, }\\%\\text{ от}\\\\ \\text{диаметра Солнца}\\end{array} \\\\ \\hline \\text{Солнце (звезда)} & 1\\,390\\,000 & 100\\% \\\\ \\hline \\text{Юпитер (планета)} & 139\\,820 & {\\sim}10.06\\% \\\\ \\hline \\text{Сатурн (планета)} & 116\\,460 & \\\\ \\hline \\text{Земля (планета)} & 12\\,742 & {\\sim}0.916\\% \\\\ \\hline \\text{Ганимед (спутник Юпитера)} & & {\\sim}0.379\\% \\\\ \\hline \\text{Титан (спутник Сатурна)} & 5\\,151 & {\\sim}0.371\\% \\\\ \\hline \\text{Плутон (карликовая планета)} & 2\\,376 & {\\sim}0.171\\% \\\\ \\hline \\text{Эрида (карликовая планета)} & 2\\,326 & \\\\ \\hline \\text{Церера (карликовая планета)} & & {\\sim}0.068\\% \\\\ \\hline \\begin{array}{l}\\text{Комета Чурюмова—}\\\\ \\text{Герасименко (ядро)}\\end{array} & {\\sim}4 & {\\sim}0.00029\\% \\\\ \\hline \\text{Хвост кометы Хиякутаке} & {\\sim}570\\,000\\,000 & \\\\ \\hline \\end{array}$$\n1. Восстановление данных: Рассчитайте данные, которые пропущены в таблице для Сатурна, Ганимеда, Эриды и хвоста кометы Хиякутаке.\n2. Сравнительный анализ: Определите во сколько раз объём Юпитера больше объёма Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 4,
+     "problem": "An aeroplane took off from Khabarovsk (time zone IX) for Moscow (time zone III) at 15:00 Khabarovsk time on 10 April. The flight lasted 9 hours. Determine:\nA. The time of arrival of the aeroplane in Moscow by Moscow time.\nB. The time of arrival by Universal Time (UTC).\nAssume that daylight saving time is not in force.",
+     "paper_label": "Chelyabinsk region, municipal stage (grades 7–8)",
+     "problem_orig": "Самолет вылетел из Хабаровска (IX часовой пояс) в Москву (III часовой пояс) в 15:00 по хабаровскому времени 10 апреля. Продолжительность полета составила 9 часов. Определите:\nА. Время прибытия самолета в Москву по московскому времени.\nБ. Время прибытия по всемирному времени (UTC).\nСчитайте, что переход на летнее время не действует.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 5,
+     "problem": "A photographer photographed a passenger aeroplane flying against the background of the full Moon during a lunar eclipse. It is known that the angular diameter of the Moon (as seen from the Earth) is $\\alpha = 0.5^\\circ$. The length of the aeroplane in the photograph is equal to half of the Moon's disc. The length of the aeroplane is 40.2 m. At what distance $S$ from the photographer was the aeroplane at the moment of the picture?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2025-7-8-5-1.png",
+     "paper_label": "Chelyabinsk region, municipal stage (grades 7–8)",
+     "problem_orig": "Фотограф сфотографировал пассажирский самолет, пролетающий на фоне полной Луны во время лунного затмения. Известно, что угловой диаметр Луны (видимый с Земли) составляет $\\alpha = 0.5^\\circ$. Длина самолета на фотографии равна половине диска Луны. Длина самолета - 40,2 м. На каком расстоянии $S$ от фотографа находился самолет в момент съемки?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-chel-2025-7-8-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "By what factor is the star Sirius ($\\pi_S = 0.379''$) farther from the Earth than the star Alpha Centauri ($\\pi_\\alpha = 0.747''$)?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Во сколько раз дальше от Земли находится звезда Сириус ($\\pi_S = 0.379''$) по сравнению с звездой Альфа Центавра ($\\pi_\\alpha = 0.747''$)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "The Andromeda Nebula galaxy (M31) has an apparent angular diameter of about 200 arcminutes, which is approximately 6 times greater than the diameter of the full Moon. Measurements show that the distance to this galaxy is approximately 2.6 million light years. Estimate the linear diameter of the Andromeda Nebula galaxy in light years.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Галактика Туманность Андромеды (M31) имеет видимый угловой диаметр порядка 200 угловых минут, что примерно в 6 раз больше диаметра полной Луны. Измерения показывают, что расстояние до этой галактики составляет примерно 2,6 миллиона световых лет. Оцените линейный диаметр галактики Туманность Андромеды в световых годах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "The Chelyabinsk region has the following extreme points:\n• Northern: the village of Borovlyanka (56°29' N, 61°23' E)\n• Southern: the village of Agapovka (51°49' N, 59°18' E)\n• Western: the village of Kidyshevo (55°04' N, 57°23' E)\n• Eastern: the settlement of Novokondakovy (55°08' N, 64°10' E)\nNote: to simplify the calculations it is permissible to round the coordinates to tenths of a degree:\n• N: 56.5° N, 61.4° E\n• S: 51.8° N, 59.3° E\n• W: 55.1° N, 57.4° E\n• E: 55.1° N, 64.2° E\nTask:\n1. Taking the Earth to be a sphere, calculate the extent of the Chelyabinsk region from north to south in kilometres.\n2. Calculate the extent of the region from west to east at the latitude of its widest part (use the mean latitude of the western and eastern points) in kilometres.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Челябинская область имеет следующие крайние точки:\n• Северная: д. Боровлянка (56°29' с.ш., 61°23' в.д.)\n• Южная: с. Агаповка (51°49' с.ш., 59°18' в.д.)\n• Западная: д. Кидышево (55°04' с.ш., 57°23' в.д.)\n• Восточная: п. Новокондаковый (55°08' с.ш., 64°10' в.д.)\nПримечание: для упрощения расчётов, допустимо округлить координаты до десятых долей градуса:\n• С: 56.5° с.ш., 61.4° в.д.\n• Ю: 51.8° с.ш., 59.3° в.д.\n• З: 55.1° с.ш., 57.4° в.д.\n• В: 55.1° с.ш., 64.2° в.д.\nЗадание:\n1. Считая Землю шаром, рассчитайте протяжённость Челябинской области с севера на юг в километрах.\n2. Рассчитайте протяжённость области с запада на восток на широте её самой широкой части (используйте среднюю широту западной и восточной точек) в километрах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "A spherical asteroid has a diameter $D = 20$ km, and its mean density is $\\rho = 3000$ kg/m$^3$.\nA. Calculate the acceleration of free fall on its surface.\nB. What initial speed must a body launched horizontally from the surface of the asteroid have in order to become its artificial satellite? (The first cosmic velocity.)\nC. What will be the period of revolution of a satellite around the asteroid in a circular orbit near its surface?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 9)",
+     "problem_orig": "Сферический астероид имеет диаметр $D = 20$ км и при этом его средняя плотность равна $\\rho = 3000$ кг/м$^3$.\nA. Рассчитайте ускорение свободного падения на его поверхности.\nB. Какую начальную скорость должно иметь тело, запущенное горизонтально с поверхности астероида, чтобы стать его искусственным спутником? (Первая космическая скорость).\nC. Какой будет период обращения спутника вокруг астероида по круговой орбите вблизи его поверхности?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 1,
+     "problem": "The table gives the characteristics of two clusters. Determine which of the clusters (X or Y) is open and which is globular. Justify your answer by explaining the meaning of each parameter.\n$$\\begin{array}{|l|c|c|}\\hline \\text{Parameter} & \\text{Cluster X} & \\text{Cluster Y} \\\\ \\hline \\text{Number of stars} & {\\sim}200 & {\\sim}500\\,000 \\\\ \\hline \\text{Age} & 100 \\text{ million years} & 12 \\text{ billion years} \\\\ \\hline \\text{Location in the sky} & \\begin{array}{c}\\text{In the band of}\\\\ \\text{the Milky Way}\\end{array} & \\begin{array}{c}\\text{Far from the band}\\\\ \\text{of the Milky Way}\\end{array} \\\\ \\hline [\\text{Fe/H}] & {\\sim}{+0.1} & {\\sim}{-1.8} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "В таблице приведены характеристики двух скоплений. Определите, какое из скоплений (X или Y) является рассеянным, а какое — шаровым. Свой ответ обоснуйте, объяснив значение каждого параметра.\n$$\\begin{array}{|l|c|c|}\\hline \\text{Параметр} & \\text{Скопление X} & \\text{Скопление Y} \\\\ \\hline \\text{Число звезд} & {\\sim}200 & {\\sim}500\\,000 \\\\ \\hline \\text{Возраст} & 100 \\text{ млн лет} & 12 \\text{ млрд лет} \\\\ \\hline \\text{Расположение на небе} & \\begin{array}{c}\\text{В полосе}\\\\ \\text{Млечного Пути}\\end{array} & \\begin{array}{c}\\text{Далеко от полосы}\\\\ \\text{Млечного Пути}\\end{array} \\\\ \\hline [\\text{Fe/H}] & {\\sim}{+0.1} & {\\sim}{-1.8} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 2,
+     "problem": "The two most massive bodies of the main asteroid belt, Ceres and Vesta, move around the Sun in circular orbits. The orbital period of Ceres is $T_C = 4.60$ years, and the orbital period of Vesta is $T_V = 3.63$ years. To solve the problem, consider the orbits to lie in the same plane. Calculate after what minimum interval of time $\\Delta t$ (in Earth years) the opposition of Vesta is repeated for an observer on Ceres.\nIn this case the opposition is the relative position in which the Sun, Ceres and Vesta are on the same straight line, and Vesta is on the side of the sky opposite to the Sun for the observer on Ceres.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "Две самые массивные планеты главного пояса астероидов - Церера и Веста - движутся вокруг Солнца по круговым орбитам. Орбитальный период Цереры $T_Ц = 4{,}60$ года, а орбитальный период Весты $T_В = 3{,}63$ года. Для решения задачи считайте орбиты лежащими в одной плоскости. Рассчитайте, через какой минимальный промежуток времени $\\Delta t$ (в земных годах) повторяется противостояние Весты для наблюдателя с Цереры?\nПротивостоянием в данном случае называется такое взаимное положение, когда Солнце, Церера и Веста находятся на одной прямой, при этом Веста находится в противоположной Солнцу стороне неба для церианского наблюдателя.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 3,
+     "problem": "In observations of the Sun it was noticed that a group of spots located on the solar equator had moved in 5 days by $\\frac{5}{12.5}$ of the visible solar disc.\n1. Calculate the sidereal period of rotation of the Sun at the equator.\n2. Find the synodic period of its rotation.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "При наблюдениях за Солнцем было замечено, что группа пятен, расположенная на солнечном экваторе, сместилась за 5 суток на $\\frac{5}{12{,}5}$ видимого солнечного диска.\n1. Рассчитайте сидерический период вращения Солнца на экваторе.\n2. Найдите синодический период его вращения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 4,
+     "problem": "The diameter of a neutron star is $D = 30$ km, and its temperature is $T = 10^7$ K. Find the distance from which this star can be seen with the naked eye. Assume that the maximum of the radiation falls in the visible range. The eye distinguishes $6^m$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "Диаметр нейтронной звезды $D = 30$ км, а температура $T = 10^7$ K. Найти расстояние, с которого эту звезду можно увидеть не вооружённым глазом. Считать, что максимум излучения приходится на видимую область. Глаз различает $6^m$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 27,
+     "number": 5,
+     "problem": "A star has a proper motion $\\mu = 0.5''$/year and a parallax $\\pi = 0.05''$.\n1. Express the distance $D$ to the star in parsecs.\n2. Calculate the transverse velocity of the star in km/s.\nThe transverse velocity (or tangential velocity) is the component of the total velocity of an object that is directed perpendicular to the observer's line of sight.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 10)",
+     "problem_orig": "Звезда имеет собственное движение $\\mu = 0.5''$/год и параллакс $\\pi = 0.05''$.\n1. Выразите расстояние до звезды $D$ в парсеках.\n2. Рассчитайте трансверсальную скорость звезды в км/с.\nТрансверсальная скорость (или тангенциальная скорость) — это составляющая полной скорости объекта, которая направлена перпендикулярно лучу зрения наблюдателя.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "Determine the effective temperature and the radius of a star, if its angular diameter is $0.0035''$, its annual parallax is $0.130''$, and its apparent magnitude is $-0.54^m$.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Определить эффективную температуру и радиус звезды, если ее угловой диаметр равен $0{,}0035''$, годичный параллакс $0{,}130''$, видимая звездная величина $-0{,}54^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "Estimate by how many astronomical units the inner edge of the habitable zone will shift, if the luminosity of the star increases 4 times in comparison with the luminosity of the Sun. Assume that for the Solar System the inner edge of the habitable zone is at a distance of 0.8 AU.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Оцените, на сколько астрономических единиц сместится внутренний край зоны обитаемости, если светимость звезды возрастёт в 4 раза по сравнению со светимостью Солнца. Считайте, что для Солнечной системы внутренний край зоны обитаемости находится на расстоянии 0,8 а.е.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "By how many minutes and seconds does the moment of the upper culmination (true noon) of the true Sun differ from the moment of the upper culmination of the mean Sun on 22 December, if the equation of time on this day is $\\eta = +1.7$ minutes? At what moment does true noon occur: earlier or later than the mean one?",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "На сколько минут и секунд отличается момент верхней кульминации (истинного полудня) истинного Солнца от момента верхней кульминации среднего Солнца 22 декабря, если уравнение времени в этот день составляет $\\eta = +1.7$ минуты? В какой момент наступает истинный полдень – раньше или позже среднего?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "Owing to the phenomenon of libration, the lunar disc makes small oscillations for an observer on the Earth. One of the causes of this is the combination of the uniform rotation of the Moon about its axis and the non-uniformity of its orbital motion around the Earth. Owing to the libration in longitude we can observe an additional 7° of the Moon's surface at its eastern and western edges. Calculate what additional distance on the surface of the Moon we can see at its limb because of the libration in longitude.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Благодаря явлению либрации, лунный диск для земного наблюдателя совершает небольшие колебания. Одной из причин этого является сочетание равномерного вращения Луны вокруг своей оси и неравномерности её орбитального движения вокруг Земли. Благодаря либрации по долготе, мы можем наблюдать дополнительно по 7° поверхности Луны с её восточного и западного краёв. Рассчитайте, какое дополнительное расстояние на поверхности Луны мы можем увидеть у её лимба из-за либрации по долготе.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "Two close sources are at an angular distance of $\\theta = 2$ arcseconds. What eyepiece must be used in a telescope with a focal length of 1200 mm so that these stars are distinguishable in the telescope as separate sources? Take the resolution of the eye $\\zeta$ to be 2 arcminutes.",
+     "paper_label": "Chelyabinsk region, municipal stage (grade 11)",
+     "problem_orig": "Два близких источника находятся на угловом расстоянии $\\theta = 2$ угловые секунды. Какой окуляр нужно использовать в телескопе с фокусным расстоянием 1200 мм, что данные звезды были различимы в телескоп как отдельные источники. Разрешение глаза $\\zeta$ принять за 2 угловые минуты.",
      "orig_lang": "ru"
     }
    ]
