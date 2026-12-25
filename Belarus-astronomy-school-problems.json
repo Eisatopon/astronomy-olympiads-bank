@@ -1,0 +1,429 @@
+{
+ "competition": "Belarus Republican Olympiad in Astronomy — 1st (school) stage (theoretical and practical rounds)",
+ "years": [
+  {
+   "year": 2009,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Cross out the odd one from the list of names of astronomical objects: Sirius, Altair, Vega, Ceres, Rigel. Justify your answer. **(2 points)**",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Из списка названий астрономических объектов – Сириус, Альтаир, Вега, Церера, Ригель – вычеркните лишнее. Обоснуйте свой ответ. **(2 балла)**",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Estimate by how much the local time (i.e. the mean solar time) can differ within Minsk. *The latitude of Minsk is $\\varphi = 55^\\circ$. Estimate all the other data for the problem yourselves.* **(3 points)**",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Оцените, насколько может различаться местное время (т.е. среднее солнечное) в пределах Минска. *Широта Минска $\\varphi = 55^\\circ$. Все остальные данные для задачи оцените самостоятельно.* **(3 балла)**",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The ancient Greek astronomer Hipparchus introduced the notion of stellar magnitude, which characterises the apparent brightness of the stars. It is known that a star of the first magnitude is 2.512 times brighter than a star of the second magnitude, a star of the second magnitude is also 2.512 times brighter than a star of the third magnitude, and so on. Determine by what factor a star of the third magnitude is brighter than a star of the eighth magnitude. **(3 points)**",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Древнегреческий астроном Гиппарх ввел понятие звездной величины, характеризующей видимый блеск звезд. Известно, что звезда первой величины ярче звезды второй звездной величины в 2.512 раза, звезда второй звездной величины ярче звезды третьей звездной величины также в 2.512 раза и так далее. Определите, во сколько раз звезда третьей звездной величины ярче звезды восьмой звездной величины. **(3 балла)**",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "The Azerbaijani encyclopaedic scholar Nasir al-Din Abu Jafar Muhammad ibn Muhammad al-Tusi was born on 17 February 1201 (new style). On what day of the week in the modern calendar was al-Tusi born? **(5 points)**",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Азербайджанский ученый-энциклопедист Насир ад-Дин Абу Джафар Мухаммад ибн Мухаммад ад-Туси родился 17 февраля 1201 года (по новому стилю). В какой день недели по современному календарю он родился? **(5 баллов)**",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Estimate the time of flight from the Earth to Pluto along the trajectory that is most economical from the point of view of energy (the Hohmann semi-elliptical orbit, whose perihelion distance equals the radius of the orbit of the Earth, and whose aphelion distance equals the radius of the orbit of Pluto). It is known that the American spacecraft \"New Horizons\" is going to cover this distance in only 10 years. What technique did the engineers of the mission use during the flight to accelerate the spacecraft more strongly without spending additional fuel? *The radius of the orbit of Pluto is 30.1 au.* **(3 points for the calculation of the time of flight, 2 points for the answer to the second question)**",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Оцените время полёта с Земли на Плутон по наиболее экономной с точки зрения энергии траектории (гомановская полуэллиптическая орбита, у которой перигелийное расстояние равняется радиусу орбиты Земли, а афелийное – радиусу орбиты Плутона). Известно, что американский аппарат «Новые Горизонты» собирается преодолеть это расстояние всего лишь за 10 лет. Каким приёмом воспользовались во время полёта инженеры миссии, чтобы сильнее разогнать аппарат, не тратя при этом дополнительного горючего? *Радиус орбиты Плутона – 30.1 а.е.* **(За расчет времени полёта – 3 балла, за ответ на второй вопрос – 2 балла)**",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Estimate the greatest possible duration of the total phase of a solar eclipse on the equator of the Earth, if the diameter of the shadow of the Moon at the moment of the eclipse turned out to be 200 km. And the greatest duration of the total phase of a lunar eclipse? Will these figures change (and if they do, how?) if Minsk is taken instead of a point on the equator? *Radius of the orbit of the Moon $a_M = 384000$ km, its period of revolution around the Earth $T_M = 27.3^d$, radius of the Earth $R_E = 6400$ km, distance of the Earth from the Sun $a_E = 149600000$ km, radius of the Sun $R_S = 696000$ km, latitude of Minsk $\\varphi = 55^\\circ$.* **(4 points for the solar eclipse, 4 points for the lunar one, 2 points for the answer to the question about Minsk)**",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Оцените максимально возможную продолжительность полной фазы солнечного затмения на экваторе Земли, если диаметр лунной тени в момент затмения оказался равен 200 км. А максимальную продолжительность полной фазы лунного затмения? Изменятся ли эти цифры (и если изменятся, то как?), если вместо точки на экваторе взять Минск? *Радиус лунной орбиты - $a_Л = 384000$ км, период её обращения вокруг Земли - $T_Л = 27.3^d$, радиус Земли - $R_З = 6400$ км, расстояние Земли от Солнца - $a_З = 149600000$ км, радиус Солнца - $R_С = 696000$ км, широта Минска $\\varphi = 55^\\circ$.* **(За солнечное затмение – 4 балла, за лунное – 4 балла, за ответ на вопрос о Минске – 2 балла)**",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2011,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "On the equator of the Earth the Sun rises (crosses the line of the horizon) in two minutes. How long does the sunrise last on the equator of the Moon?\n[Period of the change of the phases of the Moon $29.5^d$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "На экваторе Земли Солнце восходит (пересекает линию горизонта) в течение двух минут. Сколько времени длится восход Солнца на экваторе Луны?\n[Период смены фаз Луны $29.5^d$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "On the equator of the Earth the Moon also rises in two minutes. How long does the rising of the Earth last on the Moon?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "На экваторе Земли Луна восходит тоже за две минуты. Сколько времени длится восход Земли на Луне?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Many people think that on the day of the summer solstice the Sun in our parts is exactly at the zenith at noon. Prove that this is not so. For this calculate to what maximum altitude the Sun can rise in Minsk on this day.\n[Latitude of Minsk $\\varphi = 54^\\circ$; angle of inclination of the ecliptic to the equator $\\varepsilon = 23.5^\\circ$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Многие считают, что в день летнего солнцестояния Солнце в наших краях в полдень стоит ровно в зените. Докажите, что это не так. Для этого рассчитайте, на какую максимальную высоту может подниматься Солнце в Минске в этот день.\n[Широта Минска $\\varphi = 54^\\circ$; угол наклона эклиптики к экватору $\\varepsilon = 23.5^\\circ$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Which of us will refuse to admire a sunrise? It is only a pity that this phenomenon does not last long at all… And where on the Earth does the sunrise last longest?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Кто из нас не откажется полюбоваться восходом Солнца? Жаль только, что длится это явление совсем недолго… А где на Земле восход Солнца длится больше всего?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Evil green aliens kidnapped you right from the astronomy olympiad, but, having changed their minds about carrying out biological experiments, decided to return you. Unfortunately, they forgot where they had carried you off from, so they set you down at the first place on the Earth that they came across. You have a watch that runs on Minsk time, you remember today's date, you took with you a textbook of astronomy with star maps, and you have instruments for measuring angles (at least, angles can also be measured with improvised means). Describe as many ways as possible of determining your longitude and latitude (your favourite mobile phone with GPS stayed at home!).",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Злые зеленые инопланетяне украли вас прямо с олимпиады по астрономии, но, передумав делать биологические эксперименты, решили вернуть. К сожалению, они забыли, где вас утащили, поэтому высадили в первом попавшемся месте Земли. У вас есть часы, которые идут по минскому времени, вы помните сегодняшнюю дату, вы захватили с собой учебник по астрономии со звездными картами и у вас есть угломерные приборы (по крайней мере, углы можно измерять и подручными средствами). Опишите как можно больше способов определения вашей долготы и широты (ваш любимый мобильник с GPS остался дома!).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A spaceship flies on a circular orbit around the Earth at a height of 400 km. By how much must its velocity be reduced for it to fall to the Earth at the diametrically opposite point of the orbit?\n[Radius of the Earth 6371 km; mass of the Earth $5.97 \\cdot 10^{24}$ kg; gravitational constant $G = 6.67 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2 \\cdot \\text{kg}^{-2}$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Космический корабль летит по круговой орбите вокруг Земли на высоте 400 км. На сколько надо уменьшить его скорость, чтобы он упал на Землю в прямо противоположной точке орбиты?\n[Радиус Земли 6371 км; масса Земли $5.97 \\cdot 10^{24}$ кг; постоянная тяготения $G = 6.67 \\cdot 10^{-11}\\ \\text{Н} \\cdot \\text{м}^2 \\cdot \\text{кг}^{-2}$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "How long will a central occultation of a star by the Moon last when observed from a pole of the Earth? (A central occultation is an eclipse of a star in which the Moon crosses the star with the centre of its disk.) What will the duration of the same phenomenon be for observers situated in Minsk and on the equator of the Earth? Assume that the occultation takes place near the point of the summer solstice.\n[Latitude of Minsk $\\varphi = 54^\\circ$; angle of inclination of the ecliptic to the equator $\\varepsilon = 23.5^\\circ$; period of revolution of the Moon around the Earth $27.3^d$; radius of the Moon 1738 km; radius of the Earth 6371 km; mass of the Earth $5.97 \\cdot 10^{24}$ kg; gravitational constant $G = 6.67 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2 \\cdot \\text{kg}^{-2}$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Сколько будет длиться центральное покрытие звезды Луной при наблюдении с полюса Земли? (Центральное покрытие – затмение звезды, когда Луна пересекает звезду центром своего диска) Чему будет равна продолжительность этого же явления для наблюдателей, находящихся в Минске и на экваторе Земли? Считайте, что покрытие происходит вблизи точки летнего солнцестояния.\n[Широта Минска $\\varphi = 54^\\circ$; угол наклона эклиптики к экватору $\\varepsilon = 23.5^\\circ$; период обращения Луны вокруг Земли $27.3^d$; радиус Луны 1738 км; радиус Земли 6371 км; масса Земли $5.97 \\cdot 10^{24}$ кг; постоянная тяготения $G = 6.67 \\cdot 10^{-11}\\ \\text{Н} \\cdot \\text{м}^2 \\cdot \\text{кг}^{-2}$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Before you is a so-called \"blank\" map of the starry sky. It is the winter sky; the misty band marks the Milky Way. Give the names of the constellations in whose territory the red numbers stand. Give also the names of the brightest stars in these constellations.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2011-s-q1-1.png",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "Перед вами так называемая «немая» карта звездного неба. Это зимнее небо, туманной полосой отмечен Млечный Путь. Укажите названия созвездий, на территории которых стоят красные цифры. Укажите также названия самых ярких звезд в этих созвездиях.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2011-s-q1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "What objects of the Universe are shown in the photographs? Give their names, their type (planet, nebula, galaxy…), and also the constellation in which they are situated (if it can be stated).\n\n[The five photographs are not reproduced here (their authors are not credited in the paper). They are on page 2 of the official paper: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D1%8F%D0%B4%D0%B0%202010-2011.doc]",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "Какие объекты Вселенной изображены на фотографиях ниже? Укажите их названия, тип (планета, туманность, галактика…), а также созвездие, в котором они расположены (если это можно указать).\n\n[Фотографии (пять) здесь не воспроизводятся (их авторы не указаны в задании). Они на странице 2 официального задания: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D1%8F%D0%B4%D0%B0%202010-2011.doc]",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "From on board a shuttle (mass 100 t) moving on a circular orbit at a height of 400 km a cosmonaut was thrown out straight ahead along the course with a velocity of 1 m/s. By how much did the period of revolution of the shuttle around the Earth change?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "С борта шаттла (масса 100 т), движущегося по круговой орбите высотой 400 км, прямо по курсу выбросили космонавта со скоростью 1 м/с. На сколько изменился период обращения шаттла вокруг Земли?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The ecliptic longitude of the Sun on a certain date, at a definite moment of the day (which one?), was exactly 43 degrees. After a couple of seconds it increased by $1''$. By how much did the right ascension and the declination of the Sun change?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Эклиптическая долгота Солнца на некую дату в определенный момент суток (какую?) составляла ровно 43 градуса. Через пару секунд она увеличилась на $1''$. На сколько изменились прямое восхождение и склонение Солнца?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The telescope \"Kepler\" is trying to discover planets of the type of the Earth. The sensitivity of the detectors seems to be sufficient, but so far there are not many discoveries. If we suppose that every star has only one Earth-like planet with the same orbit, and that all the stars are similar to our Sun, determine for what percentage of the stars such a planet can be detected.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Телескоп «Кеплер» пытается открыть планеты типа Земли. Чувствительности приёмников вроде бы хватает, но пока с открытиями не густо. Если допустить, что у каждой звезды имеется лишь одна землеподобная планета с такой же орбитой, а все звёзды подобны нашему Солнцу, определите, у какого процента звезд можно такую планету обнаружить.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "A satellite flies on a circular orbit at an angle of 10 degrees to the equator with a period of 23 hours 56 minutes. At the moment of crossing the equator from the northern hemisphere to the southern one it was above the Greenwich meridian. Plot on a map the set of points where this satellite will be at the zenith. Will it be possible to observe it constantly from Minsk? If yes, at which region of the sky should one look?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Спутник летает по круговой орбите под углом 10 градусов к экватору с периодом 23 часа 56 минут. В момент пересечения экватора из северного полушария в южное он был над Гринвичским меридианом. Нанесите на карту множество точек, где этот спутник побывает в зените. Можно ли будет за ним постоянно наблюдать из Минска? Если да, то в какую область неба следует смотреть?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "At what time of the year is Venus at eastern elongation seen worst of all from the northern hemisphere? At which latitudes of the northern hemisphere is it impossible to see it at all at this time?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "В какое время года Венера в восточной элонгации видна хуже всего из северного полушария? На каких широтах северного полушария в это время ее вообще невозможно увидеть?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Before you are three pictures of the solar surface taken in the first half of December 2010 by the space solar telescope SDO. The date and the (universal) time of each of them are given in the pictures themselves. The axis of the Sun has the same orientation in all the images, and in the first half of December it is also perpendicular to the line of sight of an observer on the Earth.\n(a) Determine the heliographic latitude of the group of sunspots marked with the arrow.\n(b) Determine the period of the axial rotation of the Sun at this latitude (relative to the stars).\n\n[Pictures: NASA/SDO (HMI). The official paper: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D1%8F%D0%B4%D0%B0%202013-2014.docx]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2014-s-q1-1.png",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "Перед вами три снимка солнечной поверхности (см. на обороте), сделанные в первой половине декабря 2010 года космическим солнечным телескопом SDO. Дата и время (всемирное) получения каждого из них указаны на самих снимках. Ось Солнца на всех изображениях ориентирована одинаково, а в первой половине декабря она еще и перпендикулярна лучу зрения земного наблюдателя.\nа) Определите гелиографическую широту группы солнечных пятен, отмеченной стрелкой.\nб) Определите период осевого вращения Солнца на этой широте (по отношению к звездам).\n\n[Фото: NASA/SDO (HMI). Официальное задание: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D1%8F%D0%B4%D0%B0%202013-2014.docx]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2014-s-q1-1.png",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Two cities have the latitude $55^\\circ$ N and the longitudes $30^\\circ$ and $70^\\circ$ E. Determine the distance between them along the parallel and along the arc of a great circle.\n[Mean radius of the Earth 6371 km.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Два города имеют широту $55^\\circ$ с.ш. и долготы $30^\\circ$ и $70^\\circ$ в.д. Определите расстояние между ними по параллели и по дуге большого круга.\n[Средний радиус Земли 6371 км.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "In the 9th century a solar calendar was introduced in Persia, based on a cycle of 33 years: 25 common years and 8 leap years. Determine in how many years an error of one day accumulated in this calendar, and compare this value with the error of the Gregorian calendar. The duration of the tropical year is 365.24219 days.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "В IX веке в Персии был введен солнечный календарь, в основу которого положен цикл, составляющий 33 года: 25 простых и 8 високосных. Определите, за сколько лет в этом календаре набегала ошибка в одни сутки и сравните это значение с погрешностью григорианского календаря. Продолжительность тропического года составляет 265.24219 суток.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Where on the Earth can the stars Capella ($\\alpha$ Aurigae, $\\alpha = 5^h 17^m$, $\\delta = 46^\\circ 00'$) and Rigel ($\\beta$ Orionis, $\\alpha = 5^h 14^m$, $\\delta = -8^\\circ 12'$) be observed at the same time? Take their right ascensions to be the same. In which month of the year does the upper culmination of these stars take place exactly at true midnight (so that the conditions of their observation are the best)?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Где на Земле звезды Капелла ($\\alpha$ Возничего, $\\alpha = 5^h 17^m$, $\\delta = 46^\\circ 00'$) и Ригель ($\\alpha$ Ориона, $\\alpha = 5^h 14^m$, $\\delta = -8^\\circ 12'$) могут наблюдаться одновременно? Считайте их прямые восхождения одинаковыми. В каком месяце года верхняя кульминация этих звезд происходит ровно в истинную полночь (и, следовательно, условия их наблюдения являются наилучшими)?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The Belarusian towns of Khotimsk and Grodno have approximately the same latitude, $52.5^\\circ$, and their longitudes are $32^\\circ 34'$ and $23^\\circ 50'$ respectively. By how many minutes does the Sun rise earlier in Khotimsk than in Grodno?",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Белорусские города Хотимск и Гродно имеют примерно одинаковую широту $52{,}5^\\circ$, а их долготы, соответственно, равны $32^\\circ 34'$ и $23^\\circ 50'$. На сколько минут Солнце в Хотимске восходит раньше, чем в Гродно?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "This summer the inhabitants of the Earth could observe an especially bright Mars: just at this time a great opposition of Mars was taking place. Taking the orbit of the Earth to be circular, determine by what factor the angular sizes of Mars differ at the moments of a great and of an \"anti-great\" (when Mars is at aphelion) opposition.\n[Semi-major axis of the orbit of Mars 1.524 au; eccentricity of the orbit of Mars 0.0934.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Этим летом жители Земли могли наблюдать особенно яркий Марс – именно в это время происходило Великое противостояние Марса. Считая орбиту Земли круговой, определите, во сколько раз отличаются угловые размеры Марса в момент Великого и «антивеликого» (когда Марс находится в афелии) противостояний.\n[Большая полуось орбиты Марса 1,524 а.е.; эксцентриситет орбиты Марса 0,0934.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "As is known, on 27 July 2018 the longest total eclipse of the Moon of the 21st century took place. And what can the greatest possible duration of a lunar eclipse be? The diameter of the shadow of the Earth at the distance of the orbit of the Moon is 9500 km; take the orbit of the Moon to be circular.\n[Semi-major axis of the orbit of the Moon 384 400 km; sidereal period of the Moon 27.3 days; radius of the Moon 1738 km.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Как известно, 27 июля 2018 года произошло самое длительное в XXI веке полное затмение Луны. А какой может быть максимально возможная продолжительность лунного затмения? Диаметр тени Земли на расстоянии лунной орбиты составляет 9500 км, орбиту Луны считайте круговой.\n[Большая полуось орбиты Луны 384 400 км; сидерический период Луны 27,3 суток; радиус Луны 1738 км.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The space mission \"New Horizons\", launched in 2006, covered the distance to the orbit of the Moon in 9 hours. The American astronauts spent much more time on the journey to the Moon, since they needed to have a small velocity relative to our satellite.\n(a) Determine the time of flight of a spacecraft from the Earth to the Moon along a Hohmann trajectory. For the perigee distance take the radius of the Earth, and take the orbit of the Moon to be circular.\n(b) With what velocity relative to the Moon will such a spacecraft move at the moment of the approach? Neglect the gravitation of the Moon.\n(c) Where was the spacecraft \"New Horizons\" going, and what is the present state of affairs of the mission?\n[Semi-major axis of the orbit of the Moon 384 400 km; sidereal period of the Moon 27.3 days; radius of the Earth 6371 km; mass of the Earth $5.97 \\cdot 10^{24}$ kg; gravitational constant $6.67 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2 \\cdot \\text{kg}^{-2}$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Космическая миссия «Новые горизонты», запущенная в 2005 году, преодолела расстояние до лунной орбиты за 9 часов. Американские астронавты затрачивали на путешествие к Луне куда больше времени, так как им было необходимо иметь небольшую скорость относительно нашего спутника.\nа) Определите время полета с Земли на Луну корабля по гомановской траектории. За перигейное расстояние возьмите радиус Земли, лунную орбиту считайте круговой.\nб) С какой скоростью относительно Луны будет двигаться такой космический аппарат в момент сближения? Гравитацией Луны пренебречь.\nв) Куда направлялся аппарат «Новые горизонты» и каково современное положение дел миссии?\n[Большая полуось орбиты Луны 384 400 км; сидерический период Луны 27,3 суток; радиус Земли 6371 км; масса Земли $5{,}97 \\cdot 10^{24}$ кг; постоянная всемирного тяготения $6{,}67 \\cdot 10^{-11}\\ \\text{Н} \\cdot \\text{м}^2 \\cdot \\text{кг}^{-2}$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Which constellations are shown on the maps? Write the name of the brightest star of each of them.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2019-s-q1-1.png",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "Какие созвездия изображены на картах ниже? Напишите название самой яркой звезды для каждого из них.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2019-s-q1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "(a) Arrange the objects in the photographs in order of increasing distance from them.\n(b) Arrange them in order of increasing linear size.\n\n[The five photographs are not reproduced here (their authors are not credited in the paper). They are on page 2 of the official paper: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D0%B0%202018-2019.pdf]",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "а) Расположите объекты на фотографиях ниже в порядке возрастания расстояния от них.\nб) Расположите их в порядке увеличения линейных размеров.\n\n[Фотографии (пять) здесь не воспроизводятся (их авторы не указаны в задании). Они на странице 2 официального задания: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D0%B0%202018-2019.pdf]",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "As is known, the inclination of the orbit of the Moon to the ecliptic is $5^\\circ 9'$, and the nodes of the orbit constantly move along it, making a complete revolution in 18.6 years. At which latitudes on the Earth is the Moon at least sometimes a body that does not set or does not rise? Neglect the angular size of the Moon and refraction.\n[Angle of inclination of the ecliptic to the equator $23^\\circ 26'$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Как известно, наклон лунной орбиты к эклиптике составляет $5^\\circ 9'$, причем узлы орбиты постоянно перемещаются по ней, делая полный оборот за 18,6 года. На каких широтах на Земле Луна хотя бы иногда бывает незаходящей или невосходящей? Угловыми размерами Луны и рефракцией пренебречь.\n[Угол наклона эклиптики к экватору $23^\\circ 26'$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "An astronomer from Minsk is building an equatorial sundial with a dial 2 metres in diameter. What minimum length must the gnomon at the centre have for its shadow always to reach the edge of the dial? The angular size of the Sun may be neglected.\n[Angle of inclination of the ecliptic to the equator $23^\\circ 26'$.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2020-s-q2-1.png",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Астроном из Минска строит экваториальные солнечные часы с циферблатом диаметром 2 метра. Какую минимальную длину должен иметь гномон в центре, чтобы тень от него всегда доставала до края циферблата? Угловыми размерами Солнца можно пренебречь.\n[Угол наклона эклиптики к экватору $23^\\circ 26'$.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2020-s-q2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "As is known, the period of rotation of the Earth about its axis is $23^h 56^m 4.09^s$. But there are exactly 24 hours in a mean solar day!\n(a) Explain the reason for the disagreement between the axial period of the Earth and the mean solar day.\n(b) If Venus rotated about its axis in the same direction as the Earth, how long would the mean solar day last there? Let us imagine that the period of rotation of Venus about its axis remained the same, 243 days; its period of revolution around the Sun is 225 days.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Как известно, период обращения Земли вокруг своей оси составляет $23^h 56^m 4{,}09^s$. Но ведь в средних солнечных сутках ровно 24 часа!\nа) Объясните причину несовпадения продолжительности осевого периода Земли и средних солнечных суток.\nб) Если бы Венера вращалась вокруг оси в том же направлении, что и Земля, сколько бы длились средние солнечные сутки там? Представим себе, что период обращения Венеры вокруг своей оси остался бы прежним – 243 дня, период ее обращения вокруг Солнца – 225 суток.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Beginning in 2019, the company SpaceX started the deployment in space of the satellite internet system Starlink. At the end of May the first 60 satellites set off to orbit, making on the Earth the beautiful spectacle of a \"train\" of flying stars. The original orbit of the satellites had an almost circular shape, a height of 440 kilometres and an angle of inclination to the equator of the Earth of $53^\\circ$.\n(a) Determine the period of revolution of the satellites around the Earth.\n(b) Determine their orbital velocity.\n(c) An observer in Minsk saw the Starlink satellites at the very zenith (more exactly, at $1^\\circ$ from it). With what angular velocity did they move for the observer? The latitude of Minsk is $54^\\circ$.\n[Radius of the Earth 6371 km; mass of the Earth $5.97 \\cdot 10^{24}$ kg; gravitational constant $6.67 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2 \\cdot \\text{kg}^{-2}$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Начиная с 2019 года, компания SpaceX начала развертывание в космосе системы спутникового интернета Starlink. В конце мая первые 60 спутников отправились на орбиту, устроив красивое зрелище на Земле из «паровозика» летящих звезд. Первоначальная орбита спутников имела почти круговую форму, высоту 440 километров и угол наклона к экватору Земли $53^\\circ$.\nа) Определите период обращения спутников вокруг Земли.\nб) Определите их орбитальную скорость.\nв) Наблюдатель в Минске увидел спутники Starlink в самом зените (точнее, в $1^\\circ$ от него). С какой угловой скоростью они перемещались для наблюдателя? Широта Минска составляет $54^\\circ$.\n[Радиус Земли 6371 км; масса Земли $5{,}97 \\cdot 10^{24}$ кг; постоянная всемирного тяготения $6{,}67 \\cdot 10^{-11}\\ \\text{Н} \\cdot \\text{м}^2 \\cdot \\text{кг}^{-2}$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "By how many magnitudes does the brightness of the Sun decrease for an observer on the Earth when the planet Venus passes across its disk? Neglect the darkening of the solar disk towards the edge.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "На сколько звездных величин для земного наблюдателя ослабляется блеск Солнца, когда по его диску проходит планета Венера? Потемнением солнечного диска к краю пренебречь.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which of the statements listed below are true and which are false? If a statement is false, be sure to explain why.\n(a) In 10 000 years the pole star will be Vega ($\\alpha$ Lyrae). This is connected with the precession of the axis of the Earth.\n(b) The Earth makes one revolution about its axis in $23^h 56^m$. For convenience, however, this value was rounded, and so there are 24 hours in our day. By the way, it is because of this that leap years have to be made in the calendar.\n(c) Solar calendars are constructed in such a way that the mean duration of the year is as close as possible to the period of revolution of the Earth around the Sun (the sidereal year).\n(d) At the North Pole of the Earth the polar day is not equal to the polar night: it is a little longer.\n(e) The point of the vernal equinox is in the constellation Aries.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Какие из нижеперечисленных утверждений – правда, а какие – ложь? Если ложь, то обязательно поясните, почему.\nа) Через 10 000 лет полярной звездой будет Вега ($\\alpha$ Лиры). Связано это с прецессией земной оси.\nб) Земля делает оборот вокруг своей оси за $23^h 56^m$. Однако для удобства эту величину округлили, и поэтому в сутках у нас 24 часа. Кстати, из-за этого и приходится делать високосные года в календаре.\nв) Солнечные календари строятся таким образом, чтобы средняя продолжительность года была как можно ближе к периоду обращения Земли вокруг Солнца (звездному году).\nг) На Северном полюсе Земли полярный день не равен полярной ночи – он немного длиннее.\nд) Точка весеннего равноденствия находится в созвездии Овна.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "As is known, all objects near the horizon are affected by refraction, a \"raising\" of the celestial bodies because of the refraction of light in the atmosphere of the Earth. For example, at the very horizon all objects are observed on average 35 arcminutes higher than their real position.\n(a) On the equator the day is always equal to the night: the mean solar day is exactly 12 hours. By how much does the duration of the daylight increase on the days of the equinoxes for the inhabitants of the equator thanks to refraction?\n(b) Complete the phrase: \"Because of refraction the angular sizes of the Moon and the Sun near the horizon…\" Variants of the answer: increase, decrease, remain unchanged. Be sure to explain your answer.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Как известно, на все объекты у горизонта оказывает влияние рефракция – «приподнимание» светил из-за преломления света в земной атмосфере. К примеру, у самого горизонта все объекты наблюдаются в среднем на 35 угловых минут выше их реального положения.\nа) На экваторе всегда день равен ночи: средние солнечные сутки составляют ровно 12 часов. На сколько в дни равноденствий увеличивается долгота светового дня благодаря рефракции для жителей экватора?\nб) Завершите фразу: «Из-за рефракции угловые размеры Луны и Солнца у горизонта…» Варианты ответов: увеличиваются, уменьшаются, остаются неизменными. Обязательно поясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The star Albireo ($\\beta$ Cygni) is one of the most beautiful double stars in the sky. Its components have the coordinates $\\alpha_1 = 19^h 30^m 43.31^s$, $\\delta_1 = 27^\\circ 57' 34.8''$, $\\alpha_2 = 19^h 30^m 45.40^s$, $\\delta_2 = 27^\\circ 57' 54.9''$. Determine the angular distance between the components of the system.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Звезда Альбирео ($\\beta$ Лебедя) – одна из самых красивых двойных звезд на небе. Ее компоненты имеют координаты: $\\alpha_1 = 19^h 30^m 43{,}31^s$, $\\delta_1 = 27^\\circ 57' 34{,}8''$, $\\alpha_2 = 19^h 30^m 45{,}40^s$, $\\delta_2 = 27^\\circ 57' 54{,}9''$. Определите угловое расстояние между компонентами системы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "As we know, it never happens in Belarus that true noon coincides with 12.00 Belarusian time. And does such a situation occur in Berlin (i.e. does true noon in Berlin at least sometimes coincide with 12:00 by the time of the Berlin underground)? If yes, on which days? If not, why? The coordinates of Berlin are $\\varphi = 52^\\circ 31'$, $\\lambda = 13^\\circ 23'$.\n\n[The figure is the graph of the equation of time $\\eta = T_{mean} - T_\\odot$: vertical axis in minutes; above, the months.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2021-s-q4-1.png",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Как мы знаем, в Беларуси никогда не бывает, чтобы истинный полдень совпал с 12.00 по белорусскому времени. А бывает ли подобная ситуация в Берлине (т. е. совпадает ли хотя бы иногда истинный полдень в Берлине с 12:00 по времени берлинского метро)? Если да, то в какие дни? Если нет, то почему? Координаты Берлина: $\\varphi = 52^\\circ 31'$, $\\lambda = 13^\\circ 23'$.\n\n[На рисунке: график уравнения времени $\\eta = T_{ср} - T_\\odot$.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2021-s-q4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "On 1 January 2019 the interplanetary mission \"New Horizons\" flew past the trans-Neptunian object 486 958 Arrokoth, being at this time at a distance of 43.4 au from the Sun. The velocity of the spacecraft relative to Arrokoth was 14.3 km/s. Describe the further fate of the spacecraft: will it stay on an orbit around the Sun or will it leave the Solar System for ever? Support the answer with calculations.\n[1 astronomical unit $1.496 \\cdot 10^{11}$ m; mass of the Sun $2.0 \\cdot 10^{30}$ kg; gravitational constant $6.67 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2 \\cdot \\text{kg}^{-2}$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "1 января 2019 года межпланетная миссия «Новые горизонты» пролетела мимо транснептунового объекта 486 958 Аррокот, находясь в это время на расстоянии 43,4 а. е. от Солнца. Скорость аппарата относительно Аррокота составляла 14,3 км/с. Опишите дальнейшую судьбу аппарата – останется он на орбите вокруг Солнца или покинет Солнечную систему навсегда? Ответ подкрепите расчетами.\n[1 астрономическая единица $1{,}496 \\cdot 10^{11}$ м; масса Солнца $2{,}0 \\cdot 10^{30}$ кг; постоянная всемирного тяготения $6{,}67 \\cdot 10^{-11}\\ \\text{Н} \\cdot \\text{м}^2 \\cdot \\text{кг}^{-2}$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "For three months already 4–5 planets can be seen with the naked eye in one night. Have you seen them? Answer the following questions:\n(a) Which two planets are visible this evening in the southern and south-western part of the sky?\n(b) Which planet culminates about midnight today?\n(c) Which planet is well visible in the east at 6 o'clock in the morning today?\n(d) Which of these four planets is the brightest, and which is the faintest?",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "Вот уже на протяжении трех месяцев за ночь можно увидеть невооруженным глазом 4–5 планет. А вы их видели? Ответьте на следующие вопросы:\nа) Какие две планеты видны сегодня вечером в южной и юго-западной части неба?\nб) Какая планета сегодня кульминирует около полуночи?\nв) Какая планета сегодня хорошо видна на востоке в 6 утра?\nг) Какая из этих четырех планет самая яркая, а какая – самая тусклая?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Before you is a beautiful night landscape taken by the photographer Carlos Fairbairn.\n(a) Which constellation occupies the greater part of the frame?\n(b) Do we see the rising or the setting of this constellation in the picture?\n(c) Determine the geographical latitude of the place where it was taken (with an error of plus or minus 10 degrees). Describe your method.\n\n[The photograph is not reproduced here (it is the work of Carlos Fairbairn). It is on page 2 of the official paper: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D0%B0%202020-2021%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F.pdf]",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "Перед вами прекрасный ночной пейзаж, снятый фотографом Карлосом Фейрберном.\nа) Какое созвездие занимает большую часть кадра?\nб) На снимке мы видим восход или заход этого созвездия?\nв) Определите географическую широту места съемки (с погрешностью плюс-минус 10 градусов). Опишите ваш метод.\n\n[Фотография здесь не воспроизводится (автор: Карлос Фейрберн). Она на странице 2 официального задания: https://belastro.org/files/school/%D0%A8%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D0%B0%202020-2021%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F.pdf]",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which of the statements given below are true and which are false? If a statement is true, one word is enough for the answer, but if it is false, be sure to explain why.\n(a) The North Star is the brightest in the night sky.\n(b) In Belarus the Sun rises faster in autumn than in winter (i.e. it crosses the line of the horizon faster).\n(c) In Tromsø ($69^\\circ 40'$ N, $18^\\circ 56'$ E) the Sun always rises later than in Minsk ($53^\\circ 55'$ N, $27^\\circ 33'$ E).\n(d) For the inhabitants of Belarus the full Moon at upper culmination shines higher in winter than in summer.\n(e) The star 10 Ursae Majoris is in the constellation Lynx.\n(f) Because of the precession of the axis of the Earth the point of the vernal equinox will pass approximately in the year 2160 into the constellation Aquarius, and instead of the sign of Aries it will begin to be denoted differently, by the sign of Aquarius.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Какие из изложенных ниже утверждений – истина, а какие – ложь? Если истина, то можно ограничиться одним словом в ответе, а если ложь – обязательно поясните, почему.\nа) Полярная звезда – самая яркая на ночном небе.\nб) Солнце в Беларуси осенью восходит быстрее, чем зимой (т. е. быстрее пересекает линию горизонта).\nв) Солнце в Тромсё ($69^\\circ 40'$ с. ш. $18^\\circ 56'$ в. д.) всегда восходит позже, чем в Минске ($53^\\circ 55'$ с. ш. $27^\\circ 33'$ в. д.).\nг) Полная Луна в верхней кульминации для жителей Беларуси зимой светит выше, чем летом.\nд) Звезда 10 Большой Медведицы находится в созвездии Рыси.\nе) Из-за прецессии земной оси точка весеннего равноденствия примерно в 2160 году перейдет в созвездие Водолея и вместо [знак Овна] начнет обозначаться по-другому: [знак Водолея].",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "On 1 October of this year an astronomer from Minsk wanted to admire the star Sirius. However, the astronomer did not wait for it to rise and accidentally fell asleep, since Sirius rose only at $02^h 54^m$. On which day will Sirius rise at a more convenient time, at $21^h 00^m$?\n[Period of the axial rotation of the Earth $23^h 56^m 04^s$.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "1 октября этого года минский астроном хотел полюбоваться звездой Сириус. Однако не дождался ее восхода и случайно уснул – ведь Сириус взошел только в $02^h 54^m$. В какой день Сириус взойдет в более удобное время – в $21^h 00^m$?\n[Период осевого вращения Земли $23^h 56^m 04^s$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Suppose that all the stars have the same luminosity and are distributed uniformly in space. By what factor will there be more stars of the 5th apparent magnitude than stars of the 3rd? Let us assume that the 3rd magnitude means the stars from $2.5^m$ to $3.5^m$, and the 5th magnitude from $4.5^m$ to $5.5^m$.",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Допустим, что все звезды имеют одинаковую светимость и распределены в пространстве равномерно. Во сколько раз звезд 5-й видимой звездной величины будет больше, чем звезд 3-й? Давайте допустим, что 3-я величина – это звезды от $2{,}5^m$ до $3{,}5^m$, а 5-я величина – от $4{,}5^m$ до $5{,}5^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Periodic oscillations of the radial velocity with an amplitude of $\\pm 1.82$ km/s have been discovered for the star WASP-18 in the constellation Phoenix (the radial velocity is the projection of the velocity vector on the line of sight; in fact it is the velocity of approach or recession). The mass of the star is 1.25 solar masses, and the period of the oscillations is 0.94 days. It is considered that these oscillations are caused by the presence of an exoplanet near the star.\n(a) Assuming that our line of sight lies in the plane of the orbit of the planet and taking the orbit to be circular, determine the mass of the exoplanet in masses of Jupiter.\n(b) To which type does this planet belong (choose a variant from the list): ice giant; hot Jupiter; super-Jupiter; water giant; planet covered with lava; super-Earth; Earth-like planet?\n[Gravitational constant $6.67 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2 \\cdot \\text{kg}^{-2}$; mass of the Sun $1.99 \\cdot 10^{30}$ kg; mass of Jupiter $1.90 \\cdot 10^{27}$ kg.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "У звезды WASP-18 из созведия Феникса обнаружены периодические колебания лучевой скорости (лучевая скорость – это проекция вектора скорости на луч зрения, фактически это скорость приближения или удаления) с амплитудой $\\pm 1{,}82$ км/с. Масса звезды составляет 1,25 солнечных масс, а период колебаний равен 0,94 суток. Считается, что эти колебания вызваны наличием у звезды экзопланеты.\nа) Допуская, что наш луч зрения лежит в плоскости орбиты планеты и принимая орбиту круговой, определите массу экзопланеты в массах Юпитера.\nб) К какому типу относится эта планета (выберите вариант из списка): ледяной гигант; горячий юпитер; супер-юпитер; водный гигант; планета, покрытая лавой; суперземля; землеподобная планета?\n[Постоянная всемирного тяготения $6{,}67 \\cdot 10^{-11}\\ \\text{Н} \\cdot \\text{м}^2 \\cdot \\text{кг}^{-2}$; масса Солнца $1{,}99 \\cdot 10^{30}$ кг; масса Юпитера $1{,}90 \\cdot 10^{27}$ кг.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Because of the bending of the rays of light in the atmosphere of the Earth the phenomenon of refraction is observed: all objects near the horizon are seen a little higher than their real positions. At the very horizon the refraction for an observer on the Earth is on average about $35'$. From this condition calculate what the radius of the orbit of the Moon would have to be for its disk during total lunar eclipses not to be reddish but to disappear completely in the shadow of the Earth. The angular diameter of the Sun for an observer on the Earth is $32'$; take all the orbits to be circular.\n[Mean radius of the Earth 6371 km; mean radius of the Moon 1737 km.]",
+     "paper_label": "School stage – theoretical round",
+     "problem_orig": "Из-за преломления лучей света в земной атмосфере наблюдается явление рефракции – все объекты вблизи горизонта наблюдаются немного выше их реальных положений. Возле самого горизонта рефракция для земного наблюдателя составляет в среднем около $35'$. Исходя из этого условия, рассчитайте, каким должен быть радиус орбиты Луны, чтобы во время полных лунных затмений ее диск был не красноватым, а полностью исчезал бы в земной тени. Угловой диаметр Солнца для земного наблюдателя равен $32'$, все орбиты считайте круговыми.\n[Средний радиус Земли 6371 км; средний радиус Луны 1737 км.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Before you is a so-called \"blank\" map of the circumpolar constellations: only the stars are plotted, with no labels at all. The cunning and mischievous author of the task has erased two bright stars on this map and, to confuse you still more, has added two bright stars that do not exist. Write in which constellations stars have been removed and in which they have been added.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2022-s-q1-1.png",
+     "paper_label": "School stage – practical round",
+     "problem_orig": "Перед вами так называемая “немая” карта околополярных созвездий – нанесены только звезды и никаких подписей. Хитрый и вредный автор задания стер две ярких звезды на этой карте, а чтобы вас запутать еще больше, добавил две ярких несуществующих звезды. Напишите, в каких созвездиях убрали звезды, а в каких – добавили.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/by1-2022-s-q1-1.png",
+     "orig_lang": "ru"
+    }
+   ]
+  }
+ ]
+}
