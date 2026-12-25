@@ -39,7 +39,7 @@
    "@type": "Dataset",
    "@id": "https://hipparchus.eisatopon.gr/#dataset",
    "name": "Hipparchus – World Astronomy & Astrophysics Olympiads Bank",
-   "description": "10860 astronomy and astrophysics olympiad problems from 57 competition series, 1991–2026, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Nepal (2019); Belgium (Flanders) (2008–2026); Netherlands (2023); Costa Rica (2021–2022); Japan (2023–2026); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Municipal (Moscow) (2012–2026); Russia Municipal (regions) (2019–2025); Russia School stage (Moscow) (2013–2026); Russia Invitational stage (Moscow) (2020–2026); Russia Struve (2022–2025); Russia Lomonosov Tournament (1991–2026); Russia St Petersburg (2012–2026); Russia St Petersburg 5-11 (2024–2025); Russia Moscow (2006–2026); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2026); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Bolivia (2012–2014); Brazil (2004–2026); Brazil Level 3 (2004–2026); Brazil Levels 1-2 (2004–2026); Belarus (2021–2025); Belarus Regional (2021–2025); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
+   "description": "10917 astronomy and astrophysics olympiad problems from 58 competition series, 1991–2026, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Nepal (2019); Belgium (Flanders) (2008–2026); Lithuania (2024–2026); Netherlands (2023); Costa Rica (2021–2022); Japan (2023–2026); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Municipal (Moscow) (2012–2026); Russia Municipal (regions) (2019–2025); Russia School stage (Moscow) (2013–2026); Russia Invitational stage (Moscow) (2020–2026); Russia Struve (2022–2025); Russia Lomonosov Tournament (1991–2026); Russia St Petersburg (2012–2026); Russia St Petersburg 5-11 (2024–2025); Russia Moscow (2006–2026); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2026); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Bolivia (2012–2014); Brazil (2004–2026); Brazil Level 3 (2004–2026); Brazil Levels 1-2 (2004–2026); Belarus (2021–2025); Belarus Regional (2021–2025); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
    "url": "https://hipparchus.eisatopon.gr/",
    "keywords": [
     "astronomy",
@@ -53,6 +53,7 @@
     "Sri Lanka Junior",
     "Nepal",
     "Belgium (Flanders)",
+    "Lithuania",
     "Netherlands",
     "Costa Rica",
     "Japan",
@@ -123,6 +124,7 @@
     "https://ipsl.lk/astronomy-olympiad/",
     "https://www.nepalastronomicalsociety.org/projects/olympiad/",
     "https://www.vvs.be/s/vlaamse-sterrenkunde-olympiade/voorbeelden",
+    "https://www.linesa.lt/astronomijos/",
     "https://sterrenkunde-olympiade.nl/",
     "https://www.tec.ac.cr/",
     "https://iaojapan.org/preparation/",
@@ -207,6 +209,12 @@
      "name": "Flemish Astronomy Olympiad (Vlaamse Sterrenkunde Olympiade, VSO), Belgium — first round",
      "encodingFormat": "application/json",
      "contentUrl": "https://hipparchus.eisatopon.gr/Belgium-vso-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Lithuanian Pupils' Astronomy Olympiad (Lietuvos mokinių astronomijos olimpiada, LAO) — selection round and final",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://hipparchus.eisatopon.gr/Lithuania-astronomy-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1252,7 +1260,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 // Local copies (python -m http.server) read the files next to the page; the published site reads the raw files.
 const BASE = /^(localhost|127\.)/.test(location.hostname) ? './' : 'https://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261225-neso';
+const DATA_VERSION = '20261225-lt';
 const FIRST = 1990, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -1278,6 +1286,7 @@ const REGION_OF = {
     olaa: 'americas',
     be: 'europe',
     nl: 'europe',
+    lt: 'europe',
     cr: 'americas',
     ruao: 'europe',
     tr: 'europe',
@@ -1327,6 +1336,7 @@ const COUNTRIES = [
     { key: 'lkj', name: 'Sri Lanka Junior', flag: '🇱🇰', file: 'SriLanka-sljao-problems.json', kind: 'years', full: 'Sri Lankan Junior Astronomy Olympiad (SLJAO), Institute of Physics, Sri Lanka — English text of the official bilingual papers' },
     { key: 'np', name: 'Nepal', flag: '🇳🇵', file: 'Nepal-nao-problems.json', kind: 'years', full: 'National Astronomy Olympiad of Nepal (NAO), Nepal Astronomical Society — Senior and Junior categories, official English papers' },
     { key: 'be', name: 'Belgium (Flanders)', flag: '🇧🇪', file: 'Belgium-vso-problems.json', kind: 'years', full: 'Flemish Astronomy Olympiad (Vlaamse Sterrenkunde Olympiade, VSO), first round — translated from the official Dutch papers' },
+    { key: 'lt', name: 'Lithuania', flag: '🇱🇹', file: 'Lithuania-astronomy-problems.json', kind: 'years', full: "Lithuanian Pupils' Astronomy Olympiad (Lietuvos mokinių astronomijos olimpiada, LAO), selection round and final, grades 5-12 — translated from the official Lithuanian papers" },
     { key: 'nl', name: 'Netherlands', flag: '🇳🇱', file: 'Netherlands-neso-problems.json', kind: 'years', full: 'Dutch Astronomy Olympiad (Nederlandse Sterrenkunde Olympiade, NeSO), preliminary round — translated from the official Dutch paper' },
     { key: 'cr', name: 'Costa Rica', flag: '🇨🇷', file: 'CostaRica-astronomy-problems.json', kind: 'years', full: 'Costa Rican Olympiad in Astronomy and Astronautics (OCAA), final — translated from the official Spanish papers' },
     { key: 'jp', name: 'Japan', flag: '🇯🇵', file: 'Japan-astronomy-problems.json', kind: 'years', full: 'Japan Astronomy Olympiad (JAO, 日本天文学オリンピック), preliminary round and final — translated from the official Japanese papers' },
@@ -2600,6 +2610,7 @@ const ORGANISERS = {
     baaoac: {comp: 'British Astronomy and Astrophysics Olympiad', org: 'the British Physics Olympiad (BPhO), which runs the British Astronomy and Astrophysics Olympiad', rights: 'BPhO', short: 'the BPhO'},
     lk: {comp: 'Sri Lankan Olympiad on Astronomy and Astrophysics', org: 'the Institute of Physics, Sri Lanka (IPSL, ipsl.lk), with the Arthur C. Clarke Institute for Modern Technologies in the early years', rights: 'IPSL', short: 'the Institute of Physics, Sri Lanka'},
     lkj: {comp: 'Sri Lankan Junior Astronomy Olympiad', org: 'the Institute of Physics, Sri Lanka (IPSL, ipsl.lk)', rights: 'IPSL', short: 'the Institute of Physics, Sri Lanka'},
+    lt: {comp: "Lithuanian Pupils' Astronomy Olympiad (Lietuvos mokinių astronomijos olimpiada)", org: 'the Lietuvos neformaliojo švietimo agentūra (LINEŠA, linesa.lt)', rights: 'Lietuvos mokinių astronomijos olimpiada', short: 'the olympiad or LINEŠA', lang: () => 'Lithuanian'},
     nl: {comp: 'Dutch Astronomy Olympiad (Nederlandse Sterrenkunde Olympiade, NeSO)', org: 'the Nederlandse Sterrenkunde Olympiade (sterrenkunde-olympiade.nl)', rights: 'Nederlandse Sterrenkunde Olympiade', short: 'the NeSO', lang: () => 'Dutch'},
     be: {comp: 'Flemish Astronomy Olympiad (Vlaamse Sterrenkunde Olympiade, VSO)', org: 'the Vlaamse Sterrenkunde Olympiade (Vereniging Voor Sterrenkunde, vvs.be)', rights: 'Vlaamse Sterrenkunde Olympiade', short: 'the VSO or the Vereniging Voor Sterrenkunde', lang: () => 'Dutch'},
     cr: {comp: 'Costa Rican Olympiad in Astronomy and Astronautics (OCAA)', org: 'the Olimpiada Costarricense de Astronomía y Astronáutica (Tecnológico de Costa Rica, tec.ac.cr)', rights: 'Olimpiada Costarricense de Astronomía y Astronáutica', short: 'the OCAA or the Tecnológico de Costa Rica', lang: () => 'Spanish'},
