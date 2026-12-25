@@ -1929,6 +1929,131 @@
      "paper_label": "Round 2 (multiple choice)"
     }
    ]
+  },
+  {
+   "year": 2027,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Ola is in Oslo, and observes Orion when it is highest in the sky, as shown in the figure. On the same night, Lisa in Cape Town observes Orion when it is highest in her sky. How does Orion look to Lisa compared to the figure?\n\n(A) Exactly the same\n(B) Rotated 180°\n(C) Mirrored about the vertical axis\n(D) Noticeably distorted, because some of Orion's stars are close enough to shift position when viewed from a different latitude\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2027-d1-q1-1.png",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Recently NASA launched a new space telescope! The Nancy Grace Roman Space Telescope, named after NASA's first chief astronomer. Compared to Hubble, they have the same primary mirror diameter $D = 2.4$ m, and have comparable angular resolution, but Roman covers ~100 times more of the sky in each exposure. Which observing programme is particularly suited for this design?\n\n(A) Resolving the surface of nearby stars.\n(B) Imaging the supermassive black hole at the center of the Milky Way, Sagittarius A*.\n(C) Producing an image of the whole sky in a single exposure.\n(D) Measuring the shapes and brightnesses of several hundred million galaxies to study cosmology.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "A space probe with mass $m \\ll M_\\odot$ is in a circular orbit around the Sun at a distance $r$ from the centre of the Sun. Its orbital velocity is $v_{orb} = \\sqrt{\\frac{GM_\\odot}{r}}$.\n\nWe want to get rid of the space probe. There are two options:\nOption 1: Accelerate opposite to its direction of motion until its orbital velocity is completely cancelled, allowing it to fall directly toward the Sun.\nOption 2: Accelerate in its direction of motion until it reaches escape velocity $v_{esc} = \\sqrt{\\frac{2GM_\\odot}{r}}$.\n\nWhich option requires less $\\Delta v$? ($\\Delta v$ measures how much a spacecraft can change its velocity using its remaining fuel)\n\n(A) Option 1 requires less $\\Delta v$.\n(B) Option 2 requires less $\\Delta v$.\n(C) Too little information to deduce which option is best\n(D) Both options use the same amount of $\\Delta v$.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "The stars Sarvvis (marked $\\delta$ in the picture below) and Áldu (marked $\\epsilon$ in the picture below) are in the constellation Perseus, and their names which they were officially given in 2025 originate from the indigenous Sami languages. Sarvvis has apparent magnitude of 3.01, while Áldu has apparent magnitude of 2.88. Which of the stars is brighter and by how much?\n\n(A) Áldu is 0.13 times brighter than Sarvvis\n(B) Sarvvis is 0.13 times brighter than Áldu\n(C) Áldu is 1.13 times brighter than Sarvvis\n(D) Sarvvis is 1.13 times brighter than Áldu\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2027-d1-q4-1.png",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The 2026 Nobel Prize in physics was awarded to the Belgian-American researcher Francis Halzen \"for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin\". Which of the following processes does **NOT** produce neutrinos that have been registered by IceCube or other underground neutrino detectors?\n\n(A) Nuclear reactions in the center of the sun\n(B) A supernova explosion in a nearby galaxy\n(C) An asteroid impact on the surface of the moon\n(D) Particle production and decay when accelerated particles interact with surrounding material around a supermassive black hole in a galaxy nucleus several billion light years away\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2027-d1-q5-1.png",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Which stars form the Summer Triangle?\n\n(A) Deneb ($\\alpha$ Cygni), Altair ($\\alpha$ Aquilae) and Vega ($\\alpha$ Lyrae)\n(B) Sirius ($\\alpha$ Canis Majoris), Betelgeuse ($\\alpha$ Orionis) and Procyon ($\\alpha$ Canis Minoris)\n(C) Arcturus ($\\alpha$ Bootis), Spica ($\\alpha$ Virginis) and Denebola ($\\beta$ Leonis)\n(D) Arcturus ($\\alpha$ Bootis), Cor Caroli ($\\alpha$ Canum Venaticorum) and Denebola ($\\beta$ Leonis)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2027-d1-q6-1.png",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Which of the following sets of observations or measurements provide the strongest support for the Big Bang theory?\n\n(A) The dating of the oldest fossils on Earth and the oldest rocks on the moon\n(B) The existence of black holes and dark matter\n(C) Observations showing that the distribution of galaxies in the universe is homogeneous on the largest scales and that our location in the universe is not special (a.k.a. the \"Copernican principle\")\n(D) Observations of the cosmic microwave background radiation and of how the recession velocities of distant galaxies increase with their distance.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "One of the most important discoveries from the James Webb Space Telescope is the objects called Little Red Dots (LRDs). In the proposed \"black hole star\" model for LRDs, the radiation detected by JWST is emitted from the surface of a thick, opaque hydrogen envelope surrounding a supermassive black hole, as shown in the figure. Assume that the black hole star model is correct and that the visible surface of an LRD called \"The Cliff\" is analogous to the visible surface of a star. Its spectrum measured by JWST shows an observed maximum flux density peak at a wavelength of $\\lambda_{max,obs} = 3320$ nm, and its redshift is $z = 3.548$. What is the surface temperature of \"The Cliff\", when taking into account that the expansion of the universe has stretched the observed wavelength by a factor $(1 + z)$ relative to the emitted wavelength?\n\nImage credit: MPIA/HdA/T. Müller/A. de Graaff\n\n(A) 3470 K\n(B) 3970 K\n(C) 4520 K\n(D) 7260 K\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2027-d1-q8-1.png",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "The \"black hole star\" candidate called \"The Cliff\" derives its name from a sharp discontinuity in its spectrum at an emitted wavelength $\\lambda_{em} = 365$ nm. It appears that some light is \"missing\" at the shorter (bluer) wavelengths below this discontinuity. What can be the cause of this discontinuity?\n\n(A) The blue light at shorter wavelengths is redshifted into longer wavelengths by the rotation of the \"black hole star\".\n(B) The blue light at shorter wavelengths is redshifted into longer wavelengths by the gravitational redshift (since the photons are losing energy while escaping the gravity field of the \"black hole star\").\n(C) Photons at wavelengths below the discontinuity can be absorbed by neutral hydrogen atoms as they become ionized from an excited energy level with $n = 2$.\n(D) The blue light is absorbed by dust around the black hole.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Far-UV radiation with wavelength $\\lambda_{em} < 91.2$ nm (also known as UV-C radiation) has enough energy to ionize a hydrogen atom from its ground state. Intergalactic hydrogen (i.e., hydrogen outside of galaxies) is fully ionized in the present-day universe. Hot, young luminous stars are thought to be the primary source of UV-C radiation in the universe. Which one of the following statements is completely true?\n\n(A) We can never hope to observe the ionizing UV-C radiation directly, since we do not have any instruments which are sensitive to such radiation.\n(B) We can observe ionizing UV-C radiation from the most nearby hot stars in our own galaxy using both ground-based telescopes and space telescopes.\n(C) Ground-based telescopes cannot measure any radiation which was emitted as ionizing UV-C radiation from hot stars, since the Earth's atmosphere acts as a shield that absorbs ionizing radiation before it reaches the ground.\n(D) Ground-based telescopes can observe radiation which was emitted as ionizing UV-C radiation from hot stars in other galaxies, but only if they are so far away that the expansion of space has stretched its wavelength sufficiently to convert the UV-C radiation into visible light by the time it reaches the Earth.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "A friend shows you a gold ring and asks if you know how the gold was made. Which of the following would be the most correct answer?\n\n(A) By fusion reactions inside a star similar to the sun.\n(B) In a collision between two black holes.\n(C) By fusion reactions during the first few minutes after the Big Bang.\n(D) In a collision between two neutron stars.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Meteor showers are meteoroids hitting the atmosphere from a seemingly fixed position (radiant point) on particular dates of the year with normally 1-2 nights of maximum intensity (peak nights) of the shower. The meteoroids all follow an orbit around the sun that Earth encounters at a specific date or dates. They also often follow the orbit of a known returning (short-period) comet or asteroid as they are debris released from the comet on its orbit through the Solar System. The Orionids in October and the Eta Aquarids in April/May have their radiant point in Orion and Aquarius, respectively. We can say they are probably from the same comet because:\n\n(A) They have peak nights 6 months apart.\n(B) They have the same speed when hitting the Earth's atmosphere (65 km/s)\n(C) The comet has nearly collided with Jupiter and has been split up by the tidal forces near Jupiter some time in the past.\n(D) Our moon moves the meteors in the direction towards the Earth at every full phase in April and October.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "FramSat-1 is a small satellite designed and built by students at NTNU. It was launched from Andøya Spaceport on September 5th, 2026 into a sun-synchronous orbit. A sun-synchronous orbit is a near-polar orbit where the satellite passes over any given point on the Earth's surface at the exact same local mean solar time every day. How fast does the orbital plane of FramSat-1 rotate (precess)?\n\n(A) about 1 degree per hour.\n(B) about 1 degree per day.\n(C) about 1 degree per month.\n(D) about 1 degree per year.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "Four students are each asked to make their argument for how the relative abundances of different elements support the Big Bang theory. Which of these explanations is most correct?\n\n(A) In the beginning the universe was filled with all types of elements, but most of the heavier elements were broken down due to the high density and temperature in the first 3 minutes, which explains why the normal matter in the universe consists of 99% hydrogen and helium today.\n(B) Different isotopes of hydrogen nuclei were first formed from free protons and neutrons. Helium and (tiny amounts of) lithium and beryllium nuclei were subsequently formed until the universe became too cold for nuclear fusion after 20 minutes. Theoretically predicted abundances of these light elements are consistent with what we observe in pristine gas clouds which have never formed stars.\n(C) Hydrogen was formed first, then all the other elements. All the different elements were formed during the first 380.000 years, with the relative abundances that we find on Earth today.\n(D) All the elements that exist today were formed at the same time, but it's easier to form hydrogen than helium and easier to form helium than other elements, which explains why the normal matter in the universe consists of 99% hydrogen and helium today.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "The lowest measured mass of a white dwarf star which is not in a binary star system is $M = 0.3M_\\odot$. What is the reason for this limit?\n\n(A) White dwarf stars below this limit are too faint to be detected with current telescopes.\n(B) All collapsing gas clouds with masses $M < 0.3M_\\odot$ become brown dwarfs rather than stars, as they are not massive enough for hydrogen fusion to occur in their cores.\n(C) Stars with $M < 0.3M_\\odot$ have already become cold black dwarfs rather than hot white dwarfs.\n(D) The universe is not old enough to form less massive white dwarf stars, as it takes >13.8 billion years for these single stars to evolve to the white dwarf stage.",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "For an experiment to succeed, you need a view of the sun for 24 hours straight. Starting at sunrise and flying due west at 500 km/h on March 21st, what is the lowest Northern latitude at which such an experiment may be possible?\n\n(A) 53 degrees north\n(B) 32 degrees north\n(C) 58 degrees north\n(D) 76 degrees north",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "Pluto has five orbiting natural satellites, of which the largest is Charon, with an orbital radius of about 19,600 km. You want to observe Charon in the short visible band ($\\lambda_{obs} = 380$ nm). What diameter would your primary mirror need to be for Pluto and Charon to appear as separate objects given ideal observing conditions and circular orbits (adopting the mean orbital radius for Pluto of 39.5 AU)?\n\n(A) 2.4 m (Size of primary mirror of Hubble)\n(B) 0.14 m (Size of some pro level wildlife camera lenses)\n(C) 0.37 m (size of larger hobby telescopes)\n(D) $4.1 \\cdot 10^3$ m (larger than any telescope)",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "As a practical joke, mischievous space aliens decide to give Mars a circular orbit instead of its current elliptical one. They decide to make the new orbital radius the same as Mars' old semi-major axis ($a = 1.52$ AU). What is the new orbital velocity of Mars?\n\n(A) 29.3 km/s\n(B) 7.8 km/s\n(C) 220 km/s\n(D) 24.2 km/s",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "Transit photometry is a method of detecting planets orbiting around another star by measuring the periodic dip in a star's brightness, as seen in the figure below.\n\n(The figure shows how an object transits a star along with a brightness curve. The large sphere represents the star. Two smaller spheres represent two epochs of an object's movement around the star. Credits: Transit photometry, PhysicsFeed (2020).)\n\nWhat information about the star system can we infer if this method indeed shows a periodic dip?\n\n(A) Whether or not the planet emits any light\n(B) The gravitational effects of other nearby stars\n(C) The amount of gas left in the star system after its formation, and how much has not yet coalesced.\n(D) The normal vector of the plane of the planet's orbit is (close to) orthogonal to our line of sight\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/norway12-2027-d1-q19-1.png",
+     "paper_label": "Round 1 (multiple choice)"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "To stay in a circular orbit, an object needs a constant force pulling towards the centre. In the Earth-Moon system, the Earth's gravitational pull provides this force. Given that the moon's mean distance from the earth is $3.85 \\cdot 10^5$ km, what is the acceleration caused by the earth on the moon?\n\n(A) $2.7 \\cdot 10^{-3}$ m/s$^2$\n(B) 1017 m/s$^2$\n(C) 3.7 m/s$^2$\n(D) 273 m/s$^2$",
+     "paper_label": "Round 1 (multiple choice)"
+    }
+   ]
   }
  ]
 }
