@@ -1,0 +1,995 @@
+{
+ "competition": "All-Russian Olympiad of Schoolchildren in Astronomy — municipal (district) stage in the regions of Russia, grades 5–11",
+ "years": [
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "You are given 3 hours to write the district round. Which planets can light from the Sun, emitted at the moment when the round began, reach in this time? Light propagates at a speed of about 300 000 km/s.",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "На написание районного тура Вам дано 3 часа. До каких планет за это время может дойти свет от Солнца, испущенный в момент начала тура? Свет распространяется со скоростью около 300 000 км/с.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "The rising Moon in the first-quarter phase is in the constellation Taurus. In which season of the year and at what time of day can this phenomenon be observed?",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "Восходящая Луна в фазе первой четверти находится в созвездии Тельца. В какой сезон года и в какое время суток можно наблюдать это явление?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Match the objects in the lower row of the table with the objects in the upper row. Explain your choice and write what these objects are.\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Geminids} & \\text{Perseids} & \\text{Aquariids} & \\text{Leonids} \\\\ \\hline \\text{Aquarius} & \\text{Leo} & \\text{Gemini} & \\text{Perseus} \\\\ \\hline \\end{array}$$",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "Сопоставьте объекты из нижней строки таблицы объектам из верхней строки. Объясните свой выбор и напишите, что это за объекты.\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Геминиды} & \\text{Персеиды} & \\text{Аквариды} & \\text{Леониды} \\\\ \\hline \\text{Водолей} & \\text{Лев} & \\text{Близнецы} & \\text{Персей} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "On 20 November 2004 the Swift orbital observatory, intended for the study of cosmic gamma-ray bursts, was launched. On which day of the week did the launch take place?\n\n[Editorial note, not printed in this question: the paper is dated 20 November 2019.]",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "20 ноября 2004 года запущена орбитальная обсерватория Swift, предназначенная для исследования космических гамма-всплесков. В какой день недели произошел запуск?\n\n[Примечание редакции, в условии отсутствует: работа датирована 20 ноября 2019 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "Edwin Hubble, born exactly 130 years ago, discovered that other galaxies are receding from ours with a speed proportional to their distance, $v = H \\cdot r$, where $v$ is the recession speed, $r$ is the distance to the galaxy, and $H$ is a quantity called the \"Hubble constant\", equal to $H = 70$ km/s/Mpc (Mpc are megaparsecs). The corresponding statement is called Hubble's law.\nSuppose that Hubble's law holds at any distances, including very large ones. Estimate the distance at which galaxies receding from our Galaxy with the speed of light must be located.",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "Родившийся ровно 130 лет назад Эдвин Хаббл обнаружил, что другие галактики удаляются от нашей со скоростью, пропорциональной расстоянию до них, $v = H \\cdot r$, где $v$ — скорость удаления, $r$ — расстояние до галактики, $H$ — величина, называемая «постоянной Хаббла» и равная $H = 70$ км/с/Мпк (Мпк — это мегапарсеки). Соответствующее утверждение называется законом Хаббла.\nПредположим, что закон Хаббла выполняется на любых расстояниях, в том числе и очень больших. Оцените расстояние, на котором должны находиться галактики, удаляющиеся от нашей Галактики со скоростью света.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "A Martian and an Earthling each live by their local mean solar time, using for this purpose clocks with an ordinary dial, but running at a rate corresponding to the length of the solar day on the given planet. How often will the readings of the Martian's and the Earthling's clocks coincide? Take the length of the sol (the Martian solar day) to be 24 hours 40 minutes (terrestrial).",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Марсианин и землянин живут по местному среднему солнечному времени каждый, используя для этого часы с обычным циферблатом, но идущие со скоростью, соответствующей продолжительности солнечных суток на данной планете. Как часто показания часов марсианина и землянина будут совпадать? Продолжительность сола (марсианских солнечных суток) считать равной 24 часам 40 минутам (земным).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "Two neutron stars revolve around their common centre of mass with a period equal to 3 years. The mass of one star is 1 solar mass; the distance between the stars is constant and is 3 AU. Determine the mass of the second neutron star.",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Две нейтронные звезды обращаются вокруг общего центра масс с периодом, равным 3 годам. Масса одной звезды составляет 1 массу Солнца, расстояние между звездами постоянно и составляет 3 а.е. Определите массу второй нейтронной звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "The apparent dimensions of the spiral galaxy NGC 6744 are $20' \\times 12'$. Assuming that the disc of the galaxy is perfectly round, determine the angle between the line of sight and the plane of the disc of the galaxy.",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Видимые размеры спиральной галактики NGC 6744 составляют $20' \\times 12'$. Предполагая, что диск галактики идеально круглый, определите угол между лучом зрения и плоскостью диска галактики.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "The star $\\delta$ Piscium has the coordinates $\\alpha = 0^h50^m$, $\\delta = 7^\\circ35'$. The star $\\varphi$ Aquarii is located $1^h36^m$ farther west and $13^\\circ34'$ farther south. Determine the coordinates of $\\varphi$ Aquarii.",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Звезда $\\delta$ Рыб имеет координаты $\\alpha = 0^h50^m$, $\\delta = 7^\\circ35'$. Звезда $\\varphi$ Водолея находится на $1^h36^m$ западнее и на $13^\\circ34'$ южнее. Определите координаты $\\varphi$ Водолея.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "On 20 November 1889 the astronomer Edwin Hubble was born in the USA; he discovered the existence of other galaxies and found the expansion of the Universe from observations (Hubble's law). On which day of the week was he born?\n\n[Editorial note, not printed in this question: the paper is dated 20 November 2019.]",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "20 ноября 1889 г. в США родился астроном Эдвин Хаббл, открывший существование других галактик и наблюдательно обнаруживший расширение Вселенной (закон Хаббла). В какой день недели он родился?\n\n[Примечание редакции, в условии отсутствует: работа датирована 20 ноября 2019 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "The Solar System object (229762) Gǃkúnǁʼhòmdímà revolves around the Sun with a period of about 620 years, and its minimum distance from the Sun is 38 AU. Estimate by what factor the maximum and minimum apparent angular diameters of the object differ for an observer on Earth.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Объект Солнечной системы (229762) Гкъкунлъ’хомдима обращается вокруг Солнца с периодом около 620 лет, а минимальное расстояние от него до Солнца составляет 38 а.е. Оцените, во сколько раз для земного наблюдателя отличаются максимальный и минимальный видимый угловой диаметр объекта.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "In a planetary system three planets move around a star in circular orbits lying in one plane, in one and the same direction, with orbital periods of 1.0, 1.1 and 2.0 years. At a certain moment a parade of planets occurred (the three planets turned out to be on one straight line on one side of the star). After what interval of time will the parade of planets be repeated?",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "В планетной системе по круговым орбитам, лежащим в одной плоскости, в одном и том же направлении вокруг звезды движутся три планеты с периодами обращения 1.0, 1.1 и 2.0 года. В некоторый момент произошел парад планет (три планеты оказались на одной прямой по одну сторону от звезды). Через какой промежуток времени парад планет повторится?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "Kemble's Cascade is an asterism in the constellation Camelopardalis. It is a chain of stars arranged in an almost straight line with a length of 5 lunar diameters. Estimate the linear distance between the outermost stars of the chain, if one of them is at a distance of 7 kpc from the Earth, and the other at 5 kpc.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Каскад Кембла — астеризм в созвездии Жираф. Он представляет цепочку звезд, выстроившихся в почти прямую линию длиной в 5 диаметров Луны. Оцените линейное расстояние между крайними звездами цепочки, если одна из них находится на расстоянии 7 кпк от Земли, а другая — 5 кпк.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The OSIRIS-REx spacecraft is at present studying the near-Earth asteroid Bennu, orbiting the asteroid at a mean height of 1.5 km above its surface. The mean diameter of the asteroid is $5.6 \\cdot 10^{2}$ metres, and its mass is $1.4 \\cdot 10^{11}$ kg. Determine the orbital period of the spacecraft.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Аппарат OSIRIS-REx в данный момент исследует околоземный астероид Бенну, обращаясь вокруг астероида на средней высоте 1.5 км над его поверхностью. Средний диаметр астероида составляет $5.6 \\cdot 10^{2}$ метров, а его масса — $1.4 \\cdot 10^{11}$ кг. Определите период обращения аппарата.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "The apparent magnitude of Procyon outside the Earth's atmosphere is $0^m.40$. Find the apparent magnitude of Procyon at the moment of upper culmination for an observer in Petersburg, if it is known that the declination of Procyon is $\\delta = +5^\\circ$, and that the change $\\Delta m$ of the magnitude of an object due to absorption in the atmosphere depends on the zenith distance $z$ as $\\Delta m = 0^m.2/\\cos z$.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Видимая звездная величина Проциона за пределами земной атмосферы составляет $0^m.40$. Найдите видимую звездную величину Проциона в момент верхней кульминации для наблюдателя в Петербурге, если известно, что склонение Проциона $\\delta = +5^\\circ$, а изменение звездной величины объекта из-за поглощения в атмосфере $\\Delta m$ зависит от зенитного расстояния $z$ как $\\Delta m = 0^m.2/\\cos z$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "The blazar 6C 001403+811827 is at present considered to be the brightest known active galactic nucleus. Its luminosity is about $1.2 \\cdot 10^{41}$ W. At what distance from the Earth must it be located for the Earth to receive from it as much energy per unit time as from the Sun? The solar constant (the total power of the solar radiation passing through a unit area oriented perpendicular to the flux at a distance of 1 AU from the Sun outside the Earth's atmosphere) is 1.4 kW/m$^2$.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Блазар 6C 001403+811827 на данный момент считается самым ярким известным активным ядром галактики. Его светимость составляет около $1.2 \\cdot 10^{41}$ Вт. На каком расстоянии от Земли он должен находиться, чтобы Земля получала от него в единицу времени столько же энергии, сколько от Солнца? Солнечная постоянная (суммарная мощность солнечного излучения, проходящего через единичную площадку, ориентированную перпендикулярно потоку, на расстоянии 1 а.е. от Солнца вне земной атмосферы) составляет 1.4 кВт/м$^2$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "It is known that aurorae arise when fast-moving particles of the solar wind collide with atoms in the Earth's atmosphere. Atoms of which of the listed chemical elements – oxygen, nitrogen, iron, uranium – are \"responsible\" for the appearance of aurorae? Why?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Известно, что полярные сияния возникают при столкновении быстро движущихся частиц солнечного ветра с атомами в земной атмосфере. Атомы каких из перечисленных химических элементов — кислород, азот, железо, уран — «ответственны» за возникновение полярных сияний? Почему?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "A spherical asteroid 22 m in diameter, in a circular orbit with a radius of 1.3 AU, rotates about its axis with a period equal to 16 seconds. By what factor does the speed of the points on its equator relative to its centre differ from the speed of its motion along the orbit?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Сферический астероид диаметром 22 м на круговой орбите радиусом 1.3 а.е. вращается вокруг своей оси с периодом, равным 16 секундам. Во сколько раз скорость движения точек на его экваторе относительно центра отличается от скорости его движения по орбите?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "The radius of Pluto is $1.2 \\cdot 10^{3}$ km. Estimate the maximum distance at which objects on the surface of Pluto can be seen by an observer located on the top of the highest mountain of Pluto – Wright Mons, whose height is 4 km.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Радиус Плутона равен $1.2 \\cdot 10^{3}$ км. Оцените максимальное расстояние, на котором объекты, находящиеся на поверхности Плутона, сможет увидеть наблюдатель, расположившийся на вершине самой высокой горы Плутона — горы Райт, высота которой равна 4 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Astronomers living in the planetary system of another star, while observing the Sun, discovered Jupiter from the change in the apparent magnitude of the Sun during the transit of Jupiter across the disc of the Sun. Estimate the change in the apparent magnitude of the Sun that they recorded, if it is known that the mean densities of Jupiter and the Sun are approximately the same, and their masses differ by a factor of $10^3$.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Астрономы, живущие в планетной системе другой звезды, наблюдая Солнце, открыли Юпитер по изменению видимой звездной величины Солнца при прохождении Юпитера по диску Солнца. Оцените зарегистрированное ими изменение видимой звездной величины Солнца, если известно, что средние плотности Юпитера и Солнца примерно одинаковы, а массы отличаются в $10^3$ раз.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "The novice astronomer Vasya drew a table in a notebook, giving examples of such astronomical concepts as a constellation, a nebula, a galaxy and a star cluster. Unfortunately, on a Petersburg autumn day Vasya was caught in the rain and the notebook was hopelessly spoiled: the names of the astronomical concepts can no longer be made out. The examples of the objects themselves are: the Andromeda Nebula, the Orion Nebula, Volans (the Flying Fish), the Hyades. Help Vasya and determine for each object which astronomical concept it illustrates.",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "Начинающий астроном Вася начертил в тетради таблицу, в которой привел примеры таких астрономических понятий как созвездие, туманность, галактика, звездное скопление. К сожалению, в петербургский осенний день Вася попал под дождь и тетрадь оказалась безнадежно испорчена: названия астрономических понятий больше не разобрать. Сами же примеры объектов такие: Туманность Андромеды, Туманность Ориона, Летучая Рыба, Гиады. Помогите Васе и определите для каждого объекта, какое астрономическое понятие он иллюстрирует.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "On 9 November 1921 the award of the Nobel Prize in Physics to Albert Einstein was announced. On which day of the week did this happen?\n\n[Editorial note, not printed in this question: the paper is dated 13 November 2021.]",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "9 ноября 1921 года было объявлено о присуждении Нобелевской премии по физике Альберту Эйнштейну. В какой день недели это произошло?\n\n[Примечание редакции, в условии отсутствует: работа датирована 13 ноября 2021 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "On 3 November the Moon passed near the star Spica. In approximately what phase was the Moon?",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "3 ноября Луна прошла рядом со звездой Спика. В какой примерно фазе была Луна?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "It is known that light travels from the Sun to the Earth in approximately 500 seconds. How many times smaller than the speed of light is the speed of the Earth's motion along its orbit around the Sun?",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "Известно, что свет идет от Солнца до Земли примерно 500 секунд. Во сколько раз скорость движения Земли по орбите вокруг Солнца меньше скорости света?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "The only high-resolution pictures of the moons of Uranus (for example, of Titania or Miranda) existing at present were obtained in 1986 by the equipment of the spacecraft Voyager 2. They show the southern hemispheres of these moons. Why did Voyager 2 not send photographs of the northern hemispheres of these moons?",
+     "paper_label": "St Petersburg, municipal stage (grades 5–7)",
+     "problem_orig": "Единственные на данный момент снимки высокого разрешения спутников Урана (например, Титании или Миранды) получены в 1986 году аппаратурой АМС Вояджер 2. На них изображены южные полушария этих спутников. Почему Вояджер 2 не прислал фото северных полушарий этих спутников?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "Determine the distance between Neptune and the Kuiper belt object 2003 QX$_{113}$ (the radius of its circular orbit is 50 AU) when the latter is in western quadrature with respect to Neptune.",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Определите расстояние между Нептуном и объектом пояса Койпера 2003 QX$_{113}$ (радиус круговой орбиты 50 а.е.), когда последний находится в западной квадратуре по отношению к Нептуну.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "The novice astronomer Vasya read that the star Algol contains a close binary star system. One of the stars of the system has a larger radius and a red colour, the second a smaller radius and a blue colour. Vasya decided that the first, larger component must have a higher surface temperature than the second. Did Vasya draw the right conclusion?",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Начинающий астроном Вася прочитал, что звезда Алголь содержит тесную двойную звездную систему. Одна из звёзд системы имеет больший радиус и красный цвет, вторая — меньший радиус и голубой цвет. Вася решил, что первый более крупный компонент должен иметь большую температуру поверхности, чем второй. Правильный ли вывод сделал Вася?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "The mass of the dwarf planet Ceres is estimated to be $9.4 \\cdot 10^{20}$ kg. What percentage of the mass of the asteroid belt is the mass of Ceres, if it is known that the asteroid belt has a mass of 4% of the mass of the Moon? The radius of the Moon is approximately 1740 km, its mean density is 3.3 g/cm$^3$.",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Масса карликовой планеты Цереры по оценкам равна $9.4 \\cdot 10^{20}$ кг. Сколько процентов от массы пояса астероидов составляет масса Цереры, если известно, что пояс астероидов составляет по массе 4% массы Луны? Радиус Луны равен приблизительно 1740 км, средняя плотность 3.3 г/см$^3$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "The Arietids meteor shower was discovered at the end of May 1947 at the English radio observatory Jodrell Bank. As measurements showed, the intensity of the Arietids is not inferior to the intensity of the Perseids meteor shower. For what reason was this meteor shower discovered so recently, and precisely at such an observatory?",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Метеорный поток Ариетиды был открыт в конце мая 1947 года в английской радиообсерватории Джодрел-Бэнк. Как показали измерения, интенсивность Ариетид не уступает интенсивности метеорного потока Персеиды. По какой причине данный метеорный поток был открыт столь недавно и именно в такой обсерватории?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "Saturn's moon Titan revolves around Saturn in a circular orbit with a radius of 1.2 million km. Find the radius of the orbit of another moon of Saturn, Hyperion, if it is known that in one and the same time Titan makes exactly 4 revolutions around Saturn, and Hyperion exactly 3.",
+     "paper_label": "St Petersburg, municipal stage (grades 8–9)",
+     "problem_orig": "Спутник Сатурна Титан обращается вокруг Сатурна по круговой орбите с радиусом 1.2 млн. км. Найдите радиус орбиты другого спутника Сатурна, Гипериона, если известно, что за одно и то же время Титан делает ровно 4 оборота вокруг Сатурна, а Гиперион — ровно 3.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "The star HIP48752 is at the south celestial pole at a distance of 800 light-years from the Sun. The star HIP9827 has the declination $\\delta = 0^\\circ$ and is located at a distance of 600 light-years from the Sun. How much time does light take to travel from the first star to the second?",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Звезда HIP48752 находится в южном полюсе Мира на расстоянии 800 световых лет от Солнца. Звезда HIP9827 имеет склонение $\\delta = 0^\\circ$ и расположена на расстоянии 600 световых лет от Солнца. Сколько времени идет свет от первой звезды до второй?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "The mass of our Galaxy is about $10^{12}$ solar masses. Estimate the period with which its satellite – another galaxy, the Small Magellanic Cloud – revolves around the Galaxy, if it is known that the distance between the galaxies is about 60 kpc.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Масса нашей Галактики составляет около $10^{12}$ масс Солнца. Оцените период, с которым обращается вокруг Галактики ее спутник — другая галактика Малое Магелланово Облако, если известно, что расстояние между галактиками около 60 кпк.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The volcano Olympus Mons on the surface of Mars resembles a cone with a base diameter of 600 km placed on a cylinder 7 km high. The total height of the volcano is 22.5 km relative to the Martian surface. How distant an object on the surface of Mars can be seen from the top of Olympus Mons? Take the radius of Mars to be 3400 km.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Вулкан Олимп на поверхности Марса похож на конус с диаметром основания 600 км, положенный на цилиндр высотой 7 км. Общая высота вулкана составляет 22.5 км относительно марсианской поверхности. Насколько далекий объект на поверхности Марса можно увидеть с вершины Олимпа? Радиус Марса считать равным 3400 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "Estimate the limiting angular resolution that can be achieved in radio observations from the surface of the Earth at a wavelength of 21 cm.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Оцените предельное угловое разрешение, которое может быть достигнуто при радионаблюдениях с поверхности Земли на длине волны 21 см.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "The star FG Sagittae had a temperature of 22000 K in 1955 and of 5000 K in 1991. Assuming that the absolute magnitude of the star was constant and equal to $-5^m$, estimate the mean speed of expansion of the star's atmosphere in kilometres per second.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Звезда FG Стрелы в 1955 году имела температуру 22000 К, а в 1991 году — 5000 К. Считая, что абсолютная звездная величина звезды была постоянна и равна $-5^m$, оцените среднюю скорость расширения атмосферы звезды в километрах в секунду.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "An asteroid located in the Main Belt revolves around the Sun in a practically circular orbit in the same direction as the major planets of the Solar System. Today the asteroid will occult a star of the constellation Aries; the occultation is visible in the Northern hemisphere. In what direction in the sky will the asteroid be moving during the occultation? Explain your answer.\n\n[Editorial note, not printed in this question: the paper is dated 13 November 2021.]",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Астероид, находящийся в Главном поясе, обращается вокруг Солнца по практически круговой орбите в том же направлении, что и большие планеты Солнечной системы. Сегодня произойдёт покрытие астероидом звезды созвездия Овна, видимое в Северном полушарии. В каком направлении на небе будет двигаться астероид во время покрытия? Поясните свой ответ.\n\n[Примечание редакции, в условии отсутствует: работа датирована 13 ноября 2021 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "Two neutron stars revolve around their common centre of mass in circular orbits with a period of 2.5 hours. The masses of the stars are the same and equal to 1.3 solar masses. Find the distance between the stars.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Две нейтронные звезды вращаются вокруг общего центра масс по круговым орбитам с периодом 2.5 часа. Массы звезд одинаковы и равны 1.3 масс Солнца. Найдите расстояние между звездами.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "The galaxy M 61, similar to ours, has an angular diameter in the sky of $10'$ and is seen face-on in the sky. Estimate its apparent magnitude, if it is known that its absolute magnitude is $-21^m$.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Галактика M 61, похожая на нашу, имеет угловой диаметр на небе $10'$ и видна на небе плашмя. Оцените ее видимую звездную величину, если известно, что ее абсолютная звездная величина равна $-21^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "Titania, a moon of Uranus, moves around it in a circular orbit at a distance of 436 thousand km. Is it possible to observe \"lunar\" eclipses of Titania from the \"surface\" of Uranus? Does the answer depend on the season on Uranus?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Титания, спутник Урана, движется по круговой орбите вокруг него на расстоянии 436 тыс. км. Можно ли наблюдать «лунные» затмения Титании, находясь на «поверхности» Урана? Зависит ли ответ от времени года на Уране?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Jupiter is a bright radio source. It radiates at a frequency of 18 MHz, and it is known that the radiation is produced by electrons in the magnetic field of Jupiter. Estimate the magnetic induction of this field.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Юпитер является ярким радиоисточником. Он излучает на частоте 18 МГц, причем известно, что излучение порождается электронами, находящимися в магнитном поле Юпитера. Оцените величину индукции этого магнитного поля.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "A foreign pen friend of the novice Petersburg astronomer Vasya told in the latest letter about the stars of the night sky in their city. According to the friend, Antares can be observed directly overhead, and at the same time the \"Teapot\" asterism of the constellation Sagittarius is seen high up, and sometimes the Magellanic Clouds are visible. In which hemisphere of the Earth does Vasya's foreign friend live?",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Иностранный друг по переписке начинающего петербургского астронома Васи рассказал в очередном письме о звездах ночного неба в своем городе. По его словам, Антарес можно наблюдать прямо над головой, и в это же время высоко виден астеризм «Чайник» из созвездия Стрельца, а иногда видны Магеллановы облака. В каком полушарии Земли живет иностранный друг Васи?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "The novice Petersburg astronomer Vasya is going to observe a partial solar eclipse on 23 April. Vasya heard that soon after that, in May, there will be a lunar eclipse, but remembers only that the date ends in 8. On what day then will the lunar eclipse take place?",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Начинающий петербургский астроном Вася собирается наблюдать частное солнечное затмение 23 апреля. Он слышал, что вскоре после этого, в мае, будет лунное затмение, но помнит только, что дата оканчивается на 8. В какой же день произойдет лунное затмение?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "On a certain day the Moon was full and on the same day occulted a star of the constellation Cetus. Could there have been a lunar eclipse at this full moon? Explain your answer.",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "В некоторый день Луна была в полнолунии и в тот же день покрыла звезду созвездия Кита. Могло ли в это полнолуние быть лунное затмение? Ответ поясните.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "In one of the studies devoted to our Galaxy the following statistics of multiple stars are given: for every 55 single stars there are 33 binary systems, 8 triple systems, 4 quadruple systems and 1 system of multiplicity 5 (or higher). In one of the pictures of the sky 4980 individual stars were counted. If it is assumed that the stars in the picture do not cover one another and that all the components of the stars are visible, how many triple systems are recorded in this picture?",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "В одном из исследований, посвященных нашей Галактике, приведена такая статистика кратных звезд: на 55 одиночных звезд приходится 33 двойных системы, 8 тройных систем, 4 четверные системы и 1 система кратности 5 (или выше). На одном из снимков неба было насчитано 4980 отдельных звезд. Если считать, что звезды на снимке друг друга не перекрывают и все компоненты звезд видны, сколько на таком снимке запечатлено тройных систем?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "V. Ya. Struve measured the annual parallax of Vega and found that it is equal to $0''.125 \\pm 0''.055$. Determine the minimum and maximum possible distances from Vega to the Sun.",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "В.Я. Струве измерил годичный параллакс Веги и нашел, что он равен $0''.125 \\pm 0''.055$. Определите минимально и максимально возможное расстояние от Веги до Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "John William Strutt, third Baron Rayleigh, the English physicist who made a great contribution to astronomy, was born on 12 November 1842. On which day of the week did this happen?\n\n[Editorial note, not printed in this question: the round was held in November 2022.]",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "Джон Уильям Стретт, третий барон Рэлей, английский физик, внесший большой вклад в астрономию, родился 12 ноября 1842 года. В какой день недели это произошло?\n\n[Примечание редакции, в условии отсутствует: тур проводился в ноябре 2022 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "According to some estimates, the quasar J1144–4308 absorbs matter at a very high rate: approximately one Earth mass per second! How many stars like the Sun, by mass, does the quasar absorb in a year? The mass of the Earth is $6 \\cdot 10^{24}$ kg, the mass of the Sun is $2 \\cdot 10^{30}$ kg.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "По некоторым оценкам, квазар J1144–4308 поглощает вещество с очень высоким темпом: приблизительно одну массу Земли в секунду! Сколько звезд, подобных Солнцу, по массе поглощает квазар за год? Масса Земли равна $6 \\cdot 10^{24}$ кг, масса Солнца равна $2 \\cdot 10^{30}$ кг.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "A cosmonaut has landed on a large asteroid with a radius of 400 km and a mean density of 2 g/cm$^3$. To what height will the cosmonaut be able to jump, if at the moment of leaving the surface of the asteroid their speed was 0.7 m/s?",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Космонавт высадился на крупный астероид радиусом 400 км и средней плотностью 2 г/см$^3$. На какую высоту сможет подпрыгнуть космонавт, если в момент отрыва от поверхности астероида его скорость составляла 0.7 м/с?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "The main mirror of the ELT telescope consists of 798 hexagonal segments with a diagonal of 1.45 metres, a thickness of 5 cm and a mass of 250 kg each (including the fastenings and supports). Each mirror segment is cast from glass ceramic with a density of 2.53 g/cm$^3$. Estimate the mass of the fastenings of a segment.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Главное зеркало телескопа ELT состоит из 798 шестиугольных сегментов с диагональю 1.45 метра, толщиной 5 см и массой 250 кг каждый (с учетом креплений и подвесов). Каждое зеркало-сегмент отлито из стеклокерамики с плотностью 2.53 г/см$^3$. Оцените массу креплений сегмента.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "On 8 November a lunar eclipse took place, and Mercury was in superior conjunction with the Sun. It is known that in November there will be an occultation of Mercury by the Moon. On what date and in which constellation will this happen, if the motion of Mercury around the Sun is neglected? In approximately what phase will the Moon be then? Determine whether the occultation will in reality (taking into account the motion of Mercury around the Sun) take place earlier or later than the calculated date.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "8 ноября произошло лунное затмение, а Меркурий был в верхнем соединении с Солнцем. Известно, что в ноябре произойдет покрытие Меркурия Луной. Какого числа и в каком созвездии это случится, если движением Меркурия вокруг Солнца пренебречь? В какой примерно фазе при этом будет Луна? Определите, раньше или позже вычисленной даты произойдёт покрытие в реальности (при учёте движения Меркурия вокруг Солнца).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "A spacecraft flew up to an asteroid with a radius of 400 km and entered a circular equatorial orbit 80 km high. The researchers on board the craft are photographing the surface of the asteroid. Is it possible to see two craters in one picture, if the distance between them is 580 km?",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Космический корабль подлетел к астероиду радиусом 400 км и вышел на круговую экваториальную орбиту высотой 80 км. Исследователи на борту корабля проводят фотосъемку поверхности астероида. Можно ли на одном снимке увидеть два кратера, если расстояние между ними равно 580 км?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "The radius of the orbit of Mars's moon Phobos is 2.8 radii of Mars; Phobos completes a revolution around Mars in 7 hours 40 minutes. Determine the mean density of Mars.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Радиус орбиты спутника Марса Фобоса составляет 2.8 радиуса Марса, Фобос совершает оборот вокруг Марса за 7 часов 40 минут. Определите среднюю плотность Марса.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "For one of the large asteroids in the Solar System the polar circles and the tropics coincide in pairs. Find the angle between the rotation axis of the asteroid and the plane of its orbit around the Sun.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "У одного из крупных астероидов в Солнечной системе полярные круги и тропики попарно совпадают. Найдите угол между осью вращения астероида и плоскостью его орбиты вокруг Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "The Crab Nebula is observed with a telescope with an objective diameter of 12 cm and a focal length of 1 m. What size will the image of the nebula have in the focal plane of the objective, if the nebula is located at a distance of 2 kpc from the Sun and has a mean diameter of 3.4 pc?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Крабовидную туманность наблюдают в телескоп с диаметром объектива 12 см и фокусным расстоянием 1 м. Какой размер изображения в фокальной плоскости объектива будет иметь туманность, если она расположена на расстоянии 2 кпк от Солнца и обладает средним диаметром 3.4 пк?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "In the spectrum of a certain galaxy the line H$_\\alpha$ with a laboratory wavelength of 6563 Å is observed at a wavelength of 6580 Å. At what wavelength will the line H$_\\gamma$ be observed, if its laboratory wavelength is 4341 Å?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "В спектре некоторой галактики линия H$_\\alpha$ с лабораторной длиной волны 6563 Å наблюдается на длине волны 6580 Å. На какой длине волны будет наблюдаться линия H$_\\gamma$, если ее лабораторная длина волны равна 4341 Å?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "The apparent magnitude of a certain star was measured. Then the luminosity of the star was calculated on the basis of a primary estimate of the parallax, equal to $0''.020$. The exact value of the parallax is $0''.025$. By what factor does the real luminosity of the star differ from the primary estimate?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "У некоторой звезды была измерена видимая звездная величина. Затем на основе первичной оценки параллакса, равной $0''.020$, была рассчитана светимость звезды. Точное значение параллакса равно $0''.025$. Во сколько раз реальная светимость звезды отличается от первичной оценки?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "The components of a binary star revolve around each other with a period of 5.7 days, and the distance between them is 8 times smaller than the distance from the Sun to the Earth. One of the components of the binary star is an exact copy of the Sun. Find the mass of the second component.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Компоненты двойной звезды вращаются друг вокруг друга с периодом 5.7 суток, расстояние между ними в 8 раз меньше чем расстояние от Солнца до Земли. Одна из компонент двойной звезды — точная копия Солнца. Найдите массу второй компоненты.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "At the end of 2022 the discovery was announced of a cloud of water vapour with a mass equal to $1.4 \\cdot 10^{14}$ masses of the water on the Earth. What is the mass of the cloud in solar masses, if it is known that the mass of the water on the Earth is about 1/4400 of the mass of the planet? The mass of the Earth is $6 \\cdot 10^{24}$ kg, the mass of the Sun is $2 \\cdot 10^{30}$ kg.",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "В конце 2022 года было объявлено об обнаружении облака водяного пара с массой, равной $1.4 \\cdot 10^{14}$ массам воды на Земле. Чему равна масса облака в массах Солнца, если известно, что масса воды на Земле составляет около 1/4400 массы планеты? Масса Земли равна $6 \\cdot 10^{24}$ кг, масса Солнца равна $2 \\cdot 10^{30}$ кг.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "The Daocheng Solar Radio Telescope consists of 313 parabolic antennas, each 6 metres in diameter. The antennas are located at equal distances from one another and form a circle with a diameter of 3.14 km. Determine the distance between the antennas.",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Даочэнский солнечный радиотелескоп представляет собой 313 параболических антенн диаметром 6 метров каждая. Антенны расположены на равном расстоянии друг от друга и образуют окружность диаметром 3.14 км. Определите расстояние между антеннами.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "The Indian lunar rover Pragyan was delivered to the Moon by the probe Chandrayaan-3 on 23 August 2023. On the following day the rover drove out onto the surface of the Moon. Its research mission ended on 2 September 2023; in this time it travelled 101 metres over the Moon. At what mean speed, in centimetres per minute, did it move?",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Индийский луноход Прагъян был доставлен на Луну зондом Чандраян-3 23 августа 2023 года. На следующий день луноход выехал на поверхность Луны. Его исследовательская миссия закончилась 2 сентября 2023 года, за это время он проехал по Луне 101 метр. С какой средней скоростью в сантиметрах в минуту он двигался?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "How many times larger or smaller is the mass of Comet Bernardinelli–Bernstein than the mass of Saturn's moon Mimas ($3.7 \\cdot 10^{19}$ kg), if the diameter of the nucleus of the comet is 140 km and its mean density is 0.5 g/cm$^3$?",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "Во сколько раз масса кометы Бернардинелли–Бернштейна больше или меньше массы спутника Сатурна Мимаса ($3.7 \\cdot 10^{19}$ кг), если диаметр ядра кометы составляет 140 км, а средняя плотность равна 0.5 г/см$^3$?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "Choose the odd one out from the list Juno, Apophis, Vesta, Pallas, Lutetia, and explain your answer.",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "Выберите из списка Юнона, Апофис, Веста, Паллада, Лютеция лишнее и поясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "On 11 November 1572 Tycho Brahe discovered the outburst of the Supernova now known as \"Tycho Brahe's Supernova\". On which day of the week did this happen?",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "11 ноября 1572 года Тихо Браге обнаружил вспышку Сверхновой, ныне известной как «Сверхновая Тихо Браге». В какой день недели это произошло?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "Vasily set off on a cycling trip eastwards from Saint Petersburg. The mean daily speed was 4 km/h, and the trip lasted 5 days. Determine how much earlier the rising of Vega will occur for Vasily at the end point of the trip in comparison with its rising for Arkady, who remained in Petersburg.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Василий отправился в велосипедное путешествие в восточном направлении из Санкт-Петербурга. Его средняя суточная скорость составила 4 км/час, путешествие длилось 5 суток. Определите, насколько раньше для Василия в конечной точке путешествия произойдет восход Веги по сравнению с ее же восходом для Аркадия, оставшегося в Петербурге.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "In the distant future space explorers are studying an extrasolar planet resembling the Earth. On the surface of the planet a canyon has been discovered whose beginning and end have the coordinates 5° S, 6° W and 6° N, 8° E. Determine how many times longer the canyon is than the Earth's Grand Canyon (446 km), if the radius of the planet is 7200 km. Assume that geographical coordinates on the surface of the planet are arranged as on the Earth.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "В далеком будущем исследователи космоса изучают похожую на Землю внесолнечную планету. На поверхности планеты обнаружен каньон, начало и конец которого имеют координаты 5° ю.ш., 6° з.д. и 6° с.ш., 8° в.д. Определите, во сколько раз длина каньона больше длины земного Гранд-Каньона (446 км), если радиус планеты равен 7200 км. Считайте, что географические координаты на поверхности планеты устроены аналогично земным.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "On 1 February the young astronomer Vasya observed the occultation of Spica ($\\alpha$ Virginis) by the Moon. Vasya plans to observe the occultation of another star, one of the 20 brightest stars of the sky, on 4 November of the same year. What star is this?",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "1 февраля юный астроном Вася наблюдал покрытие Спики ($\\alpha$ Девы) Луной. Он планирует наблюдать покрытие другой звезды, входящей в 20 ярчайших звезд неба, 4 ноября этого же года. Что это звезда?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "The linear speed of rotation at the equator of a star is 1% of the first cosmic (circular orbital) velocity at its surface. Estimate the period of rotation of the star at the equator in Earth days, if its mean density is 1.3 g/cm$^3$.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Линейная скорость вращения на экваторе звезды составляет 1% от первой космической скорости на ее поверхности. Оцените период вращения звезды на экваторе в земных сутках, если ее средняя плотность составляет 1.3 г/см$^3$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "In the Solar System two asteroids revolve in circular orbits in one plane and in one direction. At the moment of closest approach the relative speed of the asteroids is 6 km/s, and at the moment of greatest separation it is 32 km/s. Determine the minimum distance between the asteroids.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "В Солнечной системе по круговым орбитам в одной плоскости и одном направлении обращаются два астероида. В момент наибольшего сближения относительная скорость астероидов равна 6 км/с, а в момент наибольшего удаления она составляет 32 км/с. Определите минимальное расстояние между астероидами.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "Arrange the astronomical objects in order of increasing number of stars in them: the globular cluster M 13, the open cluster M 23, the spiral galaxy M 33, the asterism M 73. Explain your answer.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Расставьте астрономические объекты в порядке увеличения числа звезд в них: шаровое скопление M 13, рассеянное скопление M 23, спиральная галактика M 33, астеризм M 73. Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "It is known that the Sun rotates differentially. Determine by how many km/s the linear speed of motion of the surface of the Sun at the equator (rotation period 24.5 Earth days) differs from that at latitude 55° (rotation period 29.3 days), if it is known that the radius of the Sun is $7 \\cdot 10^{5}$ km.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Известно, что Солнце вращается дифференциально. Определите, на сколько км/с отличается линейная скорость движения поверхности Солнца на экваторе (период обращения 24.5 земных суток) и на широте 55° (период обращения 29.3 суток), если известно, что радиус Солнца равен $7 \\cdot 10^{5}$ км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "In a distant system two planets revolve around a star in circular orbits. The orbital speed of the first planet is 20 km/s, and its orbital period is 3 Earth years. The second planet revolves with a speed of 15 km/s. Determine the orbital period of the second planet and the mass of the central star.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "В одной далекой системе по круговым орбитам вокруг звезды обращаются две планеты. Орбитальная скорость первой планеты равна 20 км/с, а период обращения равен 3 земным годам. Вторая планета обращается со скоростью 15 км/с. Определите период обращения второй планеты и массу центральной звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "An all-terrain vehicle is moving along a meridian to the north from a point with the coordinates 30° N, 60° E at a speed of 40 km/h. Which event will come earlier, and how long after the start of the motion: Capella ($\\delta = 46^\\circ$) will become circumpolar, or Shaula ($\\delta = -37^\\circ$) will become never-rising?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Вездеход движется вдоль меридиана на север из пункта с координатами 30° с.ш., 60° в.д. со скоростью 40 км/час. Какое событие наступит раньше и спустя какое время после начала движения: Капелла ($\\delta = 46^\\circ$) станет незаходящей или Шаула ($\\delta = -37^\\circ$) станет невосходящей?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "At a distance of 1 kpc from the Earth a binary star is observed, consisting of two identical components similar to the Sun. Determine the total apparent magnitude of the binary star. Neglect interstellar absorption.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "На расстоянии 1 кпк от Земли наблюдается двойная звезда, состоящая из двух одинаковых компонент, похожих на Солнце. Определите суммарную видимую звёздную величину двойной звезды. Межзвёздным поглощением пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "In China it is planned to put into operation a new fully steerable radio telescope with a mirror diameter of 110 m (Xinjiang Qitai 110m Radio Telescope), with which observations will be made at frequencies from 300 MHz to 117 GHz. Will it be able to resolve an individual active region on the Sun with a size of 14 thousand km?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "В Китае планируют запустить новый полноповоротный радиотелескоп с диаметром зеркала 110 м (Xinjiang Qitai 110m Radio Telescope), на котором будут вестись наблюдения на частотах от 300 МГц до 117 ГГц. Сможет ли он разрешить отдельную активную область на Солнце размером 14 тысяч км?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "The rotation period of Haumea about its axis is the shortest among the dwarf planets. It makes a complete turn about its axis in 3.9 hours. Obtain from these data limits on the mean density of Haumea, assuming that the dwarf planet is spherical.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Период вращения Хаумеа вокруг своей оси самый короткий среди карликовых планет. Она делает полный оборот вокруг своей оси за 3.9 часа. Получите из этих данных ограничения на среднюю плотность Хаумеа, считая карликовую планету шарообразной.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Arrange the listed objects in order of increasing angular size in the sky and explain your answer: the Moon, the Andromeda Nebula, Jupiter, Vega, the Milky Way.",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Расставьте перечисленные объекты в порядке увеличения их угловых размеров на небе и объясните свой ответ: Луна, Туманность Андромеды, Юпитер, Вега, Млечный Путь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "On a clear night a school student interested in astronomy, in the south of Russia, sees the full Moon in the constellation Scorpius. Will the student have to wait long for the summer holidays?",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Ясной ночью интересующийся астрономией школьник на юге России видит полную Луну в созвездии Скорпиона. Долго ли придется школьнику ждать летних каникул?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Exactly 191 years ago a \"meteor storm\" could be observed on the Earth, caused by the unusually high activity of the Leonids meteor shower. Determine the date and the day of the week, by the calendar then in force in Russia, when this phenomenon was observed.\n\n[Editorial note, not printed in this question: the round was held in November 2024.]",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Ровно 191 год назад на Земле можно было наблюдать «метеорный шторм», вызванный необычайно высокой активностью метеорного потока Леониды. Определите дату и день недели по действовавшему тогда в России календарю, когда наблюдалось это явление.\n\n[Примечание редакции, в условии отсутствует: тур проводился в ноябре 2024 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "It is known that modern electronic clocks have a quartz frequency standard such that one second contains $2^N$ oscillations of the quartz crystal ($N$ is an integer). It was found that such a clock, which at a certain moment showed exactly the right time, after a month begins to be about 5 minutes fast. Determine the number $N$.",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Известно, что современные электронные часы имеют такой кварцевый стандарт частоты, что в одной секунде умещается $2^N$ колебаний кристалла кварца ($N$ — целое число). Обнаружено, что показывавшие в некоторый момент в точности правильное время такие часы через месяц начинают спешить примерно на 5 минут. Определите число $N$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "On 23 June 2015 \"Mars Odyssey\" completed its anniversary 60000th revolution in orbit around Mars. In this time it had flown 1.43 billion kilometres along it and had become the longest-operating spacecraft of those sent to Mars. Determine the radius of the orbit of the spacecraft, assuming it to be circular.",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "23 июня 2015 года «Марс Одиссей» совершил юбилейный, 60000-й виток на околомарсианской орбите. За это время он пролетел по ней 1.43 миллиарда километров и стал самым долгодействующим космическим аппаратом из отправленных к Марсу. Определите радиус орбиты аппарата, считая ее круговой.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "According to one of the estimates, the total mass of the particles of the Geminids meteor shower is $10^{12}$ kg, and this matter was ejected by the asteroid Phaethon in 1000 years. Estimate the mass of matter that the asteroid ejected from its surface in one second on average.",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "По одной из оценок полная масса частиц метеорного потока Геминиды составляет $10^{12}$ кг, и это вещество было выброшено астероидом Фаэтон за 1000 лет. Оцените массу вещества, которую астероид в среднем выбрасывал со своей поверхности за одну секунду.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "It is known that the radius of Ceres is 3.6 times smaller than that of the Moon, and that Ceres is 100 times lighter than the Moon. Estimate how many times smaller the mean density of Ceres is than the mean density of the Earth.",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "Известно, что радиус Цереры в 3.6 раза меньше, чем у Луны, и при этом Церера в 100 раз легче её. Оцените, во сколько раз средняя плотность Цереры меньше средней плотности Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "In a certain well-known school textbook of astronomy it is written that at the beginning of January the angular diameter of the Sun is greatest and is about $32^\\circ5'$, and at the beginning of July it is smallest and is $31^\\circ5'$. Assuming that these data are true, and that the mass and size of the Sun coincide with the real ones, estimate the orbital period of the Earth around the Sun under such conditions.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "В одном известном школьном учебнике астрономии написано, что в начале января угловой диаметр Солнца максимален и составляет около $32^\\circ5'$, а в начале июля минимален и составляет $31^\\circ5'$. Считая, что эти данные верны, а масса и размеры Солнца совпадают с реальными, оцените период обращения Земли вокруг Солнца в таких условиях.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "In 1781 the astronomer Charles Messier compiled a catalogue of extended nebulous objects in the sky, which allowed him not to confuse such objects, when observing with a telescope, with comets (for which Messier was systematically searching). Which of the types of objects listed below are not in this catalogue: planetary nebulae, planets of the Solar System, quasars, spiral galaxies, globules, supernova remnants? Explain your choice.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "В 1781 г. астроном Шарль Мессье составил каталог протяженных туманных объектов на небе, позволявший ему не путать такие объекты при наблюдении в телескоп с кометами (систематическим поиском которых Мессье и занимался). Каких из перечисленных далее типов объектов в этом каталоге нет: планетарных туманностей, планет Солнечной системы, квазаров, спиральных галактик, глобул, остатков вспышек сверхновых? Объясните свой выбор.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "Determine the day of the week of the date 13 November of the year 435373934389234114185092024 (on condition that the modern calendar will operate without changes until the date indicated).",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Определите день недели даты 13 ноября 435373934389234114185092024 года (при условии, что современный календарь будет действовать без изменений вплоть до указанной даты).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "The asteroid 2021 GK$_{139}$ moves in an orbit with a radius of 2.6 AU in the plane of the ecliptic. Estimate by what factor its maximum and minimum angular sizes differ for an observer on Earth.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Астероид 2021 GK$_{139}$ движется по орбите радиуса 2.6 а.е. в плоскости эклиптики. Оцените, во сколько раз для земного наблюдателя различаются его максимальный и минимальный угловые размеры.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "The radius of the orbit of Uranus is 19 AU, and the radius of Uranus itself is 25 thousand km. Estimate the minimum magnification of a telescope with which it is possible in principle to make out the disc of Uranus.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Радиус орбиты Урана равен 19 а.е., а радиус самого Урана — 25 тысяч км. Оцените минимальное увеличение телескопа, в который в принципе можно разглядеть диск Урана.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "In a certain well-known school textbook of astronomy it is written that at the beginning of January the angular diameter of the Sun is greatest and is about $32^\\circ5'$. Assuming that the Sun is then at a distance of 1 AU from the Earth, estimate the radius (in kilometres) that such a Sun would have.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "В одном известном школьном учебнике астрономии написано, что в начале января угловой диаметр Солнца максимален и составляет около $32^\\circ5'$. Считая, что при этом Солнце находится на расстоянии 1 а.е. от Земли, оцените радиус (в километрах), который имело бы такое Солнце.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "In the sky of the Earth a certain asteroid in a circular orbit lying in the plane of the ecliptic moves away from the Sun by an angular distance not exceeding 70°. Determine the orbital period of this asteroid around the Sun.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "На небе Земли некоторый астероид на круговой орбите, лежащей в плоскости эклиптики, отходит от Солнца на угловое расстояние, не превышающее 70°. Определите период обращения этого астероида вокруг Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The binary star GQ Muscae has an orbital period of 1.4 hours and a semi-major axis of 0.0027 AU. The mass of one component is 10% of the mass of the Sun. Determine the mass of the second component.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Двойная звезда GQ Мухи имеет орбитальный период 1.4 часа и большую полуось 0.0027 а.е. Масса одного компонента составляет 10% массы Солнца. Определите массу второго компонента.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "On 23 June 2015 \"Mars Odyssey\" completed its anniversary 60000th revolution in orbit around Mars. In this time it had flown 1.43 billion kilometres along it and had become the longest-operating spacecraft of those sent to Mars. Determine the year in which the spacecraft entered orbit around Mars, assuming the orbit to be circular. The mass of Mars is $6.4 \\cdot 10^{23}$ kg.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "23 июня 2015 года «Марс Одиссей» совершил юбилейный, 60000-й виток на околомарсианской орбите. За это время он пролетел по ней 1.43 миллиарда километров и стал самым долгодействующим космическим аппаратом из отправленных к Марсу. Определите год выхода аппарата на орбиту вокруг Марса, считая орбиту круговой. Масса Марса равна $6.4 \\cdot 10^{23}$ кг.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "It is known that in the spectrum of a sunspot the wavelength corresponding to the maximum of the radiation falls in the infrared range. On this basis, estimate the maximum possible temperature of such a spot, assuming that its radiation is black-body radiation.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Известно, что в спектре солнечного пятна длина волны, соответствующая максимуму излучения, попадает в инфракрасный диапазон. Исходя из этого, оцените максимально возможную температуру такого пятна, считая его излучение чернотельным.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "$\\alpha$ Centauri has a radial velocity equal to $-22$ km/s; its proper motion is $3''.6$/year. The distance from the Sun to the star is now 1.3 pc. Determine to what minimum distance $\\alpha$ Centauri will approach the Solar System in the future.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "$\\alpha$ Центавра имеет лучевую скорость, равную $-22$ км/с, ее собственное движение $3''.6$/год. Расстояние до звезды от Солнца сейчас составляет 1.3 пк. Определите, на какое минимальное расстояние в будущем приблизится $\\alpha$ Центавра к Солнечной системе.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "A certain globular cluster consists of stars similar to the Sun. The mass of the cluster is $2 \\cdot 10^{36}$ kg. Determine the distance to the cluster, if its apparent magnitude is $5^m$.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Некоторое шаровое скопление состоит из звёзд, похожих на Солнце. Масса скопления составляет $2 \\cdot 10^{36}$ кг. Определите расстояние до скопления, если его видимая звёздная величина равна $5^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Determine the effective temperature of a star, if its angular radius is $0''.0002$, its apparent magnitude is $8^m$, and the distance to it is $10^2$ pc.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Определите эффективную температуру звезды, если её угловой радиус составляет $0''.0002$, видимая звёздная величина равна $8^m$, а расстояние до нее $10^2$ пк.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Choose the odd one out from the following list: Taurus, Argo Navis, Telescopium, Boötes, Coma Berenices. Justify your choice.",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Выберите лишнее из следующего списка: Телец, Корабль Арго, Телескоп, Волопас, Волосы Вероники. Обоснуйте свой выбор.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "On a certain planet the year lasts 1.5 times longer than on Earth and consists of 250 days of equal length. By how many Earth seconds is the day of the planet longer than the day on the Earth?",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "На некоторой планете год длится в 1.5 раза дольше земного и состоит из 250 суток равной продолжительности. На сколько земных секунд планетные сутки длятся дольше, чем сутки на Земле?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "As is known, the change to the Gregorian calendar took place in Russia in 1918. After 31 January 1918 there came at once 14 February. Find:\n• How many days were \"skipped\" in the change?\n• What day of the week was 1 January 1918 by the Julian calendar, if it is known that 1 January 1918 by the Gregorian calendar was a Tuesday?\n• What day of the week was 14 February 1918?",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Как известно, в России переход на григорианский календарь произошел в 1918 году. После 31 января 1918 года сразу наступило 14 февраля. Найдите:\n• Сколько дней было «пропущено» при переходе?\n• Какой день недели был 1 января 1918 года по юлианскому календарю, если известно, что 1 января 1918 года по григорианскому календарю был вторник?\n• Каким днем недели оказался 14 февраля 1918 года?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "It is known that the equatorial radius of the Earth is 21 km larger than the polar radius. Suppose that the Earth has been reduced, with its proportions preserved, to the size of a billiard ball (diameter 57 mm). Will it be possible to play billiards with such a ball in sports competitions, if by the rules of the competitions the maximum difference between the diameters of the ball must not exceed 0.13 mm?",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Известно, что экваториальный радиус Земли на 21 км больше полярного радиуса. Предположим, что Землю с сохранением пропорций уменьшили до размеров бильярдного шара (диаметр 57 мм). Можно ли будет таким шаром играть в бильярд на спортивных соревнованиях, если по правилам соревнований максимальная разность диаметров шара не должна превышать 0.13 мм?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "The half-illuminated disc of the Moon is seen in the sky not far from the star Spica. In which month is the observation made? Justify your answer.",
+     "paper_label": "St Petersburg, municipal stage (grade 7)",
+     "problem_orig": "Наполовину освещенный диск Луны виден на небе неподалеку от звезды Спика. В каком месяце проводится наблюдение? Обоснуйте свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "The Andromeda Nebula, the Dumbbell Nebula, the Ring Nebula, the Eagle Nebula, the Orion Nebula. Find the odd object in the list and justify your choice.",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "Туманность Андромеды, Туманность Гантель, Туманность Кольцо, Туманность Орел, Туманность Ориона. Найдите лишний объект в списке и обоснуйте свой выбор.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "The star catalogue Gaia DR3 contains data on 1.8 billion stars. The catalogue was compiled from the data of observations obtained from 25 July 2014 to 28 May 2017. To increase the reliability of the data, each star was observed 10 times on average. How many stars were observed every second on average?",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "В звездном каталоге Gaia DR3 содержатся данные о 1.8 миллиарда звезд. Каталог составлен по данным наблюдений, полученным с 25 июля 2014 года по 28 мая 2017 года. В среднем каждую звезду для увеличения надежности данных наблюдали по 10 раз. Сколько в среднем звезд наблюдалось ежесекундно?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "On 12 November 1885 the astronomer Johann Palisa at the Vienna Observatory discovered the asteroid Mathilde. Find the day of the week on which this discovery took place.\n\n[Editorial note, not printed in this question: the paper belongs to the 2025/26 school year; the round was held in November 2025.]",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "12 ноября 1885 года астроном Иоганн Пализа в Венской обсерватории открыл астероид Матильда. Найдите день недели, в который состоялось это открытие.\n\n[Примечание редакции, в условии отсутствует: работа относится к 2025/26 учебному году; тур проводился в ноябре 2025 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "The novice astronomer Vasya is making a model of the Earth's neighbourhood in the Solar System. Vasya decided to represent the Earth by a crystal ball 2 cm in diameter with a mass of 11.7 grams. How many times smaller is the density of such a model than the density of the Earth, if it is known that the mass of the Earth is $6 \\cdot 10^{24}$ kg?",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "Начинающий астроном Вася изготавливает модель земной окрестности в Солнечной системе. Землю он решил представить хрустальным шариком диаметром 2 см и массой 11.7 грамма. Во сколько раз плотность такой модели меньше плотности Земли, если известно, что масса Земли равна $6 \\cdot 10^{24}$ кг?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "problem": "On 6 November 2025 the Moon occulted the Pleiades cluster, and on 13 November it will occult Regulus. On the basis of this information, estimate the angular distance between the Pleiades and Regulus in the sky.",
+     "paper_label": "St Petersburg, municipal stage (grade 8)",
+     "problem_orig": "6 ноября 2025 года Луна покрыла скопление Плеяды, а 13 ноября покроет Регул. На основании этой информации оцените угловое расстояние между Плеядами и Регулом на небе.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "Arrange the listed objects of the Solar System in order of increasing period of revolution around the Sun: Venus, Mars, Neptune, (136108) Haumea, (2) Pallas, Mercury. Justify your answer.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Расположите перечисленные объекты Солнечной системы в порядке увеличения периода их обращения вокруг Солнца: Венера, Марс, Нептун, (136108) Хаумеа, (2) Паллада, Меркурий. Обоснуйте свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "The Christmas Ornament nebula has a diameter of 0.65 light-years and is at a distance of 8200 light-years from the Earth. The nebula is on the celestial equator. How long will the setting of the nebula below the horizon last for an observer at latitude 45°?",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Туманность Елочная игрушка имеет диаметр 0.65 светового года и находится на расстоянии 8200 световых лет от Земли. Туманность находится на небесном экваторе. Сколько времени будет длиться заход туманности за горизонт для наблюдателя, находящегося на широте 45°?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "The novel \"The Three Musketeers\" by Alexandre Dumas begins like this: \"On the first Monday of April 1625 the whole population of the town of Meung, where the author of the 'Romance of the Rose' was once born, seemed as agitated as if the Huguenots were going to turn it into a second La Rochelle...\" The cause of the agitation, as is known, turned out to be d'Artagnan, who had just ridden into Meung. Determine the exact date of this event.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Роман «Три мушкетера» Александра Дюма начинается так: “В первый понедельник апреля 1625 года все население городка Менга, где некогда родился автор «Романа о розе», казалось взволнованным так, словно гугеноты собирались превратить его во вторую Ла-Рошель...” Причиной волнений, как известно, оказался д’Артаньян, только что въехавший в Менг. Определите точную дату этого события.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "On the day of the winter solstice in a certain settlement the Sun at noon touches the horizon with its lower edge. At what altitude is the centre of the Sun in the same settlement at noon on the day of the summer solstice? Neglect the influence of the atmosphere.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "В день зимнего солнцестояния в некотором населенном пункте Солнце в полдень нижним краем касается горизонта. На какой высоте центр Солнца в этом же пункте находится в полдень в день летнего солнцестояния? Влиянием атмосферы пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "Determine the height above the surface of the Earth of the orbit of a satellite that would revolve around the Earth with the same period as Phobos around Mars. It is known that the radius of the orbit of Phobos is 9400 km, and that Mars is ten times less massive than the Earth.",
+     "paper_label": "St Petersburg, municipal stage (grade 9)",
+     "problem_orig": "Определите высоту над поверхностью Земли орбиты спутника, который обращался бы вокруг Земли с тем же периодом, что и Фобос вокруг Марса. Известно, что радиус орбиты Фобоса составляет 9400 км, а Марс в десять раз менее массивен, чем Земля.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "The asteroid (4619) Polyakhova moves around the Sun in a circular orbit with an orbital period of 4.4 years and an inclination of $1^\\circ49'$ relative to the plane of the ecliptic. Find the maximum possible distance between the plane of the ecliptic and the asteroid.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Астероид (4619) Поляхова движется вокруг Солнца по круговой орбите с периодом обращения 4.4 года и наклоном $1^\\circ49'$ относительно плоскости эклиптики. Найдите максимально возможное расстояние между плоскостью эклиптики и астероидом.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "Astronomers have discovered a forming exoplanet, WISPIT–2b, onto which matter is falling at a rate of $2 \\times 10^{-12}\\,M_\\odot$/year. The present mass of the exoplanet is 5.3 Jupiter masses, and its present radius is 1.6 Jupiter radii. Estimate the speed (in km/s) with which the matter collides with the surface of the planet, if it is known that the mass of Jupiter is a thousand times smaller than the mass of the Sun, and that their mean densities are approximately the same.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Астрономы открыли формирующуюся экзопланету WISPIT–2b, на которую падает вещество с темпом $2 \\times 10^{-12}\\,M_\\odot$/год. Текущая масса экзопланеты равна 5.3 массы Юпитера, а текущий радиус — 1.6 радиуса Юпитера. Оцените скорость (в км/с), с которой вещество сталкивается с поверхностью планеты, если известно, что масса Юпитера в тысячу раз меньше массы Солнца, а их средние плотности примерно одинаковы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The trans-Neptunian object (79360) Sila–Nunam consists of two spherical components with diameters of 250 km and 235 km. It is known that the components move in a circular orbit at a distance of 2800 km from each other. Taking the density of each of the components to be 0.7 g/cm$^3$, determine the period of revolution of the components around each other.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Транснептуновый объект (79360) Сила-Нунам состоит из двух шарообразных компонентов с диаметрами 250 км и 235 км. Известно, что компоненты движутся по круговой орбите на расстоянии 2800 км друг от друга. Считая плотность каждого из компонентов равной 0.7 г/см$^3$, определите период обращения компонентов друг вокруг друга.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The novice astronomer Vasya noticed that in their native Russian town on 20 September the Sun set below the horizon in such a way that the angle between its diurnal parallel and the horizon was 42°. What will the same angle be on the same day in a town located 1600 km to the north of Vasya's town?",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Начинающий астроном Вася заметил, что в его родном российском городе 20 сентября Солнце заходило за горизонт так, что угол между его суточной параллелью и горизонтом составил 42°. Каким будет тот же угол в этот же день в городе, расположенном на 1600 км севернее города Васи?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "It is known that the absolute magnitude of a type Ia supernova at maximum brightness is $-19^m$. Estimate the distance to a galaxy in which an outburst of a supernova of this type was observed, if it is known that the apparent magnitude of the supernova, after its luminosity had fallen by a factor of 100 after the maximum, was $21^m$. Neglect interstellar absorption.",
+     "paper_label": "St Petersburg, municipal stage (grade 10)",
+     "problem_orig": "Известно, что абсолютная звездная величина сверхновой типа Ia в максимуме блеска составляет $-19^m$. Оцените расстояние до галактики, в которой наблюдалась вспышка сверхновой этого типа, если известно, что видимая звездная величина сверхновой после падения ее светимости после максимума в 100 раз составила $21^m$. Межзвездным поглощением пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "On 1 June 2030 there will be an annular solar eclipse, whose partial phase it will be possible to observe from the whole territory of the Russian Federation. A few hours before the eclipse the Moon will be near Mars, and a few hours after it will occult a bright star of a certain constellation. In which constellation is this star? Justify your answer.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "1 июня 2030 года произойдет кольцеобразное солнечное затмение, частную фазу которого можно будет наблюдать со всей территории Российской Федерации. За несколько часов до затмения Луна окажется рядом с Марсом, а через несколько часов после — покроет яркую звезду некоторого созвездия. В каком созвездии находится эта звезда? Обоснуйте свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "Cosmonauts of the future land on a round rocky planet with a radius of 3000 km, which has a dense atmosphere 100 km high. It turned out that the light of even the brightest star is visible only if it passes through not more than 200 km of the atmosphere. At what minimum altitude above the horizon can such a star be observed? Neglect the change of the parameters of the atmosphere with height.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Космонавты будущего высаживаются на круглую каменистую планету с радиусом 3000 км, обладающую плотной атмосферой высотой 100 км. Оказалось, что свет даже самой яркой звезды виден только в том случае, если проходит не больше 200 км через атмосферу. На какой минимальной высоте над горизонтом можно наблюдать такую звезду? Изменением параметров атмосферы с высотой пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "The first star is twice as large as the second in radius, twice as cool as the second, and is located twice as close to the observer as the second. What is the difference between the apparent magnitudes of these stars?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Первая звезда вдвое больше второй по радиусу, вдвое холоднее второй и расположена к наблюдателю вдвое ближе, чем вторая. Чему равна разность видимых звездных величин таких звезд?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "The Little Prince lives on the little asteroid B–612, which revolves around the Sun in the plane of the ecliptic in a circular orbit with a radius of 1.5 AU. He wants to visit his friend on a neighbouring asteroid, which revolves at a distance of 2.0 AU from the Sun, also in a circular orbit and also in the plane of the ecliptic. What is the minimum time, in Earth days, that such a journey can take the Little Prince, if he moves from one asteroid to the other along an arc of a Hohmann ellipse tangent to both orbits of the asteroids?",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Маленький принц живет на маленьком астероиде B–612, который вращается вокруг Солнца в плоскости эклиптики по круговой орбите с радиусом 1.5 а.е. Он хочет навестить своего друга на соседнем астероиде, который вращается на расстоянии 2.0 а.е. от Солнца, также по круговой орбите и также в плоскости эклиптики. Какое минимальное время в земных днях может уйти у Маленького принца на такое путешествие, если он перемещается с одного астероида на другой по дуге Гомановского эллипса, касающегося обеих орбит астероидов?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "A small star cluster consists of 50 stars with a luminosity equal to the luminosity of the Sun, 100 stars with a luminosity of 0.7 of the luminosity of the Sun, and 20 stars with a luminosity of 1.5 of the luminosity of the Sun. What is the apparent magnitude of such a cluster when it is observed from a distance of 900 parsecs? Neglect interstellar absorption. The absolute magnitude of the Sun is $+4^m.8$.",
+     "paper_label": "St Petersburg, municipal stage (grade 11)",
+     "problem_orig": "Небольшое звездное скопление состоит из 50 звезд со светимостью, равной светимости Солнца, 100 звезд со светимостью 0.7 светимости Солнца, и 20 звезд со светимостью 1.5 светимости Солнца. Чему равна видимая звездная величина такого скопления при наблюдении его с расстояния 900 парсек? Межзвездным поглощением пренебречь. Абсолютная звездная величина Солнца равна $+4^m.8$.",
+     "orig_lang": "ru"
+    }
+   ]
+  }
+ ]
+}
