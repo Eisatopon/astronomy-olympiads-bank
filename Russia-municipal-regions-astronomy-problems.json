@@ -3753,6 +3753,334 @@
      "orig_lang": "ru"
     },
     {
+     "day": 59,
+     "number": 1,
+     "problem": "An astrophotographer has decided to take a picture of the Moon \"held\" in the hands above the head. At what distance from the camera must the person being photographed stand so that such a picture can one day be taken? Take the distance between the palms to be $l = 60$ cm.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-1-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "Астрофотограф задумал сделать снимок «удерживаемой» в руках над головой Луны. На каком расстоянии фотографируемому человеку нужно встать от камеры, чтобы однажды удалось сделать такой снимок? Расстояние между ладонями принять равным $l = 60$ см.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 2,
+     "problem": "The images show, with nails and the threads joining them, how the end of the shadow of a vertical stick in the northern hemisphere moved around noon on the days of the spring equinox, the summer solstice, the autumn equinox and the winter solstice. Determine to which days the paths of the shadow numbered 1, 2, 3 correspond, and also to which cardinal points (north, south, east, west) the directions a, b, c, d are oriented. Explain your answer.\nThe left image is the side view, the right one is the view from above.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-2-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "На изображениях гвоздиками и соединяющими их нитями показано, как около полудня перемещался конец тени от вертикально расположенной палочки в северном полушарии в дни весеннего равноденствия, летнего солнцестояния, осеннего равноденствия, а также зимнего солнцестояния. Определите, каким дням соответствуют пути тени под номерами 1, 2, 3, а также на какие стороны света (север, юг, восток, запад) сориентированы направления a, b, c, d. Ответ поясните.\nЛевое изображение соответствует виду сбоку, правое – виду сверху.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 3,
+     "problem": "The exoplanet Kepler-10 b is an iron planet, since its density is 8.8 g/cm$^3$. Determine its radius if its mass is equal to 4.56 Earth masses. To which planet of the Solar System is the size of this exoplanet closest?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "Экзопланета Kepler-10 b является железной планетой, так как её плотность составляет 8.8 г/см$^3$ . Определите, какой она имеет радиус, если её масса равна 4.56 земных масс. К какой планете Солнечной системы размер этой экзопланеты ближе всего?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 4,
+     "problem": "Determine to which types the images of three different solar eclipses correspond (each of them corresponds to the moment when the Moon covers the Sun to the greatest extent):\nThe solar disc is shown in white in the image, the lunar disc in black. The dashed line marks the hidden part of the disc.\nDraw the Sun and the Moon and show where the Earth is located relative to the umbra and penumbra cast by the Moon for each of the eclipses shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-4-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "Определите, каким типам соответствуют изображения трех разных солнечных затмений (каждое из них соответствует моменту максимального перекрытия Луной Солнца):\nБелым цветом на изображении показан солнечный диск, чёрным-лунный. Пунктиром отмечена скрытая часть диска.\nИзобразите Солнце и Луну и покажите, где относительно отбрасываемой Луной тени и полутени находится Земля для каждого из приведенных затмений.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 5,
+     "problem": "Star trails are formed as a result of a long exposure of the night sky. Determine over what time the star trails in the image shown were obtained.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-5-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "Звёздные треки формируются в результате продолжительной съемки ночного неба. Определите, в течение какого времени были получены звёздные треки на представленном изображении.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-7-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 1,
+     "problem": "Suppose that one day a skyscraper 1000 m high is built on the equator, which visitors will be eager to go to in order to watch the sunsets and sunrises twice. With what interval of time will they be able to watch the sunset first on the ground floor and then on the top floor? Assume that the Sun sets in the west.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "Предположим, однажды на экваторе построят небоскрёб высотой в 1000 м, в который будут стремиться посетители, чтобы наблюдать закаты и рассветы Солнца дважды. С каким интервалом времени они смогут наблюдать закат сначала на первом этаже, а затем на последнем этаже? Считать, что Солнце садится на западе.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 2,
+     "problem": "The images show, with nails and the threads joining them, how the end of the shadow of a vertical stick in the northern hemisphere moved around noon on the days of the spring equinox, the summer solstice, the autumn equinox and the winter solstice. For one of these moments the shadow itself is present, together with a thread stretched between the top of the stick and the nail corresponding to the end of the shadow. Determine to which day the shadow present corresponds, and also to which cardinal points (north, south, east, west) the directions a, b, c, d are oriented. At what latitude is the stick located if the angle of incidence of the shadow is $\\alpha = 54^\\circ 34'$?\nThe left image is the side view, the right one is the view from above.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-8-2-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "На изображениях гвоздиками и соединяющими их нитями показано, как около полудня перемещался конец тени от вертикально расположенной палочки в северном полушарии в дни весеннего равноденствия, летнего солнцестояния, осеннего равноденствия, а также зимнего солнцестояния. Для одного из этих моментов присутствует сама тень и ниточка, натянутая между вершиной палочки и соответствующим концу тени гвоздиком. Определите, какому дню соответствует присутствующая тень, а также на какие стороны света (север, юг, восток, запад) сориентированы направления a, b, c, d. На какой широте находится палочка, если угол падения тени $\\alpha = 54^\\circ 34'$?\nЛевое изображение соответствует виду сбоку, правое – виду сверху.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-8-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 3,
+     "problem": "An amateur astronomer decided to see how the finite speed of light affects observations of Jupiter's satellite Europa. In those days when the Sun was setting in the west and Jupiter was just rising in the east, the astronomer observed two successive appearances of Europa from behind the disc of Jupiter; the measured period was $3^d\\,13^h\\,13^m$. The astronomer calculated the expected moments of the appearances of Europa from behind Jupiter for those days when the angle between the Sun and Jupiter had decreased to $90^\\circ$. During the observations the astronomer found a delay compared with the prediction. What difference between the calculations and the real measurements was obtained? What approximate number of revolutions did Europa make between the two observing sessions (to within $\\pm 2$)? Take the orbits to be circular and lying in one plane. Solve the problem taking only the revolution of the Earth around the Sun between the observing sessions to be essential.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "Астроном-любитель решил посмотреть, как влияет конечность скорости света на наблюдения спутника Юпитера Европы. В те дни, когда Солнце садилось на западе, а Юпитер только вставал на востоке, астроном наблюдал последовательно два появления Европы из-за диска Юпитера, измеренный период составил $3^d\\,13^h\\,13^m$. Он провел расчеты ожидаемых моментов появлений Европы из-за Юпитера в те дни, когда угол между Солнцем и Юпитером уменьшился до 90°. Во время наблюдений астроном обнаружил задержку по сравнению с прогнозом. Какую разницу он получил между расчетами и реальными измерениями? Какое приблизительное число оборотов Европа совершила между двумя сессиями наблюдений (с точностью ±2)? Орбиты считать круговыми и лежащими в одной плоскости. Решить задачу, считая существенным только вращение Земли вокруг Солнца между сессиями наблюдений.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 4,
+     "problem": "Choose the suitable missing word so that the following sentences become true:\n1) If the Earth is viewed from the north pole, the Earth rotates about its axis ________ (clockwise/anticlockwise).\n2) If the Earth is viewed from the north pole, the Earth revolves around the Sun ________ (clockwise/anticlockwise).\n3) For an observer on a ship sailing east along the Earth's equator, the length of the solar day ________ (will increase/will decrease).\n4) If the revolution of the Earth around the Sun becomes twice as fast, the length of the solar day ________ (will increase/will decrease).\n5) If the rotation of the Earth about its axis becomes twice as slow, the length of the solar day ________ (will increase/will decrease).",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "Чтобы следующие предложения стали верными, выберите подходящее пропущенное слово:\n1) Если смотреть на Землю с северного полюса, Земля вращается вокруг своей оси ________ (по часовой стрелке/против часовой стрелки).\n2) Если смотреть на Землю с северного полюса, Земля вращается вокруг Солнца ________ (по часовой стрелке/против часовой стрелки).\n3) Для наблюдателя на плывущем вдоль экватора Земли на восток корабле продолжительность солнечных суток ________ (увеличится/уменьшится).\n4) Если вращение Земли вокруг Солнца ускорится вдвое, то продолжительность солнечных суток ________ (увеличится/уменьшится).\n5) Если вращение Земли вокруг своей оси замедлится вдвое, то продолжительность солнечных суток ________ (увеличится/уменьшится).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 5,
+     "problem": "Arrange the following objects of the Solar System in order of increasing orbital period:\nJupiter, Uranus, Earth, Venus, Mars\nDetermine in what time the car launched into space makes one revolution around the Sun, taking its orbit to be circular with a radius of 1.32 astronomical units.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "Расположите в порядке возрастания их орбитального периода следующие объекты Солнечной системы:\nЮпитер, Уран, Земля, Венера, Марс Определите, за какое время совершает один оборот вокруг Солнца запущенный в космос автомобиль, считая его орбиту круговой с радиусом в 1.32 астрономических единицы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 1,
+     "problem": "Arrange the distances in increasing order:\n1. The distance from the Earth to the Sun\n2. 100 million kilometres\n3. 1.5 AU\n4. 10 billion kilometres\n5. The distance from the Moon to the Earth",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Расположите расстояния в порядке увеличения:\n1. Расстояние от Земли до Солнца\n2. 100 миллион километров\n3. 1.5 а.е.\n4. 10 миллиардов километров\n5. Расстояние от Луны до Земли",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 2,
+     "problem": "There is a bright object next to the star Betelgeuse. In which constellation is the star located? Which of the objects listed can be located in this constellation?\n1. Venus\n2. A comet\n3. An artificial satellite of the Earth\n4. Mars\n5. The Moon",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Рядом со звездой Бетельгейзе находится яркий объект. В каком созвездии находится звезда? Какие из перечисленных объектов могут находиться в этом созвездии?\n1. Венера\n2. Комета\n3. Искусственный спутник Земли\n4. Марс\n5. Луна",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 3,
+     "problem": "The hydroxyl molecule OH was discovered in the interstellar medium in 1963. How many leap years have passed since that moment?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Молекула гидроксила OH в межзвездной среде была открыта в 1963 году. Сколько високосных годов прошло с того момента?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 4,
+     "problem": "Arrange the objects in order of their distance from the planet Earth (starting from the closest and ending with the most distant)\n1. Mercury\n2. The Andromeda Nebula (M 31)\n3. The GPS satellite navigation system.\n4. Proxima Centauri\n5. The planetary nebula Dumbbell (M 27)\n6. Pluto",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Расположите объекты в порядке их удаления от планеты Земля (начиная с самого близкого и заканчивая самым отдаленным)\n1. Меркурий\n2. Туманность Андромеды (М 31)\n3. Система спутниковой навигации GPS.\n4. Проксима Центавра\n5. Планетарная туманность Гантель (M 27)\n6. Плутон",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 5,
+     "problem": "Figure 1 shows various phases of the Moon numbered in an arbitrary order (white – the illuminated part of the Moon, black – the dark part of the Moon). The observations of the Moon were made from various regions of Russia. Answer the questions by giving the number of the corresponding picture:\n1) Which phases correspond to the waxing Moon (do not include the full moon and the new moon in the answer)\n2) At which moment is the Moon closest to the Sun?\n3) Which of the pictures precedes the phase shown in the 5th picture?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-9-6-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "На рисунке 1 представлены различные пронумерованные в произвольном порядке фазы Луны (белое - освещенная часть луны, черное - тёмная часть луны). Наблюдения Луны были сделаны из различных регионов России. Дайте ответ на вопросы, указывая номер соответствующего рисунка:\n1) Какие фазы соответствуют растущей Луне (полнолуние и новолуние не включать в ответ)\n2) В какой момент Луна ближе всего к Солнцу?\n3) Какой из рисунков предшествует фазе, изображенной на 5-ом рисунке?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-9-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 6,
+     "problem": "All of the satellites listed belong to planets of the Solar System. Which of them revolve around giant planets?\n1. Europa\n2. Phobos\n3. Titan\n4. Dione\n5. Belinda\n6. Triton\n7. Deimos",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Все из перечисленных спутников принадлежат планетам Солнечной системы. Каких из них обращаются вокруг планет-гигантов?\n1. Европа\n2. Фобос\n3. Титан\n4. Диона\n5. Белинда\n6. Тритон\n7. Деймос",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 7,
+     "problem": "The semi-major axis of the orbit of Jupiter's satellite Io is $4.28 \\cdot 10^5$ km. In turn, the semi-major axis of the orbit of another satellite of Jupiter, Ganymede, is $10.07 \\cdot 10^5$ km, and its period of revolution is 7.15 days. The orbits of the satellites are practically circular.\n1) Determine the period of revolution of Io around Jupiter;\n2) Determine the linear velocity of Io.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Большая полуось орбиты спутника Юпитера Ио составляет $4{,}28 \\cdot 10^{5}$ км. В свою очередь, большая полуось орбиты другого спутника Юпитера – Ганимеда, составляет $10{,}07 \\cdot 10^{5}$ км, а период обращения 7,15 суток. Орбиты спутников практически круговые.\n1) Определите период обращения Ио вокруг Юпитера;\n2) Определите линейную скорость Ио.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 8,
+     "problem": "The annual parallax of Sirius for an observer on the Earth is $0.38''$. Determine the annual parallax for an observer on Neptune. The semi-major axis of Neptune's orbit is 30 AU, the orbit is practically circular.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Годичный параллакс Сириуса для земного наблюдателя составляет $0{,}$38''$$. Определите годичный параллакс для наблюдателя с Нептуна. Большая полуось орбиты Нептуна 30 а.е., орбита практически круговая.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 9,
+     "problem": "The main part of the mass of Saturn's rings extends from 74500 km to 136800 km from the centre of the planet. The thickness of the rings is 10 m on average. They consist of pieces of ice whose mean diameter reaches 5 cm. Estimate the number of the pieces of ice if only 3% of the volume of the rings is occupied by matter.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Основная часть массы колец Сатурна простирается от 74500 км до 136800 км от центра планеты. Толщина колец в среднем составляет 10 м. Состоят они из льдинок, средний диаметр которых достигает 5 см. Оцените количество льдинок, если только 3% от объема колец приходится на вещество.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 1,
+     "problem": "The asterism of which constellation is shown in Figure 1? Which of the objects listed can be located in this constellation?\n1. The Sun\n2. An asteroid\n3. An artificial satellite of the Earth\n4. Uranus\n5. Mercury\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-1-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Астеризм какого созвездия изображен на рисунке 1? Какие из перечисленных объектов могут находиться в этом созвездии?\n1. Солнце\n2. Астероид\n3. Искусственный спутник Земли\n4. Уран\n5. Меркурий\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 2,
+     "problem": "The ethanol molecule CH$_3$CH$_2$OH was discovered in the interstellar medium in 1975. How many leap years have passed since that moment?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Молекула этанола CH$_3$CH$_2$OH в межзвездной среде была открыта в 1975 году. Сколько високосных годов прошло с того момента?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 3,
+     "problem": "Arrange the objects in order of their distance from the planet Earth (starting from the closest and ending with the most distant)\n1. The James Webb Space Telescope (JWST)\n2. Mercury\n3. The Andromeda Nebula (M 31)\n4. Neptune\n5. The Owl Nebula (M 97)\n6. Proxima Centauri",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Расположите объекты в порядке их удаления от планеты Земля (начиная с самого близкого и заканчивая самым отдаленным)\n1. Космический телескоп «Джеймс Уэбб» (JWST)\n2. Меркурий\n3. Туманность Андромеды (М 31)\n4. Нептун\n5. Туманность Сова (M 97)\n6. Проксима Центавра",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 4,
+     "problem": "Determine the latitude of the place at which the photograph shown in Figure 2 was taken.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-4-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Определите широту местности, на которой сделана фотография, представленная на рисунке 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 5,
+     "problem": "Figure 3 shows a negative black-and-white photograph taken by the Cassini space probe. What is shown in the photograph?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-5-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "На рисунке 3 представлена негативная чёрно-белая фотография, сделанная космическим зондом «Кассини». Что представлено на фотографии?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 6,
+     "problem": "Determine the focal length of an objective that gives an image of the Sun 10 mm in diameter.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Определите фокусное расстояние объектива, дающее изображение Солнца диаметром 10 мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 7,
+     "problem": "Which planets cannot be seen next to the Moon at full moon?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Какие планеты нельзя увидеть рядом с Луной в полнолуние?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 8,
+     "problem": "The semi-major axis of Neptune's orbit is 30 AU, and its orbit is practically circular\n1) Determine the period of revolution of Neptune around the Sun;\n2) Determine the linear velocity of Neptune in its orbit.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Большая полуось орбиты Нептуна составляет 30 а.е., причем его орбита практически круговая\n1) Определите период обращения Нептуна вокруг Солнца;\n2) Определите линейную скорость Нептуна на орбите.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 9,
+     "problem": "Astronomers unexpectedly discovered in the sky a nebula whose angular dimensions grow continuously, at a constant rate. On the left (Figure 4) is the picture at the beginning of the observations, and on the right – an hour later. In what time from the initial moment of the observation will this nebula cover the whole visible sky, if the centre of the nebula is always at the observer's zenith? One square of the grid corresponds to one square second of arc. Neglect refraction and the relief of the Earth.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-9-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Астрономы неожиданно на небе обнаружили туманность, угловые размеры которой растут непрерывно, с постоянной скоростью. Слева (рисунок 4) изображена картинка в начале наблюдений, а справа через час. Через сколько эта туманность покроет всё видимое небо от начала момента наблюдения, если центр туманности всегда находится в зените наблюдателя? Один квадратик сетки соответствует одной квадратной секунде дуги. Рефракцией и рельефом Земли пренебречь.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-10-9-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 10,
+     "problem": "A triple star system consists of two yellow dwarfs and one red dwarf. The illuminance produced by the red dwarf is 49.5 times smaller than the illuminance produced by one yellow one. Is it possible to see such a triple star with the eye, if the magnitude of the red dwarf is $m = 12^m$?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "Тройная звездная система состоит из двух желтых карликов и одного красного карлика. Освещенность, создаваемая красным карликом, в 49,5 раз меньше освещенности, создаваемой одним желтым. Возможно ли увидеть такую тройную звезду глазом, если звездная величина красного карлика $m = 12^m$?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 1,
+     "problem": "**Click-clack**\nName the one of the 88 modern constellations that contains the stars with the Arabic names Zubeneschamali (literally \"the northern claw\") and Zubenelgenubi (\"the southern claw\").",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Клац-клац**\nНазовите одно из 88 современных созвездий, в котором находятся звезды с арабскими названиями Зубен эль Шемали (буквально «северная клешня») и Зубен эль Генуби («южная клешня»).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 2,
+     "problem": "**Uncertainty?**\nThe annual stellar parallax of the star closest to the Sun is 0.77 arcseconds. State the value of the annual parallax of the star closest to the Earth.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Неопределенность?**\nГодичный звездный параллакс ближайшей к Солнцу звезды составляет 0,77 угловых секунд. Назовите величину годичного параллакса ближайшей к Земле звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 3,
+     "problem": "**The invisible Zeus**\nThe image shows a picture of Jupiter in one of the electromagnetic ranges. Name this range.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-11-3-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Невидимый Зевс**\nНа изображении справа приведен снимок Юпитера в одном из электромагнитных диапазонов. Назовите этот диапазон.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2023-11-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 4,
+     "problem": "**I see far**\nFrom the parameters of a telescope given below, determine those that do not directly affect the limiting magnitude of the telescope:\n1. The size of the primary mirror of the telescope\n2. The material of the telescope tube\n3. The magnification of the telescope\n4. The type of the telescope mount\n5. The size of the field of view of the telescope",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Вижу далеко**\nИз параметров телескопа, приведенных ниже, определите те, которые непосредственно не влияют на проницающую силу телескопа:\n1. Размер главного зеркала телескопа\n2. Материал трубы телескопа\n3. Увеличение телескопа\n4. Тип монтировки телескопа\n5. Размер поля зрения телескопа",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 5,
+     "problem": "**A mirage**\nFrom those given below, choose the factors under whose influence the geocentric and heliocentric coordinates of a celestial body will not differ:\n1. Diurnal parallax\n2. Annual aberration\n3. Diurnal aberration\n4. Annual parallax\n5. The latitude of the place of observation",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Мираж**\nИз приведенных ниже выберите факторы, из-за влияния которых геоцентрические и гелиоцентрические координаты светила не будут отличаться:\n1. Суточный параллакс\n2. Годичная аберрация\n3. Суточная аберрация\n4. Годичный параллакс\n5. Широта места наблюдения",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 6,
+     "problem": "**Free fall**\nAn artificial satellite of the Earth falls freely without an initial velocity into the dense layers of the atmosphere from an altitude of 300 km. For each of the physical quantities below, state whether it increases (A), remains constant (B) or decreases (C):\n1. The total mechanical energy of the satellite\n2. The potential energy of the satellite in the gravitational field of the Earth\n3. The kinetic energy of the satellite\n4. The speed of the satellite\n5. The internal energy of the satellite",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Свободное падение**\nИскусственный спутник Земли свободно падает без начальной скорости в плотные слои атмосферы с высоты 300 км. Для каждой из физических величин ниже укажите, она увеличивается (А), остается постоянной (Б) или уменьшается (В):\n1. Полная механическая энергия спутника\n2. Потенциальная энергия спутника в поле тяготения Земли\n3. Кинетическая энергия спутника\n4. Скорость спутника\n5. Внутренняя энергия спутника",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 7,
+     "problem": "**Uno momento**\nFrom the events below, choose the longest combination of events that can be observed at one moment of time (but possibly by different observers on the surface of the Earth):\n1. New moon\n2. True solar noon\n3. June solstice\n4. A great opposition of Mars\n5. A transit of Venus across the disc of the Sun\n6. A total lunar eclipse",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Uno momento**\nВыберите из событий снизу самую длинную комбинацию событий, которые могут наблюдаться в один момент времени (но, возможно, разными наблюдателями на поверхности Земли):\n1. Новолуние\n2. Истинный солнечный полдень\n3. Июньское солнцестояние\n4. Великое противостояние Марса\n5. Прохождение Венеры по диску Солнца\n6. Полное лунное затмение",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 8,
+     "problem": "**Just right**\nFrom the data on the temperature of the surface layers and the sizes, arrange the stars in order of increasing distance from them to the habitable zone around them:\n1. The Sun (5 800 K, 1 solar radius)\n2. Betelgeuse (3 600 K, 780 solar radii)\n3. Sirius B (25 200 K, 1% of the solar radius)\n4. Proxima Centauri (3 040 K, 15% of the solar radius)\n5. UY Scuti (3 360 K, 1710 solar radii)\n6. R136a1 (53 000 K, 36 solar radii)",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Как раз**\nПо данным температуре поверхностных слоев и размерам, расположите звезды в порядке увеличения расстояния от них до зоны обитаемости вокруг:\n1. Солнце (5 800 К, 1 солнечный радиус)\n2. Бетельгейзе (3 600 К, 780 радиусов Солнца)\n3. Сириус В (25 200 К, 1% радиуса Солнца)\n4. Проксима Центавра (3 040 К, 15% радиуса Солнца)\n5. UY Щита (3 360 К, 1710 радиусов Солнца)\n6. R136a1 (53 000 К, 36 радиусов Солнца)",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 9,
+     "problem": "**Density**\nArrange the following objects in order of decreasing mean density:\n1. Saturn\n2. The solar core\n3. The Earth\n4. The interplanetary medium\n5. The upper layers of the Earth's atmosphere\n6. A carbonaceous asteroid",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Плотность**\nРасположите следующие объекты в порядке уменьшения средней плотности:\n1. Сатурн\n2. Солнечное ядро\n3. Земля\n4. Межпланетная среда\n5. Верхние слои атмосферы Земли\n6. Углеродистый астероид",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 10,
+     "problem": "**I stop breathing**\nMOXIE (Mars Oxygen In-Situ Resource Utilization Experiment) is installed on the Perseverance rover. It is the first experiment carried out on Mars on obtaining resources for crewed expeditions. The device sucks in the Martian air through a filter, compresses it with a scroll pump and heats it to 800 degrees Celsius, after which it sends it into an electrolysis cell with a solid oxide, where the carbon dioxide is decomposed into oxygen ions and carbon monoxide. After that the oxygen ions go to the anode, where they turn into molecular oxygen, and the mixture of the remaining gases is thrown out into the atmosphere.\nThe experiment began in April 2021. In two and a half years the device worked for 18 hours and generated 122 grams of molecular oxygen; the power consumed was approximately 300 W.\nSuppose that such devices can be mass-produced right on Mars. If it is taken that a person needs approximately 180 mg of oxygen per minute for comfortable breathing, how much energy (in joules) will these devices need to expend in order to:\n1) Provide a small group of 10 colonists with oxygen for breathing for a year?\n2) Provide a colony of 1000 people with oxygen for breathing for 50 years?\n3) Convert 20% of the $2.5 \\times 10^{16}$ kg of the Martian atmosphere into oxygen?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Перестаю дышать**\nMOXIE (Mars Oxygen In-Situ Resource Utilization Experiment) установлен на марсоходе «Персеверанс». Это первый проводимый на Марсе эксперимент по получению ресурсов для пилотируемых экспедиций. Прибор всасывает марсианский воздух через фильтр, сжимает при помощи спирального насоса и нагревает до 800 градусов Цельсия, после чего направляет в электролизную ячейку с твердым оксидом, где углекислый газ разлагается на ионы кислорода и угарного газа. После этого ионы кислорода направляются к аноду, где превращаются в молекулярный кислород, а смесь остальных газов выбрасывается в атмосферу.\nЭксперимент начался в апреле 2021 года. За два с половиной года прибор работал 18 часов и сгенерировал 122 грамма молекулярного кислорода, затраты по мощности составляли примерно 300 Вт.\nДопустим, что такие приборы можно массово производить прямо на Марсе. Если считать, что человеку для комфортного дыхания нужно примерно 180 мг кислорода в минуту, сколько энергии (в джоулях) этим приборам потребуется затратить, чтобы:\n1) Обеспечить малую группу из 10 колонистов кислородом для дыхания на год?\n2) Обеспечить колонию из 1000 человек кислородом для дыхания на 50 лет?\n3) Преобразовать 20% из $2{,}5 \\times 10^{16}$ кг марсианской атмосферы в кислород?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 11,
+     "problem": "**That won't be enough**\nA group of astronomers headed by Mitch McNanna of the University of Wisconsin–Madison reported the discovery of a new candidate dwarf galaxy near the dwarf Magellanic spiral galaxy NGC 55, made in the course of a systematic wide-field search for dwarf galaxies by analysing the data of six years of observations of the ground-based sky survey DES (Dark Energy Survey).\nThe galaxy found has received the designation NGC 55-dw1 and has an elliptical shape; its effective radius is estimated at 2.2 kpc, and the physical distance to NGC 55 at 30 kpc.\nThe absolute magnitude of NGC 55-dw1 is $M_V = -8$, which makes it a galaxy with one of the lowest known values of surface brightness. Assuming that NGC 55-dw1 consists only of stars of the solar type (for them $M_V = 4.8$), estimate their number.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Маловато будет**\nГруппа астрономов во главе с Митчем МакНанна из Висконсинского университета в Мадисоне сообщила об открытии нового кандидата в карликовые галактики у карликовой магеллановой спиральной галактики NGC 55, сделанного в ходе систематического широкомасштабного поиска карликовых галактик путем анализа данных наблюдений наземного обзора неба DES (Dark Energy Survey) за шесть лет.\nНайденная галактика получила обозначение NGC 55-dw1 и обладает эллиптической формой, ее эффективный радиус оценивается в 2,2 кпк, а физическое расстояние до NGC 55 — в 30 кпк.\nАбсолютная звездная величина NGC 55-dw1 составляет $M_V = -8$, что делает ее галактикой с одним из самых низких известных значений поверхностной яркости. Считая, что NGC 55-dw1 состоит только из звёзд солнечного типа (а для них $M_V = 4.8$), оцените их количество.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 12,
+     "problem": "**Keep rollin'**\nThe book \"Death's End\" by the Chinese science fiction writer Liu Cixin describes space shelters – station cities hidden in the shadow of the gas giants, capable of surviving the explosion of the Sun. One of these cities has the shape of a thin-walled cylinder. Rotation about the axis of symmetry at a constant rate allows the people living on the inner side surface of the station to feel a comfortable gravity like that on the Earth. The station is set in rotation by the work of 512 thermonuclear engines arranged symmetrically about the axis of rotation: 256 engines along the perimeter of the upper cover of the cylinder, and the same number along the perimeter of the lower one.\nCalculate in what time the station can be brought from the non-rotating state to the state of rotation at the required rate, if each engine develops a thrust of $10^7$ N. What is the mean power of one engine during such a spin-up?\nThe cylinder shelter has a base diameter and a height that are equal, 8 km. The thickness of the walls is 10 m, the mean density of the shell is 1500 kg/m$^3$. The moment of inertia of the station is equal to 5/6 of the product of its total mass and the square of the radius of rotation.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Keep rollin'**\nВ книге «Вечная жизнь Смерти» китайского фантаста Лю Цысиня описываются космические убежища — станции-города, спрятанные в тени газовых гигантов, способные пережить взрыв Солнца. Один из таких городов имеет форму тонкостенного цилиндра. Вращение вокруг оси симметрии с постоянной скоростью позволяет людям, живущим на внутренней боковой поверхности станции, ощущать комфортное тяготение типа земного. Станция приводится во вращение работой 512 термоядерных двигателей, расположенных симметрично относительно оси вращения: 256 двигателей по периметру верхней крышки цилиндра, столько же — по периметру нижней.\nРассчитайте, за какое время станцию можно привести из невращающегося состояния в состояние вращения с нужной скоростью, если каждый двигатель развивает тягу $10^7$ Н. Какова средняя мощность одного двигателя при такой раскрутке?\nУбежище-цилиндр имеет одинаковые диаметр основания и высоту, равные 8 км. Толщина стенок составляет 10 м, средняя плотность оболочки 1500 кг/м$^3$. Момент инерции станции равен 5/6 от произведения её полной массы на квадрат радиуса вращения.",
+     "orig_lang": "ru"
+    },
+    {
      "day": 66,
      "number": 1,
      "problem": "A tower casts a shadow whose length is $l = 10$ metres. The Sun is at an altitude $h = 60^\\circ$ above the horizon. Determine the height $H$ of the tower.",
@@ -5083,6 +5411,198 @@
      "problem": "To what minimum distance does the asteroid (11480) Velikij Ustyug, discovered on 7 September 1986 at the Crimean observatory, approach the Sun, if its period of revolution around the Sun is 3.285 years and its distance at aphelion is 2.589 AU?",
      "paper_label": "Arkhangelsk region, municipal stage (grade 11)",
      "problem_orig": "На какое минимальное расстояние приближается к Солнцу астероид (11480) Великий Устюг, открытый 7 сентября 1986 года в крымской обсерватории, если период его обращения вокруг Солнца 3,285 года, а расстояние в афелии составляет 2,589 а.е.?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 1,
+     "problem": "Can Jupiter be observed in the constellation Canis Major? And in Ophiuchus? Explain your answer.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "Можно ли наблюдать Юпитер в созвездии Большой пёс? А в Змееносце? Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 2,
+     "problem": "On 20 March 2024 at a geographical point N the Sun rose 3 hours 50 minutes earlier than in Yekaterinburg ($60.5^\\circ$ E). At what geographical longitude is point N located?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "20 марта 2024 года в географическом пункте N Солнце взошло на 3 часа 50 минут раньше, чем в Екатеринбурге (60,5° в.д.). На какой географической долготе находится пункт N?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 3,
+     "problem": "At what minimum distance will Neptune appear as a point object to the naked eye? The radius of Neptune is $R_N = 24600$ km, the angular resolution of the eye is $\\alpha = 1'$. Give the answer in kilometres.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "На каком минимальном расстоянии Нептун невооруженным глазом будет казаться точечным объектом? Радиус Нептун $R_Н = 24600$ км, угловая разрешающая способность глаза $\\alpha = 1$'. Ответ дать в километрах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 59,
+     "number": 4,
+     "problem": "How many times in the 21st century will 4 September be a Tuesday? 4 September 2007 was a Tuesday.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 7)",
+     "problem_orig": "Сколько раз за XXI век 4 сентября будет вторником? 4 сентября 2007 года был вторник.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 1,
+     "problem": "Can Mars be observed in the constellation Taurus? And in Eridanus? Explain your answer.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "Можно ли наблюдать Марс в созвездии Тельца? А в Эридане? Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 2,
+     "problem": "At what minimum distance will the Earth appear as a point object to the naked eye? The radius of the Earth is $R_\\oplus = 6400$ km, the angular resolution of the eye is $\\alpha = 1'$. Give the answer in kilometres",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "На каком минимальном расстоянии Земля невооруженным глазом будет казаться точечным объектом? Радиус Земли $R_\\oplus = 6400$ км, угловая разрешающая способность глаза $\\alpha = 1$'. Ответ дать в километрах",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 3,
+     "problem": "The star Bellatrix ($\\gamma$ Ori, declination $\\delta = 6^\\circ 20' 59''$) is at upper culmination south of the zenith at an altitude of $26^\\circ 42' 11''$. Make a drawing, mark on it all the necessary angles and determine the latitude of the place of observation.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "Звезда Беллатрикс ($\\gamma$ Ori, склонение $\\delta = 6^\\circ 20' 59''$) находится в верхней кульминации к югу от зенита на высоте $26^\\circ 42' 11''$. Сделайте чертеж, укажите на нем все необходимые углы и определите широту места наблюдения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 4,
+     "problem": "Determine the synodic period of Saturn for an observer on Mars. The semi-major axes of the orbits of Saturn and Mars are 9.6 AU and 1.5 AU respectively. Give the answer in Earth years.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "Определите синодический период Сатурна для наблюдателя с Марса. Большая полуось орбиты Сатурна и Марса составляют 9.6 а.е. и 1.5 а.е. соответственно. Ответ дать в земных годах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 5,
+     "problem": "In the distant future observatories were built on the Moon and on Iapetus (a satellite of Saturn). It is known that the limit of sensitivity in measuring annual parallaxes is $0.000034''$ for the lunar observatory and $0.00022''$ for the observatory on Iapetus. Estimate which of the observatories is capable of determining greater distances to stars. The semi-major axis of Saturn's orbit is 9.6 AU, the mean distance from Saturn to Iapetus is 0.024 AU. Take the orbit of Saturn to be circular.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 8)",
+     "problem_orig": "В далеком будущем были созданы обсерватории на Луне и Япете (спутник Сатурна). Известно, что предел чувствительности измерения годичных параллаксов для лунной обсерватории составляет $0{,}$000034''$$, а для обсерватории на Япете составляет $0{,}$00022''$$. Оцените, какая из обсерваторий способна определять большие расстояния до звезд. Большая полуось орбиты Сатурна 9,6 а. е, среднее расстояние от Сатурна до Япета 0,024 а. е. Орбиту Сатурна считать круговой.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 1,
+     "problem": "For Pan, Ceres and Titan calculate, in the units of measurement indicated, the data missing in the table: the mass $M$, the radius of the object $R$, and also the acceleration of free fall $g$ on its surface:\n$\\begin{array}{|l|c|c|c|} \\hline \\text{Object} & M,\\ \\text{kg} & R,\\ \\text{km} & g,\\ \\text{m/s}^2 \\\\ \\hline \\text{Pan, a satellite of Saturn} & & 13 & 1.942 \\cdot 10^{-3} \\\\ \\hline \\text{Ceres, a dwarf planet} & 9.39 \\cdot 10^{20} & & 0.280 \\\\ \\hline \\text{Titan, a satellite of Saturn} & 1.35 \\cdot 10^{23} & 2575 & \\\\ \\hline \\end{array}$",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "В указанных единицах измерения для Пана, Цереры и Титана вычислите недостающие в таблице данные: массу M, радиус объекта R, а также ускорение свободного падения g на его поверхности:\n$\\begin{array}{|l|c|c|c|} \\hline \\text{Объект} & M,\\ \\text{кг} & R,\\ \\text{км} & g,\\ \\text{м/с} \\\\ \\hline \\text{Пан, спутник Сатурна} & & 13 & 1.942 \\cdot 10^{-3} \\\\ \\hline \\text{Церера, карликовая планета} & 9.39 \\cdot 10^{20} & & 0.280 \\\\ \\hline \\text{Титан, спутник Сатурна} & 1.35 \\cdot 10^{23} & 2575 & \\\\ \\hline \\end{array}$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 2,
+     "problem": "A school student found on the Internet a model of an equatorial sundial for printing on a 3D printer. It may have to be modified according to the student's location. Determine for what latitude the sundial in the images below is suitable.\nIn an equatorial sundial the hour divisions are drawn on the dial from its centre at equal angular intervals. Its plane is placed in the plane of the celestial equator. From the centre of the dial, perpendicular to it, there is a rod, the gnomon, which when illuminated by the Sun casts a shadow on the dial, indicating the true solar time. The sundial is set up on a horizontal surface.\nOn the left – the shadow indicates the true solar time. On the right – a side view of the sundial.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2024-9-2-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Школьник нашел в сети Интернет модель экваториальных солнечных часов для печати на 3D принтере. Возможно, ему придется их модифицировать в соответствии со своим местоположением. Определите, для какой широты подходят солнечные часы на изображениях ниже.\nВ экваториальных солнечных часах часовые деления нанесены на кадране из его центра через равные угловые промежутки. Его плоскость размещается в плоскости небесного экватора. Из центра кадрана перпендикулярно ему располагается стержень-гномон, который при освещении Солнцем отбрасывает тень на циферблате, указывая истинное солнечное время. Часы устанавливаются на горизонтальную поверхность.\nСлева – тень указывает истинное солнечное время. Справа – вид на солнечные часы сбоку.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2024-9-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 3,
+     "problem": "The mean density of the dark clouds from which stars can form is $\\rho = 7 \\cdot 10^{-20}$ g/cm$^3$. The diameter of the dark clouds varies from $1.65 \\cdot 10^5$ AU to $4.13 \\cdot 10^7$ AU. Determine how many stars similar to the Sun can form from the smallest dark cloud, if stars form from only 1% of the mass of the matter.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Средняя плотность тёмных облаков, из которых могут формироваться звезды, составляет $\\rho = 7 \\cdot 10^{-20}$ г/см$^3$. Диаметр тёмных облаков варьируется от $1{,}65 \\cdot 10^5$ а. е. до $4.13 \\cdot 10^7$ а. е. Определите, сколько звезд, похожих на Солнце, может образоваться из самого маленького тёмного облака, если только из 1% массы вещества образуются звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 4,
+     "problem": "The angular size of M57 (the Ring Nebula) is $2'$. A telescope with an objective diameter of 120 mm forms in the focal plane an image of M57 whose size is 0.291 mm. When observing with a certain eyepiece it gives the equal-pupil magnification [the magnification at which the exit pupil is equal to the pupil of the eye]. Determine the focal lengths of the objective and the eyepiece. Calculate at what distance from the objective this eyepiece is located, if the Keplerian optical scheme is used in the telescope. The mean diameter of the pupil of the human eye in the dark is 6 mm.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Угловой размер M57 (туманность Кольцо) составляет 2'. Телескоп с диаметром объектива 120 мм формирует изображение M57 в фокальной плоскости, размер которого 0.291 мм. При наблюдении с некоторым окуляром он дает равнозрачковое увеличение. Определите фокусные расстояния объектива и окуляра. Вычислите, на каком расстоянии располагается данный окуляр от объектива, если в телескопе используется оптическая схема Кеплера. Средний диаметр зрачка человеческого глаза в темноте равен 6 мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 5,
+     "problem": "State whether the statements given are true or false. Be sure to explain your answer.\n1) A feature of the azimuth mount is the possibility of using it to compensate for the diurnal rotation of an object across the sky by correcting only along one axis.\n2) The constellations Ursa Minor and Crux are visible at the Earth's equator.\n3) If a traveller walks 5000 km east from some point on the equator, then the same distance north, then 5000 km west and, finally, 5000 km south, the traveller will return to the starting point.\n4) The change of the phases of the Moon occurs because the shadow of the Earth falls on the Moon.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "Укажите, являются ли приведенные утверждения верными или ошибочными. Ответ обязательно поясните.\n1) Особенностью азимутальной монтировки является возможность с её помощью компенсировать суточное вращение объекта по небу за счет корректировки только по одной оси.\n2) На земном экваторе видны созвездия Малая медведица и Южный крест.\n3) Если путник из некоторой точки на экваторе пойдет 5000 км на восток, затем столько же на север, далее 5000 км на запад, и, наконец, 5000 км на юг, то он вернется в исходную точку.\n4) Смена фаз Луны происходит вследствие того, что тень от Земли падает на Луну.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 1,
+     "problem": "**Such a straight line**\nA satellite visible in the sky, having quickly flown straight through the zenith, occulted a certain star at an altitude of $60^\\circ$ and disappeared below the horizon exactly at the west point.\nDetermine the right ascension and declination of this star to within whole degrees, if the observation took place on the equator at midnight at the moment of the autumnal equinox.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Такая прямая**\nСпутник, видимый на небе, быстро пролетев прямо через зенит, покрыл некоторую звезду на высоте 60° и скрылся за горизонтом ровно в точке запада.\nОпределите прямое восхождение и склонение этой звезды с точностью до целых градусов, если наблюдение происходило на экваторе в полночь в момент осеннего равноденствия.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 2,
+     "problem": "**A journey to Trisolaris**\nAn interstellar ship is flying from the Sun to Proxima Centauri. In the middle of the way, when the velocity of the ship was directed exactly from the Sun towards Proxima, the ship's astrophysicist noticed a curious phenomenon: the wavelength at which the maximum of Proxima's radiation fell became the same as the wavelength of the maximum of the Sun's radiation for a stationary observer: 0.55 μm.\nWhy did this happen? With what maximum speed was the ship moving? Give the answer in fractions of the speed of light.\nThe original maximum of Proxima's radiation was at a wavelength of 0.95 μm. Neglect relativistic effects.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Путешествие к Трисолярису**\nМежзвездный корабль летит от Солнца до Проксимы Центавра. Корабельный астрофизик в середине пути, когда скорость корабля была направлена точно от Солнца к Проксиме, заметил занимательное явление: длина волны, на которую пришелся максимум излучения от Проксимы, стала такой же, как длина волны максимума излучения от Солнца для неподвижного наблюдателя: 0.55 мкм.\nПочему это произошло? С какой максимальной скоростью двигался корабль? Ответ дайте в долях от скорости света.\nИсходный максимум излучения Проксимы приходился на длину волны 0.95 мкм. Релятивистскими эффектами пренебрегите.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 3,
+     "problem": "**Duck tales**\nThe Wild Duck cluster (distance 2.2 kpc, heliocentric radial velocity 36 km/s), the brightest cluster in the constellation Scutum, shifts across the celestial sphere by $4.45''$ in a thousand years.\nAnd in how many minutes will this cluster as a whole move in space by 1 light-second relative to the Sun? Give the answer to the nearest whole number. The speed of light is 300 000 km/s, 1 AU $= 1.496 \\cdot 10^8$ km",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Утиные истории**\nСкопление Дикая Утка (расстояние 2.2 кпк, лучевая гелиоцентрическая скорость 36 км/с), ярчайшее скопление в созвездии Щита, за тысячу лет сдвигается по небесной сфере на $4.45''$.\nА за сколько минут это скопление как целое переместится в пространстве на 1 световую секунду относительно Солнца? Ответ представьте с точностью до целых. Скорость света равна 300 000 км/c, 1 а. е. = $1.496 \\cdot 10^{8}$ км",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 4,
+     "problem": "**Dust**\nA small absolutely black spherical dust grain revolves around the Sun in a circular orbit with a radius of 3 AU, being uniformly heated by the Sun's rays to thermodynamic equilibrium.\nNeglecting any other sources of energy except the Sun, determine the effective temperature of this dust grain. Express the answer in whole kelvins. The effective temperature of the Sun is 5780 K, the radius of the Sun is 700 000 km.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Пыль**\nПо круговой орбите с радиусом 3 а.е. вокруг Солнца обращается небольшая абсолютно черная сферическая пылинка, равномерно прогреваясь солнечными лучами до термодинамического равновесия.\nПренебрегая любыми другими источниками энергии, кроме Солнца, определите эффективную температуру этой пылинки. Ответ выразите в целых кельвинах. Эффективная температура Солнца 5780 К, радиус Солнца 700 000 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 1,
+     "problem": "**What are these degrees?**\nOne of the eight planets of the Solar System is observed from a certain point on the surface of the Earth. The spherical topocentric coordinates of the planet measured by the observer are the following: $(+37^\\circ 24',\\ 358^\\circ 50')$.\nCan these be the ecliptic coordinates of the planet? equatorial? horizontal? At what point is the observation taking place? Be sure to explain your answer and support it with calculations.\nTake the orbits of the planets to be circular. The inclination of the equator to the ecliptic is $23.5^\\circ$; Mercury, Venus and Mars have orbital radii of 0.387, 0.723 and 1.524 AU and inclinations of the orbits to the ecliptic of $7.00^\\circ$, $3.39^\\circ$ and $1.85^\\circ$ respectively. The other planets have an inclination of the orbit to the ecliptic not exceeding $2.5^\\circ$.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Что за градусы?**\nИз некоторого пункта на поверхности Земли наблюдается одна из восьми планет Солнечной системы. Измеренные наблюдателем сферические топоцентрические координаты планеты следующие: $(+37^\\circ 24',\\ 358^\\circ 50')$.\nМогут ли это быть эклиптические координаты планеты? экваториальные? горизонтальные? В каком пункте проходит наблюдение? Обязательно объясните свой ответ и подкрепите его вычислениями.\nСчитайте орбиты планет круговыми. Наклон экватора к эклиптике 23.5°, Меркурий, Венера и Марс имеют радиусы орбиты 0.387, 0.723 и 1.524 а.е. и наклоны орбит к эклиптике 7.00°, 3.39° и 1.85° соответственно. Остальные планеты имеют наклон орбиты к эклиптике, не превышающий 2.5°.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 2,
+     "problem": "**And everything is easier to make out**\nThe angular size of M57 (the Ring Nebula) is $2'$. A telescope with an objective diameter of 120 mm forms in the focal plane an image of M57 whose size is 0.582 mm. When observing with a certain eyepiece it gives the equal-pupil magnification [the magnification at which the exit pupil is equal to the pupil of the eye]. Determine the focal lengths of the objective and the eyepiece. Calculate at what distance from the objective this eyepiece is located. The back focus of the objective coincides with the front focus of the eyepiece. The diameter of the observer's pupil is 6 mm.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**И разглядеть всё легче**\nУгловой размер M57 (туманность Кольцо) составляет 2'. Телескоп с диаметром объектива 120 мм формирует изображение M57 в фокальной плоскости, размер которого 0.582 мм. При наблюдении с некоторым окуляром он дает равнозрачковое увеличение. Определите фокусные расстояния объектива и окуляра. Вычислите, на каком расстоянии располагается данный окуляр от объектива? Задний фокус объектива совмещен с передним фокусом окуляра. Диаметр зрачка наблюдателя 6 мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 3,
+     "problem": "**A journey to Trisolaris**\nAn interstellar ship is flying from the Sun to Proxima Centauri. In the middle of the way, when the velocity of the ship was directed exactly from the Sun towards Proxima, the ship's astrophysicist noticed a curious phenomenon: the wavelength at which the maximum of the radiation fell became the same for the Sun and for Proxima.\nWhy did this happen? With what speed was the ship moving at this moment? Give the answer in fractions of the speed of light in the form of a common fraction.\nThe original maxima of the radiation of the Sun and Proxima are at wavelengths of 550 nm and 950 nm respectively. Take Proxima and the Sun to be stationary relative to each other. Neglect relativistic effects.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Путешествие к Трисолярису**\nМежзвездный корабль летит от Солнца до Проксимы Центавра. Корабельный астрофизик в середине пути, когда скорость корабля была направлена точно от Солнца к Проксиме, заметил занимательное явление: длина волны, на которую пришелся максимум излучения и от Солнца, и от Проксимы, стала одинаковой.\nПочему это произошло? С какой скоростью в этот момент двигался корабль? Ответ дайте в долях от скорости света в виде обыкновенной дроби.\nИсходные максимумы излучения Солнца и Проксимы приходятся на длины волн 550 нм и 950 нм соответственно. Считайте Проксиму и Солнце неподвижными друг относительно друга. Релятивистскими эффектами пренебрегите.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 4,
+     "problem": "**Duck tales**\nThe Wild Duck cluster, the brightest in the constellation Scutum, is at a distance of 2.2 kpc from the Sun, has the equatorial coordinates $\\alpha = 18^h\\,51^m\\,04^s$, $\\delta = +06^\\circ 16' 19''$ and a heliocentric radial velocity of 36 km/s. The stars of the cluster have the following proper motions in the equatorial coordinates (see the figure below).\nIn how many hours will the cluster as a whole move by 1 light-second relative to the Sun?\n1 mas (milliarcsecond) $= 0.001''$, the speed of light is 300 000 km/s, 1 AU $= 1.496 \\cdot 10^8$ km.\n[In the figure: horizontal axis – $\\mu_\\alpha \\cos\\delta$, mas/year; vertical axis – $\\mu_\\delta$, mas/year.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2024-11-4-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Утиные истории**\nСкопление Дикая Утка, ярчайшее в созвездии Щита, находится от Солнца на расстоянии 2.2 кпк, имеет экваториальные координаты $\\alpha = 18^h\\,51^m\\,04^s$, $\\delta = +06^\\circ 16' 19''$ и лучевую гелиоцентрическую скорость 36 км/с. Звезды скопления имеют следующие собственные движения по экваториальным координатам (см. рисунок ниже).\nЗа сколько часов скопление как целое переместится на 1 световую секунду относительно Солнца?\n1 мсд (миллисекунда дуги) = $0.001''$, скорость света равна 300 000 км/c, 1 а. е. = $1.496 \\cdot 10^{8}$ км.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2024-11-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 5,
+     "problem": "**Dust**\nA small spherical dust grain revolves around the Sun in a circular orbit with a radius of 3 AU, being uniformly heated by the Sun's rays to thermodynamic equilibrium. Neglecting any other sources of energy except the Sun, determine the effective temperature of the dust grain if its spherical albedo is 75%. Express the answer in whole kelvins. The effective temperature of the Sun is 5780 K, the radius of the Sun is 700 000 km.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Пыль**\nПо круговой орбите с радиусом 3 а.е. вокруг Солнца обращается небольшая сферическая пылинка, равномерно прогреваясь солнечными лучами до термодинамического равновесия. Пренебрегая любыми другими источниками энергии, кроме Солнца, определите эффективную температуру пылинки, если её сферическое альбедо 75%. Ответ выразите в целых кельвинах. Эффективная температура Солнца 5780 К, радиус Солнца 700 000 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 6,
+     "problem": "**The distant planets are revolving**\nFor the planets and their configurations indicated, determine whether they move east or west in the Earth's sky as a result of the orbital revolution around the Sun. Taking the orbits of the planets to be circular and lying in one plane, calculate for the given moments of time the linear velocities of the planets relative to the Earth (in km/s) and their geocentric angular velocities in the sky (in arcminutes per day):\n1) Mercury (orbital period 87.97 days), inferior conjunction\n2) Venus (224.70 days), superior conjunction\n3) Mars (686.98 days), opposition\n4) Jupiter (11.862 years), conjunction\nThe orbital period of the Earth is 365.26 days, the solar gravitational parameter is $GM_\\odot = 1.327 \\cdot 10^{20}$ m$^3 \\cdot$ s$^{-2}$.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Крутятся далекие планеты**\nОпределите для указанных планет и их конфигураций, движутся они на восток или на запад на небе Земли вследствие орбитального вращения вокруг Солнца. Полагая орбиты планет круговыми и лежащими в одной плоскости, вычислите для данных моментов времени линейные скорости планет относительно Земли (в км/с) и их геоцентрические угловые скорости на небе (в угловых минутах в день):\n1) Меркурий (орбитальный период 87.97 суток) , нижнее соединение\n2) Венера (224.70 суток), верхнее соединение\n3) Марс (686.98 суток), противостояние\n4) Юпитер (11.862 лет), соединение\nОрбитальный период Земли – 365.26 суток, солнечный гравитационный параметр $GM_\\odot = 1.327 \\cdot 10^{20}$ м$^3 \\cdot$ с$^{-2}$.",
      "orig_lang": "ru"
     },
     {
@@ -6456,6 +6976,174 @@
      "problem": "The figures below show two light curves. A light curve is a function of the change of the brightness of an astronomical object with time. One of the curves corresponds to an eclipsing binary star, and the other to an exoplanetary system. Justify which of these dependences corresponds to the binary star and which to the exoplanetary system.\n[Fig. 1: vertical axis – magnitude, horizontal axis – time, days. Fig. 2: vertical axis – normalised flux, horizontal axis – phase (period).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-arh-2025-11-6-1.png",
      "paper_label": "Arkhangelsk region, municipal stage (grade 11)",
      "problem_orig": "На рисунках ниже представлены две кривые блеска. Кривая блеска – это функция изменения яркости астрономического объекта во времени. Одна из кривых соответствует затменной двойной звезде, а другая – экзопланетной системе. Обоснуйте, какая из этих зависимостей соответствует двойной звезде, а какая – экзопланетной системе.\n[Рис. 1: по вертикали – звёздная величина, по горизонтали – время, сутки. Рис. 2: Normalized Flux – нормализованный поток, Phase – фаза (период).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-arh-2025-11-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 1,
+     "problem": "**Do shadows disappear at noon?**\nA traveller has checked that at the stopping place the star Betelgeuse with declination $\\delta = +6^\\circ 21'$ does not rise above the southern horizon higher than $h = 63^\\circ 18'$. The traveller wants to photograph a local landmark that casts no shadow at solar noon.\nA. Under what condition will an object illuminated by the Sun cast no shadow? State the interval of the Earth's latitudes $[\\varphi_1; \\varphi_2]$ where this phenomenon can be observed at noon at least once a year.\nB. Draw the plane of the meridian, the noon line \"north–south\", the plumb line \"zenith–nadir\", the directions to the Celestial Pole and to the star Betelgeuse in the meridian. Mark in the figure the altitude and the declination of Betelgeuse and the latitude of the point of observation. Calculate the latitude $\\varphi$ of the point of observation.\nC. Will the traveller be able to observe the disappearance of shadows at noon without leaving the stopping place? Explain your answer.",
+     "paper_label": "Sverdlovsk region, municipal stage (grades 7–8)",
+     "problem_orig": "**Тени исчезают в полдень?**\nПутешественник проверил, что в пункте его остановки звезда Бетельгейзе со склонением $\\delta$ = +6°21' не поднимается над южным горизонтом выше, чем на $h = 63^\\circ18'$. Путешественник хочет сфотографировать местную достопримечательность, не отбрасывающую никакой тени, в солнечный полдень.\nА. При каком условии предмет, освещенный Солнцем, не отбросит тени? Укажите интервал земных широт [$\\varphi$1 ; $\\varphi$2 ], где это явление можно наблюдать в полдень хотя бы один раз в году.\nБ. Нарисуйте плоскость меридиана, полуденную линию «север-юг», отвесную линию «зенит-надир», направления на Полюс Мира и звезду Бетельгейзе в меридиане. Укажите на рисунке высоту, склонение Бетельгейзе и широту пункта наблюдения. Вычислите широту $\\varphi$ пункта наблюдения.\nВ. Удастся ли путешественнику наблюдать исчезновение теней в полдень, не покидая пункт остановки? Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 2,
+     "problem": "**A beacon ahead!**\nA space beacon is guiding a starship along a radio beam. The trainee navigator of the starship wants to make out the spacecraft of the beacon with the naked eye.\nA. Draw a diagram of the rectilinear flight to the beacon. Mark on it the eye of the observer, the beacon, the angle at which the eye sees the beacon, and the path to the beacon.\nB. The resolution of the human eye is more than $100''$. From your drawing explain why such an angle can be considered small and the rules for calculating small angles can be applied to it.\nC. From what distance $L$ will the trainee see a beacon 100 m in size not as a luminous point? Give the answer as a whole number of kilometres.",
+     "paper_label": "Sverdlovsk region, municipal stage (grades 7–8)",
+     "problem_orig": "**Впереди маяк!**\nКосмический маяк ведет звездолет по радиолучу. Штурман-стажер звездолета хочет разглядеть космический аппарат маяка невооруженным глазом.\nА. Нарисуйте схему прямолинейного полета к маяку. Укажите на ней глаз наблюдателя, маяк, угол, под которым глазу виден маяк, и путь к маяку.\nБ. Разрешающая способность глаза человека более $100''$. По вашему рисунку объясните, почему такой угол можно считать малым и применить к нему правила расчета малых углов?\nВ. С какого расстояния L стажер увидит маяк размером 100 м не как светящуюся точку? Ответ дать целым числом километров.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 3,
+     "problem": "**From an observing diary**\n\"The full Moon greatly hindered the observations. Next to it, Aldebaran and Jupiter could be seen in binoculars.\"\nA. In which constellation did the observer see Jupiter and the Moon? Explain your answer.\nB. In which month of the year did the observations take place? Explain your answer.\nC. What celestial objects could the author of the diary see with the naked eye and in binoculars next to Jupiter two weeks later? Explain your answer.",
+     "paper_label": "Sverdlovsk region, municipal stage (grades 7–8)",
+     "problem_orig": "**Из дневника наблюдений**\n«Полная Луна сильно мешала наблюдениям. В бинокль рядом с ней удалось увидеть Альдебаран и Юпитер».\nА. В каком созвездии наблюдатель увидел Юпитер и Луну? Объясните свой ответ.\nБ. В каком месяце года состоялись наблюдения? Объясните свой ответ.\nВ. Какие небесные объекты мог бы увидеть невооруженным глазом и в бинокль автор дневника рядом с Юпитером через две недели? Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 4,
+     "problem": "**The meteors are flying!**\nTwice a year the Earth passes through the matter of the disintegrating Halley's comet, which moves along its orbit. As a result, meteor showers are observed on the Earth: the May Aquariids from 19 April to 28 May and the Orionids from 2 October to 7 November.\nA. Draw the orbits of the Earth and the comet around the Sun on the assumption that the motion of the bodies takes place in one plane. Label the Sun and the orbits of the Earth and the comet in the drawing.\nB. Where in the Solar System and under what conditions are observations of meteor showers possible?\nC. Estimate the mean width of the meteoroid stream in the orbit of Halley's comet on the assumption that the orbit of the Earth crosses the stream perpendicular to its axis. Give the answer in millions of km.",
+     "paper_label": "Sverdlovsk region, municipal stage (grades 7–8)",
+     "problem_orig": "**Полетели метеоры!**\nЗемля дважды в год проходит через вещество разрушающейся кометы Галлея, которое движется по ее орбите. Вследствие этого на Земле наблюдаются метеорные потоки Майские Аквариды с 19 апреля по 28 мая и Ориониды со 2 октября по 7 ноября.\nА. Нарисуйте орбиты Земли и кометы вокруг Солнца в предположении, что движение тел происходит в одной плоскости. Подпишите на рисунке Солнце, орбиты Земли и кометы.\nБ. Где в Солнечной системе и при каких условиях возможны наблюдения метеорных потоков?\nВ. Оцените среднюю ширину метеорного потока на орбите кометы Галлея в предположении, что орбита Земли пересекает поток перпендикулярно его оси. Ответ дать в млн. км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 60,
+     "number": 5,
+     "problem": "**Emptiness inside**\nComets are porous objects consisting of ice (a mixture of water and carbon dioxide in the solid state), dust and voids. The mass of the dust is 0.6 of the mass of the comet, and the mass of the ice of the comet is 0.4 of the mass of the comet. Taking into account that the mean density of the comet is 530 kg/m$^3$, the density of the ices of the comet is 1000 kg/m$^3$, and the density of the dust is 3800 kg/m$^3$, determine:\nA. How many times is the volume of the comet greater than the volume of its matter (dust and ice)?\nB. By how many times do the volume of the voids and the volume of the matter of the comet differ?\nC. By how many times do the volume of the voids and the volume of the whole comet differ? What do comets mainly consist of: matter or voids?",
+     "paper_label": "Sverdlovsk region, municipal stage (grades 7–8)",
+     "problem_orig": "**Пустота внутри**\nКометы являются пористыми объектами, состоящими из льда (смесь воды и углекислого газа в твердом состоянии), пыли и пустот. Масса пыли составляет 0,6 от массы кометы, а масса льда кометы 0,4 от массы кометы. С учетом, что средняя плотность кометы составляет 530 кг/м$^3$ , плотность льдов кометы 1000 кг/м$^3$ , а плотность пыли 3800 кг/м$^3$ , определите:\nА. Во сколько раз объем кометы больше объема её вещества (пыли и льда)?\nБ. Во сколько раз отличается объем пустот и объем вещества кометы?\nВ. Во сколько раз отличается объем пустот и объем всей кометы? Из чего в основном состоят кометы: из вещества или из пустот?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 1,
+     "problem": "**The next time**\nThe staff of an observatory on the equator of Mars are drawing up a work schedule for monitoring the changes in a vortex of the Jovian atmosphere (the Great Red Spot, GRS), which rotates together with Jupiter.\nA. Taking the orbits to be circular, draw the relative positions of Mars, Jupiter and the Sun at which the most detailed observations of the GRS are possible. Label the objects in the drawing and explain your choice of their positions.\nB. Calculate the distance between the centres of Mars and Jupiter during this favourable period. Write down the answer in millions of kilometres.\nC. State the smallest intervals of time: 1. when the planets Mars and Jupiter again take up a position favourable for observations of the GRS, 2. when it is again possible to see Jupiter's GRS from Mars, if the observations are not hindered by a planet-wide dust storm on Mars. Explain your answer.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "**Следующий раз**\nСотрудники обсерватории на экваторе Марса составляют расписание работ для слежения за изменениями в смерче юпитерианской атмосферы (Большое Красное Пятно - БКП), который вращается вместе с Юпитером.\nА. Считая орбиты круговыми, нарисуйте взаимное расположение Марса, Юпитера и Солнца, при котором возможны наиболее подробные наблюдения БКП. Подпишите объекты на рисунке и объясните свой выбор их расположения.\nБ. Рассчитайте, на каком расстоянии в этот благоприятный период будут находиться центры Марса и Юпитера. Ответ запишите в миллионах километров.\nВ. Укажите наименьшие промежутки времени: 1. когда планеты Марс и Юпитер снова занимают благоприятное для наблюдений БКП положение, 2. когда возможно снова видеть с Марса БКП Юпитера, если наблюдениям не мешает всепланетная пылевая буря на Марсе. Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 2,
+     "problem": "**The Fire Temple**\nIn the cartoon \"Avatar: The Last Airbender\" the main character Aang has to find the Fire Temple in order to talk to the spirit of Avatar Roku. In a vision Aang saw a cylindrical room 20 m in diameter, in the centre of which a small golden disc was set into the floor. An opening through which a ray of sunlight passes was made in the wall at a height of 3 m. The spirit of Avatar Roku will appear when the disc is lit by the ray of sunlight. It is known that this will happen at the moment of the upper culmination of the Sun with the smallest angular altitude of the Sun in the year. The temple is located between the northern polar circle and the northern tropic. Take the parameters of the central star and the planet of the world of Avatar to be identical to the parameters of the Sun and the Earth. Neglect refraction and the angular dimensions of the Sun's disc.\nA. Determine the cardinal direction of the opening if the observer is standing near the golden disc. On what day will the event described be observed? State the declination of the Sun on this day.\nB. Determine the angular altitude of the Sun at this moment, using the dimensions of the room and the position of the opening.\nC. Determine the latitude of the temple to within minutes of arc.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "**Храм Огня**\nВ мультфильме “Аватар: легенда об Аанге” главному герою Аангу необходимо найти храм Огня, чтобы пообщаться с духом аватара Року. В видении Аанг увидел цилиндрическую комнату диаметром 20 м, в центре которой в пол был вмонтирован маленький золотой диск. В стене на высоте 3 м было проделано отверстие, через который проходит солнечный луч. Дух аватара Року явится, когда диск будет освещён солнечным лучом. Известно, что это произойдет в момент верхней кульминации Солнца с наименьшей угловой высотой Солнца в году. Храм находится между северным полярным кругом и северным тропиком. Параметры центральной звезды и планеты мира Аватара считайте идентичными параметрам Солнца и Земли. Рефракцией, угловыми размерами диска Солнца пренебрегите.\nА. Определите сторону света отверстия, если наблюдатель стоит около золотого диска. В какой день будет наблюдаться описанное событие? Укажите склонение Солнца в этот день.\nБ. Определите угловую высоту Солнца в этот момент, используя размеры комнаты и расположение отверстия.\nВ. Определите широту храма с точностью до минут угловой дуги.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 3,
+     "problem": "**Satellites**\nApproximately 80000 active near-Earth satellites revolve around the Earth at altitudes from 330 to 1330 km. Neglecting refraction, the relief of the terrain and the height of the observer, and also assuming that the satellites are at each moment of time distributed uniformly around the Earth,\nA. Determine the volume of the space in which the satellites can be located. Give the answer in m$^3$;\nB. Estimate what number of satellites there is per unit volume of the space where they fly. Give the answer in 1/m$^3$;\nC. Determine what volume of the space where the satellites can fly can be seen by an observer on the surface of the Earth. Give the answer in m$^3$;\nD. Estimate what number of near-Earth satellites can be seen by an observer on the surface of the Earth.\nReference: Let us cut a ball of radius $R$ into two parts. One of the parts of the ball will have the shape of a \"cap\" (a piece of the ball with a flat bottom in the form of a circle) (see the figure). Let us draw a perpendicular upwards from the centre of the circle obtained when the ball is cut (point $C$). Let point $S$ be the intersection of this perpendicular with the boundary of the ball. Let us denote the distance $CS$ by $h$ (it can be called \"the height of the cap\"). Then the volume of the hatched part of the ball (\"the cap\") can be found from the formula\n$V = \\pi h^2 \\left(R - \\frac{1}{3} h\\right)$\nReference: The volume of a ball of radius $R$ can be found from the formula\n$V = \\frac{4}{3} \\pi R^3$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2025-9-4-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "**Спутники**\nПримерно 80000 активных околоземных спутников обращаются вокруг Земли на высотах от 330 до 1330 км. Пренебрегая рефракцией, рельефом местности, высотой наблюдателя, а также считая, что спутники в каждый момент времени распределены равномерно вокруг Земли,\nА. Определите объем пространства, в котором могут находиться спутники. Ответ дайте в м3;\nБ. Оцените, какое количество спутников приходится на единичный объем пространства, где они летают. Ответ дайте в 1/м$^3$;\nВ. Определите, какой объем пространства, где могут летать спутники, может видеть наблюдатель, находящийся на поверхности Земли. Ответ дайте в 1/м$^3$;\nГ. Оцените, какое количество околоземных спутников может видеть наблюдатель на поверхности Земли.\nСправка: Разрежем шар радиуса R на две части. Одна из частей шара будет в форме «шапочки» (кусочек шара с плоским дном в виде круга) (см. рисунок). Проведем от центра круга, получившегося при разрезе шара (точка C ) перпендикуляр вверх. Пусть точка S – пересечение этого перпендикуляра с границей шара. Расстояние $CS$ обозначим, как h (её можно назвать «высотой шапочки»). Тогда объем заштрихованной части шара («шапочки») может быть найден по формуле\n$V = \\pi h^2 \\left(R - \\frac{1}{3} h\\right)$\nСправка: Объем шара радиуса R может быть найден по формуле\n$V = \\frac{4}{3} \\pi R^3$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2025-9-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 4,
+     "problem": "**A space beacon**\nTwo space beacons are observed from the Earth, and the beacons produce a short pulse exactly every hour. The Sun lies on the segment between the beacons. At the moment when the Earth falls on the segment between the beacons, the maxima of the pulses from the two objects begin to arrive simultaneously. The distances to the beacons in this configuration are known from observations: $d_1$ for the first one and $d_2$ for the second. What will the delay between the maxima of the two pulses be in half a year? Plot the dependence of both signals on time in one graph over three periods. The shape of the pulses may be arbitrary, but the intervals of time must correspond to the delay obtained.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "**Космический маяк**\nС Земли наблюдаются два космических маяка, причем маяки производят короткий импульс точно каждый час. Солнце лежит на отрезке между маяками. В момент, когда Земля ложится на отрезок между маяками максимумы импульсов от двух объектов, начинают приходить одновременно. Из наблюдений известны расстояния до маяков в этой конфигурации: у первого — $d_1$, а у второго — $d_2$. Какая будет задержка между максимумами двух импульсов через полгода? Постройте график зависимости обоих сигналов от времени на одном графике на протяжении трёх периодов. Форма импульсов может быть произвольной, но промежутки времени должны соответстовать полученной задержке.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 61,
+     "number": 5,
+     "problem": "**An oxygen leak**\nAn oxygen leak is taking place in one of the compartments of a spaceship. It will be detected and stopped only in an hour. The figure shows the view from the cabin of the ship's navigator. The black cross marks the current direction of the ship's flight. To the point with what coordinates will the ship be moving when the problem has been eliminated? The ship is moving at a speed of 1/3 $c$ ($c$ is the speed of light in vacuum). The jet of gas is directed at an angle of $120^\\circ$ to the right (measured from the upward direction, clockwise) in the plane of the figure (perpendicular to the motion of the ship). The total velocity gained over the whole time due to the leak is 60 km/s.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2025-9-6-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 9)",
+     "problem_orig": "**Утечка кислорода**\nВ одном из отсеков космического корабля происходит утечка кислорода. Обнаружат её и перекроют только через час. На рисунке приведён вид из кабины навигатора корабля. Чёрным крестом обозначено текущее направление полёта корабля. В точку с какими координатами будет двигаться корабль, когда удастся устранить проблему? Корабль движется со скоростью 1/3 с (с — скорость света в вакууме). Струя газа направлена под углом 120° вправо (отсчитывается от направления вверх, по часовой стрелке) в плоскости рисунка (перпендикулярно движению корабля). Полная скорость, получаемая за всё время за счёт утечки, равна 60 км/с.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2025-9-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 1,
+     "problem": "**A hot kilogram**\nConsider four bodies:\n1) the Sun; 2) Sirius (temperature 9900 K, mass 2 solar masses, radius 1.7 solar radii); 3) a tungsten filament (2900 K, density 18 g/cm$^3$, diameter 50 μm, the length is many times greater than the diameter); 4) a person (310 K, 60 kg, surface area 1.7 m$^2$).\nEach of these bodies radiates a certain power from each unit of its surface area. Assuming that all the bodies are homogeneous absolutely black bodies (blackbodies) of the corresponding temperature, mass and size:\nA. determine which of these bodies has the greatest power of radiation per unit surface area. Why?\nB. Find the ratio of the powers of radiation for the bodies with the greatest and the smallest of these characteristics. Give the answer to within an order of magnitude (for example, round 0.9 to 1, 0.2 to 0.1, 680 to 1000).\nC. Calculate the total power of radiation of a unit mass (in W/kg) for each of the four bodies. Give the results of the calculations to within an order of magnitude.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Горячий килограмм**\nРассмотрим четыре тела:\n1) Солнце; 2) Сириус (температура 9900 К, масса 2 солнечные массы, радиус 1.7 солнечных радиуса); 3) вольфрамовая нить (2900 К, плотность 18 г/см$^3$, диаметр 50 мкм, длина многократно превышает диаметр); 4) человек (310 К, 60 кг, площадь поверхности 1.7 м2 ).\nКаждое из этих тел излучает с каждой единицы своей площади поверхности некоторую мощность. Считая, что все тела являются однородными абсолютно черными телами (АЧТ) соответствующей температуры, массы и размеров:\nА. определите, какое из этих тел имеет наибольшую мощность излучения с единичной площади поверхности? Почему?\nБ. Найдите отношение мощностей излучения для тел с наибольшей и наименьшей этими характеристиками. Ответ дайте с точностью до порядка величины (например, 0.9 округлить до 1, 0.2 до 0.1, 680 до 1000).\nВ. Рассчитайте полную мощность излучения единичной массы (в Вт/кг) для каждого из четырех тел. Результаты расчетов приведите с точностью до порядка величины.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 2,
+     "problem": "**A flyby again**\nA signal from a satellite transmitting at a frequency of 1575420 kHz is received at a certain point at a frequency of 1575430 kHz after 66700 μs. In the sky of the same point, at the moment the signal is received, the apparent angular velocity of the satellite is $35'$/min.\nA. Why is the frequency of the signal received at the point greater than that transmitted?\nB. Calculate the magnitude of the radial velocity of the satellite relative to the point, rounding it to 10 m/s, and the distance from the satellite to the point, rounding it to 10 km.\nC. Calculate the magnitude of the total velocity of the satellite relative to the point, rounding it to 100 m/s.\nNeglect the interaction of the radio waves with the Earth's atmosphere.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Снова пролет**\nСигнал от спутника, отправляющего сигнал на частоте 1575420 кГц, принимается на частоте 1575430 кГц спустя 66700 мкс в некотором пункте. В небе этого же пункта в момент приема сигнала видимая угловая скорость спутника равна 35'/мин.\nА. Из-за чего принимаемая в пункте частота сигнала больше отправленной?\nБ. Сосчитайте модуль лучевой скорости спутника относительно пункта, округлив её до точности 10 м/с и расстояние от спутника до пункта, округлив его до точности 10 км.\nВ. Посчитайте модуль полной скорости спутника относительно пункта, округлив его до точности 100 м/c.\nВзаимодействием радиоволн с атмосферой Земли пренебрегите.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 3,
+     "problem": "**Scattered about**\nYou are at a point with the geographical latitude $\\varphi = +58^\\circ 06'$. You are given a table of four stars together with their equatorial coordinates:\n$\\begin{array}{|l|c|c|} \\hline \\text{Name of the star} & \\alpha & \\delta \\\\ \\hline \\alpha\\ \\text{Cen (Alpha Centauri, Toliman)} & 14^h\\,41^m & -60^\\circ 57' \\\\ \\hline \\alpha\\ \\text{UMa (Alpha Ursae Majoris, Dubhe)} & 11^h\\,05^m & +61^\\circ 37' \\\\ \\hline \\alpha\\ \\text{Cap (Alpha Capricorni, Algedi)} & 20^h\\,19^m & -12^\\circ 28' \\\\ \\hline \\alpha\\ \\text{Aur (Alpha Aurigae, Capella)} & 05^h\\,19^m & +46^\\circ 01' \\\\ \\hline \\end{array}$\nA. Which of these stars is always below the horizon at this point? Illustrate the answer with an approximate picture of its diurnal circle in projection onto the meridian. Do not forget to mark in the picture all the main points of the celestial meridian.\nB. What is the greatest altitude of each of these stars at this point?\nC. If the local sidereal time is $s = 13^h$, which stars are in the western part of the celestial sphere, and which in the eastern?",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Разбросало**\nВы находитесь в пункте с географической широтой $\\varphi$ = +58°06'. Вам дана таблица из четверки звезд вместе с их экваториальными координатами:\n$\\begin{array}{|l|c|c|} \\hline \\text{Название звезды} & \\alpha & \\delta \\\\ \\hline \\alpha\\ \\text{Cen (Альфа Кентавра, Толиман)} & 14^h\\,41^m & -60^\\circ 57' \\\\ \\hline \\alpha\\ \\text{UMa (Альфа Большой Медведицы, Дубхе)} & 11^h\\,05^m & +61^\\circ 37' \\\\ \\hline \\alpha\\ \\text{Cap (Альфа Козерога, Альгеди)} & 20^h\\,19^m & -12^\\circ 28' \\\\ \\hline \\alpha\\ \\text{Aur (Альфа Возничиего, Капелла)} & 05^h\\,19^m & +46^\\circ 01' \\\\ \\hline \\end{array}$\nА. Какая из этих звезд находится всё время под горизонтом в этом пункте? Ответ проиллюстрируйте приблизительным изображением её суточной параллели в проекции на меридиан. На изображении не забудьте отметить все основные точки небесного меридиана.\nБ. Чему равна наибольшая высота каждой из этих звезд в этом пункте?\nВ. Если местное звездное время $s = 13^h$, какие звезды находятся в западной части небесной сферы, а какие - в восточной?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 4,
+     "problem": "**Interstellar space**\nOn the segment between a dwarf star and a giant star there is a spaceship that sees both stars with the same brightness.\nA. Show the relative positions of the stars and the ship in a drawing. To which of the stars is the ship closer than to the other? Why?\nB. What is absolute magnitude? Using this definition, find the distance from the ship to the dwarf star in parsecs, if its absolute magnitude is $M_1 = 5^m$ and the ship sees both stars with a brightness corresponding to the fifth magnitude.\nC. How can the distance from an observer to a star be found in the general case, if its apparent and absolute magnitudes are known? Find the distance between the stars in parsecs, if the absolute magnitude of the giant star is $M_2 = 0^m$.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Межзвездное пространство**\nНа отрезке между звездой-карликом и звездой-гигантом находится космический корабль, который видит обе звезды с одинаковой яркостью.\nА. Изобразите взаимное положение звезд и корабля на рисунке. К какой из звезд корабль находится ближе, чем к другой? Почему?\nБ. Что такое абсолютная звездная величина? Используя это определение, найдите расстояние от корабля до звезды-карлика в парсеках, если его абсолютная звездная величина $M_1 = 5^m$, а корабль видит обе звезды с яркостью, соответствующей пятой величине.\nВ. Как в общем случае найти расстояние от наблюдателя до звезды, если известна её видимая и абсолютная величина? Найдите расстояние между звездами в парсеках, если абсолютная звездная величина звезды-гиганта $M_2 = 0^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 62,
+     "number": 5,
+     "problem": "**An ancient map**\nIn the times when the first civilisation was being born, 6 thousand years BC, a map of the starry sky was drawn up. A small part of a copy of this map is given in the figure below. Knowing the information about the stars in the figure, determine which constellation is on it.\n$\\begin{array}{|c|c|c|c|c|} \\hline \\text{No.} & \\text{Magnitude} & \\text{Class} & \\begin{array}{c} \\text{Proper motion,} \\\\ 10^{-3}\\ ''/\\text{year} \\end{array} & \\begin{array}{c} \\text{Position} \\\\ \\text{angle, } ^\\circ \\end{array} \\\\ \\hline 1 & 4.4 & \\text{B2.5IV} & 2.0 & 249.8 \\\\ \\hline 2 & 4.4 & \\text{K0II} & 2.4 & 305.0 \\\\ \\hline 3 & 5.0 & \\text{A3V / F0V} & 61.5 & 10.1 \\\\ \\hline 4 & 0 & \\text{A0V} & 349.7 & 35.1 \\\\ \\hline 5 & 4.3 & \\text{F0V} & 34.5 & 45.9 \\\\ \\hline 6 & 4.2 & \\text{M4II} & 7.2 & 286.4 \\\\ \\hline 7 & 4.3 & \\text{K2III} & 44.4 & 337.8 \\\\ \\hline 8 & 3.3 & \\text{B9III} & 3.3 & 301.3 \\\\ \\hline 9 & 3.5 & \\text{B8.5I} & 4.2 & 166.3 \\\\ \\hline 10 & 4.9 & \\text{K2.5III} & 8.1 & 32.9 \\\\ \\hline \\end{array}$\nFig. 1. A copy of the map of the starry sky. The horizontal step is $1^\\circ$, the vertical step is $5^m$. The direction to the north is shown in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2025-10-6-1.png",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 10)",
+     "problem_orig": "**Древняя карта**\nВо времена зарождения первой цивилизации, 6 тысяч лет до нашей эры, была составлена карта звёздного неба. Небольшая часть копии этой карты приведена на рисунке ниже. Зная информацию о звёздах на рисунке, определите, что за созвездие на нём находится.\n$\\begin{array}{|c|c|c|c|c|} \\hline \\text{№} & \\begin{array}{c} \\text{Звёздная} \\\\ \\text{величина} \\end{array} & \\text{Класс} & \\begin{array}{c} \\text{Собственное} \\\\ \\text{движение, } 10^{-3}\\ ''/\\text{год} \\end{array} & \\begin{array}{c} \\text{Позиционный} \\\\ \\text{угол, } ^\\circ \\end{array} \\\\ \\hline 1 & 4.4 & \\text{B2.5IV} & 2.0 & 249.8 \\\\ \\hline 2 & 4.4 & \\text{K0II} & 2.4 & 305.0 \\\\ \\hline 3 & 5.0 & \\text{A3V / F0V} & 61.5 & 10.1 \\\\ \\hline 4 & 0 & \\text{A0V} & 349.7 & 35.1 \\\\ \\hline 5 & 4.3 & \\text{F0V} & 34.5 & 45.9 \\\\ \\hline 6 & 4.2 & \\text{M4II} & 7.2 & 286.4 \\\\ \\hline 7 & 4.3 & \\text{K2III} & 44.4 & 337.8 \\\\ \\hline 8 & 3.3 & \\text{B9III} & 3.3 & 301.3 \\\\ \\hline 9 & 3.5 & \\text{B8.5I} & 4.2 & 166.3 \\\\ \\hline 10 & 4.9 & \\text{K2.5III} & 8.1 & 32.9 \\\\ \\hline \\end{array}$\nРис. 1. Копия карты звёздного неба. Шаг по горизонтали — 1°, шаг по вертикали — $5^m$. Направление на север указано на рисунке.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr-sverd-2025-10-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 1,
+     "problem": "**Let bygones be bygones…**\nThe table offers you 8 events in the history of astronomy.\nA. Which event (give its number) took place later than all those listed below?\nB. Which event (give its number) took place earlier than all those listed below?\nC. Arrange the numbers of all the events in chronological order, from the earliest to the latest, and give them as a string of 8 digits.\n$\\begin{array}{|c|l|} \\hline \\text{No.} & \\text{Event} \\\\ \\hline 1 & \\text{The discovery of Kepler's laws} \\\\ \\hline 2 & \\text{The first photograph of the Sun by Louis Fizeau and Léon Foucault} \\\\ \\hline 3 & \\text{The launch of the Hubble Space Telescope} \\\\ \\hline 4 & \\text{The making of the first telescope by Galileo Galilei} \\\\ \\hline 5 & \\text{The first photograph of the solar spectrum by Henry Draper} \\\\ \\hline 6 & \\text{The discovery of Uranus by William Herschel} \\\\ \\hline 7 & \\text{The making of the first radio telescope by Grote Reber} \\\\ \\hline 8 & \\text{The creation of classical mechanics by Isaac Newton} \\\\ \\hline \\end{array}$",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Кто старое помянет…**\nВ таблице вам предложены 8 событий в истории астрономии.\nА. Событие под каким номером произошло позже всех нижеперечисленных?\nБ. Событие под каким номером произошло раньше всех нижеперечисленных?\nВ. Расположите номера всех событий в хронологическом порядке, от самого раннего до самого позднего, и приведите в виде строки из 8 чисел.\n$\\begin{array}{|c|l|} \\hline \\text{№} & \\text{Событие} \\\\ \\hline 1 & \\text{Открытие законов Кеплера} \\\\ \\hline 2 & \\text{Создание первой фотографии Солнца Луи Физо и Леоном Фуко} \\\\ \\hline 3 & \\text{Запуск космического телескопа имени Хаббла} \\\\ \\hline 4 & \\text{Создание первого телескопа Галилео Галилеем} \\\\ \\hline 5 & \\text{Создание первой фотографии солнечного спектра Генри Дрейпером} \\\\ \\hline 6 & \\text{Открытие Урана Уильямом Гершелем} \\\\ \\hline 7 & \\text{Создание первого радиотелескопа Гроутом Ребером} \\\\ \\hline 8 & \\text{Создание классической механики Исааком Ньютоном} \\\\ \\hline \\end{array}$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 2,
+     "problem": "**A mathematical system**\nOne Earth-like exoplanet revolves around a distant star. It is known that the radius of its orbit is $\\pi$ AU, and the decimal logarithm (logarithm to base 10) of the ratio of the mass of the star to the mass of the Sun is equal to 1. Find the period of revolution of the planet around the star.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Математическая система**\nВокруг далёкой звезды обращается одна землеподобная экзопланета. Известно, что радиус её орбиты составляет $\\pi$ а.е., а десятичный логарифм (логарифм по основанию 10) отношения массы звезды к массе Солнца равен 1. Найдите период обращения планеты вокруг звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 3,
+     "problem": "**The lunar Hubble**\nThe Hubble telescope revolves around the Earth at an altitude of 545 km. The diameter of its mirror is 2.4 m. Assuming that Hubble takes pictures in the visible range of radiation,\nA. Estimate the smallest possible distance between the telescope and the surface of the Moon. Give the answer in km;\nB. Estimate the angular resolution of the telescope;\nC. Determine whether Hubble will be able to resolve a module of the Apollo mission on the surface of the Moon as an extended object.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Лунный Хаббл**\nТелескоп Хаббл обращается вокруг Земли на высоте 545 км. Диаметр его зеркала составляет 2,4 м. Считая, что Хаббл делает снимки в видимом диапазоне излучения,\nА. Оцените наименьшее возможное расстояние между телескопом и поверхностью Луны. Ответ дайте в км;\nБ. Оцените угловое разрешение телескопа;\nВ. Определите, сможет ли Хаббл разрешить модуль миссии Аполлон на поверхности Луны, как протяженный объект?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 4,
+     "problem": "**Tectonic**\nBecause of the motion of the tectonic plates, an observatory located in the northern hemisphere is shifting to the north at a speed of 4 cm per year.\nA. Determine whether the latitude of the observer is increasing or decreasing. What is the rate of change of the latitude? Give the answer in milliarcseconds per century.\nB. At what rate does the magnitude of the altitude of the upper culmination of a very distant galaxy observed from this observatory change? Give the answer in milliarcseconds per century.\nC. Can it be said with certainty whether the altitude of the upper culmination is decreasing or increasing? Explain your answer.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Тектоник**\nИз-за движения тектонических плит обсерватория, находящаяся в северном полушарии, смещается на север со скорость 4 см в год.\nА. Определите, увеличивается или уменьшается широта наблюдателя? Чему равна скорость изменения широты? Ответ дать в миллисекундах дуги в век.\nБ. С какой скоростью меняется модуль высоты верхней кульминации очень далекой галактики, наблюдаемой из этой обсерватории? Ответ дать в миллисекундах дуги в век.\nВ. Можно ли с уверенностью сказать, уменьшается или увеличивается высота верхней кульминации? Объясните свой ответ.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 5,
+     "problem": "**The intercepted signal**\nIn the universe of the book \"Dune\" transport rings were used for interstellar flights. The last transport ring, \"Sigma\", lies in the galactic plane with its centre coinciding with the centre of the Galaxy. \"Sigma\" accelerates ships to a speed $V = 10000$ km/s, after which a lock opens in the ring, from which the ships fly out keeping the velocity gained in magnitude and direction. The accelerated craft send a message immediately after flying out.\nA. The messages are transmitted at a wavelength equal in the laboratory frame of reference to $\\lambda_0 = 21.106$ cm (it corresponds to the radiation of neutral hydrogen). Determine the frequency of the radiation at which the messages are transmitted in the laboratory frame of reference. Express the answer in MHz.\nB. An observatory recorded, at an angular distance $l = 20^\\circ$ from the centre of the Galaxy, radiation from a ship with a frequency $\\nu = 1452$ MHz. Is the ship approaching the observer or receding? Explain your answer. Determine the measure in degrees of the angle between the line of sight and the velocity of the ship.\nC. The observatory is in the plane of the Galaxy at a distance $R_0 = 10$ kpc from the centre. Make a drawing, marking on it the transport ring, the centre of the Galaxy, the observatory, the possible positions of the ship, the angle $l$ and the directions of the velocities of the ship. Determine the radius $R$ of this ring. Express the answer in kiloparsecs (kpc). Assume that the observatory is external to the transport ring ($R_0 > R$).",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Перехваченный сигнал**\nВо вселенной книги \"Дюна\" для межзвёздных перелетов использовались транспортные кольца. Последнее транспортное кольцо «Сигма» лежит в галактической плоскости с центром, совпадающим с центром Галактики. «Сигма» разгоняет корабли до скорости $V = 10000$ км/c, после чего в кольце открывается шлюз, из которого корабли вылетают, сохраняя набранную скорость по модулю и направлению. Разогнанные аппараты после вылета сразу посылают сообщение.\nА. Сообщения передаются на длине волны, равной в лабораторной системе отсчета $\\lambda_0$ = 21,106 см (соответствует излучению нейтрального водорода). Определите частоту излучения, на которой передаются сообщения, в лабораторной системе отсчёта. Ответ выразите в МГц.\nБ. Обсерватория зафиксировала на угловом расстоянии от центра Галактики $l = 20^\\circ$ излучение от корабля с частотой ν = 1452 МГц. Корабль приближается или отдаляется от наблюдателя? Объясните свой ответ. Определите градусную меру угла между лучом зрения и скоростью корабля.\nВ. Обсерватория находится в плоскости Галактики с расстоянием от центра $R_0 = 10$ кпк. Сделайте рисунок, указав на нём транспортное кольцо, центр Галактики, обсерваторию, возможные положения корабля, угол l и направления скоростей корабля. Определите радиус R этого кольца. Ответ выразите в килопарсеках (кпк). Считайте, что обсерватория является внешней по отношению к транспортному кольцу ($R_0 > R$).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 63,
+     "number": 6,
+     "problem": "**The polar lights of dead stars**\nThere exist unusual close binary stars that consist of two components: a normal star and a compact object. They are unusual in that matter from the normal star can flow onto the compact object, thereby heating it. Such objects can be the so-called white dwarfs (WD) and neutron stars (NS). Assuming that the masses of the compact objects are the same and equal to 1.3 solar masses ($M_{WD} = M_{NS} = 1.3 M_\\odot$), the radius of the white dwarf is equal to the radius of the Earth ($R_{WD} = R_\\oplus$), and the radius of the neutron star is 10 km ($R_{NS} = 10$ km), answer the following questions:\nA. A small element of matter of mass $\\Delta m = 1$ kg is at a very large distance from the compact object and is at rest relative to it. At some moment this element begins to fall from the state of rest onto the object. On the surface of which of the objects will the element fall with the greater kinetic energy: the white dwarf or the neutron star? Explain your answer. Determine the kinetic energy in both cases.\nB. A large number of small elements of matter arrive at the compact object every second: in total $10^{14}$ kg fall onto the compact object per second. We shall call this quantity the inflow of matter ($J$), then $J = \\Delta m/\\Delta t = 10^{14}$ kg/s. Suppose that all the kinetic energy of the matter on impact with the surface turns into the energy of radiation. Estimate for the white dwarf and the neutron star the power of the radiation released (the luminosity) associated with the fall of the matter. Give the answer in units of the luminosity of the Sun $L_\\odot$.\nC. The matter falls onto the compact object not spherically symmetrically, but flows down only onto the polar regions of the object. The total area of the polar regions $S_{pol}$ is 0.1 of the whole area of the object $S_{surf}$ ($S_{pol} = 0.1 S_{surf}$). Estimate the temperature of the radiation near the surface of the polar regions.",
+     "paper_label": "Sverdlovsk region, municipal stage (grade 11)",
+     "problem_orig": "**Полярное сияние погибших звезд**\nСуществует необычные тесные двойные звезды, которые состоят из двух компонент: нормальной звезды и компактного объекта. Их необычность заключается в том, что вещество с нормальной звезды может перетекать на компактный объект, тем самым разогревая его. В качестве таких объектов могут выступать так называемые белые карлики (БК) и нейтронные звезды (НЗ). Предполагая, что массы компактных объектов одинаковы и равны 1,3 массы Солнца ($M_{БК} = M_{НЗ} = 1{,}3 M_\\odot$), радиус белого карлика равен радиусу Земли ($R_{БК} = R_\\oplus$), а радиус нейтронной звезды равен 10 км ($R_{НЗ} = 10$ км), дайте ответ на следующие вопросы:\nА. Малый элемент вещества массы $\\Delta m = 1$ кг находится на очень большом расстоянии от компактного объекта и покоится относительно него. В какой-то момент из состояния покоя этот элемент начинает падать на объект. На поверхность какого из объектов элемент упадёт с большей кинетической энергией: на белый карлик или на нейтронную звезду? Объясните свой ответ. Определите кинетическую энергию в обоих случаях.\nБ. На компактный объект ежесекундно приходит большое количество малых элементов вещества: суммарно за секунду на компактный объект падает $10^{14}$ кг. Эту величину будем называть притоком вещества (J), тогда $J = \\Delta m/\\Delta t = 10^{14}$ кг/с. Предположим, что вся кинетическая энергия вещества при ударе о поверхность переходит в энергию излучения. Оцените для белого карлика и нейтронной звезды мощность выделяющегося излучения (светимость), связанную с падением вещества. Ответ дайте в единицах светимости Солнца $L_\\odot$.\nВ. Вещество падает на компактный объект не сферически симметрично, а стекает только на полярные области объекта. Общая площадь полярных областей $S_{пол}$ составляет 0,1 от всей площади объекта $S_{пов}$ ($S_{пол} = 0{,}1 S_{пов}$). Оцените температуру излучения вблизи поверхности полярных областей.",
      "orig_lang": "ru"
     },
     {
