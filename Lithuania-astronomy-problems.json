@@ -2,6 +2,405 @@
  "competition": "Lithuanian Pupils' Astronomy Olympiad (Lietuvos mokinių astronomijos olimpiada, LAO) — selection round and final",
  "years": [
   {
+   "year": 2014,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Explain why the Moon is brightest in the phase of the full Moon, but Venus is not. In approximately what phase do we see Venus brightest? Why? Illustrate your answers with drawings.",
+     "paper_label": "Selection round (grades 5–7)",
+     "problem_orig": "Paaiškinkite, kodėl pilnaties fazėje Mėnulis yra šviesiausias, o Venera ne? Kokioje apytiksliai fazėje Venerą matome šviesiausią? Kodėl? Atsakymus iliustruokite piešiniais.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The Earth turns once about its axis in 23 h 56 min, but it is considered that the length of the day is exactly 24 h. How will you explain this difference? What would the length of the day be, if the Earth rotated about its axis in the opposite direction to that in which it rotates now? Support your answer with calculations and illustrate it with a drawing.",
+     "paper_label": "Selection round (grades 5–7)",
+     "problem_orig": "Žemė apie savo ašį vieną kartą apsisuka per 23 val. 56 min., bet laikoma, kad paros trukmė yra lygiai 24 val. Kaip paaiškinsite šį skirtumą? Kokia būtų paros trukmė, jei Žemė apie savo ašį suktųsi į priešingą pusę, negu sukasi dabar? Atsakymą pagrįskite skaičiavimais ir iliustruokite piešiniu.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "The surface of the Earth is not smooth: there are mountains and hollows on the Earth. The highest mountain reaches a height of about 9 km above sea level, and the deepest hollow in the ocean a depth of about 11 km. Imagine that the Earth is a gigantic \"orange\" whose radius is approximately equal to 6400 km, and the thickness of whose \"peel\" (crust) is about 50 km. Compare the Earth \"orange\" with the dimensions of a real orange (or a mandarin or a grapefruit) and find:\na) Which \"peel\" (that of the crust of the Earth or the peel of the real orange) is relatively thicker (comparing its thickness with the radius of the \"orange\")?\nb) Which \"peel\" (that of the crust of the Earth or the peel of the real orange) is relatively smoother (comparing the unevenness with the radius of the \"orange\")?",
+     "paper_label": "Selection round (grades 8–9)",
+     "problem_orig": "Žemės paviršius nėra lygus – Žemėje yra kalnų ir įdubų. Aukščiausias kalnas siekia apie 9 km aukštį virš jūros lygio, o giliausia įduba vandenyne – apie 11 km gylį. Įsivaizduokite, kad Žemė yra milžiniškas „apelsinas“, kurio spindulys apytiksliai lygus 6400 km, o jo „žievelės“ (plutos) storis – apie 50 km. Palyginkite Žemės „apelsiną“ su tikro apelsino (arba mandarino ar greipfruto) matmenimis ir raskite:\na) Kuri „žievelė“ (Žemės plutos ar tikro apelsino žievelės) yra santykinai storesnė (lyginant jos storį su „apelsino“ spinduliu)?\nb) Kuri „žievelė“ (Žemės plutos ar tikro apelsino žievelės) yra santykinai lygesnė (lyginant nelygumus su „apelsino“ spinduliu)?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "The components of a binary system of stars move in circular orbits about the common centre of mass; the radius of the orbit of one component is equal to 0.9 au and that of the other to 3.1 au. The orbital period of the system is equal to 2.5 Earth years. Find the masses of these stars.",
+     "paper_label": "Selection round (grades 8–9)",
+     "problem_orig": "Dvinarės žvaigždžių sistemos komponentės juda apskritiminėmis orbitomis apie bendrą masės centrą – vienos komponentės orbitos spindulys lygus 0,9 au, o kitos – 3,1 au. Orbitinis sistemos periodas lygus 2,5 Žemės metams. Raskite šių žvaigždžių mases.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "A planetary nebula whose angular diameter is 16 arcminutes is at a distance of 200 pc from the Earth. Calculate its age (in Earth years), if it is known that the nebula is expanding from the central star with a constant speed of 20 km/s.",
+     "paper_label": "Selection round (grades 8–9)",
+     "problem_orig": "Planetiškasis ūkas, kurio kampinis skersmuo 16 kampinių minučių, yra 200 pc nuotolyje nuo Žemės. Apskaičiuokite jo amžių (Žemės metais), jei žinoma, kad ūkas nuo centrinės žvaigždės plečiasi pastoviu 20 km/s greičiu.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Below is given a map of a total eclipse of the Sun seen in Lithuania. The hatched band marks the area of the surface of the Earth covered by the shadow of the Moon. Knowing that at the time of the eclipse the distance between the Earth and the Sun was 1.01145 au, calculate the distance to the Moon at the time of this eclipse. Do not take the convexity of the surface of the Earth in the map into account. Take the radius of the Sun as $R_S = 695\\,600$ km, the radius of the Moon as $R_M = 1740$ km and the radius of the Earth as $R_Z = 6370$ km.\nFig. Map of the total eclipse of the Sun that took place in Lithuania\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2014-sV-1-1.png",
+     "paper_label": "Selection round (grades 10–12)",
+     "problem_orig": "Žemiau pateiktas Lietuvoje matyto visiško Saulės užtemimo žemėlapis. Brūkšniuota juosta žymi Mėnulio šešėlio uždengiamą Žemės paviršiaus plotą. Žinodami, kad užtemimo metu atstumas tarp Žemės ir Saulės buvo 1,01145 au, apskaičiuokite atstumą iki Mėnulio šio užtemimo metu. Į Žemės paviršiaus išgaubtumą žemėlapyje neatsižvelkite. Laikykite, kad Saulės spindulys $R_S$ = 695 600 km, Mėnulio spindulys $R_M$ = 1740 km ir Žemės spindulys $R_Z$ = 6370 km.\nPav. Lietuvoje vykusio visiško Saulės užtemimo žemėlapis\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2014-sV-1-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "When the unmanned spacecraft \"Pioneer 10\" and \"Pioneer 11\" had moved away from the Earth by more than 20 au, scientists noticed a strange phenomenon: the speed of motion of these spacecraft differed slightly from the speed that there should be if the spacecraft were acted on only by the gravitational field of the Sun. The graph given below shows the data on how much the real speed of the spacecraft differed from the speed that it would have if it moved under the influence of the gravitational field of the Sun alone. Determine whether this anomaly of speeds can be explained by a leak of gas from the radioisotope thermoelectric generator, if it is known that 1 kg of plutonium ($^{238}$Pu) produces 0.132 g of helium per year. There were altogether 4.6 kg of plutonium in the generator. The telemetry data showed that the temperature of the generator reached 433 K. At such a temperature the escape speed of helium is equal to 2.13 km/s. The mass of the whole spacecraft is 250 kg.\nFig. The deviation of the speed of motion of the spacecraft \"Pioneer\" from the speed that the spacecraft would have if only the gravitational field of the Sun acted on it\n[In the figure: greičio nuokrypis – deviation of the speed; paros nuo 1987 metų sausio 1 d. vidurnakčio – days from the midnight of 1 January 1987.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2014-sV-2-1.png",
+     "paper_label": "Selection round (grades 10–12)",
+     "problem_orig": "Kai automatiniai erdvėlaiviai „Pioneer 10“ ir „Pioneer 11“ nutolo nuo Žemės daugiau kaip 20 au, mokslininkai pastebėjo keistą reiškinį – šių erdvėlaivių judėjimo greitis šiek tiek skyrėsi nuo greičio, koks turėtų būti, jei erdvėlaivius veiktų vien Saulės gravitacinis laukas. Žemiau pateiktame grafike pavaizduoti duomenys, kiek erdvėlaivio tikrasis greitis skyrėsi nuo to greičio, kurį jis turėtų, jei judėtų vien tik Saulės gravitacinio lauko įtakoje. Nustatykite, ar šią greičių anomaliją galima paaiškinti radioizotopinio termoelektrinio generatoriaus dujų nuotėkiu, jei žinoma, kad 1 kg plutonio ($^{238}$Pu) pagamina 0,132 g helio per metus. Generatoriuje iš viso buvo 4,6 kg plutonio. Telemetrijos duomenys rodė, kad generatoriaus temperatūra siekė 433 K. Tokioje temperatūroje helio pabėgimo greitis lygus 2,13 km/s. Viso erdvėlaivio masė 250 kg. Pav. Erdvėlaivio „Pioneer“ judėjimo greičio nuokrypis nuo greičio, kurį turėtų erdvėlaivis, jei jį veiktų tik Saulės gravitacinis laukas\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2014-sV-2-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "In January 2014 a supernova, later named supernova 2014J, was noticed in the galaxy M82 (distance from the Earth 3.5 Mpc). The observations at the beginning of February showed that the supernova had reached the maximum of brightness, during which its apparent magnitude was equal to 10.5. It was established that its brightness is weakened by approximately 2 magnitudes by the interstellar extinction of the galaxy M82. Calculate what the magnitude of this supernova at the maximum of brightness would be if it had flared up in the Pleiades star cluster of our Galaxy. The distance of the Pleiades star cluster from the Earth is 120 pc, and the interstellar extinction in the direction of this cluster is negligible. Compare the value of the magnitude obtained with the magnitude of the Moon in the full phase.",
+     "paper_label": "Selection round (grades 10–12)",
+     "problem_orig": "2014 m. sausio mėn. galaktikoje M82 (atstumas nuo Žemės 3,5 Mpc) buvo pastebėta supernova, vėliau pavadinta supernova 2014J. Vasario mėn. pradžios stebėjimai parodė, kad supernova pasiekė spindesio maksimumą, kurio metu jos regimasis ryškis buvo lygus 10,5. Nustatyta, kad jos spindesį maždaug 2 ryškiais susilpnina galaktikos M82 tarpžvaigždinė ekstinkcija. Apskaičiuokite, koks būtų šios supernovos ryškis spindesio maksimume, jei ji būtų sužibusi mūsų Galaktikos Sietyno žvaigždžių spiečiuje. Sietyno žvaigždžių spiečiaus nuotolis nuo Žemės 120 pc, o tarpžvaigždinė ekstinkcija šio spiečiaus kryptimi nežymi. Gautą ryškio vertę palyginkite su Mėnulio ryškiu pilnaties fazėje.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "A star of spectral class O, whose effective temperature is T = 38500 K and radius $R = 1.56 \\times 10^7$ km, is surrounded by a thin spherical envelope of interstellar dust whose radius is 0.02 pc. Calculate the temperature of a dust grain in the envelope, assuming that the dust is heated only by the radiation of the star. At what wavelength will the dust radiate the most energy?",
+     "paper_label": "Selection round (grades 10–12)",
+     "problem_orig": "O spektrinės klasės žvaigždę, kurios efektinė temperatūra T=38500 K ir spindulys R=$1{,}56 \\times 10^{7}$ km, supa plonas sferiškas tarpžvaigždinių dulkių apvalkalas, kurio spindulys 0,02 pc. Apskaičiuokite apvalkale esančios dulkės temperatūrą, laikydami, kad dulkes kaitina tik žvaigždės spinduliuotė. Kokiame bangos ilgyje dulkės spinduliuos daugiausiai energijos?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "We observe a quasar whose apparent magnitude is equal to 12. From the redshift it was established that the speed of its recession from the Sun is equal to 44160 km/s. Approximately how many times is this quasar more luminous than our Galaxy, if the absolute magnitude of the latter is equal to –21? The Hubble constant is equal to 69 km/(s×Mpc).",
+     "paper_label": "Selection round (grades 10–12)",
+     "problem_orig": "Stebime kvazarą, kurio regimasis ryškis lygus 12. Iš raudonojo poslinkio nustatyta, kad jo tolimo nuo Saulės greitis lygus 44160 km/s. Kiek apytiksliai kartų šis kvazaras yra šviesesnis už mūsų Galaktiką, jei jos absoliutinis ryškis lygus –21? Hablo konstanta lygi 69 km/(s×Mpc).",
+     "orig_lang": "lt"
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Particles of the solar wind constantly spread from the Sun in all directions. Calculate in what time a particle that has flown out of the Sun will reach the Earth, if this particle flies straight to the Earth with a constant speed of 450 km/s. Give the answer in seconds and in days. The distance between the Sun and the Earth is 1 astronomical unit (149 600 000 km).",
+     "paper_label": "Selection round (grades 5–8)",
+     "problem_orig": "Iš Saulės nuolat visomis kryptimis sklinda Saulės vėjo dalelės. Apskaičiuokite, per kiek laiko iš Saulės išlėkusi dalelė pasieks Žemę, jei ši dalelė lekia tiesiai į Žemę pastoviu 450 km/s greičiu. Atsakymą pateikite sekundėmis ir dienomis. Atstumas tarp Saulės ir Žemės 1 astronominis vienetas (149 600 000 km).",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Suppose that an exoplanet has been discovered near a star similar to the Sun. The data of this exoplanet: it is of the size of the Earth and revolves around the star in a circular orbit whose radius is 1 astronomical unit. The period of its rotation about its axis is 24 h, the axis of rotation lies in the plane of the orbit, and it has a nitrogen atmosphere whose pressure at the surface is the same as on the Earth. Its surface is uneven: there are craters, highlands (mountains) and lowlands. In deep hollows there may be bodies of water (frozen or not). Show this system of the star and the exoplanet in a drawing. Answer the following questions (the answers must be explained in detail):\na) How will the length of the day of the exoplanet change during the year?\nb) How will the seasons change on this exoplanet?\nc) What could the climate be at the various latitudes of this exoplanet?",
+     "paper_label": "Selection round (grades 9–10)",
+     "problem_orig": "Tarkime, kad prie panašios į Saulę žvaigždės atrasta egzoplaneta. Šios egzoplanetos duomenys: ji yra Žemės dydžio, skrieja aplink žvaigždę apskritimine orbita, kurios spindulys 1 astronominis vienetas. Jos apsisukimo apie ašį periodas 24 val., sukimosi ašis guli orbitos plokštumoje, turi azoto atmosferą, kurios slėgis prie paviršiaus toks pat, kaip ir Žemėje. Jos paviršius nelygus – yra kraterių, aukštumų (kalnų) ir žemumų. Giliose įdubose gali būti vandens telkinių (užšalusių arba ne). Pavaizduokite šią žvaigždės ir egzoplanetos sistemą brėžinyje. Atsakykite į šiuos klausimus (atsakymai turi būti detaliai paaiškinti):\na) Kaip keisis egzoplanetos dienos trukmė per metus?\nb) Kaip keisis metų laikai šioje egzoplanetoje?\nc) Koks galėtų būti klimatas šios egzoplanetos įvairiose platumose?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "**Star map**\nSuppose that you are at a place whose coordinates are $55^\\circ$ of northern latitude and $25^\\circ$ of eastern longitude, and that you are preparing to observe celestial bodies with the naked eye (without a telescope), using a rotating star map.\nPreparation\nPrint out the star map (file: suk-zvaigzdelapis.pdf). Write your name and surname on it. Print out and cut out the rotating disc that is put on the star map. In the centre of the disc cut out such a hole that its edges coincide with the line of latitude $55^\\circ$ (you have to start cutting from the centre and then go on carefully along the line). The hours of local true solar time are shown on the edge of the rotating disc, and the months and days on the edge of the star map. The equatorial coordinates are also marked on it: the right ascension (α) in hours along the edge, and the declination (δ) by circles, every $30^\\circ$.\nTasks (write the answers in the places indicated, and make the marks on the star map not in black)\n4.1. On 20 March of this year it will be possible to observe a partial eclipse of the Sun in Lithuania. The maximum phase of the eclipse (~73%) will be approximately at noon Lithuanian time. Mark on the star map (with a crescent) where the Moon will be at that time. Justify your answer.\n4.2. Mark (outline) the Pleiades on the star map.\nUsing the star map find:\na) when (to the accuracy of a week) will this object be at culmination at true midnight?\nb) what will the hour of local sidereal time be at that moment?\n4.3. a) Mark on the star map where the Sun (with a small sun) and the zenith (with a dot and the letter Z) were at true midnight on 20 February. Justify the choice of the place of the marks.\nb) Where in the sky were the stars listed below observed at that time (rising, setting, below the horizon, near upper or lower culmination)?\nSirius, Regulus, Spica, Altair, Deneb\n[The rotating star map is a separate file of the olympiad: an ordinary planisphere of the northern sky with a mask for latitude $55^\\circ$ can be used.]",
+     "paper_label": "Selection round (grades 9–10)",
+     "problem_orig": "**Žvaigždėlapis**\nTarkime, kad jūs esate vietovėje, kurios koordinatės: 55° šiaurės platumos ir 25° rytų ilgumos, ir ruošiatės stebėti dangaus šviesulius plika akimi (be teleskopo) naudodamiesi sukamuoju žvaigždėlapiu.\nPasirengimas\nAtsispausdinkite žvaigždėlapį (failas: suk-zvaigzdelapis.pdf). Užrašykite ant jo savo vardą ir pavardę. Atsispausdinkite ir iškirpkite uždedamą ant žvaigždėlapio sukamąjį skritulį. Skritulio centre iškirpkite tokią skylę, kad jos kraštai sutaptų su 55° platumos linija (kirpti reikia pradėti nuo centro ir toliau atidžiai pagal linijos eigą). Ant sukamojo skritulio krašto yra nurodytos vietinio tikrojo saulinio laiko valandos, o ant žvaigždėlapio krašto mėnesiai ir dienos. Jame pažymėtos ir pusiaujinės koordinatės: palei kraštą valandomis rektascensija (α), o apskritimais, kas 30°, – deklinacija (δ).\nUžduotys (atsakymus rašykite nurodytose vietose, o ant žvaigždėlapio žymėkite ne juoda spalva)\n4.1. Šių metų kovo 20 d. Lietuvoje bus galima stebėti dalinį Saulės užtemimą. Maksimali užtemimo fazė (~73%) bus maždaug vidurdienį Lietuvos laiku. Žvaigždėlapyje pažymėkite, kur tuo metu bus Mėnulis (mėnulio pjautuvėliu)? Atsakymą pagrįskite. 4.2. Žvaigždėlapyje pažymėkite (apibraukite) Sietyną (Plejades).\nRemdamiesi žvaigždėlapiu raskite:\na) kada (savaitės tikslumu) šis objektas bus kulminacijoje tikrojo vidurnakčio metu?\nb) kiek tuo metu bus valandų vietos žvaigždiniu laiku? \n4.3. a) Pažymėkite žvaigždėlapyje, kur vasario 20 d. tikrojo vidurnakčio metu buvo Saulė (saulute) ir zenitas (tašku ir raide Z). Pažymėjimo vietos pasirinkimą pagrįskite.\nb) Kur tuo metu danguje buvo stebimos žemiau išvardintos žvaigždės? (tekėjo, leidosi, žemiau horizonto, netoli viršutinės ar apatinės kulminacijos):\nSirijus, Regulas, Spika, Altairas, Denebas",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "A planetary nebula whose angular diameter is 66 arcseconds and distance 810 parsecs is expanding with a constant speed of 20 km/s. Calculate:\na) What is the age of the nebula (in years)?\nb) In what time (in years) will the planetary nebula disperse, if its mass is equal to 0.04 of the solar mass? The nebula is considered to have dispersed when the density of matter in it becomes equal to the density of the surrounding interstellar medium ($10^6$ atoms/m$^3$). Assume that both the planetary nebula and the interstellar medium consist only of hydrogen atoms.",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "Planetiškasis ūkas, kurio kampinis skersmuo 66 kampinės sekundės ir atstumas 810 parsekų plečiasi pastoviu 20 km/s greičiu. Apskaičiuokite:\na) Koks ūko amžius (skaičiuojant metais)?\nb) Per kiek laiko (skaičiuojant metais) išsisklaidys planetiškasis ūkas, jei jo masė lygi 0,04 Saulės masės. Ūkas laikomas išsisklaidžiusiu, kai medžiagos tankis jame prilygsta aplinkinės tarpžvaigždinės terpės tankiui ($10^6$ atomų/m$^3$). Tarkime, kad tiek planetiškasis ūkas, tiek tarpžvaigždinė terpė sudaryta vien tik iš vandenilio atomų.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "The bolometric magnitude of a pulsating variable star is equal to 11 at the maximum of brightness, and to 13 at the minimum. Calculate how many times the radius of the variable star changes, if the temperature of its photosphere is constant all the time and the variations of brightness are caused only by the variations of the radius of the star.",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "Pulsuojančiosios kintamosios žvaigždės bolometrinis ryškis spindesio maksimume lygus 11, o minimume – 13. Apskaičiuokite, kiek kartų pasikeičia kintamosios žvaigždės spindulys, jei jos fotosferos temperatūra visą laiką pastovi, o spindesio svyravimus lemia tik žvaigždės spindulio svyravimai.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Astronomers measured the radial velocities of an eclipsing binary at various phases of its orbit. From the data given (Fig. 3.1) calculate the masses of the members of the binary system and the distance between them. It is known that the period of the orbit is equal to 4.7 d.\nFig. 3.1. Measurements of the radial velocities ($v_r$) of both members of the eclipsing binary at various phases of the orbit (f).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-sV-3-1.png",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "Astronomai išmatavo užtemdomosios dvinarės radialinius greičius skirtingose orbitos fazėse. Iš pateiktų duomenų (3.1 pav.) apskaičiuokite dvinarės sistemos narių mases bei atstumą tarp jų. Žinoma, kad orbitos periodas yra lygus 4,7 d.\n3.1 pav. Užtemdomos dvinarės abiejų narių radialinių greičių matavimai ($v_r$) skirtingose orbitos fazėse (f).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-sV-3-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "**Star map**\nSuppose that you are at a place whose coordinates are $55^\\circ$ of northern latitude and $25^\\circ$ of eastern longitude, and that you are preparing to observe celestial bodies with the naked eye (without a telescope), using a rotating star map.\nPreparation\nPrint out the star map (file: suk-zvaigzdelapis.pdf). Write your name and surname on it. Print out and cut out the rotating disc that is put on the star map. In the centre of the disc cut out such a hole that its edges coincide with the line of latitude $55^\\circ$ (you have to start cutting from the centre and then go on carefully along the line). The hours of local true solar time are shown on the edge of the rotating disc, and the months and days on the edge of the star map. The equatorial coordinates are also marked on it: the right ascension (α) in hours along the edge, and the declination (δ) by circles, every $30^\\circ$.\nTasks (write the answers in the places indicated, and make the marks on the star map not in black)\n4.1. On 20 March of this year it will be possible to observe a partial eclipse of the Sun in Lithuania. The maximum phase of the eclipse (73%) will be approximately at noon Lithuanian time. Mark on the star map (with a crescent) where the Moon will be at that time. Justify your answer.\n4.2. Mark (outline) the Pleiades on the star map.\nUsing the star map find:\na) when (to the accuracy of a week) will this object be at culmination at true midnight?\nb) what will the hour of local sidereal time be at that moment?\n4.3. On 19 February of this year at about 23 h 37 min Lithuanian time an observer looking around the sky noticed a culminating object, which set approximately 7 h 40 min later (note: the difference between mean solar time and true solar time (the time correction) on that day was 14 min).\na) Mark on the star map (x) where the Sun (with a small sun) and the zenith (with a dot and the letter Z) were at the time of the culmination of the celestial body. Justify the choice of the place of the marks.\nb) Mark on the star map where the celestial body observed was. Explain why you marked it just there.\nc) What approximately are the equatorial coordinates α and δ of this celestial body?\nd) What can this celestial body be? Justify your answer.\ne) Where in the sky were the stars listed below observed at the time of the culmination of this celestial body (rising, setting, below the horizon, near upper or lower culmination)?\nSirius, Regulus, Spica, Altair, Deneb\n[The rotating star map is a separate file of the olympiad: an ordinary planisphere of the northern sky with a mask for latitude $55^\\circ$ can be used.]",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "**Žvaigždėlapis**\nTarkime, kad jūs esate vietovėje, kurios koordinatės: 55° šiaurės platumos ir 25° rytų ilgumos, ir ruošiatės stebėti dangaus šviesulius plika akimi (be teleskopo) naudodamiesi sukamuoju žvaigždėlapiu.\nPasirengimas\nAtsispausdinkite žvaigždėlapį (failas: suk-zvaigzdelapis.pdf). Užrašykite ant jo savo vardą ir pavardę. Atsispausdinkite ir iškirpkite uždedamą ant žvaigždėlapio sukamąjį skritulį. Skritulio centre iškirpkite tokią skylę, kad jos kraštai sutaptų su 55° platumos linija (kirpti reikia pradėti nuo centro ir toliau atidžiai pagal linijos eigą). Ant sukamojo skritulio krašto yra nurodytos vietinio tikrojo saulinio laiko valandos, o ant žvaigždėlapio krašto mėnesiai ir dienos. Jame pažymėtos ir pusiaujinės koordinatės: palei kraštą valandomis rektascensija (α), o apskritimais, kas 30°, – deklinacija (δ).\nUžduotys (atsakymus rašykite nurodytose vietose, o ant žvaigždėlapio žymėkite ne juoda spalva)\n4.1. Šių metų kovo 20 d. Lietuvoje bus galima stebėti dalinį Saulės užtemimą. Maksimali užtemimo fazė (73%) bus maždaug vidurdienį Lietuvos laiku. Žvaigždėlapyje pažymėkite, kur tuo metu bus Mėnulis (mėnulio pjautuvėliu)? Atsakymą pagrįskite.\n4.2. Žvaigždėlapyje pažymėkite (apibraukite) Sietyną (Plejades).\nRemdamiesi žvaigždėlapiu raskite:\na) kada (savaitės tikslumu) šis objektas bus kulminacijoje tikrojo vidurnakčio metu?\nb) kiek tuo metu bus valandų vietos žvaigždiniu laiku? \n4.3. Šių metų vasario 19 d. apie 23 val. 37 min. Lietuvos laiku, stebėtojas besižvalgydamas po dangų pastebėjo kulminuojantį objektą, kuris maždaug po 7 val. 40 min. nusileido (pastaba: skirtumas tarp vidutinio saulinio ir tikrojo saulinio laiko (laiko pataisa) tą dieną 14 min.).\na) Pažymėkite žvaigždėlapyje (x), kur šviesulio kulminacijos metu buvo Saulė (saulute) ir zenitas (tašku ir raide Z). Pažymėjimo vietos pasirinkimą pagrįskite.\nb) Pažymėkite žvaigždėlapyje, kur buvo stebimasis šviesulys. Paaiškinkite, kodėl pažymėjote būtent ten:\nc) Kokios apytiksliai šio šviesulio pusiaujinės koordinatės α ir δ?\nd) Kas šis šviesulys gali būti? Atsakymą pagrįskite.\ne) Kur šio šviesulio kulminacijos metu danguje buvo stebimos žemiau išvardintos žvaigždės? (tekėjo, leidosi, žemiau horizonto, netoli viršutinės ar apatinės kulminacijos):\nSirijus, Regulas, Spika, Altairas, Denebas",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "Calculate the distance of Jupiter from the Earth at the time when a conjunction of the full Moon and Jupiter is observed. The mean distance of Jupiter from the Sun is 5.2 AU.",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Apskaičiuokite Jupiterio atstumą iki Žemės tuo metu, kai stebima Mėnulio pilnaties ir Jupiterio jungtis. Vidutinis Jupiterio atstumas iki Saulės yra 5,2 av.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "One evening, immediately after sunset, Venus and the Moon were visible in the sky next to each other, as shown in Fig. 1.1. The angular distance between the centres of their apparent discs was 9 degrees. How will the positions of the Moon and Venus with respect to the horizon change on the next evening immediately after sunset at the same place? Mark the changed positions in the same Fig. 1.1. Explain your answer and, if necessary, give calculations.\nFig. 1.1. The positions of Venus and the Moon with respect to the horizon immediately after sunset\n[In the figure: Venera – Venus; Mėnulis – the Moon; Horizontas – horizon; Saulė – the Sun.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-1-1.png",
+     "paper_label": "Final, theory (grades 9–10)",
+     "problem_orig": "Vieną vakarą tuoj po saulėlydžio danguje vienas greta kito buvo matomi Venera ir Mėnulis, kaip parodyta 1.1 pav. Kampinis atstumas tarp jų regimųjų diskų centrų buvo 9 laipsniai. Kaip pasikeis Mėnulio ir Veneros padėtys horizonto atžvilgiu sekantį vakarą tuoj po saulėlydžio toje pačioje vietovėje. Pasikeitusias padėtis pažymėkite tame pačiame 1.1 pav. Atsakymą paaiškinkite ir, jei reikia, pateikite skaičiavimus.\n1.1 pav. Veneros ir Mėnulio padėtys horizonto atžvilgiu tuoj po saulėlydžio\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-1-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "The phase of the total eclipse of the Sun lasts several minutes. During one eclipse astronomers had the idea of \"prolonging\" the phase of the total eclipse by observing the eclipse from a flying aircraft. The maximum phase of the eclipse was observed at noon at $60^\\circ$ of northern latitude; for an observer on the Earth it lasted 5 minutes. At that time an aircraft was flying over the same place in the direction of the motion of the shadow of the Moon with a speed of 900 km/h (with respect to the surface of the Earth). For how many minutes could the astronomers in the aircraft observe the phase of the total eclipse? (The mean distance of the Moon from the centre of the Earth is 384 000 km.)",
+     "paper_label": "Final, theory (grades 9–10)",
+     "problem_orig": "Visiško Saulės užtemimo fazė trunka kelias minutes. Vieno užtemimo metu astronomai sugalvojo „prailginti“ visiško užtemimo fazę, stebėdami užtemimą iš skrendančio lėktuvo. Maksimali užtemimo fazė buvo stebima vidurdienį ties 60° šiaurės platuma – Žemės stebėtojui ji tęsėsi 5 minutes. Tuo metu virš tos pačios vietovės Mėnulio šešėlio judėjimo kryptimi 900 km/h greičiu (Žemės paviršiaus atžvilgiu) skrido lėktuvas. Kiek minučių astronomai lėktuve galėjo stebėti visiško užtemimo fazę? (Mėnulio vidutinis nuotolis nuo Žemės centro 384 000 km).",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "When photographs or drawings of Jupiter made in different years are compared, it is seen that the Great Red Spot is disappearing. Assuming that this spot is shrinking uniformly, calculate from the pictures given in Table 3.1 when this spot will disappear.\nTable 3.1. List of images of Jupiter obtained at various times (in the order of the figures below)\n1 November 1880 – drawing by E. L. Trouvelot\n9 January 1979 – Voyager 1\n15 February 1995 – Hubble Space Telescope\n21 April 2014 – Hubble Space Telescope\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-4.png",
+     "paper_label": "Final, theory (grades 9–10)",
+     "problem_orig": "Palyginus Jupiterio nuotraukas ar piešinius darytus skirtingais metais matyti, kad didžioji Raudonoji dėmė nyksta. Tardami, kad ši dėmė traukiasi tolygiai, iš 3.1 lentelėje pateiktų nuotraukų apskaičiuokite, kada ši dėmė išnyks. 3.1 lentelė. Skirtingu laiku gautų Jupiterio vaizdų sąrašas (žemiau esančių paveikslų tvarka)\n1880m lapkričio 1d. – Trouvelot, E. L.\n1979m sausio 9d. – Voyager 1\n1995m vasario 15d. – Hablo kosminis teleskopas\n2014m balandžio 21d. – Hablo kosminis teleskopas\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tJ-3-4.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "Around 2035 NASA plans to send a manned spacecraft to Mars. It would spend a certain interval of time near Mars and after that would return to the Earth. The flight would take place in an elliptical orbit one end of which (the periapsis) would touch the orbit of the Earth, and the other (the apoapsis) the orbit of Mars (see Fig. 1.1).\nFind:\na) In what position of its orbit must Mars be at the time of the start from the Earth (what is the angle Earth – Sun – Mars?) for the spacecraft, on reaching the apoapsis of its orbit, to find itself next to Mars?\nb) After what smallest interval of time (in Earth days) will the astronauts be able to fly out from Mars back to the Earth, so that at the periapsis of its orbit the spacecraft finds itself near the Earth?\nAssume that the orbits of Mars and the Earth are circular and lie in one plane, and that the radius of the orbit of Mars is 1.524 AU.\nFig. 1.1. The orbit of the spacecraft\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-1-1.png",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "Apie 2035 m. NASA planuoja siųsti pilotuojamą erdvėlaivį į Marsą. Jis praleistų tam tikrą laiko tarpą prie Marso, o po to grįžtų į Žemę. Skrydis vyktų elipsine orbita, kurios vienas galas (periapsis) liestųsi su Žemės orbita, o kitas (apoapsis) – su Marso orbita (žr. 1.1 pav.). \nRaskite:\na) Kokioje orbitos pozicijoje starto iš Žemės metu turi būti Marsas (koks kampas Žemė – Saulė – Marsas?), kad pasiekęs savo orbitos apoapsį erdvėlaivis atsidurtų šalia Marso?\nb) Po kokio mažiausio laiko tarpo (Žemės paromis) astronautai galės išskristi iš Marso atgal į Žemę, kad savo orbitos periapsyje erdvėlaivis atsidurtų prie Žemės? Tarkite, kad Marso ir Žemės orbitos apskritiminės ir guli vienoje plokštumoje, Marso orbitos spindulys 1,524 av.\n1.1 pav. Erdvėlaivio orbita\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-1-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "The space telescope \"Kepler\", which searches for exoplanets by observing the changes of the magnitude of a star caused by a planet passing across its disc, detected a system of two planets revolving around the same star. Below are given the light curves of the transits of these planets. It is known that stable orbits are characterised by periods that fall into orbital resonance, when two planets revolving around the same star periodically act on each other gravitationally but the orbits remain stable. Orbital resonance arises when the ratios of the periods of the planets are equal to ratios of small whole numbers, e.g. 2:1, 3:2, 4:3. From the graphs given determine whether the exoplanets are in orbital resonance. Assume that the orbits of the planets are circular.\nFig. 4.1. The light curves of the star around which the two planets revolve, during the transits of the planets. $t_0$ is the time of the middle of the eclipse.\n[In the figure: F, santykiniai vienetai – F, relative units; val. – hours.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-2-1.png",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "Kosminiu teleskopu „Kepler“, kuris ieško egzoplanetų stebėdamas žvaigždės ryškio pokyčius sukeliamus planetai praslenkant per jos diską, buvo aptikta dviejų planetų, skriejančių apie tą pačią žvaigždę, sistema. Žemiau pateikta šių planetų tranzitų spindesio kitimo kreivės. Yra žinoma, kad stabilioms orbitoms yra būdingi periodai, kurie patenka į orbitinį rezonansą, – kai dvi planetos, besisukančios apie tą pačią žvaigždę, periodiškai gravitaciškai veikia viena kitą, tačiau orbitos lieka stabilios. Orbitinis rezonansas atsiranda, kai planetų periodų santykiai lygūs mažų sveikų skaičių santykiams, pvz., 2:1, 3:2, 4:3. Iš pateiktų grafikų nustatykite, ar egzoplanetos yra orbitiniame rezonanse. Tarkime, kad planetų orbitos yra apskritiminės.\n4.1 pav. Žvaigždės, aplink kurią skrieja dvi planetos, spindesio kitimo kreivės planetų tranzito metu.\n$t_{0}$ - užtemdymo vidurio laikas.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-2-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "Suppose that a hypothetical planet consists of rock (density $\\rho_u = 3800$ kg/m$^3$) and water (density $\\rho_v = 1000$ kg/m$^3$). The radius of the planet is $R = 12000$ km. Around it a small satellite revolves in a circular orbit of radius $a = 490\\,000$ km; its orbital period is $P = 20$ Earth days.\nTasks:\n1) Find how many times the planet is more massive than the Earth ($M_E = 5.97 \\times 10^{24}$ kg).\n2) Find what part of the mass of the planet is water.\n3) Calculate the thickness of the layer of water, if the planet consists of a rocky core surrounded by a uniformly distributed layer of water.",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "Tarkime, kad hipotetinė planeta sudaryta iš uolienų (tankis $\\rho_{u}$ = 3800 kg/m$^3$) ir vandens (tankis $\\rho_{v}$ = 1000 kg/m$^3$). Planetos spindulys $R$ = 12000 km. Aplink ją $a$ = 490 000 km spindulio apskritimine orbita skrieja nedidelis palydovas, kurio orbitinis periodas $P$ = 20 Žemės parų.\nUžduotys:\n1) Raskite, kiek kartų planeta yra masyvesnė už Žemę ($M_{\\text{Ž}} = 5{,}97 \\times 10^{24}$ kg)?\n2) Raskite, kurią planetos masės dalį sudaro vanduo.\n3) Apskaičiuokite vandens sluoksnio storį, jei planetą sudaro uolienų branduolys, kurį supa tolygiai pasklidęs vandens sluoksnis?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The brightness of a pulsating variable star varies in such a way that the ratio of the speed of the thermal motion of the atoms of its surface to the second cosmic velocity of the star is constant all the time. Find the ratio of the radius of the star at the maximum of brightness to its radius at the minimum of brightness. It is known that the brightness of the star varies within the limits of 1.2 magnitudes. The matter at the surface of the star is a neutral atomic gas in thermodynamic equilibrium.",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "Pulsuojančiosios kintamosios žvaigždės spindesys kinta tokiu būdu, kad jos paviršiaus atomų šiluminio judėjimo greičio santykis su žvaigždės antruoju kosminiu greičiu visą laiką pastovus. Raskite žvaigždės spindulio spindesio maksimume santykį su jos spinduliu spindesio minimume. Žinoma, kad žvaigždės spindesys kinta 1,2 ryškio ribose. Žvaigždės paviršiuje esanti medžiaga yra neutralios atominės dujos termodinaminėje pusiausvyroje.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "A type Ia supernova exploded in a certain spiral galaxy. Fig. 5.1 gives a photograph of this galaxy and its surroundings taken with the light filter B. In it the supernova (SN) is marked with an arrow, and with numbers the stars for which exact equatorial coordinates (Table 5.1) and apparent magnitudes $m_B$ are stated. The graph of the dependence of the variation of the apparent magnitude B ($m_B$) of the supernova on time t (the time is measured in days from the beginning of the observations) is given in Fig. 5.2.\n1) Calculate the absolute magnitude $M_B$ of the supernova at the maximum of brightness using the formula $M_B = -19.32 + 0.64(\\Delta m_{15} - 1.1)$. Here $\\Delta m_{15}$ is the difference between the apparent magnitude $m_B$ of the supernova measured exactly 15 days after the moment of the maximum of brightness of the supernova and its apparent magnitude at the maximum of brightness.\n2) Calculate the distance from the Sun to the supernova and the galaxy.\n3) Calculate the linear distance between the centre of the galaxy in which the supernova exploded and the supernova. For this purpose use the coordinates of the stars given in Table 5.1. Assume that the plane of the spiral galaxy coincides with the plane of Fig. 5.1.\nFig. 5.1. Photograph of the galaxy in which the supernova exploded\nFig. 5.2. Graph of the variation of the apparent magnitude of the supernova\nTable 5.1. Coordinates and magnitudes of the stars marked in Fig. 5.1\n$\\begin{array}{|c|c|c|c|} \\hline \\text{Star no.} & \\text{Right ascension} & \\text{Declination} & m_B \\\\ \\hline 1 & 14^h\\,01^m\\,55.3^s & 54^\\circ 16' 21'' & 13.5 \\\\ 2 & 14^h\\,02^m\\,0.8^s & 54^\\circ 23' 16'' & 13.6 \\\\ 3 & 14^h\\,02^m\\,54.2^s & 54^\\circ 16' 30'' & 14.6 \\\\ 4 & 14^h\\,03^m\\,49.9^s & 54^\\circ 09' 06'' & 12.3 \\\\ \\hline \\end{array}$\n[In the figure: t, dienos – t, days.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-5-2.png",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "Vienoje spiralinėje galaktikoje sprogo Ia tipo supernova. 5.1 pav. pateikta šios galaktikos ir jos aplinkos nuotrauka, nufotografuota su šviesos filtru B. Joje rodykle pažymėta supernova (SN), o skaičiais – žvaigždės, kurioms nurodytos tikslios pusiaujinės koordinatės (5.1 lent.) ir regimieji ryškiai $m_B$. Supernovos regimojo ryškio B ($m_B$) kitimo priklausomybės nuo laiko t (laikas matuojamas dienomis nuo stebėjimų pradžios) grafikas pateiktas 5.2 pav.\n1) Apskaičiuokite supernovos absoliutųjį ryškį $M_B$ spindesio maksimume pasinaudodami šia formule $M_B = -19{,}32 + 0{,}64(\\Delta m_{15} - 1{,}1)$. Čia $\\Delta m_{15}$ yra supernovos regimojo ryškio $m_B$, išmatuoto, praėjus lygiai 15-ai dienų po supernovos spindesio maksimumo momento, ir jos regimojo ryškio spindesio maksimume skirtumas.\n2) Apskaičiuokite atstumą nuo Saulės iki supernovos ir galaktikos.\n3) Apskaičiuokite linijinį atstumą tarp galaktikos, kurioje sprogo supernova, centro ir supernovos. Tam tikslui panaudokite 5.1 lentelėje pateiktas žvaigždžių koordinates. Tarkite, kad spiralinės galaktikos plokštuma sutampa su 5.1 pav. plokštuma. 5.1 pav. Galaktikos, kurioje sprogo supernova, nuotrauka 5.2 pav. Supernovos regimojo ryškio kitimo grafikas 5.1 lentelė. 5.1 pav. pažymėtų žvaigždžių koordinatės ir ryškiai\n$\\begin{array}{|c|c|c|c|} \\hline \\text{Žvaigždės nr.} & \\text{Rektascensija} & \\text{Deklinacija} & m_B \\\\ \\hline 1 & 14^h\\,01^m\\,55{,}3^s & 54^\\circ 16' 21'' & 13{,}5 \\\\ 2 & 14^h\\,02^m\\,0{,}8^s & 54^\\circ 23' 16'' & 13{,}6 \\\\ 3 & 14^h\\,02^m\\,54{,}2^s & 54^\\circ 16' 30'' & 14{,}6 \\\\ 4 & 14^h\\,03^m\\,49{,}9^s & 54^\\circ 09' 06'' & 12{,}3 \\\\ \\hline \\end{array}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2015-tV-5-2.png",
+     "orig_lang": "lt"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Many constellations are named after mythological or real birds met in nature.\n1. List (write down) the constellations that have been given the names of mythological or real birds.\na) Write down which of these constellations are visible in Lithuania at some time of the year.\nb) Write down which of these constellations bear the names of real birds found in the natural environment of Lithuania.",
+     "paper_label": "Selection round (grades 5–8)",
+     "problem_orig": "Daugelis žvaigždynų įvardinti mitologinių ar tikrų, gamtoje sutinkamų, paukščių pavadinimais.\n1. Išvardinkite (surašykite) tuos žvaigždynus, kuriems suteikti mitologinių ar tikrų paukščių pavadinimai.\na) Surašykite, kurie iš šių žvaigždynų matomi Lietuvoje kuriuo nors metų laiku.\nb) Surašykite, kurie iš šių žvaigždynų pavadinti tikrų natūralioje Lietuvos gamtoje aptinkamų paukščių pavadinimais.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Below is given a description of the events of the journey of a Mars robot in a certain area of the surface of Mars (Fig. 2.1). The beginning of the journey of the robot is marked in Fig. 2.1 with a white dot. According to the description of events given, draw the trajectory of the journey of the Mars robot in Fig. 2.1.\n- The robot drives 34 m in the direction of the south.\n- The robot checks the condition of its wheels.\n- The robot turns $30^\\circ$ to the east from the previous direction of driving and covers 48 m.\n- Having turned $50^\\circ$ to the east from the previous direction of driving, the Mars robot moves along a rocky slope with a speed of 35 m/h. The journey lasts 186 minutes.\n- The robot turns $26^\\circ$ to the west from the previous direction of driving and, since there were no larger stones on the way, sets off with the maximum safe speed of 90 m/h. The journey lasts 59 minutes. After this spurt the robot rests and checks its control systems.\n- The robot drives 37 m to the south towards an interesting outcrop.\n- The robot studies the outcrop for a week, after that it moves 20 m to the east.\n- The robot turns $67^\\circ$ to the west and, going round a hill, drives 70 m.\n- For three days the Mars robot studies various rocks and obtains a panoramic photograph.\n- The robot drives 28 m to the south, studying strange flat rocks.\n- The robot, having turned $33^\\circ$ to the west from the previous direction of driving, covers 33 m.\n- The robot drives 28 m towards a hill in the direction of the west.\nFig. 2.1. Photograph of the area of the surface of Mars where the Mars robot drove. The scale of the photograph is shown at the top left. The white arrow at the top right shows the direction to the north. The initial place of the Mars robot is marked with a white dot\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-sA-2-1.png",
+     "paper_label": "Selection round (grades 5–8)",
+     "problem_orig": "Žemiau (2.1 pav.) pateiktas Marso roboto kelionės tam tikrame Marso paviršiaus plote įvykių aprašas. Roboto kelionės pradžia 2.1 pav. pažymėta baltu tašku. Pagal pateiktą įvykių aprašą nubrėžkite 2.1 pav. Marso roboto kelionės trajektoriją.\n- Robotas nuvažiuoja 34 m pietų kryptimi.\n- Robotas pasitikrina ratų būklę.\n- Robotas pasuka 30° į rytus nuo ankstesnės važiavimo krypties ir įveikia 48 m.\n- Pasukęs 50° į rytus nuo ankstesnės važiavimo krypties Marso robotas juda palei uolingą šlaitą 35m/h greičiu. Kelionė trunka 186 minutes.\n- Robotas pasuka 26° į vakarus nuo ankstesnės važiavimo krypties ir, kadangi kelyje nepasitaikė didesnių akmenų, pasileidžia maksimaliu saugiu 90m/h greičiu. Kelionė trunka 59 minutes. Po šio spurto, robotas ilsisi ir tikrinasi valdymo sistemas.\n- Robotas važiuoja 37 m į pietus link įdomios atodangos.\n- Robotas savaitę tyrinėja atodangą, po to 20 m pajuda į rytus.\n- Robotas pasuka 67° į vakarus ir aplenkdamas kalvą nuvažiuoja 70 m.\n- Tris dienas Marso robotas tyrinėja skirtingas uolienas, gauna panoraminę nuotrauką.\n- Robotas nuvažiuoja 28 m į pietus tyrinėdamas keistas, plokščias uolienas.\n- Robotas, pasukęs 33° į vakarus nuo ankstesnės važiavimo krypties, įveikia 33 m.\n- Robotas nuvažiuoja 28 m link kalvos vakarų kryptimi.\n2.1 pav. Marso paviršiaus ploto, kur važinėjo Marso robotas, nuotrauka. Viršuje kairėje nurodytas nuotraukos mastelis. Viršuje dešinėje balta rodyklė rodo kryptį į šiaurę. Baltu tašku pažymėta pradinė Marso roboto vieta\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-sA-2-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Vilnius (geographical coordinates: $1^h\\,41^m$ of eastern longitude and $54^\\circ 41'$ of northern latitude) and Heraklion (the island of Crete) are at approximately the same geographical longitude but at different latitudes. In these cities measurements were made of the altitude above the horizon of Markab (α Peg; equatorial coordinates: right ascension $\\alpha = 23^h\\,05^m\\,34^s$ and declination $\\delta = +15^\\circ 17' 37''$) at the time of upper culmination. In Vilnius the altitude of this star was equal to $h_V = 50^\\circ 37' 07''$, and in Heraklion $h_H = 69^\\circ 57' 39''$. Calculate the geographical latitude of Heraklion. Neglect refraction.",
+     "paper_label": "Selection round (grades 5–8)",
+     "problem_orig": "Vilnius (geografinės koordinatės: $1^h\\,41^m$ rytų ilgumos ir 54°41′ šiaurės platumos) ir Heraklionas (Kretos sala) yra maždaug toje pačioje geografinėje ilgumoje, bet skirtingose platumose. Šiuose miestuose buvo atlikti Markabo (α Peg, pusiaujinės koordinatės: rektascensija $\\alpha = 23^h\\,05^m\\,34^s$ ir deklinacija $\\delta = +15^\\circ 17' 37''$) aukščio virš horizonto matavimai viršutinės kulminacijos metu. Vilniuje šios žvaigždės aukštis buvo lygus $h_V = 50^\\circ 37' 07''$, o Heraklione – $h_H = 69^\\circ 57' 39''$. Apskaičiuokite Herakliono geografinę platumą. Refrakcijos nepaisykite.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Two minor planets A and B are observed from the Earth. Planet A revolves closer to the Sun than the Earth, and planet B revolves farther from the Sun than the Earth. The synodic periods of these planets with respect to the Earth are the same and equal to 4 years ($S_A = S_B = 4$).\nFind:\na) which of the planets (A or B) has a period of revolution around the Sun more similar to the period of revolution of the Earth around the Sun?\nb) what will the synodic period of planet A be when it is observed from planet B?",
+     "paper_label": "Selection round (grades 5–8)",
+     "problem_orig": "Iš Žemės stebimos dvi mažosios planetos A ir B. Planeta A skrieja arčiau Saulės negu Žemė, o planeta B skrieja toliau nuo Saulės negu Žemė. Šių planetų sinodiniai periodai Žemės atžvilgiu yra vienodi ir lygūs 4 metams ($S_A = S_B = 4$).\nRaskite:\na) kurios iš planetų (A ar B) apskriejimo apie Saulę periodas panašesnis į Žemės apskriejimo apie Saulę periodą?\nb) koks bus planetos A sinodinis periodas, stebint ją iš planetos B?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "An amateur astronomer noticed that at noon on the day of the summer solstice the shadow cast by a spruce growing near the house reaches a bench standing at the edge of the yard, and that at noon on the day of the autumn equinox the shadow cast by the same spruce reaches the foundation of the south wall of the house. Having measured the distance between the south wall of the house and the bench, the amateur calculated the height of the spruce. Explain how the amateur astronomer calculated the height of the spruce and carry out your own calculations, if the geographical latitude of the place is $55^\\circ$ and the distance between the south wall of the house and the bench is equal to 13.3 m.",
+     "paper_label": "Selection round (grades 9–10)",
+     "problem_orig": "Astronomijos mėgėjas pastebėjo, kad netoli jo namo augančios eglės metamas šešėlis vasaros saulėgrįžos vidurdienį siekia kiemo pakraštyje pastatytą suolelį, o rudens lygiadienio vidurdienį tos pačios eglės metamas šešėlis siekia jo namo pietų sienos pamatą. Išmatavęs atstumą tarp pietinės namo sienos ir suolelio jis apskaičiavo eglės aukštį. Paaiškinkite, kaip astronomijos mėgėjas apskaičiavo eglės aukštį ir atlikite savo skaičiavimus, jei vietovės geografinė platuma 55°, o atstumas tarp pietinės namo sienos ir suolelio lygus 13,3 m.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Calculate the Galactic parallax (the angle at which the radius of the orbit of the Sun in the Galaxy is seen from the quasar) of a quasar whose cosmological redshift is z = 0.1.",
+     "paper_label": "Selection round (grades 9–10)",
+     "problem_orig": "Apskaičiuokite kvazaro, kurio kosmologinis raudonasis poslinkis z = 0,1, Galaktinį paralaksą (kampą kuriuo iš kvazaro matomas Saulės orbitos Galaktikoje spindulys).",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "A CCD camera of 2048×2048 pixels, whose one pixel has the dimensions 15×15 μm, is attached to a reflecting telescope of the Ritchey–Chrétien system, whose primary mirror has a diameter of 1016 mm and whose equivalent focal length is 13300 mm. Calculate what the dimensions (counted in pixels) will be of the image of a globular cluster of 7.5 arcminutes diameter photographed with this telescope and camera. Will the whole image of the globular cluster fit on the CCD camera?",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "Prie veidrodinio Ričio ir Kretjeno sistemos teleskopo, kurio pagrindinio veidrodžio skersmuo 1016 mm ir ekvivalentinis židinio nuotolis 13300 mm, prijungta 2048×2048 pikselių CCD kamera, kurios vieno pikselio matmenys 15×15 μm. Apskaičiuokite, kokie bus 7,5 kampinių minučių skersmens kamuolinio spiečiaus atvaizdo, nufotografuoto su šiuo teleskopu ir kamera, matmenys (skaičiuojant pikseliais). Ar visas kamuolinio spiečiaus atvaizdas išsiteks ant CCD kameros?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Calculate the apparent magnitude of the full Moon observed from the Earth, knowing that its albedo is equal to 0.136 and that the apparent magnitude of the Sun is equal to −26.74. Neglect the influence of the Earth's atmosphere.",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "Apskaičiuokite stebimą iš Žemės Mėnulio pilnaties regimąjį ryškį, žinodami, kad jo albedas lygus 0,136, o Saulės regimasis ryškis lygus -26,74. Žemės atmosferos poveikio nepaisykite.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Around a star whose mass is $M_* = 0.1\\,M_\\odot$ several planets revolve in one plane in elliptical orbits in one direction; their data are given in the table:\n$\\begin{array}{|c|c|c|} \\hline \\text{Planet} & \\text{Mass, } M & \\text{Semi-major axis of the orbit, } a \\text{ (au)} \\\\ \\hline 1 & 6.8\\,M_\\oplus & 0.03 \\\\ 2 & 9.5\\,M_\\oplus & 0.27 \\\\ 3 & 7.8\\,M_J & 0.44 \\\\ 4 & 7.2\\,M_\\oplus & 0.52 \\\\ 5 & 4.9\\,M_J & 0.69 \\\\ \\hline \\end{array}$\nHere $M_\\odot$ is the mass of the Sun, $M_J$ is the mass of Jupiter and $M_\\oplus$ is the mass of the Earth.\nTwo planets revolve in resonant orbits if the ratio between the synodic period of these planets and the orbital period of the planet revolving closer to the star is approximately (±0.1 and more exactly) equal to a whole number greater than 1.\nFind which pairs of planets in this system revolve in resonant orbits.",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "Apie žvaigždę, kurios masė $M_* = 0{,}1\\,M_\\odot$, vienoje plokštumoje elipsinėmis orbitomis viena kryptimi sukasi kelios planetos, kurių duomenys duoti lentelėje:\n$\\begin{array}{|c|c|c|} \\hline \\text{Planeta} & \\text{Masė, } M & \\text{Orbitos didysis pusašis, } a \\text{ (au)} \\\\ \\hline 1 & 6{,}8\\,M_\\oplus & 0{,}03 \\\\ 2 & 9{,}5\\,M_\\oplus & 0{,}27 \\\\ 3 & 7{,}8\\,M_J & 0{,}44 \\\\ 4 & 7{,}2\\,M_\\oplus & 0{,}52 \\\\ 5 & 4{,}9\\,M_J & 0{,}69 \\\\ \\hline \\end{array}$\nČia $M_\\odot$ – Saulės masė, $M_J$ – Jupiterio masė, $M_\\oplus$ – Žemės masė.\nDvi planetos skrieja rezonansinėmis orbitomis, jei santykis tarp šių planetų sinodinio periodo ir arčiau prie žvaigždės skriejančios planetos orbitinio periodo yra apytiksliai (±0,1 ir tiksliau) lygus didesniam už 1 sveikam skaičiui.\nRaskite, kurios planetų poros šioje sistemoje skrieja rezonansinėmis orbitomis.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "This year one of the most luminous supernovae, ASASSN-15lh, was discovered. Its apparent visual magnitude is V = 17 mag, and its distance is equal to 1171 Mpc. How many times is the luminosity of the supernova greater (or smaller) than the luminosity of our whole Galaxy, which is equal to $2 \\times 10^{10} L_S$ (here $L_S$ is the luminosity of the Sun)? The bolometric correction for the supernova is $BC = -4$ mag. Neglect interstellar extinction.",
+     "paper_label": "Selection round (grades 11–12)",
+     "problem_orig": "Šiais metais buvo atrasta viena šviesiausiųjų supernovų, ASASSN-15lh. Jos regimasis vizualinis ryškis V=17 mag, o atstumas lygus 1171 Mpc. Kiek kartų supernovos šviesis didesnis (ar mažesnis) už visos mūsų Galaktikos šviesį, kuris lygus $2 \\times 10^{10}$ $L_S$ (čia $L_S$ – Saulės šviesis). Bolometrinė pataisa supernovai BC = –4 mag. Tarpžvaigždinės ekstinkcijos nepaisykite.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "One year Petriukas found in the calendar that there would be a full Moon on 22 December. Petriukas asked two friends who were polar explorers to observe the Moon together on that night, one from the South Pole and the other from the North Pole. Unfortunately, the weather was not favourable all the time. At the South Pole it was clear on that day from 2 h to 3 h 30 min Greenwich time, and at the North Pole it was clear from 1 h 41 min to 3 h Greenwich time.\nFor how long could the polar explorers observe the Moon both together, and for how long each separately?",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Vienais metais Petriukas kalendoriuje surado, kad gruodžio 22 dieną bus Mėnulio pilnatis. Dviejų draugų poliarininkų jis paprašė tą naktį kartu stebėti Mėnulį, vienam iš pietų, o kitam iš šiaurės ašigalio. Deja, oras nebuvo visą laiką palankus. Pietų ašigalyje tą parą buvo giedra nuo 2 val. iki 3 val. 30 min. Grinvičo laiku, o šiaurės ašigalyje buvo giedra nuo 1 val. 41 min. iki 3 val. Grinvičo laiku.\nKiek laiko poliarininkai galėjo stebėti Mėnulį abu kartu ir kiek – kiekvienas atskirai?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "The Little Prince had a sheep on his small planet, and it was unusual: one side was white and the other dark. The light side reflected 96% of the light falling on the sheep, and the dark one only 2%, i.e. as much as the surface of the planet. Once, when the sheep was grazing at the north pole, the planet was observed from the Earth, perpendicularly to its axis of rotation, by an astronomer: when the sheep turned its light side to the astronomer, the planet was seen brighter, and when it turned its dark side, fainter. Find what variation of the brightness of the planet in magnitudes the astronomer measured, if the apparent area of one side of the sheep is 30 times smaller than the area of the apparent disc of the planet, and the surface of the planet reflects equally everywhere.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-tA-4-1.png",
+     "paper_label": "Final, theory (grades 5–8)",
+     "problem_orig": "Mažasis princas savo mažoje planetoje turėjo avį, ir ji buvo nepaprasta: vienas šonas buvo baltas, o kitas tamsus. Šviesusis šonas atspindėjo 96% ant avies kritusios šviesos, o tamsusis – tik 2%, t. y.\ntiek pat, kiek ir planetos paviršius. Vieną kartą, kai avis ganėsi šiaurės poliuje, planetą iš Žemės statmenai jos sukimosi ašiai stebėjo astronomas: kai avis į jį atsisukdavo šviesiąją puse jis matė planetą didesnio spindesio,o kai tamsiąja puse – mažesnio. Raskite, kokį planetos spindesio kitimą ryškiais išmatavo astronomas, jei regimasis avies vienos pusės plotas yra 30 kartų mažesnis už planetos regimojo disko plotą, o planetos paviršius visur atspindi vienodai.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-tA-4-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "Consider the apparent motion and brightness of Jupiter at opposition and answer the following questions:\na) How will Jupiter move with respect to the stars at opposition: to the east or to the west? Support your answer with a drawing.\nb) Calculate by how many magnitudes Jupiter will be brighter at opposition compared with its magnitude at eastern or western quadrature. The mean distance of Jupiter from the Sun is 5.2 au.",
+     "paper_label": "Final, theory (grades 9–10)",
+     "problem_orig": "Panagrinėkite Jupiterio regimąjį judėjimą ir spindesį opozicijoje ir atsakykite į šiuos klausimus:\na) Kaip opozicijoje Jupiteris judės žvaigždžių atžvilgiu – į rytus ar vakarus? Atsakymą pagrįskite brėžiniu.\nb) Apskaičiuokite, kiek ryškių Jupiteris bus šviesesnis opozicijoje palyginus su jo ryškiu rytų ar vakarų kvadratūroje. Vidutinis Jupiterio atstumas iki Saulės 5,2 au.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "During an energetic outburst the Sun irretrievably ejected a compact cloud of plasma from its equatorial region in the direction of the Earth. At what greatest possible distance from the Earth will this cloud cross the orbit of the Earth, if the speed of its motion and its dimensions do not change?",
+     "paper_label": "Final, theory (grades 9–10)",
+     "problem_orig": "Energingo žybsnio metu Saulė iš pusiaujo srities Žemės kryptimi negrįžtamai išsviedė kompaktišką plazminės medžiagos debesį. Kokiu didžiausiu galimu atstumu nuo Žemės šis debesis kirs Žemės orbitą, jei jo judėjimo greitis ir matmenys nesikeis?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "The Little Prince lived on such a small planet that, when the Sun had set below the horizon, it was enough for him to move his chair a couple of steps to the west, and he could again admire a new sunset. Suppose that in one day by such a method of \"sliding the chair\" the Little Prince could observe 943 sunsets (the first and the last from the same place), and that the length of his step is 50 cm.\nFind:\na) On a planet of what radius did the Little Prince observe the sunsets?\nb) At what distance from the Sun was the planet of the Little Prince revolving at that time?",
+     "paper_label": "Final, theory (grades 9–10)",
+     "problem_orig": "Mažasis princas gyveno tokioje mažoje planetoje, kad Saulei nusileidus žemiau horizonto jam užtekdavo porą žingsnių pastumti kėdę į vakarus, ir jis vėl galėdavo grožėtis nauju saulėlydžiu. Tarkime, kad per vieną dieną tokiu „kėdės slinkimo“ būdu Mažasis princas galėjo stebėti 943 saulėlydžius (pirmąjį ir paskutinįjį – iš tos pačios vietos), o jo žingsnio ilgis – 50 cm.\nRaskite:\na) Kokio spindulio planetoje saulėlydžius stebėjo Mažasis princas?\nb) Kokiu atstumu nuo Saulės tuo metu skriejo Mažojo princo planeta?",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "The sidereal periods of revolution of satellites around Jupiter in Earth days are: Io – 1.77, Europa – 3.55, Ganymede – 7.15. At a certain moment of time all three satellites line up in a row on one side of Jupiter. Find after what interval of time they will again line up in a row on one side of Jupiter.",
+     "paper_label": "Final, theory (grades 9–10)",
+     "problem_orig": "Palydovų apsisukimo apie Jupiterį žvaigždiniai periodai Žemės paromis: Ija – 1,77, Europa – 3,55, Ganimedas – 7,15. Kažkokiu laiko momentu visi trys palydovai išsidėsto vienoje Jupiterio pusėje į eilę. Raskite, po kokio laiko tarpo jie vėl išsidėstys vienoje Jupiterio pusėje į eilę.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "1a) The radius of a contracting protostar is five times greater than the radius of the Sun, and its temperature is equal to 2000 K. What is its luminosity in solar luminosities?\n1b) When a meteorite was studied, it was found that at the moment of the formation of the meteorite (the moment of time t = 0) in one compound of minerals that got into it the ratio of the isotopes $^{26}$Al and $^{27}$Al was $6 \\times 10^{-5}$, and in another one $8 \\times 10^{-6}$. The isotope $^{27}$Al is not radioactive (its amount does not change in the course of time), and the isotope $^{26}$Al is radioactive (the half-life of its amount is $\\tau = 0.717$ million years). Find by how many years the first compound of minerals is older than the second one (how many years earlier than the second one the first mineral formed).\n1c) A disc galaxy is observed whose disc has an angular diameter of $0'.5$ (arcminutes). The redshift of the spectral lines of this galaxy is $\\Delta\\lambda/\\lambda = 0.02$. Find the diameter of the disc of this galaxy in parsecs.",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "1a) Besitraukiančios prožvaigždės spindulys penkis kartus didesnis už Saulės spindulį, o temperatūra lygi 2000 K. Koks jos šviesis skaičiuojant Saulės šviesiais?\n1b) Tyrinėjant meteoritą buvo nustatyta, kad meteorito formavimosi momentu (laiko momentas t = 0) viename į jį patekusiame mineralų junginyje izotopų $^{26}$Al ir $^{27}$Al santykis buvo $6 \\times 10^{-5}$, o kitame – $8 \\times 10^{-6}$. Izotopas $^{27}$Al yra neradioaktyvus (jo kiekis laikui bėgant nesikeičia), o izotopas $^{26}$Al – radioaktyvus (jo kiekio pusėjimo trukmė $\\tau$ = 0,717 milijonai metų). Raskite, kiek metų pirmasis mineralų junginys yra senesnis už antrąjį (prieš kiek metų pirmasis mineralas susidarė anksčiau už antrąjį).\n1c) Stebima diskinė galaktika, kurios disko kampinis skersmuo $0'{,}5$ (kampinės minutės). Šios galaktikos spektro linijų raudonasis poslinkis $\\Delta\\lambda/\\lambda$ = 0,02. Raskite šios galaktikos disko skersmenį parsekais.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "From observations of a planetary nebula at two different epochs with a radio interferometer it was found that the angular diameter of the approximately spherical nebula was equal to $13''.276$ (arcseconds) in 1986.5 and to $13''.400$ in 2007.8. From spectroscopic measurements it was found that the nebula is expanding with a speed of 30 km/s. The apparent magnitude of the planetary nebula, measured together with the central star, is equal to 8.84, and the magnitude of an area of one square arcsecond of the nebula itself is on average equal to 15.50. Calculate the following parameters of the planetary nebula and of the central star (for the epoch 2007.8):\n1) The distance of the planetary nebula (in parsecs);\n2) The linear diameter of the planetary nebula (in parsecs);\n3) The age of the planetary nebula (in years);\n4) The apparent magnitude of the central star (without the nebula);\n5) The absolute magnitude of the central star;\n6) The luminosity of the central star (in units of the solar luminosity), if the bolometric correction is $BC = -3.50$.\n7) The mass of the nebula (in units of the solar mass), if it consisted only of hydrogen atoms and if its mean density is 9000 atoms/cm$^3$.",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "Atlikus planetiškojo ūko stebėjimus dviem skirtingomis epochomis su radiointerferometru nustatyta, kad maždaug sferos formos ūko kampinis skersmuo 1986,5 metais buvo lygus 13″,276 (kampinių sekundžių), o 2007,8 metais – 13″,400. Iš spektroskopinių matavimų nustatyta, kad ūkas plečiasi 30 km/s greičiu. Planetiškojo ūko regimasis ryškis, išmatuotas kartu su centrine žvaigžde, lygus 8,84, o pačio ūko vienos kvadratinės sekundės plotelio ryškis vidutiniškai lygus 15,50. Apskaičiuokite šiuos planetiškojo ūko ir centrinės žvaigždės parametrus (2007,8 epochai):\n1) Planetiškojo ūko atstumą (parsekais);\n2) Planetiškojo ūko linijinį skersmenį (parsekais);\n3) Planetiškojo ūko amžių (metais);\n4) Centrinės žvaigždės regimąjį ryškį (be ūko);\n5) Centrinės žvaigždės absoliutųjį ryškį;\n6) Centrinės žvaigždės šviesį (Saulės šviesio vienetais), jei bolometrinė pataisa BC=–3,50.\n7) Ūko masę (Saulės masės vienetais), jei jis būtų sudarytas vien tik iš vandenilio atomų ir jei jo vidutinis tankis 9000 atomų/cm$^3$.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "A rapidly rotating dark asteroid revolves around the Sun. The wavelength corresponding to the maximum of its thermal radiation can change 3 times as it moves in its orbit. Find the eccentricity of the orbit of the asteroid.",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "Apie Saulę skrieja greitai besisukantis tamsus asteroidas. Jo šiluminės spinduliuotės maksimumą atitinkantis bangos ilgis jam skriejant orbita gali pakisti 3 kartus. Raskite asteroido orbitos ekscentricitetą.",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "In 2005 a group of astronomers photographed a planet (GQ Lupi b) revolving around the star GQ Lupi A, whose mass is $0.7 M_\\odot$ and whose declination is $\\delta = -35^\\circ 39'$. From photometric data scientists determined the period of rotation of the star and the angle of inclination of its axis of rotation to the line of sight, $i = 27^\\circ$. Table 4.1 gives the positions of the star and the planet with respect to a distant star (cc2).\nTable 4.1. Astrometry of the star GQ Lupi A and the planet GQ Lupi b. In the table the time is given in years and parts of a year, and the angular distances in arcseconds: A – between the distant star cc2 and GQ Lupi A, b – between the distant star cc2 and the planet GQ Lupi b.\n$\\begin{array}{|c|c|c|c|c|} \\hline \\text{Date, years} & \\Delta RA_A & \\Delta Dec_A & \\Delta RA_b & \\Delta Dec_b \\\\ \\hline 2004.48 & 4.3265 & 4.6473 & 3.5953 & 4.5775 \\\\ 2005.40 & 4.3120 & 4.6739 & 3.5812 & 4.5969 \\\\ 2005.60 & 4.2977 & 4.6715 & 3.5703 & 4.5956 \\\\ 2006.14 & 4.3041 & 4.6909 & 3.5786 & 4.6134 \\\\ 2006.54 & 4.2888 & 4.6965 & 3.5590 & 4.6272 \\\\ \\hline \\end{array}$\nAssume that the coordinates of these objects change only because of proper motion and annual parallax. Taking it that the planet revolves in a circular orbit and that the plane of the orbit of the planet is perpendicular to the axis of rotation of the star, determine from the data given:\n1) Plot graphs of the dependence of the right ascension and the declination of the star on time (Figs. 4.1 and 4.2). Separate the proper motions from the parallax in the directions of right ascension and declination. Calculate the parallax of the star.\n2) Calculate the apparent angular distance of the planet from the star.\n3) Since the position of the planet in the projection of the orbit on the sky is not known, calculate the periods of the planet in two extreme cases:\na) Taking it that the planet is at present at the farthest point in the projection of the orbit on the sky (the smallest possible period).\nb) Taking it that the planet is at present nearest to the star in the projection of the orbit on the sky (the greatest possible period).\n[Figs. 4.1 and 4.2 are empty grids for the two graphs: time from 2004.2 to 2006.7, $\\Delta RA_A$ from 4.285 to 4.330 and $\\Delta Dec_A$ from 4.64 to 4.70 arcseconds.]",
+     "paper_label": "Final, theory (grades 11–12)",
+     "problem_orig": "2005 metais astronomų grupė nufotografavo planetą (GQ Lupi b), besisukančią aplink žvaigždę GQ Lupi A, kurios masė $0{,}7 M_\\odot$, o deklinacija $\\delta$ = −35°39′. Mokslininkai iš fotometrinių duomenų nustatė žvaigždės sukimosi periodą ir jos sukimosi ašies posvyrio kampą į regėjimo spindulį, $i$ = 27°. 4.1 lentelėje pateikiamos žvaigždės ir planetos padėtys tolimos žvaigždės (cc2) atžvilgiu.\n4.1 lentelė. Žvaigždės GQ Lupi A bei planetos GQ Lupi b astrometrija. Lentelėje laikas pateikiamas metais ir metų dalimis, kampiniai atstumai – kampinėmis sekundėmis: A – tarp tolimos žvaigždės cc2 ir GQ Lupi A, b – tarp tolimos žvaigždės cc2 ir planetos GQ Lupi b.\n$\\begin{array}{|c|c|c|c|c|} \\hline \\text{Data, metais} & \\Delta RA_A & \\Delta Dec_A & \\Delta RA_b & \\Delta Dec_b \\\\ \\hline 2004{,}48 & 4{,}3265 & 4{,}6473 & 3{,}5953 & 4{,}5775 \\\\ 2005{,}40 & 4{,}3120 & 4{,}6739 & 3{,}5812 & 4{,}5969 \\\\ 2005{,}60 & 4{,}2977 & 4{,}6715 & 3{,}5703 & 4{,}5956 \\\\ 2006{,}14 & 4{,}3041 & 4{,}6909 & 3{,}5786 & 4{,}6134 \\\\ 2006{,}54 & 4{,}2888 & 4{,}6965 & 3{,}5590 & 4{,}6272 \\\\ \\hline \\end{array}$\nTarkime, kad šių objektų koordinatės kinta tik dėl savojo judėjimo bei metinio paralakso. Laikydami, kad planeta skrieja apskritimine orbita ir kad planetos orbitos plokštuma statmena žvaigždės sukimosi ašiai, iš žemiau pateiktų duomenų nustatykite:\n1) Atidėkite žvaigždės rektascensijos bei deklinacijos priklausomybės nuo laiko grafikus (4.1 ir 4.2 pav.). Atskirkite savuosius judėjimus nuo paralakso rektascensijos ir deklinacijos kryptimis. Apskaičiuokite žvaigždės paralaksą.\n2) Apskaičiuokite regimąjį kampinį planetos atstumą iki žvaigždės.\n3) Kadangi planetos padėtis orbitos projekcijoje dangaus skliaute nėra žinoma, apskaičiuokite planetos periodus dviem kraštiniais atvejais:\na) Laikydami, kad planeta šiuo metu orbitos projekcijoje dangaus skliaute yra tolimiausiame taške (mažiausias galimas periodas).\nb) Laikydami, kad planeta šiuo metu orbitos projekcijoje dangaus skliaute yra arčiausia žvaigždės (didžiausias galimas periodas).",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "**Identification of constellations and stars on star map No. 1**\na) On this star map outline all the constellations you recognise and write down their Lithuanian or Latin names, or their Latin abbreviations.\nb) Mark on the star map and write down the proper names of stars that you know.\nc) Write down which of the constellations visible on the star map are those through which the ecliptic passes.\n[In the figure: Žvaigždėlapis Nr. 1 – star map No. 1; Ryškių skalė – scale of magnitudes.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-pV-1-1.png",
+     "paper_label": "Final, practical (grades 9–12)",
+     "problem_orig": "**Žvaigždynų ir žvaigždžių identifikavimas žvaigždėlapyje Nr. 1**\na) Šiame žvaigždėlapyje apibrėžkite visus atpažįstamus žvaigždynus ir užrašykite jų lietuviškus arba lotyniškus pavadinimus, arba lotyniškas jų santrumpas.\nb) Pažymėkite žvaigždėlapyje ir užrašykite žinomus žvaigždžių tikrinius vardus.\nc) Užrašykite, kokie žvaigždėlapyje matomi žvaigždynai, per kuriuos eina ekliptika.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-pV-1-1.png",
+     "orig_lang": "lt"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "**The positions of the Sun, the planets and a comet on 29 April on star map No. 2**\na) Mark on the star map the place where the Sun was at noon on 29 April. Explain your choice.\nb) Mark on the star map the place of Mercury, if its eastern elongation is 14 degrees, and the place of Venus, if its western elongation is 10 degrees. Explain your choice.\nc) Suppose that this year a hypothetical comet ČIRVIR2016a was observed. It was established that at the present time the comet has a dust tail $5^\\circ$ long and a gas (plasma) tail $7^\\circ$ long. The table gives the data of the measurements of the coordinates of the comet in April of this year.\n$\\begin{array}{|c|c|c|} \\hline \\text{Date} & \\text{Right ascension} & \\text{Declination} \\\\ \\hline 2016.04.19 & 00^h\\,19^m & 23^\\circ 40' \\\\ 2016.04.22 & 00^h\\,33^m & 24^\\circ 05' \\\\ 2016.04.23 & 00^h\\,37^m & 24^\\circ 10' \\\\ 2016.04.26 & 00^h\\,51^m & 24^\\circ 30' \\\\ 2016.04.29 & 01^h\\,06^m & 24^\\circ 40' \\\\ \\hline \\end{array}$\ni) Mark on star map No. 2 the trajectory of the motion of the comet according to the data given.\nii) Mark on the star map, according to its scale, the dust and gas tails of the comet and their orientation on 29 April.\n[In the figure: Žvaigždėlapis Nr. 2 – star map No. 2; Ryškių skalė – scale of magnitudes.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-pV-2-1.png",
+     "paper_label": "Final, practical (grades 9–12)",
+     "problem_orig": "**Saulės, planetų ir kometos padėtys balandžio mėn. 29 d. žvaigždėlapyje Nr. 2**\na) Žvaigždėlapyje pažymėkite vietą, kurioje buvo Saulė balandžio 29 d. vidurdienį. Paaiškinkite savo pasirinkimą.\nb) Žvaigždėlapyje pažymėkite Merkurijaus vietą, jei jo rytų elongacija 14 laipsnių, ir Veneros vietą, jei jos vakarų elongacija 10 laipsnių. Paaiškinkite savo pasirinkimą.\nc) Tarkime, kad šiais metais buvo stebima hipotetinė kometa ČIRVIR2016a. Nustatyta, kad šiuo metu kometa turi 5° ilgio dulkių uodegą ir 7° ilgio dujų (plazmos) uodegą. Lentelėje pateikti šių metų balandžio mėn. kometos koordinačių matavimų duomenys.\n$\\begin{array}{|c|c|c|} \\hline \\text{Data} & \\text{Rektascensija} & \\text{Deklinacija} \\\\ \\hline 2016.04.19 & 00^h\\,19^m & 23^\\circ 40' \\\\ 2016.04.22 & 00^h\\,33^m & 24^\\circ 05' \\\\ 2016.04.23 & 00^h\\,37^m & 24^\\circ 10' \\\\ 2016.04.26 & 00^h\\,51^m & 24^\\circ 30' \\\\ 2016.04.29 & 01^h\\,06^m & 24^\\circ 40' \\\\ \\hline \\end{array}$\ni) Žvaigždėlapyje Nr. 2 pažymėkite kometos judėjimo trajektoriją pagal pateiktus duomenis.\nii) Žvaigždėlapyje pagal mastelį pažymėkite kometos dulkių ir dujų uodegas ir jų orientaciją balandžio 29 d.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/lt-2016-pV-2-1.png",
+     "orig_lang": "lt"
+    }
+   ]
+  },
+  {
    "year": 2017,
    "problems": [
     {
