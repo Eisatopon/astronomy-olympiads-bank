@@ -1,0 +1,1216 @@
+{
+ "competition": "Mexican astronomy olympiads — first test of the National Astronomy Olympiad (2012–2013) and state olympiads of Morelos and Sinaloa",
+ "years": [
+  {
+   "year": 2012,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Determine the linear distance between two stars that are at the distances $r_1$ = 643 light years and $r_2$ = 860 light years from the Earth and are seen in the sky at an angular distance $\\theta$ = 18°.",
+     "paper_label": "National first test, high school",
+     "problem_orig": "Determina la distancia lineal entre dos estrellas que están a las distancias $r_1$ = 643 años luz y $r_2$ = 860 años luz de la Tierra y se ven en el cielo a una distancia angular $\\theta$ = 18°.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Magnitude is a parameter used in astronomy to quantify the brightness of a celestial object. The apparent magnitude $m_1$ refers to the observed brightness of a celestial object, that is, the flux $F_1$ that we receive from that object. The apparent magnitude is defined as\n$$m_1 - m_0 = -\\left(\\frac{5}{2}\\right) \\log\\left(\\frac{F_1}{F_0}\\right)$$\nwhere $F_0$ is the reference flux, which corresponds to a star of magnitude zero. The absolute magnitude $M$ is the magnitude that a celestial object would have if it were situated at a distance of 10 pc, and it is given by\n$$m - M = -5 \\log\\left(\\frac{r}{10\\ \\text{pc}}\\right)$$\nwhere $r$ is the distance to that celestial object measured from the Earth and $m$ its apparent magnitude. The apparent magnitude of Sirius is -1.4 and the absolute magnitude of Antares is -5.46; Antares is 550 light years from the Earth. How many times the flux density of Sirius is the flux density of Antares?\n\n[Editorial note, not printed in this question: the second formula is given as printed; the usual relation is $m - M = 5 \\log(r/10\\ \\text{pc})$.]",
+     "paper_label": "National first test, high school",
+     "problem_orig": "La magnitud es un parámetro que se emplea en Astronomía para cuantificar el brillo de un objeto celeste. La magnitud aparente $m_1$ se refiere al brillo observado de un objeto celeste, esto es el flujo $F_1$ que recibimos de dicho objeto. La magnitud aparente se define como\n$$m_1 - m_0 = -\\left(\\frac{5}{2}\\right) \\log\\left(\\frac{F_1}{F_0}\\right)$$\ndonde $F_0$ es el flujo de referencia, el cual corresponde a una estrella de magnitud cero. La magnitud absoluta $M$, es la magnitud que tendría un objeto celeste si estuviera situada a una distancia de 10 pc, la cual está dada por\n$$m - M = -5 \\log\\left(\\frac{r}{10\\ \\text{pc}}\\right)$$\ndonde $r$ es la distancia a dicho objeto celeste medido desde la Tierra y $m$ su magnitud aparente. La magnitud aparente de Sirio es -1.4 y la magnitud absoluta de Antares es -5.46, la cual se encuentra a 550 años luz de la Tierra. ¿Cuántas veces la densidad de flujo de Antares es la de Sirio?\n\n[Nota de la redacción, no figura en el enunciado: la segunda fórmula se da como está impresa; la relación habitual es $m - M = 5 \\log(r/10\\ \\text{pc})$.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Pluto is the second largest dwarf planet of the Solar System. Suppose you stood on the surface of Pluto and dropped an object from a height of 10 metres. The time it takes to fall is 5.05 seconds. What is the surface gravity on Pluto? Compare your result with the value of gravity on the Earth.",
+     "paper_label": "National first test, high school",
+     "problem_orig": "Plutón es el segundo mayor planeta enano del sistema solar. Si te situaras en la superficie de Plutón y dejaras caer un objeto desde una altura de 10 metros. El tiempo que le lleva en caer es 5.05 segundos ¿Cuál es la gravedad superficial en Plutón? Compara tu resultado con el valor de la gravedad en la Tierra.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Himalia is a natural satellite that describes an orbit that can be considered circular, of radius 11 480 000 km, around the planet Jupiter. Knowing the mass of Jupiter $M_J = 1.89 \\times 10^{27}$ kg and the gravitational constant $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$, determine the period of revolution of Himalia around Jupiter.",
+     "paper_label": "National first test, high school",
+     "problem_orig": "Himalia es un satélite natural que describe una órbita que se puede considerar circular de radio 11 480 000 km alrededor del planeta Júpiter, conociendo la masa de Júpiter $M_J = 1.89 \\times 10^{27}$ kg y la constante de gravitación $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$. Determina el período de rotación de Himalia alrededor de Júpiter.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "One astronomical unit (au) is equal to the mean distance between the Earth and the Sun, which is 150 000 000 km. If the light radiated by the Sun takes 2.66 hours to reach Uranus, at what distance from the Sun, in au, is Uranus?",
+     "paper_label": "National first test, secondary school",
+     "problem_orig": "Una Unidad Astronómica (UA) es igual a la distancia media entre la Tierra y el Sol, la cual es de 150 000 000 km. Si a la luz que irradia el Sol le toma 2.66 horas en llegar a Urano ¿a qué distancia, en UA se encuentra Urano del Sol?",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "The Andromeda galaxy is at a distance of 2.5 million light years from the Milky Way (the galaxy in which we live). These galaxies are approaching each other with a speed of 100 km/s. If this speed remained constant and the approach produced a collision, in how many years would that collision occur?",
+     "paper_label": "National first test, secondary school",
+     "problem_orig": "La galaxia Andrómeda se encuentra a una distancia de 2.5 millones de años luz de la Vía Láctea (La galaxia en la que vivimos). Estas galaxias se están acercando a un a velocidad de 100 km/s. Si dicha velocidad se mantuviera constante y el acercamiento produjera una colisión, ¿Dentro de cuántos años ocurriría dicha colisión?",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "The angle of elevation of a celestial object is measured between the horizon of a place and the given object. At noon on the winter solstice, the Sun is seen from a city with an elevation of 71°. Which city is it?\na) Córdoba, Argentina (latitude 31.5°)\nb) Berlin, Germany (latitude 52.5°)\nc) New Delhi, India (latitude 28.5°)\nd) Bogotá, Colombia (latitude 4.5°)\ne) Caracas, Venezuela (latitude 10.5°)",
+     "paper_label": "National first test, secondary school",
+     "problem_orig": "El ángulo de elevación de un objeto celeste se mide entre el horizonte de un lugar y el objeto dado. En el solsticio de invierno al medio día, el Sol se ve desde una ciudad con una elevación de 71°. ¿Qué ciudad es?\na) Córdoba, Argentina (latitud 31.5°)\nb) Berlín, Alemania (latitud 52.5°)\nc) Nueva Delhi, India (latitud 28.5°)\nd) Bogotá, Colombia (latitud 4.5°)\ne) Caracas, Venezuela (latitud 10.5°)",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "A spherical cavity is made inside a lead sphere of radius $R$, so that its surface touches the outer surface of the lead sphere and passes through its centre. The mass of the sphere before the cavity was made was $M$. With what force, according to the law of universal gravitation, will the hollowed lead sphere attract a small sphere of mass $m$ situated at a distance $d$ from the centre of the lead sphere, on the straight line that joins the centres of the spheres and of the cavity?\na) $\\frac{GMm}{d^2}\\left[1 - \\frac{1}{8(1 - R/2d)^2}\\right]$\nb) $GMm(1 - R/2d)^2$\nc) $\\frac{GMm}{(1 - R/2d)^2}$\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type I",
+     "problem_orig": "Se practica una oquedad esférica dentro de una esfera de plomo de radio $R$, de modo que su superficie toque la superficie exterior de la esfera de plomo y pase por su centro. La masa de la esfera antes de practicar la oquedad era $M$. ¿Con qué fuerza, de acuerdo con la Ley de la gravitación universal, atraerá la esfera de plomo ahuecada a una esfera pequeña de masa $m$, que esté situada a una distancia $d$ del centro de la esfera de plomo en la línea recta que une a los centros de las esferas y de la oquedad?\na) $\\frac{GMm}{d^2}\\left[1 - \\frac{1}{8(1 - R/2d)^2}\\right]$\nb) $GMm(1 - R/2d)^2$\nc) $\\frac{GMm}{(1 - R/2d)^2}$\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "A space vehicle is moving with its engines off at the periphery of our galaxy, 80000 light years from the galactic centre. What minimum speed must it have if we want it to escape entirely from the gravitational attraction of the galaxy? The mass of the galaxy is $1.4 \\times 10^{11}$ times that of our Sun. Suppose, for simplicity, that the material that forms the galaxy is distributed with spherical symmetry.\na) 121 km/s\nb) 220 km/s\nc) 312 km/s\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type I",
+     "problem_orig": "Un vehículo espacial marcha inactivo en la periferia de nuestra galaxia, a 80000 años luz del centro galáctico. ¿Qué velocidad mínima deberá tener si queremos que escape enteramente de la atracción gravitatoria de la galaxia? La masa de la galaxia es $1.4 \\times 10^{11}$ veces la de nuestro sol. Suponga, para simplificar, que el material que forma la galaxia está distribuido con una simetría esférica.\na) 121 km/s\nb) 220 km/s\nc) 312 km/s\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The apparent magnitude of the Sun is approximately -26, while that of Betelgeuse is 0.77. In what proportion is the flux that we receive from the Sun greater than the flux that we receive from Betelgeuse?\na) $10^2$\nb) $2^{3.4}$\nc) $10^{10.708}$\nd) None of the above\n\n[Editorial note, not printed in this question: the last word of the question is printed “Sirio” (Sirius), a slip for Betelgeuse, the star whose magnitude is given.]",
+     "paper_label": "Sinaloa, secondary school, type I",
+     "problem_orig": "La magnitud aparente del Sol es de aproximadamente -26 mientras que la de Betelgeuse es de 0.77. ¿En qué proporción es mayor el flujo que recibimos del Sol, en relación al que recibimos de Betelgeuse?\na) $10^2$\nb) $2^{3.4}$\nc) $10^{10.708}$\nd) Ninguna de las anteriores\n\n[Nota de la redacción, no figura en el enunciado: la última palabra de la pregunta está impresa «Sirio», errata por Betelgeuse, la estrella cuya magnitud se da.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "There are two possible types of alignment between the Earth, an outer planet and the Sun. The first is opposition, which occurs when the Earth is between the Sun and the (outer) planet. The second is conjunction, in which the Sun is situated between the (outer) planet and the Earth. In what type of alignment does an eclipse of the Sun occur?\na) at opposition\nb) at conjunction\nc) at quadrature\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type I",
+     "problem_orig": "Existen dos posibles tipos de alineaciones entre la Tierra, un planeta exterior y el Sol. Una primera es la oposición y ocurre cuando la Tierra se encuentra entre el Sol y el planeta (exterior). La segunda es conjunción y es aquella en la que el Sol se sitúa entre el planeta (exterior) y la Tierra. ¿En qué tipo de alineación ocurre un eclipse del Sol?\na) en oposición\nb) en conjunción\nc) cuadratura\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "Which country sent the first artificial satellite of the Earth into space?\na) USA\nb) USSR\nc) Germany\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type I",
+     "problem_orig": "¿Qué país envío el primer satélite artificial de la Tierra al espacio?\na) USA\nb) URSS\nc) Alemania\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "Two neutron stars are separated by a distance of 93.4 km between centres. Each has a mass of $1.56 \\times 10^{30}$ kg and a radius of 12.6 km. Initially they are at rest with respect to each other. With what speed will they be moving when their separation has decreased to half of its initial value? Neglect relativistic effects.\na) $3.34 \\times 10^{7}$ m/s\nb) $28 \\times 10^{7}$ m/s\nc) $34 \\times 10^{7}$ m/s\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type II",
+     "problem_orig": "Dos estrellas neutrónicas están separadas por una distancia de 93.4 km entre centros. Cada una tiene una masa de $1.56 \\times 10^{30}$ kg y un radio de 12.6 km. Inicialmente están en reposo una respecto a la otra. ¿A qué velocidad se moverán cuando su separación haya disminuido a la mitad de su valor inicial? Desprecie los efectos relativistas.\na) $3.34 \\times 10^{7}$ m/s\nb) $28 \\times 10^{7}$ m/s\nc) $34 \\times 10^{7}$ m/s\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "Betelgeuse is at a distance from the Earth of a little more than 427 light years and has an apparent magnitude of 0.77. What is its absolute magnitude?\na) -2.3\nb) 4.6\nc) -6.35\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type II",
+     "problem_orig": "Betelgeuse está a una distancia de la Tierra de un poco más de 427 años luz y tiene una magnitud aparente de 0.77. ¿Cuál es su magnitud absoluta?\na) -2.3\nb) 4.6\nc) -6.35\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "How do the stars move at different places of the Earth? At the equator:\na) horizontally\nb) perpendicularly\nc) obliquely\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type II",
+     "problem_orig": "¿Cómo se mueven las estrellas en diferentes lugares de la Tierra? En el ecuador:\na) horizontalmente\nb) perpendicularmente\nc) inclinadamente\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "Which woman was the first to fly into space?\na) S. Savitskaya\nb) V. Tereshkova\nc) A. Fisher\nd) None of the above\n\n[Editorial note, not printed in this question: the names are printed “N. Savitscaya” and “B. Terechcoba” in the paper.]",
+     "paper_label": "Sinaloa, secondary school, type II",
+     "problem_orig": "¿Qué mujer fue la primera en volar al espacio?\na) N. Savitscaya\nb) B. Terechcoba\nc) A. Fisher\nd) Ninguna de las anteriores\n\n[Nota de la redacción, no figura en el enunciado: los nombres se dan como están impresos.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "Two neutron stars are separated by a distance of 93.4 km between centres. Each has a mass of $1.56 \\times 10^{30}$ kg and a radius of 12.6 km. Initially they are at rest with respect to each other. With what speed are they moving at the moment of the collision? Neglect relativistic effects.\na) $5.49 \\times 10^{7}$ m/s\nb) $5 \\times 10^{7}$ m/s\nc) $4.2 \\times 10^{2}$ m/s\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type III",
+     "problem_orig": "Dos estrellas neutrónicas están separadas por una distancia de 93.4 km entre centros. Cada una tiene una masa de $1.56 \\times 10^{30}$ kg y un radio de 12.6 km. Inicialmente están en reposo una respecto a la otra. ¿A qué velocidad se mueven en el momento de colisionar? Desprecie los efectos relativistas.\na) $5.49 \\times 10^{7}$ m/s\nb) $5 \\times 10^{7}$ m/s\nc) $4.2 \\times 10^{2}$ m/s\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "A certain triple star system consists of two stars, each of mass $m$, which revolve around a central star of mass $M$ on the same circular orbit. The two stars are situated at the opposite ends of a diameter of the circular orbit. Derive an expression for the period of revolution of the stars; the radius of the orbit is $r$.\na) $\\frac{4\\pi r^{3/2}}{\\sqrt{G(4M + m)}}$\nb) $\\frac{r^2}{M + m}$\nc) $4r^3 \\sqrt{G(4M + m)}$\nd) None of the above\n\n[Editorial note, not printed in this question: the paper refers to a “figure Y”, which is missing from the published file and is not needed.]",
+     "paper_label": "Sinaloa, secondary school, type III",
+     "problem_orig": "Cierto sistema de estrellas triples consta de dos estrellas, cada una de masa $m$, que giran en torno a una estrella central, de masa $M$, en la misma orbita circular. Las dos estrellas están situadas en los extremos opuestos de un diámetro de la orbita circular. Derive una expresión para el periodo de revolución de las estrellas; el radio de la orbita es $r$.\na) $\\frac{4\\pi r^{3/2}}{\\sqrt{G(4M + m)}}$\nb) $\\frac{r^2}{M + m}$\nc) $4r^3 \\sqrt{G(4M + m)}$\nd) Ninguna de las anteriores\n\n[Nota de la redacción, no figura en el enunciado: el examen remite a una «figura Y», que falta en el archivo publicado y no es necesaria.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "The apparent magnitude of the star Betelgeuse is 0.77, while that of Sirius is -1.46. How many times greater is the flux density of Betelgeuse than the one that reaches us from Sirius?\na) $F_B = 2F_S$\nb) $F_B = F_S$\nc) $F_B = 0.12F_S$\nd) None of the above\n\n[Editorial note, not printed in this question: the last word of the question is printed “Procyón” and the index “p”, slips for Sirius, the star whose magnitude is given.]",
+     "paper_label": "Sinaloa, secondary school, type III",
+     "problem_orig": "La magnitud aparente de la estrella de Betelgeuse es de 0.77, mientras que la Sirio es de -1.46. ¿Cuántas veces es mayor la densidad de flujo de Betelgeuse que la que nos llega de Sirio?\na) $F_B = 2F_S$\nb) $F_B = F_S$\nc) $F_B = 0.12F_S$\nd) Ninguna de las anteriores\n\n[Nota de la redacción, no figura en el enunciado: la última palabra de la pregunta está impresa «Procyón» y el índice «p», erratas por Sirio, la estrella cuya magnitud se da.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "There are two possible types of alignment between the Earth, an outer planet and the Sun. The first is opposition, which occurs when the Earth is between the Sun and the (outer) planet. The second is conjunction, in which the Sun is situated between the (outer) planet and the Earth. In what type of alignment does an eclipse of the Moon occur?\na) at opposition\nb) at conjunction\nc) at quadrature\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type III",
+     "problem_orig": "Existen dos posibles tipos de alineaciones entre la Tierra, un planeta exterior y el Sol. Una primera es la oposición y ocurre cuando la Tierra se encuentra entre el Sol y el planeta (exterior). La segunda es conjunción y es aquella en la que el Sol se sitúa entre el planeta (exterior) y la Tierra. ¿En qué tipo de alineación ocurre un eclipse de la Luna?\na) en oposición\nb) en conjunción\nc) cuadratura\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "From what country are the astronauts who reached the Moon?\na) USSR\nb) USA\nc) France\nd) None of the above",
+     "paper_label": "Sinaloa, secondary school, type III",
+     "problem_orig": "¿De qué país son astronautas que llegaron a la Luna?\na) URSS\nb) USA\nc) Francia\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Suppose that a new planet is discovered with a mass $M = 7.5 \\times 10^{23}$ kg and a radius $R$ = 5000 km.\na) What would be the gravitational acceleration on the surface of this new planet?\nb) How long would a stone take to fall from a tower 15 metres high situated on this new planet?\nc) If here on the Earth a person can carry (at the limit of their strength) a 50 kg sack of cement, what mass could they carry on this new planet?\nLaws and constants:\nLaw of universal gravitation: $F = G \\frac{m_1 m_2}{r^2}$\nConstant of universal gravitation: $G = 6.67 \\times 10^{-11}$ N m$^2$ kg$^{-2}$",
+     "paper_label": "National first test, high school",
+     "problem_orig": "Supón que se descubre un nuevo planeta con una masa $M = 7.5 \\times 10^{23}$ kg y un radio de $R$ = 5000 km.\na) ¿Cuál sería la aceleración gravitacional en la superficie de éste nuevo planeta?\nb) ¿Cuánto tiempo tardaría una piedra en caer de una torre de 15 metros situada en este nuevo planeta?\nc) Si aquí en la Tierra una persona puede cargar (en su límite de fuerza) un bulto de cemento de 50 kg ¿Qué masa podría cargar estando en este nuevo planeta?\nLeyes y constantes:\nLey de gravitación universal: $F = G \\frac{m_1 m_2}{r^2}$\nConstante de gravitación universal: $G = 6.67 \\times 10^{-11}$ N m$^2$ kg$^{-2}$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "We know that the apparent magnitudes of the components of a binary star are 3 and 6, and that the apparent magnitude of a star is obtained by means of the equation\n$$m = \\frac{5}{2} \\log\\left(\\frac{F}{F_0}\\right)$$\nwhere $F$ is its flux density, which, since this is a binary star, will be $F_B = F_1 + F_2$, and $F_0$ is the reference flux density. What is the total apparent magnitude of the binary star?\n\n[Editorial note, not printed in this question: the formula is given as printed, without the minus sign of the usual definition $m = -\\frac{5}{2} \\log(F/F_0)$.]",
+     "paper_label": "National first test, high school",
+     "problem_orig": "Si sabemos que las componentes de magnitud aparente de una estrella binaria son 3 y 6, y que la magnitud aparente de una estrella se obtiene mediante la ecuación:\n$$m = \\frac{5}{2} \\log\\left(\\frac{F}{F_0}\\right)$$\ndonde $F$ es su densidad de flujo, que por tratarse de una estrella binaria será $F_B = F_1 + F_2$, y $F_0$ es la densidad de flujo de referencia. ¿Cuál es la magnitud total aparente de la estrella binaria?\n\n[Nota de la redacción, no figura en el enunciado: la fórmula se da como está impresa, sin el signo menos de la definición habitual $m = -\\frac{5}{2} \\log(F/F_0)$.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The city of Ashgabat and the city of Tripoli have the following geographical coordinates:\n$$\\begin{array}{|l|c|c|}\\hline \\text{City} & \\text{Ashgabat} & \\text{Tripoli} \\\\ \\hline \\text{Latitude} & 38.5^\\circ\\ \\text{North} & 32.9^\\circ\\ \\text{North} \\\\ \\hline \\text{Longitude} & 58.5^\\circ\\ \\text{East} & 13.2^\\circ\\ \\text{East} \\\\ \\hline \\end{array}$$\nThe culmination of a star at a given place is the moment at which that star passes through the meridian of that place. The culmination of a given star will be observed in both cities.\na) In which city will it culminate first?\nb) How many hours of difference will there be between the two culminations?",
+     "paper_label": "National first test, high school",
+     "problem_orig": "La ciudad de Achkhabad y la ciudad de Tripoli, tienen las siguientes coordenadas geográficas:\n$$\\begin{array}{|l|c|c|}\\hline \\text{Ciudad} & \\text{Achkhabad} & \\text{Tripoli} \\\\ \\hline \\text{Latitud} & 38.5^\\circ\\ \\text{Norte} & 32.9^\\circ\\ \\text{Norte} \\\\ \\hline \\text{Longitud} & 58.5^\\circ\\ \\text{Este} & 13.2^\\circ\\ \\text{Este} \\\\ \\hline \\end{array}$$\nLa culminación de una estrella en un lugar dado, es el momento en que dicha estrella pasa por el meridiano de dicho lugar. En ambas ciudades se observará la culminación de una estrella dada.\na) ¿En que ciudad culminará primero?\nb) ¿Cuántas horas de diferencia habrá entre las dos culminaciones?",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "If a person wished to observe the planet Mercury, at what time is it advisable to do so? Justify your answer.\na) At dawn\nb) At midday\nc) At dusk\nd) At midnight",
+     "paper_label": "National first test, secondary school",
+     "problem_orig": "¿Si una persona deseara observar el planeta Mercurio, en qué horario es recomendable hacerlo? Justifica tu respuesta.\na) Al amanecer\nb) Al mediodía\nc) Al atardecer\nd) A medianoche",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Let us consider that the orbit of Mars around the Sun is circular and that its period of revolution is 98 weeks. Imagine that 86 weeks have elapsed on this planet.\na) What angle has it covered along its orbit in this elapsed time?\nb) How many months would remain to complete a full revolution along its orbit? (Consider that a month is equivalent to 4 weeks)",
+     "paper_label": "National first test, secondary school",
+     "problem_orig": "Consideremos que la órbita de Marte alrededor del Sol es circular y su período de traslación es de 98 semanas. Imagina que en este planeta han transcurrido 86 semanas.\na) ¿Qué ángulo ha abarcado sobre su órbita en este tiempo transcurrido?\nb) ¿Cuántos meses restarían para cubrir una vuelta completa sobre su órbita? (Considera que un mes equivale a 4 semanas)",
+     "orig_lang": "es"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "A spectator wishes to see the launch of a rocket. However, they notice that a building 10.8 m high would prevent them from observing the spectacle. If the building is 1.5 km from the base of the launch pad, at what minimum distance from the building must the spectator be in order to observe the rocket when it reaches a height of 1 km?",
+     "paper_label": "National first test, secondary school",
+     "problem_orig": "Un espectador desea ver el lanzamiento de un cohete. Sin embargo, se percata que un edificio de 10.8 m le impediría observar dicho espectáculo. Si el edificio se encuentra a 1.5 km de la base de lanzamiento, ¿A qué distancia mínima debe alejarse el espectador del edificio para observar cuando el cohete alcance 1 km de altura?",
+     "orig_lang": "es"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Olympus Mons is the largest mountain peak of our Solar System and is situated on Mars. If a robot climbs to the summit and accidentally falls from its highest point, what is the approximate height of Olympus Mons if the robot hits the ground in $\\frac{29}{15}$ min?\na) 3 km\nb) 18 km\nc) 25 km\nd) 53 km\n\n[Editorial note, not printed in this question: the formula sheet of the paper gives $h = \\frac{1}{2} g t^2$, $g = \\frac{GM}{R^2}$, a mass of the Earth of about $5.9 \\times 10^{24}$ kg, a radius of the Earth of about 6378 km, a mass of Mars of about 0.107 masses of the Earth and a radius of Mars of about 0.531 radii of the Earth.]",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "El monte Olimpo es el pico montañoso más grande de nuestro Sistema solar y se encuentra en Marte, si un robot sube la cima y cae por accidente desde la punta más alta de éste. ¿Cuál es la altura aproximada del Monte Olimpo si el robot impacta el suelo en $\\frac{29}{15}$ min?\na) 3 km\nb) 18 km\nc) 25 km\nd) 53 km\n\n[Nota de la redacción, no figura en el enunciado: la hoja de fórmulas del examen da $h = \\frac{1}{2} g t^2$, $g = \\frac{GM}{R^2}$, masa de la Tierra ≈ $5.9 \\times 10^{24}$ kg, radio de la Tierra ≈ 6378 km, masa de Marte ≈ 0.107 masas terrestres y radio de Marte ≈ 0.531 radios terrestres.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Imagine that a stony meteorite similar to the meteorite that fell in Russia in 2013 falls onto the surface of Jupiter with the same speed of 20 km/s, but with the size of the Earth. What force will the atmosphere of Jupiter oppose, if the original speed of the meteorite was 70 km/s and the explosion occurred 3 min after it penetrated the atmosphere?\na) $-1.63 \\times 10^{27}$ N\nb) $-2.33 \\times 10^{27}$ N\nc) $3.88 \\times 10^{32}$ N\nd) $4.48 \\times 10^{28}$ N\n\n[Editorial note, not printed in this question: the formula sheet of the paper gives for the force of opposition $F = W + ma$, a mass of the Earth of about $5.9 \\times 10^{24}$ kg and a gravitational acceleration of Jupiter of about $\\frac{124}{49}$ of that of the Earth.]",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Imagina que un Aerolito similar al meteorito que cayó en Rusia en el año 2013, cae en la superficie de Júpiter a la misma velocidad de 20 km/s, pero con el tamaño de la Tierra. ¿Qué fuerza opondrá la atmósfera de Júpiter, si la velocidad primitiva del meteorito era de 70 km/s y la explosión ocurrió 3 min después de penetrar la atmósfera?\na) $-1.63 \\times 10^{27}$ N\nb) $-2.33 \\times 10^{27}$ N\nc) $3.88 \\times 10^{32}$ N\nd) $4.48 \\times 10^{28}$ N\n\n[Nota de la redacción, no figura en el enunciado: la hoja de fórmulas del examen da para la fuerza de oposición $F = W + ma$, masa de la Tierra ≈ $5.9 \\times 10^{24}$ kg y aceleración de gravedad de Júpiter ≈ $\\frac{124}{49}$ de la terrestre.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Imagine that the Alien of “The Eighth Passenger” is transported in a black hole in order to reach the Earth, and as if by magic succeeds in doing so. Now, using the law of conservation of energy and of angular momentum, calculate the radius that the Earth must have in order to be a black hole and for the Alien to be able to enter our planet, considering that black holes are a region of space-time from which not even light can escape.\na) 800 mm\nb) 80 mm\nc) 8 mm\nd) Data are missing",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Imagina que Alíen del Octavo pasajero, se transporta en un hoyo negro para llegar hasta la Tierra, y por obra de magia logra conseguirlo. Ahora bien utilizando la Ley de la conservación de la energía y del momento angular. Calcule el radio que debe tener la Tierra para ser un agujero negro y pueda entrar Alíen a nuestro planeta; considerando que son una región espacio-tiempo en la cual ni siquiera la luz puede escapar de él.\na) 800 mm\nb) 80 mm\nc) 8 mm\nd) Faltan datos",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "Suppose that you want to travel in time in the style of Marty McFly of “Back to the Future”, and for this you travel to the galaxy M87, which contains a supermassive wormhole that can absorb our galaxy without any problem. What will be the mass of this wormhole, if its radius is $9.86 \\times 10^{12}$ m?\na) $3.4 \\times 10^9 M_\\odot$\nb) $3.4 \\times 10^6 M_\\odot$\nc) $3.4 \\times 10^3 M_\\odot$\nd) $3.4 \\times 10^2 M_\\odot$",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Supón que quieres viajar en el tiempo al estilo de Marty McFly de “Volver al Futuro” y para ello viajas a la Galaxia M87, la cual contiene un agujero de gusano súper masivo que puede absorber nuestra galaxia sin ningún problema. ¿Cuál será la masa de este agujero de gusano, si su radio vale $9.86 \\times 10^{12}$ m?\na) $3.4 \\times 10^9 M_\\odot$\nb) $3.4 \\times 10^6 M_\\odot$\nc) $3.4 \\times 10^3 M_\\odot$\nd) $3.4 \\times 10^2 M_\\odot$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "Suppose that you want to travel to the planet of Buzz Lightyear of Toy Story, where the mass of the planet is $7.8 \\times 10^{22}$ kg and its radius is 2/6 of that of the Earth. What will be the weight of the famous Buzz on the planet Lightyear, if Buzz's mass is 230 grams?\na) $2.64 \\times 10^{-6}$ dyn\nb) 0.264 dyn\nc) 26473 dyn\nd) None of the above",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Supón que quieres viajar al planeta de Buzz Lightyear de Toy Story, donde la masa de su planeta es de $7.8 \\times 10^{22}$kg y su radio es 2/6 del de la Tierra. ¿Cuánto pesará el famoso Buzz en el planeta Lightyear si su masa es de 230 gramos?\na) $2.64 \\times 10^{-6}$ dyn\nb) 0.264 dyn\nc) 26473 dyn\nd) Ninguna de las Anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 6,
+     "problem": "When we cannot distinguish the stars of a stellar group and see them as if they were a single star, we actually measure the magnitude of the whole group. In the sky there exists, in the region of Taurus, a cluster of stars called the Pleiades or 7 Sisters. The brightest stars of this cluster are Pleione, Atlas, Alcyone, Maia, Taygeta, Merope and Electra, whose apparent magnitudes are, respectively, 5.09, 3.62, 2.9, 3.87, 4.3, 4.18 and 3.70. What is the apparent magnitude of the whole cluster?\na) 27.66\nb) 1.66\nc) -3.60\nd) None of the above",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Cuando no podemos distinguir las estrellas de un grupo estelar y las vemos como si fueran una sola estrella, en realidad medimos la magnitud de todo el grupo. En el cielo existe, en la región del Toro, un cúmulo de estrellas llamadas Pléyades o 7 Hermanas. Las estrellas más brillantes de éste cúmulo son: Pleione, Atlas, Alcyone, Maia, Taygeta, Merope y Electra cuyas magnitudes aparentes son, respectivamente, 5.09, 3.62, 2.9, 3.87, 4.3, 4.18 y 3.70. ¿Cuál es la magnitud aparente para todo el cúmulo?\na) 27.66\nb) 1.66\nc) -3.60\nd) Ninguna de las Anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 7,
+     "problem": "Which of the following constellations does not touch the ecliptic?\na) Gemini\nb) Lyra\nc) Taurus\nd) Cancer",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "¿Cuál de las siguientes constelaciones no toca a la eclíptica?\na) Géminis\nb) Lira\nc) Toro\nd) Cangrejo",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 8,
+     "problem": "Suppose that the Earth interacts with a celestial body of different mass. If they came to approach to half of $r$, their new force of gravity will therefore be…\na) Double what it was originally\nb) One half of what it was originally\nc) Four times what it was originally\nd) One quarter of what it was originally",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Supón que la Tierra interactúa con un astro de diferente masa, si estos llegaran a acercarse a la mitad de $r$, por lo tanto su nueva fuerza de gravedad será…\na) El doble de lo que era originalmente\nb) Un medio de lo que era originalmente\nc) El cuádruple de lo que era originalmente\nd) Un cuarto de lo que era originalmente",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 9,
+     "problem": "The planet with the greatest number of natural satellites is:\na) Saturn\nb) Jupiter\nc) Io\nd) Neptune\n\n[Editorial note, not printed in this question: the paper is of April 2017; the counts of known satellites have changed since then.]",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "El planeta con mayor número de satélites naturales es:\na) Saturno\nb) Júpiter\nc) Io\nd) Neptuno\n\n[Nota de la redacción, no figura en el enunciado: el examen es de abril de 2017; el número de satélites conocidos ha cambiado desde entonces.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 10,
+     "problem": "If the Earth rotates ever more slowly about its axis, which of the following statements is wrong?\na) The clouds disappear\nb) The ecosystems would be out of balance\nc) The centre of the Earth would be rockier\nd) The atmosphere would be destroyed.",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Si la Tierra gira cada vez más lento sobre su eje, ¿Cuál de las siguientes afirmaciones es errónea para dicha afirmación?\na) Las nubes desaparecen\nb) Los ecosistemas estarían en desequilibrio\nc) El centro de la Tierra sería más rocoso\nd) La atmósfera se destruiría.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 11,
+     "problem": "The Universe is in full expansion, and the different galaxies are at an ever greater distance from one another.\na) Russell's law\nb) Pogson's law\nc) Kepler's 3rd law\nd) Hubble's law",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "El universo se encuentra en plena expansión y las distintas galaxias se encuentran cada vez a mayor distancia entre sí.\na) Ley de Russell\nb) Ley de Pogson\nc) 3ª Ley de Kepler\nd) Ley de Hubble",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 12,
+     "problem": "Why does the Pole Star always seem to be fixed in the sky?\na) Because of the axis of rotation of the Earth\nb) Because of the line that crosses the ecliptic.\nc) Because the Great Bear is exactly to the south of the Earth\nd) Because of its motion of revolution of the Earth.",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "¿Por qué la estrella Polar siempre parece estar fija en el cielo?\na) Por el eje de rotación de la Tierra\nb) Por la línea que cruza la eclíptica.\nc) Porque la Osa Mayor esta justamente al sur de la Tierra\nd) Por su movimiento de traslación de la Tierra.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "Chewbacca of Star Wars needs to take a space shuttle to transport water into space. If water increases in size by 10% on freezing, how many cubic metres of water are needed to form 700 cubic metres of ice?\na) 467.1 m$^3$\nb) 512.8 m$^3$\nc) 630.0 m$^3$\nd) 770.0 m$^3$",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Chewbacca de Star Wars, necesita llevar un trasbordador espacial para transportar agua al espacio. Si el agua al helarse aumenta de tamaño un 10%. ¿Cuántos metros cúbicos de agua se necesitan para formar 700 metros cúbicos de hielo?\na) 467.1 m$^3$\nb) 512.8 m$^3$\nc) 630.0 m$^3$\nd) 770.0 m$^3$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "Rosie and Astro of the Jetsons venture on a thousand-day mission to Mars that will require 1830 kg of food and packaging for each astronaut. If the daily ration is 1.83 kg, of which 1.53 kg is food, how many kg of packaging will Rosie have to clean up in the thousand-day mission?\na) 0.03 kg\nb) 0.3 kg\nc) 30 kg\nd) 300 kg",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Robotina y Cometín de los Súper sónicos se aventuran a una misión de mil días a Marte que exigirá 1830 kg de comida y envases para cada astronauta. Si la ración diaria es de 1.83 kg, de la cual 1.53 kg es de alimento. ¿Cuántos kg de envases tendrá que limpiar Robotina en la misión de mil días?\na) 0.03 kg\nb) 0.3 kg\nc) 30 kg\nd) 300 kg",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "Suppose that you are on a mission crewed by the protagonists of Star Trek, and suddenly you are sent into space. The provisions planned are for 7 astronauts and last 28 days, but by some circumstance, on arriving in space, you meet another 2 crew members of the previous mission, which was believed lost. How long will your provisions last from that moment, considering that you are now 9 persons?\na) 18 full days and 3/5 of the next one\nb) 23 full days and 4/3 of the next one\nc) 21 days and 7/10 of the next one.\nd) None of the above.",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Supón que estas en una misión tripulada por los protagonistas de Star Trek, y de repente son enviados al espacio, si se tienen contempladas provisiones para 7 astronautas y estas duran 28 días, pero por alguna circunstancia al momento de llegar al espacio se encuentran con otros 2 tripulantes de la misión anterior que se creía pérdida. ¿Cuánto les durarán a partir de ese momento sus provisiones considerando que ahora son 9 personas?\na) 18 días completos y 3/5 del próximo\nb) 23 días completos y 4/3 del próximo\nc) 21 días y 7/10 del próximo.\nd) Ninguna de las anteriores.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "Let us imagine that we build a gigantic scale model with a beach ball, which is taken as the Sun. If the radius of the ball is approximately 47 cm, what radius would the Earth have? Consider the radius of the Earth and of the Sun to have the values 6378 km and 695,202 km respectively.\na) 4.3 mm\nb) 43 mm\nc) 430 mm\nd) None of the above",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Imaginemos que construimos una gigantesca maqueta a escala con una pelota de playa en la cual el Sol se toma como referencia. Si el radio de la pelota es de 47 cm aproximadamente. ¿Qué radio tendría la Tierra? Considere el radio de la Tierra y el Sol con un valor de 6378 km y 695,202 km respectivamente\na) 4.3 mm\nb) 43 mm\nc) 430 mm\nd) Ninguna de las Anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "problem": "In the film Interstellar we are shown a crew that travelled to a wormhole and undergoes a distortion of space-time: 30 min have elapsed inside the hole, whereas on the Earth 3 and a half years have already elapsed. On the basis of this information, how many Earth years will have elapsed at the end of one day?\na) 80 years\nb) 168 years\nc) 336 years\nd) None of the above.",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "En la película Interstellar, nos presentan que una tripulación que viajó a un agujero negro de gusano, que sufre de una distorsión espacio-tiempo donde dentro del agujero ha transcurrido 30 min, sin embargo en la Tierra ya han transcurrido 3 años y medio. En base a esta información. ¿Cuántos años terrestres habrán transcurrido al cabo de un día?\na) 80 años\nb) 168 años\nc) 336 años\nd) Ninguna de las anteriores.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "problem": "The fuel tank of a spacecraft has two supply taps. One fills it in 30 min and the other in 2 and a half hours. In what time will they fill it together?\na) 4/9 hour\nb) 5/12 hour\nc) 6/13 hour\nd) None of the above.",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "El depósito de combustible de una nave espacial tiene dos llaves de abastecimiento. Una lo llena en 30 min y la otra en 2 horas y media. ¿En qué tiempo lo llenarán juntas?\na) 4/9 Horas\nb) 5/12 Horas\nc) 6/13 Horas\nd) Ninguna de las anteriores.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "problem": "Which of the following planets is the most massive?\na) Venus\nb) Uranus\nc) Saturn\nd) Neptune",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "¿Cuál de los siguientes planetas es más másico?\na) Venus\nb) Urano\nc) Saturno\nd) Neptuno",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "problem": "The star Mu Cephei is a cool star. From this we can deduce that…\na) It is white\nb) It is yellow\nc) It is blue\nd) It is red",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "La estrella Mu Cephei es una estrella fría. Por lo que podemos deducir que…\na) Es Blanca\nb) Es Amarilla\nc) Es Azul\nd) Es Roja",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "problem": "In the film Brother Bear many polar aurorae appear. If you were one of the bears that star in the film, which statement about this phenomenon is incorrect?\na) They are produced by an impact of solar mass on the Earth.\nb) They are produced by the collision of protons and electrons in the magnetosphere.\nc) They are produced by the gravitational force with respect to the atmosphere.\nd) They are produced by strong solar storms.",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "En la película Tierra de Osos aparecen muchas auroras polares. Si tu fueras uno de los osos protagonista de la película, ¿Qué afirmación es incorrecta para este fenómeno?\na) Se producen a causa de un choque de masa solar con la Tierra.\nb) Se producen debido al choque de protones y electrones en la magnetósfera.\nc) Se producen debido a la fuerza gravitacional con respecto a la atmósfera.\nd) Se producen debido a fuertes tormentas solares.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 10,
+     "problem": "If the Moon disappears, which of these statements about what would happen is incorrect?\na) The tides would disappear.\nb) The day would pass much faster.\nc) Several species would disappear.\nd) We would be illuminated by the light of the Milky Way.",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Si la Luna desaparece. ¿Cuál de estas afirmaciones es incorrecta para lo que sucedería?\na) Las mareas desaparecerían.\nb) El día transcurriría mucho más rápido.\nc) Varias especies desaparecerían.\nd) Nos iluminaríamos con la luz de la Vía Láctea.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 11,
+     "problem": "The following planets of the Solar System are Jovian, except:\na) Saturn\nb) Uranus\nc) Mars\nd) Jupiter",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Los siguientes planetas del Sistema Solar son Jovianos excepto:\na) Saturno\nb) Urano\nc) Marte\nd) Júpiter",
+     "orig_lang": "es"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Laura lives in the city of Pereira, Colombia, whose geographical longitude is approximately 75° W. Juan Carlos, for his part, lives in Camiri, Bolivia, whose geographical longitude is approximately 63°. The two make a bet about who will first see the star Sirius culminate. On the basis of the information given, how much time passes between the culmination seen by Laura and the one observed by Juan Carlos?\na) 32 min\nb) 48 min\nc) 64 min\nd) 75 min",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Laura vive en la ciudad de Pereira, Colombia, que tiene una longitud geográfica aproximada de 75° O. Juan Carlos, por su parte, vive en Camiri, Bolivia que tiene una longitud geográfica aproximada de 63°. Ambos hacen una apuesta, sobre quién verá primero culminar la estrella Sirio. A partir de la información mostrada. ¿Cuánto tiempo pasa entre la culminación que ve Laura y la que observa Juan Carlos?\na) 32 min\nb) 48 min\nc) 64 min\nd) 75 min",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "The Tláloc mission developed a CubeSat for the detection of lightning. Supposing that it travels with a speed of 7.8 km/s and that the radius of the Earth is 6378 km, at what height must it be in order to be put into orbit?\na) 118 km\nb) 284 km\nc) 423 km\nd) 576 km",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "La misión Tláloc, desarrolló un Cubesat para la captación de rayos. Suponiendo que va a una velocidad de 7.8 km/s, y el radio de la Tierra mide 6378 km, ¿A qué altura debe de estar para ser puesto en órbita?\na) 118 km\nb) 284 km\nc) 423 km\nd) 576 km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Jimmy Neutron has got into trouble, again! He is now on an unknown planet whose mass is double that of the Earth and whose radius is three times that of the Earth. Help Jimmy to find the escape velocity that the rocket must have in order to arrive in time for dinner.\na) 6.01 km/s\nb) 8.76 km/s\nc) 10.64 km/s\nd) 11.66 km/s",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Jimmy Neutrón se ha metido en problemas ¡otra vez! Ahora se encuentra en un planeta desconocido, donde su masa es el doble de la Tierra y su radio el triple de la misma. Ayúdalo a encontrar la velocidad de escape que debe tener su cohete para llegar a tiempo a la cena.\na) 6.01 km/s\nb) 8.76 km/s\nc) 10.64 km/s\nd) 11.66 km/s",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "A star produces particles of a frequency close to 80 GHz. What wavelength corresponds to this frequency?\na) 3.75 mm\nb) 4.44 mm\nc) 7.28 mm\nd) 9.93 mm",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Una estrella produce partículas de una frecuencia cercana a los 80 GHz. ¿Qué longitud de onda corresponde a esa frecuencia?\na) 3.75 mm\nb) 4.44 mm\nc) 7.28 mm\nd) 9.93 mm",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "A telescope has as its objective a lens whose focal length is 500 mm, and an eyepiece of 60 mm. This telescope is used to observe a flowerpot of 20 cm at a distance of 100 m. On the basis of the information given, calculate the distance between the lenses, if the final image is 20 cm in front of the eyepiece.\na) 50.25 cm\nb) 60.12 cm\nc) 25.12 cm\nd) 30.06 cm",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Un telescopio tiene como objetivo una lente cuya distancia focal es de 500 mm y un ocular de 60 mm. Si este telescopio se emplea para observar a una maceta de 20 cm a una distancia de 100 m. A partir de la información mostrada. Calcule la distancia entre las lentes, si la imagen final está a 20 cm del frente del ocular.\na) 50.25 cm\nb) 60.12 cm\nc) 25.12 cm\nd) 30.06 cm",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 6,
+     "problem": "It is known that the function for calculating the number of asteroids of a principal region of the belt is:\n$$N(R) = 2 \\times 10^6 R^{-2.5}$$\nCalculate the number of asteroids in the main belt with a radius greater than or equal to 15 km.\na) 2,225\nb) 2,250\nc) 2,275\nd) 2,300\n\n[Editorial note, not printed in this question: $R$ is the radius in kilometres.]",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Si se sabe que la función para calcular el número de asteroides de una región principal del cinturón es:\n$$N(R) = 2 \\times 10^6 R^{-2.5}$$\nCalcule el número de asteroides en el cinturón principal con radio mayor o igual a los 15 km.\na) 2,225\nb) 2,250\nc) 2,275\nd) 2,300\n\n[Nota de la redacción, no figura en el enunciado: $R$ es el radio en kilómetros.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 7,
+     "problem": "Two helium white dwarfs work as a binary stellar system. If A has an apparent magnitude of $\\sqrt{3}$ and B of $2\\sqrt{2}$, determine the apparent magnitude of the system.\na) 1.4\nb) 2.4\nc) $2\\sqrt{6}$\nd) None of the above",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Dos enanas blancas de helio, funcionan como un sistema binario estelar, si A tiene una magnitud aparente de $\\sqrt{3}$ y B de $2\\sqrt{2}$. Determine la magnitud aparente para el sistema.\na) 1.4\nb) 2.4\nc) $2\\sqrt{6}$\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 8,
+     "problem": "A volcano has a height of 5000 m. If the scale height $H$ for oxygen at a certain point of the volcano is 6 km, determine the density of the oxygen in that climate, considering that the density of this gas at sea level has a value of 1.225 kg/m$^3$.\na) 0.208 kg/m$^3$\nb) 0.422 kg/m$^3$\nc) 0.526 kg/m$^3$\nd) 0.873 kg/m$^3$\n\n[Editorial note, not printed in this question: the formula sheet of the paper gives $\\frac{\\rho}{\\rho_0} = e^{-h/H}$.]",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Un volcán tiene una altura de 5000 m, si la escala $H$ para el oxígeno en cierto punto del volcán es de 6 km. Determine la densidad del oxígeno en ese clima, considerando que la densidad de este gas a nivel del mar tiene un valor de 1.225 kg/m$^3$\na) 0.208 kg/m$^3$\nb) 0.422 kg/m$^3$\nc) 0.526 kg/m$^3$\nd) 0.873 kg/m$^3$\n\n[Nota de la redacción, no figura en el enunciado: la hoja de fórmulas del examen da $\\frac{\\rho}{\\rho_0} = e^{-h/H}$.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 9,
+     "problem": "Javier plays baseball and likes it very much, but has to go home when the Sun sets, and so observes that the Sun changes its position according to the time of the year. One day Javier decides to make an experiment and begins to mark the position at the same time throughout the year. If the axis of the Earth were perpendicular to the plane of the orbit, what figure would all these positions trace?\na) A straight line\nb) An arc of a circle\nc) A right-angled triangle\nd) A sphere",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "Javier juega baseball, le gusta mucho, pero sabe que tiene que regresar a casa cuando el Sol se pone, es así como observa que va cambiando de posición según la época del año. Un día, decide hacer un experimento y comienza a marcar la posición a la misma hora en todo el año. Si el eje de la Tierra fuera perpendicular a este plano orbital, ¿Qué figura trazarían todas estas posiciones?\na) Línea recta\nb) Arco de círculo\nc) Triángulo rectángulo\nd) Esfera",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 10,
+     "problem": "Why have the footprints left by the astronauts who stepped on the Moon for the first time in 1969 not been erased with the passage of time?\na) Weightlessness\nb) Physical structure\nc) Lack of an atmosphere\nd) Much wind in space",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "¿Por qué las huellas de las pisadas ocasionadas por los astronautas que pisaron la Luna por primera vez en 1969, no se han borrado con el transcurrir del tiempo?\na) Ingravidez\nb) Estructura física\nc) Carencia de atmósfera\nd) Mucho viento en el espacio",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 11,
+     "problem": "What would happen if the Earth rotated more slowly about its own axis of rotation?\na) The days would last longer\nb) The days would last less\nc) A terrestrial year would be approximately equal to a Martian year\nd) The atmosphere would change to a greyish colour.",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "¿Qué pasaría si la Tierra girara más lento sobre su propio eje de rotación?\na) Los días durarían más\nb) Los días durarían menos\nc) Un año terrestre sería aproximadamente igual a un año marciano\nd) La atmosfera cambiaría a un color grisáceo.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 3,
+     "number": 12,
+     "problem": "Proxima Centauri is a red dwarf, while Sirius is a hot star in the Hertzsprung–Russell diagram. What can be deduced about the temperature of Proxima Centauri and the colour of Sirius?\na) Proxima Centauri is hot, since it has already consumed the hydrogen of its core, whereas Sirius is white or blue in colour owing to its temperature and luminosity.\nb) Proxima Centauri is cold, since it has already consumed the hydrogen of its core, whereas Sirius is white or yellow in colour owing to its temperature and luminosity.\nc) Proxima Centauri is hot owing to the constant nuclear reactions that give it its red colour, whereas Sirius is blue or lilac in colour owing to its temperature and luminosity.\nd) Proxima Centauri has a lower temperature, since it has already consumed the hydrogen of its core, whereas Sirius is white or blue in colour owing to its temperature and luminosity.",
+     "paper_label": "Morelos, high school",
+     "problem_orig": "La Próxima Centauri es una enana roja, mientras que Sirio es una estrella caliente dentro del diagrama de Hertzsprung Russell. ¿Qué se puede deducir de la temperatura de la Próxima Centauri y del color de Sirio?\na) La próxima Centauri es caliente puesto que ya consumió el hidrógeno de su núcleo, en tanto Sirio es de color blanco o azul debido a su temperatura y luminosidad.\nb) La próxima Centauri es fría puesto que ya consumió el hidrógeno de su núcleo, en tanto Sirio es de color blanco o amarillo debido a su temperatura y luminosidad.\nc) La próxima Centauri es caliente debido a las constantes reacciones nucleares que le dan al color rojo, en tanto Sirio es de color azul o lila debido a su temperatura y luminosidad.\nd) La próxima Centauri es de menor temperatura puesto que ya consumió el hidrógeno de su núcleo, en tanto Sirio es de color blanco o azul debido a su temperatura y luminosidad.",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "Voyager 1 holds the record of being the space probe that has travelled farthest. Imagine that this probe is still on the surface of the Earth. If its mass is 722 kilograms, what would its weight be?\na) 7075.6 N\nb) 8001.4 N\nc) 9922.3 N\nd) 9788.6 N",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "La Voyager 1, tiene el record de ser la sonda espacial que más lejos ha llegado. Imagina que esta sonda aún se encuentra en la superficie de la Tierra, si su masa es de 722 kilogramos ¿Cuál sería su peso?\na) 7075.6 N\nb) 8001.4 N\nc) 9922.3 N\nd) 9788.6 N",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "It is estimated that on our planet 86 million ants can carry an elephant of 5,700 kilograms. With these data calculate how many elephants the same number of ants can carry on the Moon. (Take the value of the force of gravity on the Moon to be one sixth of that on the Earth)\na) 3\nb) 6\nc) 5\nd) 10",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Se estima que, en nuestro planeta, 86 millones de hormigas, pueden cargar a un elefante de 5,700 kilogramos. Con estos datos calcule; ¿Cuántos elefantes pueden cargar, la misma cantidad de hormigas en la Luna? (Tome en cuenta, el valor de la fuerza de gravedad en la Luna, como un sexto del de la Tierra)\na) 3\nb) 6\nc) 5\nd) 10",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "If Saturn is at a distance of approximately $1.425 \\times 10^{9}$ km from the Sun, how long does a year last on this planet?\na) 9.5 years\nb) 19.66 years\nc) 29.28 years\nd) 31.54 years",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Si Saturno se encuentra a una distancia aproximada de $1.425 \\times 10^{9}$ km del Sol ¿Cuánto dura un año en este planeta?\na) 9.5 años\nb) 19.66 años\nc) 29.28 años\nd) 31.54 años",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "The Earth is at a distance of approximately $58 \\times 10^{6}$ km from Mars. Knowing this, and that the masses of the Earth and of Mars are $5.972 \\times 10^{24}$ kg and $6.39 \\times 10^{23}$ kg respectively, calculate the force existing between the two planets.\na) $2.0891 \\times 10^{17}$ N\nb) $4.0012 \\times 10^{16}$ N\nc) $6.2204 \\times 10^{16}$ N\nd) $7.5664 \\times 10^{16}$ N",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "La Tierra se encuentra a aproximadamente a $58 \\times 10^{6}$ km de Marte. Sabiendo esto, y que la masa de la Tierra y de Marte son de $5.972 \\times 10^{24}$ kg y $6.39 \\times 10^{23}$ kg respectivamente. Calcula la fuerza existente entre ambos planetas\na) $2.0891 \\times 10^{17}$ N\nb) $4.0012 \\times 10^{16}$ N\nc) $6.2204 \\times 10^{16}$ N\nd) $7.5664 \\times 10^{16}$ N",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "problem": "A planet has a mass of $7 \\times 10^{36}$ N, and its radius is known to be $3 \\times 10^{8}$ km. Determine the acceleration of gravity on this body. Take $G = 6.673 \\times 10^{-11}$ N m$^2$/kg$^2$ and $g = \\frac{GM}{r^2}$.\na) $1.55 \\times 10^{18}$ m/s$^2$\nb) $1.557 \\times 10^{15}$ m/s$^2$\nc) $5.1901 \\times 10^{9}$ m/s$^2$\nd) 5,190.11 m/s$^2$\n\n[Editorial note, not printed in this question: the mass is printed in newtons; kilograms are meant.]",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Un planeta tiene una masa de $7 \\times 10^{36}$ N, sabiendo que su radio vale $3 \\times 10^{8}$ km. Determine la aceleración de gravedad en dicho astro. Considere $G = 6.673 \\times 10^{-11}$ N m$^2$/kg$^2$ y $g = \\frac{GM}{r^2}$.\na) $1.55 \\times 10^{18}$ m/s$^2$\nb) $1.557 \\times 10^{15}$ m/s$^2$\nc) $5.1901 \\times 10^{9}$ m/s$^2$\nd) 5,190.11 m/s$^2$\n\n[Nota de la redacción, no figura en el enunciado: la masa está impresa en newtons; se trata de kilogramos.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "problem": "A robot has a mass of 5000 g on the Earth and a weight of 49 N, while on Jupiter its weight is 130 N. Deduce the acceleration on Jupiter from the data given.\na) 18 m/s$^2$\nb) 21 m/s$^2$\nc) 26 m/s$^2$\nd) 32 m/s$^2$",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Un robot tiene una masa de 5000 g en la tierra y un peso de 49 N, mientras que en Júpiter su peso es de 130 N, deduce la aceleración que hay en Júpiter mediante los datos dados.\na) 18 m/s$^2$\nb) 21 m/s$^2$\nc) 26 m/s$^2$\nd) 32 m/s$^2$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "problem": "Calculate the power of a robot that lifts 10 Martian rocks of 500 g each to a height of 2 m in 1 minute. Take the value of $g$ on Mars to be $g$ = 3.711 m/s$^2$.\na) 0.3 watt\nb) 0.6 watt\nc) 0.9 watt\nd) None of the above",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Calcular la potencia de un robot que eleva 10 rocas marcianas de 500 g cada una a una altura de 2 m en 1 minuto. Considere el valor de $g$ en Marte igual a $g$ = 3.711 m/s$^2$.\na) 0.3 Watt\nb) 0.6 Watt\nc) 0.9 Watt\nd) Ninguna de las anteriores",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "problem": "It is known that galaxies tend to approach one another and therefore to collide. Calculate in how many years the Andromeda galaxy and the Milky Way will collide, if the distance between these galaxies is 2,500,000 light years. Consider that the speed of light is $c = 3 \\times 10^8$ m/s, and that one light year is $9.46 \\times 10^{15}$ m. Help: $v = \\frac{d}{t} \\rightarrow c = \\frac{d}{t}$\na) None of the above\nb) 3,000,000 years\nc) 2,000,000 years\nd) 1,500,000 years\n\n[Editorial note, not printed in this question: as the help shows, the paper takes the speed of approach to be the speed of light.]",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Si se sabe que dentro las galaxias tienden a realizar un acercamiento y por ende, a chocar, calcule en cuántos años van a colisionar la galaxia de Andromeda y la Vía Láctea, si la distancia entre estas galaxias es de 2,500,000 Años Luz. Considere que la velocidad de la luz equivale a $c = 3 \\times 10^8$ m/s, y un año luz vale $9.46 \\times 10^{15}$ m. Ayuda: $v = \\frac{d}{t} \\rightarrow c = \\frac{d}{t}$\na) Ninguna de las anteriores\nb) 3,000,000 años\nc) 2,000,000 años\nd) 1,500,000 años\n\n[Nota de la redacción, no figura en el enunciado: como muestra la ayuda, el examen toma como velocidad de acercamiento la de la luz.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "problem": "From inside the planet Earth, which natural phenomenon explains why it is not flat?\na) Lunar eclipses\nb) Aurorae boreales\nc) Day and night\nd) Solar storms",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Estando dentro del planeta Tierra, ¿Qué fenómeno natural explica el porqué no es plana?\na) Eclipses lunares\nb) Auroras boreales\nc) El día y la noche\nd) Tormentas solares",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 10,
+     "problem": "Solar eclipses occur in only one phase of the Moon. Which is it?\na) First quarter\nb) Last quarter\nc) Full\nd) New",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "Los eclipses solares, únicamente se dan en una fase de la Luna ¿Cuál es?\na) Cuarto creciente\nb) Cuarto menguante\nc) Llena\nd) Nueva",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 11,
+     "problem": "The weakening of the bones is an effect that characterises very long space journeys. What is the main reason for this phenomenon?\na) Speed\nb) Weightlessness\nc) The distortion of space-time\nd) The limited diet",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "El debilitamiento de los huesos es un efecto que caracteriza a los viajes espaciales muy largos ¿Cuál es la principal razón de este fenómeno?\na) La rapidez\nb) La ingravidez\nc) La distorsión espacio-tiempo\nd) La dieta limitada",
+     "orig_lang": "es"
+    },
+    {
+     "day": 4,
+     "number": 12,
+     "problem": "Which is the largest planet of the Solar System?\na) Saturn\nb) The Sun\nc) The Moon\nd) Jupiter",
+     "paper_label": "Morelos, secondary school",
+     "problem_orig": "¿Cuál es el planeta más grande del sistema solar?\na) Saturno\nb) Sol\nc) Luna\nd) Júpiter",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "The energy of a photon increases if there is a decrease in its:\na) Wavelength\nb) Frequency\nc) Speed\nd) Intensity",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "La energía de un fotón aumenta si disminuye su:\na) Longitud de onda\nb) Frecuencia\nc) Velocidad\nd) Intensidad",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "In 1993 the spacecraft Galileo sent an image of the asteroid 243 Ida and a small moon in orbit (now known as Dactyl), the first confirmed example of an asteroid–moon system. In the image, the moon, which is 1.5 km wide, is 100 km from the centre of the asteroid, which is 55 km long. Suppose that the orbit of the moon is circular, with a period of 27 h. What is the mass of the asteroid?\na) $6.3 \\times 10^{16}$ kg\nb) $7.2 \\times 10^{16}$ kg\nc) $6.1 \\times 10^{15}$ kg\nd) $8.5 \\times 10^{15}$ kg",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "En 1993, la nave espacial Galileo envió una imagen del asteroide 243 Ida y una pequeña luna en órbita (ahora conocida como Dactyl), el primer ejemplo confirmado de un asteroide - sistema lunar. En la imagen, la luna, que tiene 1.5 km de ancho, está a 100 km del centro de la asteroide, que tiene 55 km de largo. Suponga que la órbita de la luna es circular con un período de 27 h. ¿Cuál es la masa del asteroide?\na) $6.3 \\times 10^{16}$ kg\nb) $7.2 \\times 10^{16}$ kg\nc) $6.1 \\times 10^{15}$ kg\nd) $8.5 \\times 10^{15}$ kg",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "Certain neutron stars (extremely dense stars) are rotating at approximately 1 rev/s. If such a star has a radius of 20 km, what must its minimum mass be for the material on its surface to remain in its place during the rapid rotation?\na) $5 \\times 10^{24}$ kg\nb) $5 \\times 10^{26}$ kg\nc) $4 \\times 10^{27}$ kg\nd) $3 \\times 10^{22}$ kg",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Ciertas estrellas de neutrones (estrellas extremadamente densas) están girando a aproximadamente 1 rev / s. Si tal estrella tiene un radio de 20 km, cuál debe ser su masa mínima para que el material en su superficie permanezca en su lugar durante la rotación rápida?\na) $5 \\times 10^{24}$ kg\nb) $5 \\times 10^{26}$ kg\nc) $4 \\times 10^{27}$ kg\nd) $3 \\times 10^{22}$ kg",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "Imagine a planet from whose gravity a person can escape with a simple jump. Assuming that this planet has the same density as the Earth, and that the maximum height to which a person can jump is 0.5 m, calculate the radius of this hypothetical planet.\na) 8.3 km\nb) 1.8 km\nc) 22 km\nd) 43 km",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Imagina un planeta en el cuál una persona puede escapar de su gravedad con un simple salto. Asumiendo que dicho planeta tiene la misma densidad que la Tierra, así como que la altura máxima a la que puede brincar una persona es de 0.5 m, calcule el radio de ese hipotético planeta.\na) 8.3 km\nb) 1.8 km\nc) 22 km\nd) 43 km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "At the beginning of 2016 the LISA Pathfinder probe reached a point where the gravity of the Earth and that of the Sun cancel each other. The tests it carried out demonstrated that it is possible to install a gravitational-wave observatory in space. Knowing only the mass of the Sun and that of the Earth, as well as the Earth–Sun distance, determine at what distance from the Earth this probe was.\na) $1.5 \\times 10^{9}$ m\nb) $3.84 \\times 10^{7}$ m\nc) $1.5 \\times 10^{11}$ m\nd) $3.84 \\times 10^{5}$ m",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Comenzando el año 2016 la sonda LISA-Pathfinder llegó a un punto en donde la gravedad de la Tierra y el Sol se cancelan entre sí. Con las pruebas que realizó se demostró que es posible instalar un observatorio de ondas gravitacionales en el espacio. Conociendo tan solo la masa del Sol y de la Tierra, así como la distancia Tierra-Sol, determine a qué distancia de la Tierra estuvo dicha sonda.\na) $1.5 \\times 10^{9}$ m\nb) $3.84 \\times 10^{7}$ m\nc) $1.5 \\times 10^{11}$ m\nd) $3.84 \\times 10^{5}$ m",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "Summer is caused by:\na) The rotation of the Earth about its own axis\nb) The Earth is closer to the Sun in summer\nc) The Sun radiates more energy\nd) The inclination of the axis of the Earth with respect to the ecliptic",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "El verano es causado por:\na) La rotación de la Tierra sobre su propio eje\nb) La Tierra está más cerca del Sol en verano\nc) El Sol irradia más energía\nd) La inclinación del eje de la Tierra con respecto a la eclíptica",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "On the surface of Mars a projectile is launched with an initial speed of 25 m/s and at an angle of 30 degrees with respect to the horizontal. At 30 metres in the direction in which the projectile was launched there is a very pronounced crater 5 metres high. At what height above the crater does the object pass?\n(The mass of Mars is $6.39 \\times 10^{23}$ kg and its diameter is $6.79 \\times 10^{3}$ km.)\na) 8.77 m\nb) 7.65 m\nc) 12.31 m\nd) 13.76 m",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "En la superficie de Marte se lanza un proyectil con velocidad inicial de 25 m/s y con un ángulo de 30 grados respecto a la horizontal. Si a 30 metros en la dirección que fue lanzado el proyectil se encuentra un cráter muy pronunciado de 5 metros de altura. ¿A qué altura por encima del cráter pasa el objeto?\n(La masa de Marte es de $6.39 \\times 10^{23}$ kg y su diámetro es de $6.79 \\times 10^{3}$ km.)\na) 8.77 m\nb) 7.65 m\nc) 12.31 m\nd) 13.76 m",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "The angular diameter of the Sun in the sky is, on average, half a degree. If the distance to the Sun is defined as one astronomical unit, express the real diameter of the Sun in kilometres.\na) 1 308 995 km\nb) 150 000 000 km\nc) 12 742 km\nd) 384 400 km",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "El diámetro angular del Sol en el cielo es, en promedio, de medio grado. Si la distancia al Sol se define como una unidad astronómica, exprese el diámetro real del Sol en kilómetros.\na) 1 308 995 km\nb) 150 000 000 km\nc) 12 742 km\nd) 384 400 km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "The components of a binary star system have apparent magnitudes of 1 and 2. What is the total apparent magnitude of the system?\na) 1.5\nb) 3\nc) 0.64\nd) 0.83",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Las componentes de un sistema binario de estrellas tienen magnitudes aparentes de 1 y 2. ¿Cuál es la magnitud total aparente del sistema?\na) 1.5\nb) 3\nc) 0.64\nd) 0.83",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "problem": "In the electromagnetic spectrum, what is the principal difference between the different types of light?\na) The intensity\nb) The magnetic field\nc) The wavelength\nd) The electric field",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "En el espectro electromagnético, ¿cuál es la principal diferencia entre los diferentes tipos de luz?\na) La intensidad\nb) El campo magnético\nc) longitud de onda\nd) El campo eléctrico",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "Which of the following planets takes the least time to make a complete revolution around the Sun?\na) Jupiter\nb) The Earth\nc) Venus\nd) Mars",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "¿Cuál de los siguientes planetas tarda menor tiempo en dar una vuelta completa al Sol?\na) Júpiter\nb) Tierra\nc) Venus\nd) Marte",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "Because the rotation of the Earth is gradually slowing down, the length of each day increases: the day at the end of a century is 1.0 ms longer than the day at the beginning of the century. In 20 centuries, what is the total of the daily increases during this time?\na) 2 h\nb) 5 h\nc) 24 h\nd) 8 h",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "Debido a que la rotación de la Tierra se está desacelerando gradualmente, la longitud de cada día aumenta: el día al final de un siglo es 1.0 ms más largo que el día de comienzos de siglo. En 20 siglos, ¿cuál es el total del aumento diario durante este tiempo?\na) 2 h\nb) 5 h\nc) 24 h\nd) 8 h",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "What is the name of the star that points to the north?\na) Aldebaran\nb) Polaris\nc) Sirius\nd) Vega",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "¿Cuál es el nombre de la estrella que apunta hacia el Norte?\na) Aldebarán\nb) Polar\nc) Sirio\nd) Vega",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The period of revolution of Saturn around the Sun is 29.5 years. Using Kepler's laws, estimate the semi-major axis of its orbit in au.\na) 9.55 au\nb) 8.72 au\nc) 5.12 au\nd) 15.71 au",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "El periodo de traslación de Saturno alrededor del Sol es de 29.5 años. Usando las leyes de Kepler, estime el semieje mayor de su órbita en UA.\na) 9.55 UA\nb) 8.72 UA\nc) 5.12 UA\nd) 15.71 UA",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "Time standards are now based on atomic clocks. One proposal would be to base the standard second on pulsars, which are rotating neutron stars (highly compact stars consisting only of neutrons). Some rotate at a rate that is highly stable, sending a radio signal that sweeps briefly over the Earth once with each rotation, like a lighthouse on the seashore. The pulsar PSR 1937+21 is an example: it rotates once every 1.557 806 448 872 75 ± 3 ms, where the final ± 3 indicates the uncertainty in the last decimal. How many rotations does PSR 1937+21 make in 7 days?\na) 388238218.4\nb) 38823821.8\nc) 485268218.4\nd) 485268218.4\n\n[Editorial note, not printed in this question: choices c) and d) are printed identical.]",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "Los estándares de tiempo ahora se basan en relojes atómicos. Una propuesta sería que el segundo estándar se base en púlsares, que son estrellas de neutrones girando (estrellas altamente compactas que consisten únicamente en neutrones). Algunas rotan a un ritmo que es altamente estable, enviando una señal de radio que se desplaza brevemente por la Tierra una vez con cada rotación, tal como un faro que está en las orillas del mar. El Pulsar PSR 1937+21 es un ejemplo: gira una vez cada 1.557 806 448 872 75 ± 3 ms, donde el final ± 3 indica la incertidumbre en la última decima. ¿Cuántas rotaciones hace PSR 1937+21 en 7 días?\na) 388238218.4\nb) 38823821.8\nc) 485268218.4\nd) 485268218.4\n\n[Nota de la redacción, no figura en el enunciado: las opciones c) y d) están impresas iguales.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "problem": "Venus has 0.9 times the gravity of the Earth. If a projectile is fired with a speed of 35 m/s at an angle of 35 degrees above the horizontal, what is the maximum height that the projectile reaches?\na) 41.12 m\nb) 38.42 m\nc) 22.84 m\nd) 20.56 m\n\n[Editorial note, not printed in this question: the paper prints the choices with the unit m/s, a slip for metres.]",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "Venus tiene 0.9 veces la gravedad de la Tierra. Si se dispara un proyectil a una velocidad de 35 m/s con ángulo de 35 grados sobre la horizontal, ¿Cuál es la altura máxima que alcanza el proyectil?\na) 41.12 m\nb) 38.42 m\nc) 22.84 m\nd) 20.56 m\n\n[Nota de la redacción, no figura en el enunciado: el examen imprime las opciones con la unidad m/s, errata por metros.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 7,
+     "problem": "Suppose that there exist about 7000 asteroids in our Solar System, and that each has a mass of about 10$^{17}$ kg. If each asteroid has a density of about 3000 kg/m$^3$, what would be the diameter of a planet that they could form if all the asteroids were joined together?\na) 1020 km\nb) 1100 km\nc) 380 km\nd) 570 km",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "Suponga que existen unos 7000 asteroides en nuestro sistema solar, y que cada uno tiene una masa de unos 10$^{17}$ kg. Si cada asteroide tiene una densidad de unos 3000 kg/m$^3$, ¿cuál sería el diámetro de un planeta que pudieran formar si se juntaran todos los asteroides?\na) 1020 km\nb) 1100 km\nc) 380 km\nd) 570 km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 8,
+     "problem": "The geographical latitude of Culiacán is 25 degrees. How many degrees separate the North Star from the zenith when we are in that city?\na) 90 degrees\nb) 155 degrees\nc) 25 degrees\nd) 65 degrees",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "La latitud geográfica de Culiacán es de 25 grados. ¿Cuántos grados separan a la estrella del norte con el cenit cuando estamos situados en dicha ciudad?\na) 90 grados\nb) 155 grados\nc) 25 grados\nd) 65 grados",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 9,
+     "problem": "The Earth has a perimeter equal to 40 000 km. If a sunspot has a diameter 3.5 times greater than that of the Earth, what is the circumference of the sunspot?\na) 140 000 km\nb) 44 563 km\nc) 490 000 km\nd) 80 000 km",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "La tierra tiene un perímetro igual a 40 000 km. Si una mancha solar tiene un diámetro 3.5 veces mayor que el de la Tierra: ¿Cuál es la circunferencia de la mancha solar?\na) 140 000 km\nb) 44 563 km\nc) 490 000 km\nd) 80 000 km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 10,
+     "problem": "What is an astronomical unit?\na) The distance that the Earth travels when moving around the Sun\nb) The distance from the Earth to the Moon\nc) The distance to the centre of the Galaxy\nd) The distance from the Earth to the Sun",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "¿Qué es una unidad astronómica?\na) Distancia que recorre la Tierra al trasladarse alrededor del Sol\nb) Distancia de la Tierra a la Luna\nc) Distancia al centro de la Galaxia\nd) La distancia de la Tierra al Sol",
+     "orig_lang": "es"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "A solar sail uses a large sail of low mass, and the energy and momentum of the light of the Sun as the element of propulsion. Must the sail be absorbing or reflecting? Why?\na) Reflecting\nb) Absorbing\nc) It does not matter\nd) Both",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "Un velero solar utiliza una vela grande y de poca masa, y la energía y la cantidad de movimiento de la luz del Sol como elemento de propulsión. ¿La vela debe ser absorbente o reflejante? ¿Por qué?\na) Reflejante\nb) Absorbente\nc) No importa\nd) Las dos",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "From what geographical latitude is it true that the star Castor of the constellation Gemini, with a declination of 31° 53′, is circumpolar?\na) 31° 53′\nb) 58° 7′\nc) 13° 53′\nd) In Culiacán",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "¿A partir de qué latitud geográfica se cumple que la estrella Castor de la constelación de Géminis con una declinación de 31° 53′ es circumpolar?\na) 31° 53′\nb) 58° 7′\nc) 13° 53′\nd) En Culiacán",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "A nebula is receding from the Earth with a speed of $0.1c$, where $c$ is the speed of light. The hydrogen within the nebula emits in Hα (at 6564 Å). At what wavelength is this line observed on the Earth?\na) 5908 Å\nb) 4861 Å\nc) 1.1 Å\nd) 7220 Å",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "Una nebulosa se aleja de la Tierra a una velocidad de $0.1c$, donde $c$ es la velocidad de la luz. El hidrógeno dentro de la nebulosa emite en Hα (a 6564 Å). ¿En que longitud de onda se observa en tierra esa línea?\na) 5908 Å\nb) 4861 Å\nc) 1.1 Å\nd) 7220 Å",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "The star Sirius forms part of a binary system. This system has a period of 50.09 years, the separation between the stars is 19.78 au, and the radius of the smaller orbit is $r_1$ = 5.78 au. What is the mass of each component? Assume concentric circular orbits.\na) $m_1 = 1.25 \\times 10^{12}$ kg and $m_2 = 5.16 \\times 10^{11}$ kg\nb) $m_1 = 2.19\\ M_\\odot$ and $m_2 = 0.9\\ M_\\odot$\nc) $m_1 = 0.07\\ M_\\odot$ and $m_2 = 0.032\\ M_\\odot$\nd) $m_1 = 0.55\\ M_\\odot$ and $m_2 = 2.63\\ M_\\odot$",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "La estrella Sirio forma parte de un sistema binario. Este sistema tiene un periodo de 50.09 años, la separación entre las estrellas es de 19.78 UA y el radio de la órbita más pequeña es de $r_1$ = 5.78 UA. ¿Cuál es la masa de cada componente? Suponga orbitas circulares concéntricas.\na) $m_1 = 1.25 \\times 10^{12}$ kg y $m_2 = 5.16 \\times 10^{11}$ kg\nb) $m_1 = 2.19\\ M_\\odot$ y $m_2 = 0.9\\ M_\\odot$\nc) $m_1 = 0.07\\ M_\\odot$ y $m_2 = 0.032\\ M_\\odot$\nd) $m_1 = 0.55\\ M_\\odot$ y $m_2 = 2.63\\ M_\\odot$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "The escape velocity of Mars is 0.54 times the escape velocity of the Earth. Estimate the mean radius of Mars as a function of the radius of the Earth, considering that the ratio between the mass of the Earth and that of Mars is 9.3.\na) $0.34\\ R_\\oplus$\nb) $1.15\\ R_\\oplus$\nc) $0.53\\ R_\\oplus$\nd) $0.85\\ R_\\oplus$",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "Si la velocidad de escape de Marte es 0.54 veces la velocidad de escape de la Tierra. Estime el radio promedio de Marte en función del radio terrestre considerando que la razón entre la masa de la Tierra y Marte es 9.3\na) $0.34\\ R_\\oplus$\nb) $1.15\\ R_\\oplus$\nc) $0.53\\ R_\\oplus$\nd) $0.85\\ R_\\oplus$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "Exoplanets are worlds that orbit other stars. Using the Kepler space telescope, scientists can study distant stars and look for exoplanets around them. When Kepler measures repeated dips in the brightness of a star, this can mean that an exoplanet is passing in front of that star as seen along Kepler's line of sight. Scientists can then determine the size of the exoplanet from how much the light of the star dropped when the planet passed in front of it. This decrease in brightness detected by Kepler is expressed as a percentage of the light of the star that is blocked by the planet; thus large planets block more light of the star, and small planets of the size of the Earth block less. This percentage is equal to the ratio of the area of the disc of the planet to the area of the disc of the star. If Kepler detects a dip of 0.042% in the brightness of the star Kepler-186, which has a disc area of 416,000,000,000 km$^2$, what is the radius of the exoplanet, known as Kepler-186f?\na) 8547 km\nb) 7460 km\nc) 5550 km\nd) 10357 km",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "Los exoplanetas son mundos que orbitan otras estrellas. Usando el telescopio espacial Kepler, los científicos pueden estudiar estrellas distantes y buscar los exoplanetas a su alrededor. Cuando Kepler mide caídas repetidas en el brillo de una estrella, puede significar que un exoplaneta está pasando frente a esa estrella desde la línea de visión de Kepler. Luego, los científicos pueden determinar el tamaño del exoplaneta en función de cuánto bajó la luz de la estrella cuando el planeta pasó frente a ella. Este descenso en el brillo detectado por Kepler se expresa como un porcentaje de la luz de la estrella que está bloqueada por el planeta, así de esta manera planetas grandes bloquean más luz de la estrella y planetas pequeños del tamaño de la Tierra bloquean menos. Este porcentaje es igual a la relación del área del disco del planeta con el área del disco de la estrella. Si el Kepler detecta una caída del 0.042% en el brillo de la estrella Kepler-186, que tiene un área de disco de 416,000,000,000 km$^2$, ¿cuál es el radio del exoplaneta, conocido como Kepler-186f?\na) 8547 km\nb) 7460 km\nc) 5550 km\nd) 10357 km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "An interplanetary craft passes through the point in space where the gravitational forces that the Sun and the Earth exert on the craft cancel exactly. At what distance from the centre of the Earth is the craft?\na) $5.22 \\times 10^{9}$ m\nb) $2.59 \\times 10^{8}$ m\nc) $12.59 \\times 10^{8}$ m\nd) $52.22 \\times 10^{9}$ m",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "Una nave interplanetaria pasa por el punto en el espacio donde se cancelan exactamente las fuerzas gravitacionales que el Sol y la Tierra ejercen sobre la nave. ¿A qué distancia del centro de la Tierra está la nave?\na) $5.22 \\times 10^{9}$ m\nb) $2.59 \\times 10^{8}$ m\nc) $12.59 \\times 10^{8}$ m\nd) $52.22 \\times 10^{9}$ m",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "Find the resolving power of the Gemini South telescope, of 8.1 m diameter, at the wavelength $\\lambda = 1.6 \\times 10^{-6}$ m, and answer whether an object that subtends an angle of 0.4″ is observable with this telescope.\na) 0.05″, it is not observable\nb) 1.4″, it is not observable\nc) 0.05″, it is observable\nd) 0.5″, it is observable",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "Encuentre el poder de resolución del telescopio Gemini Sur de 8.1 m de diámetro en la longitud de onda $\\lambda = 1.6 \\times 10^{-6}$ m y responda si un objeto que subtiende un ángulo de 0.4″ es observable con este telescopio\na) 0.05″, no es observable\nb) 1.4″, no es observable\nc) 0.05″, es observable\nd) 0.5″, es observable",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "What is the name of the set of constellations through which the ecliptic passes?\na) Circumpolar\nb) Equatorial\nc) Boreal\nd) Zodiacal",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "¿Cómo se denomina al conjunto de constelaciones que pasa por la eclíptica?\na) Circumpolares\nb) Ecuatoriales\nc) Boreales\nd) Zodiacales",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "problem": "A star has a mass of $3 \\times 10^{33}$ g and a density of 1.41 g/cm$^3$. If the radius of the star changes to double, what is its density?\na) 0.17 g/cm$^3$\nb) 0.70 g/cm$^3$\nc) 2.82 g/cm$^3$\nd) 0.5 g/cm$^3$",
+     "paper_label": "Sinaloa, high school, type A",
+     "problem_orig": "Una estrella tiene una masa de $3 \\times 10^{33}$ g y una densidad de 1.41 g/cm$^3$. Si el radio de la estrella varía al doble, ¿Cuál es su densidad?\na) 0.17 g/cm$^3$\nb) 0.70 g/cm$^3$\nc) 2.82 g/cm$^3$\nd) 0.5 g/cm$^3$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "The inclination of the axis of rotation of the Earth is approximately ____ degrees with respect to the plane of the ecliptic.\na) 0\nb) 23.5\nc) 72\nd) 90\n\n[Editorial note, not printed in this question: the choices are as printed: the angle between the axis and the perpendicular to the ecliptic is meant.]",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "La inclinación del eje de rotación de la tierra es de aproximadamente ____ grados con respecto al plano de la eclíptica.\na) 0\nb) 23.5\nc) 72\nd) 90\n\n[Nota de la redacción, no figura en el enunciado: las opciones se dan como están impresas: se trata del ángulo entre el eje y la perpendicular a la eclíptica.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "Tokyo is in the time zone GMT +9 hours. When it is midday on 11 October in that Asian city, what time and what day is it in any part of Sinaloa?\na) 21:00 of the same day\nb) 21:00 of 12 October\nc) 3:00 of the same day\nd) 21:00 of 10 October\n\n[Editorial note, not printed in this question: the paper gives no time zone for Sinaloa.]",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "Tokio tiene un huso horario de GMT +9 horas. Cuando es mediodía un 11 de octubre en esa ciudad asiática, ¿qué hora y que día es en cualquier parte de Sinaloa?\na) 21:00 del mismo día\nb) 21:00 del 12 de octubre\nc) 3:00 del mismo día\nd) 21:00 del 10 de octubre\n\n[Nota de la redacción, no figura en el enunciado: el examen no da el huso horario de Sinaloa.]",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The asteroid 'Oumuamua is a uniquely shaped interstellar object discovered in October 2017. It is the first visitor from outside our Solar System to be detected. Preliminary analyses indicate that 'Oumuamua is quite elongated, approximately 10 times longer than wide. It was detected for the first time after it had passed the Earth at great speed on its journey out of our Solar System, travelling at approximately 137,120 kilometres per hour.\nIn order to make detailed observations of the interstellar visitor before it moved too far away, scientists had to replan their observations quickly. By monitoring how the brightness of the asteroid fluctuated as it turned on its axis, scientists estimate that 'Oumuamua rotates once every 7.3 hours.\nGiven these findings, what is the angular rotation rate of the asteroid 'Oumuamua in rad/s?\na) 0.000078 rad/s\nb) 0.0023 rad/s\nc) 0.0052 rad/s\nd) 0.00024 rad/s",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "El asteroide 'Oumuamua es un objeto interestelar de forma única descubierto en octubre de 2017. Es el primer visitante fuera de nuestro sistema solar en ser detectado. Los análisis preliminares indican que 'Oumuamua es bastante alargado, aproximadamente 10 veces más largo que ancho. Se detectó por primera vez después de haber pasado la Tierra a gran velocidad en su viaje fuera de nuestro sistema solar, viajando a aproximadamente 137,120 kilómetros por hora.\nPara que los científicos pudieran hacer observaciones detalladas del visitante interestelar antes de que se alejara demasiado, tuvieron que volver a planificar rápidamente sus observaciones. Al monitorear cómo el brillo del asteroide fluctuaba a medida que giraba sobre su eje, los científicos estiman que 'Oumuamua gira una vez cada 7.3 horas.\nDados estos hallazgos, ¿cuál es la tasa de rotación angular del asteroide 'Oumuamua en rad/s?\na) 0.000078 rad/s\nb) 0.0023 rad/s\nc) 0.0052 rad/s\nd) 0.00024 rad/s",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "A comet is on an elliptical orbit around the Sun with eccentricity $e$ = 0.97. We know that the distance between the Sun and the centre of the ellipse is 15.5 au. What is the period of the comet?\na) 61.02 years\nb) 58.29 years\nc) $2.014 \\times 10^{8}$ seconds\nd) 63.87 years",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "Un cometa está en una órbita elíptica alrededor del Sol con excentricidad $e$ = 0.97. Sabemos que la distancia entre el sol y el centro de la elipse es 15.5 UA ¿Cuál es el periodo del cometa?\na) 61.02 años\nb) 58.29 años\nc) $2.014 \\times 10^{8}$ segundos\nd) 63.87 años",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "In July 2005, in NASA's “Deep Impact” mission, a probe of 372 kg moving at 37,000 km/h crashed directly into the surface of comet Tempel 1. The original speed of the comet at that moment was 40,000 km/h, and its mass was estimated at $1.0 \\times 10^{13}$ kg. What change in the velocity of the comet did the crash produce?\na) -37,000 km/h\nb) $-2.8 \\times 10^{-12}$ km/h\nc) $-1.4 \\times 10^{-6}$ km/h\nd) $-3.6 \\times 10^{-9}$ km/h",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "En julio de 2005, en la misión “Impacto Profundo” de la NASA, una sonda de 372 kg, que se desplazaba a 37,000 km/h, chocó directamente contra la superficie del cometa Tempel 1. La rapidez original del cometa en ese momento era de 40,000 km/h y su masa se estimó en $1.0 \\times 10^{13}$ kg. ¿Qué cambio en la velocidad del cometa produjo el choque?\na) -37,000 km/h\nb) $-2.8 \\times 10^{-12}$ km/h\nc) $-1.4 \\times 10^{-6}$ km/h\nd) $-3.6 \\times 10^{-9}$ km/h",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "problem": "If a star has a magnitude of -0.30 and a parallax of 0.15 seconds of arc, what is its distance?\na) 4.4 pc\nb) 6.6 pc\nc) 7.7 pc\nd) 5.5 pc",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "Si una estrella tiene una magnitud de -0.30 y un paralaje de 0.15 segundos de arco, ¿cuál es su distancia?\na) 4.4 pc\nb) 6.6 pc\nc) 7.7 pc\nd) 5.5 pc",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 7,
+     "problem": "A variable star changes in brightness by a factor of 2.5. What is its change in magnitude?\na) 2.5 mag\nb) 1.0 mag\nc) 1.5 mag\nd) 0.5 mag",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "Una estrella variable cambia en brillo por un factor 2.5. ¿Cuál es su cambio en magnitud?\na) 2.5 mag\nb) 1.0 mag\nc) 1.5 mag\nd) 0.5 mag",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 8,
+     "problem": "Suppose that you have the opportunity to observe a meteor shower from 0 h, and that during 30 min you managed to observe 9 shooting stars without missing any in sight. If the density of shooting stars increases linearly every hour, how many shooting stars will you be able to see at 4 h?\na) 200\nb) 150\nc) 170\nd) 180",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "Suponga que tiene la oportunidad de observar una lluvia de estrellas a partir de las 0 hrs y que durante 30 min logró observar 9 estrellas fugaces sin que se le escapara una a la vista. Si la densidad de estrellas fugaces aumenta linealmente cada hora, ¿Cuántas estrellas fugaces podrá ver a las 4 hrs?\na) 200\nb) 150\nc) 170\nd) 180",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 9,
+     "problem": "What is the name of the constellation in which the Pole Star is situated?\na) Orion\nb) Ursa Major\nc) Ursa Minor\nd) Pegasus",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "¿Cuál es el nombre de la constelación en la que se encuentra la estrella Polar?\na) Orión\nb) Osa Mayor\nc) Osa Menor\nd) Pegaso",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 10,
+     "problem": "Bees perceive light from 400 to 15 nm, which corresponds to ultraviolet radiation. To what interval of frequencies do these values of wavelength correspond?\na) $7.5 \\times 10^{14}$ Hz to $2 \\times 10^{16}$ Hz\nb) $7.5 \\times 10^{16}$ Hz to $2 \\times 10^{14}$ Hz\nc) 2 MHz to 17 MHz\nd) 7.5 GHz to 2.0 GHz",
+     "paper_label": "Sinaloa, secondary school, type A",
+     "problem_orig": "Las abejas perciben la luz desde 400 a 15 nm que corresponde a radiación ultravioleta. ¿A qué intervalo de frecuencias corresponde estos valores de longitud de onda?\na) $7.5 \\times 10^{14}$ Hz a $2 \\times 10^{16}$ Hz\nb) $7.5 \\times 10^{16}$ Hz a $2 \\times 10^{14}$ Hz\nc) 2 MHz a 17 MHz\nd) 7.5 GHz a 2.0 GHz",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "At what geographical latitude is it true that the star Betelgeuse of the constellation Orion, with a declination of 7° 24′, culminates at the zenith?\na) 7° 24′\nb) 82° 36′\nc) On the Tropic of Capricorn\nd) In Culiacán",
+     "paper_label": "Sinaloa, high school, type B",
+     "problem_orig": "¿En cuál latitud geográfica se cumple que la estrella Betelgeuse de la constelación de Orión con una declinación de 7° 24′ culmina en el cenit?\na) 7° 24′\nb) 82° 36′\nc) En Trópico de Capricornio\nd) En Culiacán",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "A rocket of 7500 kg takes off vertically from the launch platform with a constant upward acceleration of 2.25 m/s$^2$ and experiences no appreciable air resistance. When it reaches a height of 525 m, its engines suddenly fail, and now the only force acting on it is gravity. What speed will it have just before the impact with the ground?\na) 112 m/s\nb) 48 m/s\nc) 2.25 m/s\nd) 148 m/s",
+     "paper_label": "Sinaloa, high school, type B",
+     "problem_orig": "Un cohete de 7500 kg despega verticalmente desde la plataforma de lanzamiento con una aceleración constante hacia arriba de 2.25 m/s$^2$ y no sufre resistencia del aire considerable. Cuando alcanza una altura de 525 m, sus motores fallan repentinamente y ahora la única fuerza que actúa sobre él es la gravedad. ¿Qué rapidez tendrá justo antes del impacto con el suelo?\na) 112 m/s\nb) 48 m/s\nc) 2.25 m/s\nd) 148 m/s",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "On what date does the Sun have a declination of 23 degrees?\na) Summer solstice\nb) Spring equinox\nc) Autumn equinox\nd) Winter solstice",
+     "paper_label": "Sinaloa, high school, type B",
+     "problem_orig": "¿En qué fecha el Sol tiene una declinación de 23 grados?\na) Solsticio de verano\nb) Equinoccio de primavera\nc) Equinoccio de otoño\nd) Solsticio de invierno",
+     "orig_lang": "es"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "On a night of full Moon it is observed that the Moon subtends an angle of 0.46 degrees. What is the distance from the observer to the Moon? The radius of the Moon is $1.73 \\times 10^{6}$ m.\na) $4.3 \\times 10^{8}$ m\nb) $3.7 \\times 10^{6}$ m\nc) $2.15 \\times 10^{8}$ m\nd) $7.3 \\times 10^{6}$ m",
+     "paper_label": "Sinaloa, high school, type B",
+     "problem_orig": "Una noche de luna llena, se observa que la Luna subtiende un ángulo de 0.46 grados. ¿Cuál es la distancia del observador a la Luna? El radio de la Luna es de $1.73 \\times 10^{6}$ m\na) $4.3 \\times 10^{8}$ m\nb) $3.7 \\times 10^{6}$ m\nc) $2.15 \\times 10^{8}$ m\nd) $7.3 \\times 10^{6}$ m",
+     "orig_lang": "es"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "The angle between the horizon and the zenith of an observer is:\na) 54 degrees if the observer has a northern latitude\nb) 0 degrees for observers on the equator\nc) 90 degrees for all observers\nd) It depends on the latitude of the observer",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "El ángulo entre el horizonte y el cenit de un observador es de:\na) 54 grados si el observador tiene latitud norte\nb) 0 grados para observadores en el ecuador\nc) 90 grados para todos los observadores\nd) Depende de la latitud del observador",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "The energy of a photon of 550 nanometres is:\na) 5.4545 J\nb) $3.61 \\times 10^{-19}$ J\nc) $1.60 \\times 10^{-19}$ J\nd) $5.5 \\times 10^{-17}$ J",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "La energía de un fotón de 550 nanómetros es de:\na) 5.4545 J\nb) $3.61 \\times 10^{-19}$ J\nc) $1.60 \\times 10^{-19}$ J\nd) $5.5 \\times 10^{-17}$ J",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "The InSight Mars lander is equipped with several tools to help scientists learn more about the interior of the Red Planet, including a seismometer that detects marsquakes. By measuring the vibrations that travel across the surface of Mars and through its interior layers, scientists can measure precisely the size of the liquid core of Mars and estimate its density. Knowing the size and the density of the core of Mars will help us to know more about how the planet formed, how its magnetic field developed and what materials make up the core, which will ultimately lead to a better understanding of how the Earth and other planets form.\nIf the core of Mars, which was measured by InSight, has a mass of $1.54 \\times 10^{23}$ kg and a radius of 1830 km, how many times greater is the density of the core of the Earth (which is about 12 g/cm$^3$) in comparison with that of Mars?\na) 2 times\nb) 4 times\nc) 3.2 times\nd) 1.5 times",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "El módulo de aterrizaje InSight Mars está equipado con varias herramientas para ayudar a los científicos a aprender más sobre el interior del Planeta Rojo, incluido un sismómetro que detecta martemotos. Al medir las vibraciones que viajan a través de la superficie de Marte y a través de sus capas interiores, los científicos pueden medir con precisión el tamaño del núcleo líquido de Marte y estimar su densidad. Conocer el tamaño y la densidad del núcleo de Marte nos ayudará a saber más sobre cómo se formó el planeta, cómo se desarrolló su campo magnético y qué materiales componen el núcleo, lo que en última instancia conducirá a una mejor comprensión de cómo se forman la Tierra y otros planetas.\nSi el núcleo de Marte, el cual fue medido por InSight, tiene una masa de $1.54 \\times 10^{23}$ kg y un radio de 1830 km, entonces ¿cuántas veces es más grande la densidad del núcleo de la Tierra (que tiene alrededor de 12 g/cm$^3$) en comparación con el de Marte?\na) 2 veces\nb) 4 veces\nc) 3.2 veces\nd) 1.5 veces",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "If the Moon is seen setting at midday in Culiacán, what is its phase?\na) New Moon\nb) Full Moon\nc) first quarter\nd) last quarter",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Si se ve la luna poniéndose al mediodía en Culiacán, ¿cuál es su fase?\na) Luna Nueva\nb) Luna llena\nc) cuarto creciente\nd) cuarto menguante",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "A star has a declination of 15°. At what zenith distance is the star at geographical latitude 30° at the moment of upper culmination?\na) 15°\nb) 25°\nc) 20°\nd) 35°",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Una estrella tiene una declinación de 15°, ¿a qué distancia cenital se encuentra la estrella en latitud geográfica 30° en el momento de culminación superior?\na) 15°\nb) 25°\nc) 20°\nd) 35°",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "Mars was in the constellation Aquarius. In which constellation was it 10 months before?\na) Capricornus\nb) Sagittarius\nc) Libra\nd) Cancer",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Marte se encontraba en la constelación Acuario. ¿En qué constelación se encontraba hace 10 meses?\na) Capricornio\nb) Sagitario\nc) Libra\nd) Cáncer",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "The diameter of Pluto is approximately 2370 km, and the diameter of its satellite Charon is 1250 km. Although the distance varies, their centres are often separated by about 19,700 km. Supposing that both Pluto and Charon have the same composition and, consequently, the same mean density, determine the location of the centre of mass of this system in relation to the centre of Pluto.\na) $5.04 \\times 10^{3}$ km\nb) $2.52 \\times 10^{3}$ km\nc) $1.26 \\times 10^{3}$ km\nd) $10.08 \\times 10^{3}$ km",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "El diámetro de Plutón mide aproximadamente 2370 km, y el diámetro de su satélite Caronte mide 1250 km. Aunque la distancia varía, sus centros a menudo están separados unos 19,700 km. Suponiendo que tanto Plutón como Caronte tienen la misma composición y, por consiguiente, la misma densidad media, determine la ubicación del centro de masa de este sistema en relación con el centro de Plutón.\na) $5.04 \\times 10^{3}$ km\nb) $2.52 \\times 10^{3}$ km\nc) $1.26 \\times 10^{3}$ km\nd) $10.08 \\times 10^{3}$ km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "A kangaroo can jump up to 3 m on the surface of the Earth. What should be the radius of a planet for the kangaroo to be just able to escape from its surface by jumping? (Assume that the density of this hypothetical planet is the same as that of the Earth.)\na) 5.5 km or less\nb) 2 km or less\nc) 8 km or less\nd) 4.4 km or less",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Un canguro puede brincar hasta 3 m en la superficie terrestre. ¿Cuál debería ser el radio de un planeta para que el canguro pueda justo escapar de su superficie brincando? (Asuma que la densidad de ese hipotético planeta es la misma que la de la Tierra).\na) 5.5 km o menor\nb) 2 km o menor\nc) 8 km o menor\nd) 4.4 km o menor",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "A certain globular cluster has a diameter of 24 pc and is made up of stars very similar to the Sun. Estimate how many stars the cluster has, if the escape velocity at its limits is 10 km/s.\na) $9 \\times 10^{3}$\nb) $2.3 \\times 10^{6}$\nc) $2.6 \\times 10^{5}$\nd) $1.4 \\times 10^{5}$",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Cierto cúmulo globular tiene un diámetro de 24 pc, y está conformado por estrellas muy similares al Sol. Estime cuántas estrellas tiene el cúmulo si la velocidad de escape en sus límites es de 10 km/s.\na) $9 \\times 10^{3}$\nb) $2.3 \\times 10^{6}$\nc) $2.6 \\times 10^{5}$\nd) $1.4 \\times 10^{5}$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "Luminosity is a value that can be measured for all stars. The meaning of luminosity is:\na) The number of atoms in the star\nb) A measure of the surface gravity of the star\nc) The number of seconds for which the star has shone\nd) The amount of energy per unit of time that the star emits",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "La luminosidad es un valor que puede ser medido para todas las estrellas. El significado de la luminosidad es:\na) El número de átomos en la estrella\nb) Una medida de la gravedad superficial de la estrella\nc) El número de segundos que ha brillado la estrella\nd) La cantidad de energía por unidad de tiempo que emite la estrella",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "An object has a mass of 1 kg. At what distance from the centre of the Earth would it weigh approximately 1 N?\na) 20 000 km\nb) 28 500 km\nc) 38 400 km\nd) 40 000 km",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "Un objeto tiene 1 kg de masa ¿A qué distancia del centro de la Tierra pesaría aproximadamente 1 N?\na) 20 000 km\nb) 28 500 km\nc) 38 400 km\nd) 40 000 km",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "In which constellation is the star that gives us the direction of north?\na) Ursa Major\nb) Corona Australis\nc) Draco\nd) Ursa Minor",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "¿En qué constelación se encuentra la estrella que nos da la dirección norte?\na) Osa mayor\nb) Corona austral\nc) Dragón\nd) Osa menor",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "NASA's Lunar Flashlight mission will observe and map the location of the ices inside the craters that are permanently in shadow in the south polar region of the Moon. Knowing how much ice there is in these craters and where to find it can help to prepare prolonged missions on the Moon, when water will be a valuable resource. The spacecraft, a cube satellite of the size of a backpack, will collect data during 10 orbits over a period of two months, making repeated measurements at multiple points in order to map the ice in these dark craters. When taking measurements, Lunar Flashlight will send pulses of infrared laser light to the surface of the Moon and will measure the signal that is reflected. The amount of light that is reflected will help scientists to determine where the lunar surface is dry and where it contains water ice.\nAt an altitude of 20 km, the infrared lasers of the spacecraft have a radius of 17.5 metres when they reach the surface of the Moon. How much area do they cover in a single pulse?\na) 542 square metres\nb) 854 square metres\nc) 1107 square metres\nd) 962 square metres",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "La misión Lunar Flashlight de la NASA observará y mapeará la ubicación de los hielos dentro de los cráteres que están permanentemente a la sombra en la región polar sur de la Luna. Saber cuánto hielo hay en estos cráteres y dónde encontrarlo puede ayudar a preparar misiones prolongadas en la Luna, cuando el agua sea un recurso valioso. La nave espacial, un satélite cúbico del tamaño de una mochila, recopilará datos durante 10 órbitas durante un período de dos meses, realizando mediciones repetidas en múltiples puntos para mapear el hielo en estos cráteres oscuros. Al tomar mediciones, Lunar Flashlight enviará pulsos de láser infrarrojo a la superficie de la Luna y medirá la señal que se refleja. La cantidad de luz que se refleja ayudará a los científicos a determinar dónde está seca la superficie lunar y dónde contiene hielo de agua.\nA 20 km de altitud, los láseres infrarrojos de la nave espacial tienen un radio de 17.5 metros cuando alcanza la superficie de la Luna. ¿Cuánta área cubren en un solo pulso?\na) 542 metros cuadrados\nb) 854 metros cuadrados\nc) 1107 metros cuadrados\nd) 962 metros cuadrados",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "In the Solar System, ____ is a planet larger than Venus but at the same time smaller than Neptune.\na) Mars\nb) The Earth\nc) Uranus\nd) Saturn",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "En el Sistema Solar: ____ es un planeta más grande que Venus pero a la vez más pequeño que Neptuno.\na) Marte\nb) Tierra\nc) Urano\nd) Saturno",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "problem": "The Pole Star is 23° 26′ above the horizon. At what zenith distance is it?\na) 59° 40′\nb) 45° 55′\nc) 65° 44′\nd) 66° 34′",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "La estrella Polar se encuentra a 23° 26′ sobre el horizonte, ¿a qué distancia cenital se encuentra?\na) 59°40′\nb) 45°55′\nc) 65° 44′\nd) 66°34′",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 7,
+     "problem": "The types of orbit that a planet or comet can have around the Sun are:\na) Elliptical or hyperbolic\nb) Circular or parabolic\nc) Parabolic or elliptical\nd) Elliptical or circular",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "Los tipos de órbita que un planeta o cometa pueden tener alrededor del Sol son:\na) Elíptica o hiperbólica\nb) Circular o parabólica\nc) Parabólica o elíptica\nd) Elíptica o circular",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 8,
+     "problem": "The Voyager 2 craft is 130 au from the Sun and is receding from it with a speed of 55 000 km/h. At that rate, how long would it take to reach the distance at which the star nearest to the Sun is situated?\na) 83 thousand years\nb) 11 thousand years\nc) 40 thousand years\nd) 5 million years",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "La nave Voyager 2 se encuentra a 130 UA del Sol y se aleja de este con una velocidad de 55 000 km/h. A ese ritmo ¿cuánto tiempo tardaría en alcanzar la distancia a la que se encuentra la estrella más cercana al Sol?\na) 83 mil años\nb) 11 mil años\nc) 40 mil años\nd) 5 millones de años",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 9,
+     "problem": "A planet revolves on a circular orbit with period $T$ around a star. If it were to orbit at the same distance from a star with a mass three times greater than the original star, what would be the new period in terms of $T$, and why?\na) $3T$\nb) $\\sqrt{3}\\,T$\nc) $T$\nd) $T/\\sqrt{3}$",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "Un planeta gira con una órbita circular con periodo $T$ alrededor de una estrella. Si fuera a orbitar a la misma distancia de una estrella con una masa tres veces mayor que la estrella original, en términos de $T$ ¿cuál sería el nuevo periodo y por qué?\na) $3T$\nb) $\\sqrt{3}\\,T$\nc) $T$\nd) $T/\\sqrt{3}$",
+     "orig_lang": "es"
+    },
+    {
+     "day": 6,
+     "number": 10,
+     "problem": "The space shuttle Endeavour, with a mass of 86,400 kg, is on a circular orbit of radius $6.66 \\times 10^{6}$ m around the Earth, and takes 90.1 minutes to complete one orbit. In a repair mission, the craft carefully approaches a damaged satellite at 1.00 m every 3.00 seconds. Calculate the kinetic energy of the Endeavour relative to the satellite.\na) $4.80 \\times 10^{3}$ joules\nb) $2.59 \\times 10^{12}$ joules\nc) $2.40 \\times 10^{3}$ joules\nd) $5.18 \\times 10^{12}$ joules",
+     "paper_label": "Sinaloa, secondary school",
+     "problem_orig": "El transbordador espacial Endeavour, con masa de 86,400 kg, está en una órbita circular con radio de $6.66 \\times 10^{6}$ m alrededor de la Tierra, y tarda 90.1 minutos en completar una órbita. En una misión de reparación, la nave se acerca cuidadosamente 1.00 m cada 3.00 segundos a un satélite averiado. Calcule la energía cinética del Endeavour relativa al satélite.\na) $4.80 \\times 10^{3}$ Joules\nb) $2.59 \\times 10^{12}$ Joules\nc) $2.40 \\times 10^{3}$ Joules\nd) $5.18 \\times 10^{12}$ Joules",
+     "orig_lang": "es"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "What is the resolution of the 27-element interferometer in New Mexico that operates at an observing frequency of 50 GHz and whose most extended configuration has a length of 36 km?\na) 34 milliarcsec\nb) 30 milliarcsec\nc) 39 milliarcsec\nd) 31 milliarcsec",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "¿Cuál es la resolución del interferómetro de 27 elementos en Nuevo México que opera a una frecuencia de observación de 50 GHz y su configuración más extendida tiene una longitud de 36 km?\na) 34 miliarcsec\nb) 30 miliarcsec\nc) 39 miliarcsec\nd) 31 miliarcsec",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "If we observe a pair of stars and find that the star Alpha looks red, while the star Beta looks blue, this means that\na) Alpha has a higher temperature than Beta\nb) Alpha and Beta have the same temperature\nc) Alpha has a lower temperature than Beta\nd) We cannot say anything about the temperatures",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Si observamos un par de estrellas y encontramos que la estrella Alpha se ve de color rojo, mientras que la estrella Beta se ve de color azul, esto quiere decir que\na) Alpha tiene mayor temperatura que Beta\nb) Alpha y Beta tienen la misma temperatura\nc) Alpha tiene menor temperatura que Beta\nd) No podemos decir nada de las temperaturas",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "What is the Doppler effect?\na) The decrease in the energy of electromagnetic radiation as it moves away from the source\nb) The change in the frequency of electromagnetic radiation due to the relative motion between the source and the observer\nc) The curvature of the path of light on passing through a refracting medium\nd) The amplification of light on passing through a gravitational lens",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "¿Qué es el efecto Doppler?\na) La disminución de la energía de la radiación electromagnética a medida que se aleja de la fuente\nb) El cambio en la frecuencia de la radiación electromagnética debido al movimiento relativo entre la fuente y el observador\nc) La curvatura de la trayectoria de la luz al pasar por un medio refractante\nd) La amplificación de la luz al pasar por una lente gravitacional",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "What is a variable star?\na) A star that changes its temperature during its life cycle\nb) A star that changes its size during its life cycle\nc) A star whose luminosity changes periodically\nd) A star that rotates faster than the other stars",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "¿Qué es una estrella variable?\na) Una estrella que cambia su temperatura a lo largo de su ciclo de vida\nb) Una estrella que cambia su tamaño a lo largo de su ciclo de vida\nc) Una estrella cuya luminosidad cambia periódicamente\nd) Una estrella que gira más rápido que las demás estrellas",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "A star has a declination of -17°. At what zenith distance is it at the moment of upper culmination at latitude 30°?\na) 37°\nb) 47°\nc) 23°\nd) 15°",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "La estrella tiene declinación -17°. ¿En qué distancia cenital está en el momento de culminación superior en latitud 30°?\na) 37°\nb) 47°\nc) 23°\nd) 15°",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "A satellite of mass 9000 kg is orbiting at 200 km from the surface of a Planet X of radius $6.37 \\times 10^{6}$ m. The energy difference needed to keep the satellite in orbit with respect to the surface of the planet is $3.32 \\times 10^{11}$ joules. Determine the escape velocity of Planet X.\na) 40290 km/s\nb) 49230 km/s\nc) 40290 m/s\nd) 49230 m/s",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Considere un satélite que pesa 9000 kg se encuentra orbitando a 200 km de la superficie de un Planeta X de radio $6.37 \\times 10^{6}$ m. La diferencia de energía necesaria para mantener al satélite en órbita respecto de la superficie del planeta es de $3.32 \\times 10^{11}$ Joules. Determine la velocidad de escape del Planeta X.\na) 40290 km/s\nb) 49230 km/s\nc) 40290 m/s\nd) 49230 m/s",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "The Yerkes refracting telescope has an objective lens of 1.00 m diameter and a focal length of 20.0 m. Suppose that it is used with an eyepiece lens of 2.5 cm focal length. Determine the magnification of the planet Mars seen through this telescope.\na) -400\nb) -800\nc) -40\nd) -80",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "El telescopio de refracción Yerkes tiene un lente objetivo de 1.00 m de diámetro y una distancia focal de 20.0 m. Suponga que es utilizado con una lente ocular de 2.5 cm de distancia focal. Determine la amplificación del planeta Marte visto a través de este telescopio.\na) -400\nb) -800\nc) -40\nd) -80",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "A celestial object emits light with a peak wavelength of 600 nm. What is its approximate surface temperature?\na) 2,000 K\nb) 3,000 K\nc) 4,000 K\nd) 6,000 K",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "Un objeto celeste emite luz con una longitud de onda máxima de 600 nm. ¿Cuál es su temperatura superficial aproximada?\na) 2,000 K\nb) 3,000 K\nc) 4,000 K\nd) 6,000 K",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "The radius of the Earth is 6378 km and its mass is $5.97 \\times 10^{24}$ kg. If an exoplanet has half the radius of the Earth but double its mass, what would its density be in terms of the mean density of the Earth?\na) 16 times the density of the Earth\nb) 22 times the density of the Earth\nc) The same\nd) 1/2 of the density of the Earth",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "El radio de la Tierra es de 6378 km y la masa es de $5.97 \\times 10^{24}$ kg. Si un exoplaneta tiene la mitad del radio de la Tierra, pero el doble de su masa, ¿Cuál sería su densidad en términos de la densidad promedio terrestre?\na) 16 veces la densidad terrestre\nb) 22 veces la densidad terrestre\nc) La misma\nd) 1/2 de la densidad terrestre",
+     "orig_lang": "es"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "problem": "NASA's TESS mission is designed to study the whole sky in search of exoplanets, or planets that orbit stars other than our Sun. In its primary mission of two years, TESS identified more than 2600 possible exoplanets, and the count continues. To locate exoplanets, the space telescope flies on a highly eccentric elliptical orbit, something that had never been tried before. This orbit, called P/2, minimises the amount of time during which the light and heat of the Earth and the Moon can interfere with the collection of data, and it still allows the spacecraft to pass near the Earth to transmit data on its findings to the scientists.\nFor this problem suppose that TESS has a circular orbit of 13.7 days with a radius of 130,520 km. Each downlink of TESS takes about three hours to complete. Supposing that the speed of TESS remains uniform along the orbit, how many kilometres would TESS need to travel to transmit its data successfully?\na) 5890 km\nb) 8541 km\nc) 6705 km\nd) 7380 km",
+     "paper_label": "Sinaloa, high school",
+     "problem_orig": "La misión TESS de la NASA está diseñada para estudiar todo el cielo en busca de exoplanetas o planetas que orbiten estrellas distintas de nuestro Sol. En su misión principal de dos años, TESS identificó más de 2600 posibles exoplanetas y sigue contando. Para localizar exoplanetas, el telescopio espacial vuela en una órbita elíptica altamente excéntrica, algo que nunca antes se había intentado. Esta órbita, llamada P/2, minimiza la cantidad de tiempo que la luz y el calor de la Tierra y la Luna pueden interferir con la recopilación de datos. Y todavía permite que la nave espacial pase cerca de la Tierra para transmitir datos sobre sus hallazgos a los científicos.\nPara este problema suponga que TESS tiene una órbita circular de 13.7 días con radio de 130,520 km. Cada enlace descendente de TESS tarda unas tres horas en completarse. Suponiendo que la velocidad de TESS se mantiene uniforme a lo largo de la órbita. ¿Cuántos kilómetros necesitaría viajar TESS para transmitir con éxito sus datos?\na) 5890 km\nb) 8541 km\nc) 6705 km\nd) 7380 km",
+     "orig_lang": "es"
+    }
+   ]
+  }
+ ]
+}
