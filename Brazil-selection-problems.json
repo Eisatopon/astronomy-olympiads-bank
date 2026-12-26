@@ -1,0 +1,740 @@
+{
+ "competition": "Brazilian team selection exams for the International Olympiad on Astronomy and Astrophysics (IOAA) and the Latin American Olympiad of Astronomy and Astronautics (OLAA), organised by the OBA",
+ "years": [
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "If you could see the stars during the day, the drawing below shows what the sky would look like on a certain day. The Sun is at its highest position for that day and inside the constellation of Gemini. In which constellation will the Sun be at sunset on that same day? (In the drawing: Leão = Leo, Câncer = Cancer, Gêmeos = Gemini, Touro = Taurus, Áries = Aries; Leste = east, Sul = south, Oeste = west.)\n\n(A) Gemini\n(B) Taurus\n(C) Aries\n(D) Cancer\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q1-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "Se você pudesse ver as estrelas durante o dia, o desenho abaixo mostra como seria o céu, de um certo dia. O Sol está na sua posição mais alta para esse dia e dentro da constelação de Gêmeos. Em qual constelação estará o Sol, no poente, desse mesmo dia?\n\n(A) Gêmeos\n(B) Touro\n(C) Áries\n(D) Câncer\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q1-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The picture below is the same as in question 1 and shows the position of the stars at noon on a certain day. How long will you have to wait to see the constellation of Gemini in the same position at midnight?\n\n(A) 12 hours\n(B) 6 months\n(C) 1 year\n(D) Gemini will never be in that position at midnight\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q2-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "A representação abaixo, é a mesma da questão 1 e mostra a posição das estrelas ao meio-dia de um certo dia. Quanto tempo você precisará esperar para ver a constelação de Gêmeos na mesma posição à meia-noite?\n\n(A) 12 horas\n(B) 6 meses\n(C) 1 ano\n(D) Gêmeos nunca estará nessa posição à meia-noite\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q2-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "From one and the same place in the Northern Hemisphere we observe the sunrise on successive days and find that on 21 March the Sun rose exactly at the east point of the horizon. Mark the correct answer.\n\n(A) The Sun is moving towards the winter solstice\n(B) The Sun has passed the autumnal equinox\n(C) The Sun is moving towards the summer solstice\n(D) The Sun will return to the east point on 21 December",
+     "paper_label": "Online round 1",
+     "problem_orig": "Observamos de um mesmo lugar no Hemisfério Norte o nascer do Sol em dias sucessivos e verificamos que ele passou em 21 de março pelo ponto leste do horizonte. Assinale a resposta correta.\n\n(A) O Sol caminha para o solstício de inverno\n(B) O Sol passou pelo equinócio de outono\n(C) O Sol caminha para o solstício de verão\n(D) O Sol voltará ao ponto leste a 21 de dezembro",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Kepler's First Law successfully explained a point on which Copernicus' heliocentric model had failed. This is because Kepler described the planetary orbits as being:\n\n(A) elliptical, and not circular\n(B) much larger than Copernicus supposed\n(C) around the Sun, and not the Earth\n(D) equants and not epicycles",
+     "paper_label": "Online round 1",
+     "problem_orig": "A Primeira Lei de Kepler explicou com sucesso um ponto onde o modelo heliocêntrico de Copérnico falhou. Isso porque Kepler descreveu as órbitas planetárias como sendo:\n\n(A) elípticas, e não circulares\n(B) muito maiores que supostas por Copérnico\n(C) em torno do Sol, e não da Terra\n(D) equantes e não epiciclos",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Consider statements I, II, III and IV and mark the correct alternative:\n\nI - The declination of the Sun changes by 23.5 degrees in approximately 3 months, starting from an equinox;\nII - The seasons do not begin on the same dates every year because the tropical year and the civil year do not have the same length;\nIII - At the June solstice the declination of the Sun is −23.5 degrees both for an observer in the Southern Hemisphere and for an observer in the Northern Hemisphere;\nIV - On the date of the equinox the altitude of the Sun at any point on Earth does not depend on the declination of the Sun.\n\n(A) Only statement IV is correct\n(B) All the statements are correct\n(C) I and IV are correct\n(D) Only I and II are correct",
+     "paper_label": "Online round 1",
+     "problem_orig": "Considere as afirmativas I, II, III e IV e assinale abaixo a alternativa que está correta:\nI - A declinação do Sol varia de 23,5 graus em aproximadamente 3 meses a partir de um equinócio;\nII - O início das estações do ano não ocorre nas mesmas datas em todos os anos porque o ano trópico e o ano civil não têm a mesma duração;\nIII - No solstício de junho a declinação do Sol é de -23,5 graus tanto para o observador no Hemisfério Sul quanto para o observador localizado no Hemisfério Norte;\nIV - Na data do equinócio a altura do Sol em qualquer ponto da Terra independe da declinação do Sol.\n\n(A) Somente a afirmativa IV está correta\n(B) Todas as afirmativas estão corretas\n(C) I e IV estão corretas\n(D) Somente I e II estão corretas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "The sunlight absorbed by the Earth's surface is re-emitted in the form of:\n\n(A) microwaves\n(B) infrared\n(C) visible light\n(D) ultraviolet",
+     "paper_label": "Online round 1",
+     "problem_orig": "A luz solar absorvida pela superfície da Terra é reemitida na forma de:\n\n(A) microondas\n(B) infravermelho\n(C) luz visível\n(D) ultravioleta",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "The asteroid Toutatis (4179), discovered by Christian Pollas in 1989, is an Apollo object, that is, an asteroid that crosses the Earth's orbit. Its orbital period is 4 years. The asteroid \"OBA231114\", on the other hand, has an orbital period of 8 years. Calculate the semi-major axis of the orbit of \"OBA231114\". (Note: take the Earth–Sun distance as 1 AU and the period of the Earth's revolution around the Sun as 1 year.)\n\n(A) a = 2.0 AU\n(B) a = 4.0 AU\n(C) a = 3 AU\n(D) a = 3.5 AU",
+     "paper_label": "Online round 1",
+     "problem_orig": "O asteroide Toutatis (4179), descoberto por Christian Pollas, em 1989 é um objeto Apollo, ou seja, um asteróide que cruza a órbita da Terra. Seu período orbital é 4 anos. Por outro lado, o asteroide “OBA231114”, tem período orbital de 8 anos. Calcule o semieixo maior da órbita do “OBA231114”. (Nota: considere a distância Terra-Sol = 1 U.A. e o período de translação da Terra em torno do Sol = 1 ano).\n\n(A) a = 2,0 U.A.\n(B) a = 4,0 U.A.\n(C) a = 3 U.A.\n(D) a = 3,5 U.A.",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "A short-period comet has a period equal to $P$, where $P$ is a whole number greater than 1 year. It is known that this comet has passed perihelion several times, among them the non-successive passages of 1931, 1959 and 1994. Mark the alternative that gives the next year in which this comet passed perihelion, right after the year 2007.\n\n(A) 2008\n(B) 2009\n(C) 2010\n(D) 2011",
+     "paper_label": "Online round 1",
+     "problem_orig": "Um cometa de curto período possui período igual a P, onde P é um valor inteiro e maior que 1 ano. Sabe-se que o mesmo cometa teve várias passagens pelo periélio, entre elas as passagens não sucessivas de 1931, 1959 e de 1994. Assinale a alternativa que apresenta o próximo ano em que este cometa passou pelo periélio logo após o ano de 2007.\n\n(A) 2008\n(B) 2009\n(C) 2010\n(D) 2011",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "The diagram below shows the spectra, in nanometres, of four celestial objects (from top to bottom: a very distant galaxy, a galaxy at medium distance, a nearby galaxy, a nearby star). In these spectra the dark lines represent:\n\n(A) Emission lines\n(B) Absorption lines\n(C) The size of the objects analysed\n(D) The number of stars that make up the galaxy\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q9-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "O Diagrama a seguir mostra os espectros, em nanômetros, de quatro objetos celestes. Nesses espectros as linhas escuras representam:\n\n(A) Linhas de emissão\n(B) Linhas de absorção\n(C) Tamanho dos objetos analisados\n(D) Número de estrelas que compõem a galáxia\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q9-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "The diagram below is the same as in question 9 (from top to bottom: a very distant galaxy, a galaxy at medium distance, a nearby galaxy, a nearby star). In it, the spectra from the nearby star to the very distant galaxy show that the spectral lines:\n\n(A) Remain constant\n(B) Are reduced to half\n(C) Are shifted towards the blue\n(D) Are shifted towards the red\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q10-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "O diagrama abaixo é o mesmo da questão 9. Nele os espectros da estrela próxima até a galáxia muito distante indicam que as linhas espectrais:\n\n(A) Se mantêm constantes\n(B) Se reduzem à metade\n(C) Se deslocam para o azul\n(D) Se deslocam para o vermelho\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2015-d1-q10-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "If the distance between two asteroids doubles, the gravitational force they exert on each other will be\n\n(A) also doubled\n(B) half the initial one\n(C) one quarter of the initial one\n(D) four times greater",
+     "paper_label": "Online round 1",
+     "problem_orig": "Se a distância entre dois asteroides dobra, a força gravitacional exercida mutuamente será\n\n(A) também o dobro\n(B) metade da inicial\n(C) um quarto da inicial\n(D) quatro vezes maior",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Consider the following statements and answer:\n\nI - Nuclear fusion in the core of a massive star cannot create elements heavier than iron;\nII - Because of stellar nucleosynthesis, the spectrum of old stars shows more heavy elements than that of younger stars;\nIII - A planetary nebula is a disk of matter around a star that will eventually turn into a planetary system.\n\n(A) only I is correct\n(B) only II is correct\n(C) only III is correct\n(D) all are correct",
+     "paper_label": "Online round 1",
+     "problem_orig": "Considere as afirmações a seguir e responda:\nI - A fusão nuclear no núcleo de uma estrela massiva não consegue criar elementos mais pesados do que o ferro;\nII - Por causa da nucleossíntese estelar o espectro de estrelas antigas indica mais elementos pesados do que o de estrelas mais jovens;\nIII – Uma nebulosa planetária é um disco de matéria em torno de uma estrela que eventualmente irá se transformar num sistema planetário.\n\n(A) apenas a I está correta;\n(B) apenas a II está correta\n(C) apenas a III está correta\n(D) todas estão corretas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "Consider the following statements and answer:\n\nI - Star A appears brighter than star B as seen from the Earth. Therefore star A must be closer to the Earth;\nII - A star of apparent magnitude +5 is brighter than one of apparent magnitude +2;\nIII - Red giants are very bright because they are extremely hot.\n\n(A) All are correct\n(B) Only II and III are correct\n(C) Only II is correct\n(D) All are wrong",
+     "paper_label": "Online round 1",
+     "problem_orig": "Considere as afirmações a seguir e responda:\nI - A estrela A aparenta ser mais brilhante que a estrela B vistas da Terra. Portanto a estrela A deve estar mais perto da Terra;\nII - Uma estrela de magnitude aparente +5 é mais brilhante que uma de magnitude aparente +2;\nIII - Gigantes vermelhas são muito brilhantes porque elas são extremamente quentes.\n\n(A) Todas estão corretas\n(B) Apenas a II e III estão corretas\n(C) Apenas a II está correta\n(D) Todas estão erradas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "Parallax measurements are used to measure the distances of stars relatively close to the Sun. Mark the alternative that correctly completes the following sentence: To determine a stellar parallax we need to use:\n\n(A) the rotation period of the Earth\n(B) the semi-major axis of the orbit of any planet\n(C) the semi-major axis of the Earth's orbit\n(D) the semi-major axis of the Moon's orbit",
+     "paper_label": "Online round 1",
+     "problem_orig": "Medidas de paralaxe são usadas para medir distâncias de estrelas relativamente próximas ao Sol. Assinale a alternativa que completa corretamente frase a seguir: Para se determinar a paralaxe estelar precisamos utilizar:\n\n(A) o período de rotação da Terra\n(B) o semieixo maior da órbita de qualquer planeta\n(C) o semieixo maior da órbita da Terra\n(D) o semieixo maior da órbita da Lua",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Consider the following statements and answer:\n\nI - The term \"seeing\" is used to describe how faint an object can be and still be detected by a telescope;\nII - Infrared astronomy can only be done from space;\nIII - One of the main advantages of CCDs over photographic plates is their greater efficiency in detecting light;\nIV - Radio telescopes are usually large in order to improve the angular resolution, which is low because of the long wavelength at which they observe the sky.\n\n(A) All are correct\n(B) Only I and II are correct\n(C) only II and III are correct\n(D) only III and IV are correct",
+     "paper_label": "Online round 1",
+     "problem_orig": "Considere as afirmações a seguir e responda:\nI - O termo \"seeing\" é usado para descrever o quão fraco pode ser um objeto para ainda ser detectado por um telescópio;\nII - Astronomia no Infravermelho somente pode ser feita do espaço;\nIII - Uma das principais vantagens dos CCDs sobre as placas fotográficas é sua maior eficiência em detectar luz;\nIV - Os radiotelescópios costumam ser grandes para melhorar a resolução angular, que é baixa devido ao longo comprimento de onda com que observam o céu.\n\n(A) Todas estão corretas;\n(B) Somente a I e a II estão corretas\n(C) somente a II e III estão corretas\n(D) somente a III e IV estão corretas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "The main reason why professional optical observatories are built on top of mountains is:\n\n(A) to be far from city lights\n(B) to be above the rain clouds\n(C) to reduce atmospheric turbulence\n(D) to improve chromatic aberration",
+     "paper_label": "Online round 1",
+     "problem_orig": "A principal razão para os observatórios ópticos profissionais serem construídos no alto das montanhas é:\n\n(A) ficar longe das luzes das cidades\n(B) ficar acima das nuvens de chuva\n(C) reduzir a turbulência atmosférica\n(D) melhorar a aberração cromática",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "When several radio telescopes are used for interferometry, the resolving power will be greater if we increase:\n\n(A) the distance between the telescopes\n(B) the number of telescopes for a given area\n(C) the diameter of each telescope\n(D) the electrical supply of each telescope",
+     "paper_label": "Online round 1",
+     "problem_orig": "Quando múltiplos radiotelescópios são usados para interferometria, o poder de resolução será maior se aumentarmos:\n\n(A) a distância entre os telescópios\n(B) o número de telescópios para uma dada área\n(C) o diâmetro de cada telescópio\n(D) o suprimento elétrico de cada telescópio",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "The best place to look for black holes is in regions of space that:\n\n(A) are dark and apparently empty\n(B) have recently lost stars\n(C) have strong X-ray emission\n(D) are colder than their surroundings",
+     "paper_label": "Online round 1",
+     "problem_orig": "O melhor lugar para procurarmos por buracos negros são em regiões do espaço:\n\n(A) escuras e aparentemente vazias\n(B) que recentemente perderam estrelas\n(C) com fortes emissões de Raio-X\n(D) mais frias que seu entorno",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "The galactic distances used to measure the acceleration of the Universe are determined by observing:\n\n(A) stellar parallax\n(B) Hubble's Law\n(C) Cepheid variable stars\n(D) stellar explosions – supernovae",
+     "paper_label": "Online round 1",
+     "problem_orig": "As distâncias galácticas usadas para medir a aceleração do Universo são determinadas através da observação de:\n\n(A) paralaxe estelar\n(B) Lei de Hubble\n(C) estrelas variáveis Cefeidas\n(D) explosões de estrelas – as supernovas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The stars at the periphery of the Milky Way:\n\n(A) are younger than the stars near the nucleus of the galaxy\n(B) are more likely to explode as supernovae\n(C) are more luminous than other stars of the galaxy\n(D) orbit the galactic centre faster than expected in view of the observable mass of the galaxy",
+     "paper_label": "Online round 1",
+     "problem_orig": "As estrelas na periferia da Via Láctea:\n\n(A) são mais jovens que as estrelas próximas ao núcleo da galáxia\n(B) são mais propensas a explodir como supernovas\n(C) são mais luminosas que outras estrelas da galáxia\n(D) orbitam em torno do centro galáctico mais rapidamente do que o esperado tendo em vista a massa observável da galáxia",
+     "orig_lang": "pt"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "(2 points)\n\nIn 1995 a team of Swiss astronomers from the Geneva Observatory announced the discovery of the first planet outside the Solar System around a Main Sequence star, in the system 51 Pegasi. They followed the spectrum of the star and noticed a slight change in its radial velocity as the star orbited the centre of mass of the system. The change could be explained by the presence of a planet with an approximately circular orbit and a period of 4.23 days. Since then, the technique used by these astronomers has helped to discover hundreds of other extrasolar planets.\n\nFigure 1 shows the original data of the radial velocity of the star 51 Pegasi and its variation with time.\n\nFigure 1: Radial velocity (velocidade radial, in m/s) of the star 51 Pegasi against phase (fase). Phase 1 is one complete period of the planet around the star. The bars at each point are the uncertainties of the measurements.\n\na) Fill in the squares of the diagram (second picture) with the letters A, B, C and D corresponding to the positions of the star 51 Pegasi around the centre of mass (centro de massa) of the system; the dashed line is the direction of observation (direção de observação). Assume that the star moves clockwise in its orbit.\n\nb) From the graph, determine the magnitude of the velocity of the star 51 Pegasi around the centre of mass of the system and estimate the uncertainty of this value;\n\nc) The star 51 Pegasi has approximately 1 solar mass. Estimate the distance between the planet and the star, in AU (Astronomical Units), assuming that the mass of the planet is much smaller than that of the star;\n\nd) Estimate the mass of the planet and express this value in terms of the mass of Jupiter.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q1-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q1-2.png",
+     "paper_label": "In-person theory test P1",
+     "problem_orig": "(2 pontos)\nEm 1995 uma equipe de astrônomos suíços do Observatório de Genebra anunciou ter descoberto o primeiro planeta fora do sistema solar ao redor de uma estrela da Sequência Principal, no sistema 51 Pegasi. Eles acompanharam o espectro da estrela e perceberam uma leve mudança em sua velocidade radial enquanto a estrela orbitava o centro de massa do sistema. A mudança podia ser explicada pela presença de um planeta com órbita aproximadamente circular e período de 4,23 dias. Desde então, a técnica utilizada por estes astrônomos tem ajudado a descobrir centenas de outros planetas extrassolares.\nA Figura 1, abaixo, mostra os dados originais da velocidade radial da estrela 51 Pegasi e sua variação com o tempo.\nFigura 1: Velocidade radial da estrela 51 Pegasi. A fase 1 equivale a um período completo do planeta em torno da estrela. As barras em cada ponto correspondem às incertezas das medidas.\na) Complete os quadrados do esquema abaixo com as letras A, B, C e D correspondente às posições da estrela 51 Pegasi em torno do centro de massa do sistema. Suponha a órbita da estrela no sentido horário.\nb) Analisando o gráfico, determine o módulo da velocidade escalar da estrela 51 Pegasi em torno do centro de massa do sistema e estime a incerteza deste valor;\nc) A estrela 51 Pegasi possui aproximadamente 1 massa solar. Estime a distância entre o planeta e a estrela, em U.A. (Unidade Astronômica), supondo que a massa do planeta é muito menor do que a da estrela;\nd) Estime a massa do planeta e expresse este valor em termos da massa de Júpiter.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q1-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q1-2.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "(2 points)\n\nCEPHEIDS are supergiant stars of spectral type F, G or K, thousands or tens of thousands of times more luminous than the Sun. Their sizes and surface temperatures vary periodically in a quite regular and predictable way, making their luminosities vary; they are known as PULSATING VARIABLE STARS. Classical, type I, Cepheids vary with periods of 1 to 100 days.\n\nBesides the classical Cepheids, there are the type II Cepheids, whose prototype is the variable W Virginis, less luminous and older than the former, and the RR Lyrae variables, still less luminous and with faster pulses.\n\nIn 1908 Henrietta S. Leavitt (1868-1921) discovered a relation between the pulsation period (P) and the luminosity (L) of the Cepheids (Figure 2), which made it possible to obtain the distance modulus of very distant stars, even outside the Milky Way.\n\nFigure 2. Period–Luminosity relation obtained from Hipparcos satellite data for classical (type I) Cepheids. Horizontal axis: period (days); vertical axis: luminosity (units of solar luminosity).\n\nConsider the case of a classical Cepheid located at the centre of the sky chart below (Figure 3).\n\nFigure 3. Sky chart centred on the classical Cepheid. The numbers below some of the stars of the chart give the mean apparent visual magnitude of the star in tenths of a magnitude. That is, 17 tenths of a magnitude is equal to magnitude 1.7.\n\nIts light curve, obtained from data of the AAVSO (American Association of Variable Star Observers) web site, is given in Figure 4.\n\nFigure 4. Light curve (variation of the magnitude, ΔMagnitude, against Julian date) of the (type I) Cepheid variable.\n\na) With the information given, determine as precisely as possible the distance from the Sun to this Cepheid, in parsecs. Take the absolute magnitude of the Sun as $M_\\odot = +4.8$;\n\nb) According to some interferometric measurements, the diameter of this Cepheid varies from about 160 to 197 times the diameter of the Sun. Assuming that its mean effective temperature is approximately 5100 K, determine the minimum and maximum values of the effective temperature during one pulsation period;\n\nc) Suppose that the brightness variation of this Cepheid can be followed with simple binoculars. Calculate the ratio between the maximum and the minimum value of the apparent brightness (flux).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q2-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q2-3.png",
+     "paper_label": "In-person theory test P1",
+     "problem_orig": "(2 pontos)\nCEFEIDAS são estrelas supergigantes, de tipo espectral F, G ou K, milhares ou dezenas de milhares de vezes mais luminosas do que o Sol. Seus tamanhos e temperaturas superficiais variam periodicamente de maneira bastante regular e previsível, fazendo com que a suas luminosidades variem, sendo conhecidas como ESTRELAS VARIÁVEIS PULSANTES. Cefeidas clássicas, tipo I, apresentam variações em períodos de 1 a 100 dias.\nAlém das cefeidas clássicas, há as cefeidas de tipo II, cujo protótipo é a variável W Virginis, menos luminosas e mais velhas que as primeiras e as variáveis tipo RR Lyrae, ainda menos luminosas e de pulsos mais rápidos.\nEm 1908, Henrietta S. Leavitt (1868-1921) descobriu uma relação entre o período de pulsação (P) e a luminosidade (L) das cefeidas (Figura 2), o que permitiu obter o módulo de distância de estrelas muito distantes, inclusive de fora da Via Láctea.\nFigura 2. Relação Período-Luminosidade obtida de dados do satélite Hipparcos para cefeidas clássicas (tipo I).\nConsidere o caso de uma cefeida clássica, localizada no centro da Carta Celeste abaixo (Figura 3).\nFigura 3. Carta celeste centrada na cefeida clássica. Os números abaixo de algumas das estrelas da Carta indicam os décimos de magnitude visual aparente média da estrela. Ou seja, magnitude 17 décimos é igual à magnitude 1,7.\nSua curva de luz, obtida de dados do site da AAVSO (American Association of Variable Star Observers), é dada na Figura 4.\nFigura 4. Curva de luz (variação da magnitude versus dias) da variável cefeida (tipo I).\na) Com as informações dadas, determine, o mais precisamente possível, a distância ao Sol desta cefeida em parsecs. Considere a magnitude absoluta do Sol como $M_\\odot = +4,8$;\nb) De acordo com algumas medidas interferométricas, o diâmetro desta cefeida varia de cerca de 160 a 197 vezes o diâmetro do Sol. Supondo que sua temperatura efetiva média é de aproximadamente 5100 K, determine os valores mínimos e máximos de temperatura efetiva durante um período de pulsação;\nc) Considere que a variação de brilho desta cefeida possa ser acompanhada utilizando um simples binóculo. Calcule a razão entre os valores máximo e mínimo do brilho (fluxo) aparente.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q2-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q2-3.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "(2 points)\n\nThe graph in Figure 5 shows the predictions of transits, occultations and eclipses of the four Galilean satellites of Jupiter (indicated by Roman numerals), taken from the Yearbook of the National Observatory, for March 2016. The central band corresponds to the mean apparent diameter of Jupiter and the paths of the satellites are identified by sinusoidal curves, the horizontal lines of the dates being referred to ~0h Universal Time. The day of the month is marked in the left column.\n\na) Write down which Roman numeral corresponds to which mythological name of the satellites. Use the auxiliary table, if necessary;\n\nb) Calculate the periods of revolution of satellites I, II and III in days and fraction, to a tenth of a day. Use the given scale for the necessary measurements;\n\nc) Give the days of March on which the transits of satellite III will occur.\n\nSome physical parameters of satellites of Jupiter:\n\n$$\\begin{array}{|l|c|c|c|} \\hline \\text{Name} & \\text{Mean radius (km)} & \\text{Mass (}\\times 10^{16}\\text{ kg)} & \\text{Semi-major axis (}\\times 10^{6}\\text{ km)} \\\\ \\hline \\text{Metis} & 21.5 \\pm 2.0 & \\sim 3.6 & 0.12 \\\\ \\text{Adrastea} & 8.2 \\pm 2.0 & \\sim 0.2 & 0.13 \\\\ \\text{Amalthea} & 83.5 \\pm 2.4 & 208 & 0.18 \\\\ \\text{Thebe} & 49.3 \\pm 2.0 & \\sim 43 & 0.22 \\\\ \\text{Io} & 1821.6 \\pm 0.5 & 8.90 \\times 10^6 & 0.42 \\\\ \\text{Europa} & 1560.8 \\pm 0.5 & 4.80 \\times 10^6 & 0.67 \\\\ \\text{Ganymede} & 2631.2 \\pm 1.7 & 1.50 \\times 10^7 & 1.07 \\\\ \\text{Callisto} & 2410.3 \\pm 1.5 & 1.10 \\times 10^7 & 1.88 \\\\ \\text{Themisto} & 4.0 & 0.069 & 7.40 \\\\ \\text{Leda} & 10 & 0.6 & 11.19 \\\\ \\hline \\end{array}$$\n\nFigure 5. Predictions of transits, occultations and eclipses of the four Galilean satellites of Jupiter.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q3-1.png",
+     "paper_label": "In-person theory test P1",
+     "problem_orig": "(2 pontos)\nO gráfico da Figura 5 representa as previsões de trânsitos, ocultações e eclipses dos quatro satélites galileanos de Júpiter (indicados com algarismos romanos), retirado do Anuário do Observatório Nacional, para março de 2016. A faixa central corresponde ao diâmetro aparente médio de Júpiter e as trajetórias dos satélites são identificadas por curvas senoidais, sendo os traços horizontais de datas referidos à ~0h de Tempo Universal. O dia do mês é assinalado na coluna da esquerda.\n\na) Escreva a correspondência dos números romanos codificados com os nomes mitológicos dos satélites. Utilize a tabela auxiliar, se necessário;\n\nb) Calcule os períodos de translação dos satélites I, II e III em dias e fração ao décimo de dia. Utilize a escala fornecida para as medidas necessárias;\n\nc) Indique os dias de março em que ocorrerão os trânsitos do satélite III.\n\nTabela com alguns parâmetros físicos dos 10 satélites mais próximos de Júpiter:\n\n$$\\begin{array}{|l|c|c|c|} \\hline \\text{Nome} & \\text{Raio médio (km)} & \\text{Massa (}\\times 10^{16}\\text{ kg)} & \\text{Semi-eixo maior (}\\times 10^{6}\\text{ km)} \\\\ \\hline \\text{Métis} & 21,5 \\pm 2,0 & \\sim 3,6 & 0,12 \\\\ \\text{Adrasteia} & 8,2 \\pm 2,0 & \\sim 0,2 & 0,13 \\\\ \\text{Amalteia} & 83,5 \\pm 2,4 & 208 & 0,18 \\\\ \\text{Tebe} & 49,3 \\pm 2,0 & \\sim 43 & 0,22 \\\\ \\text{Io} & 1821,6 \\pm 0,5 & 8,90 \\times 10^6 & 0,42 \\\\ \\text{Europa} & 1560,8 \\pm 0,5 & 4,80 \\times 10^6 & 0,67 \\\\ \\text{Ganimedes} & 2631,2 \\pm 1,7 & 1,50 \\times 10^7 & 1,07 \\\\ \\text{Calisto} & 2410,3 \\pm 1,5 & 1,10 \\times 10^7 & 1,88 \\\\ \\text{Temisto} & 4,0 & 0,069 & 7,40 \\\\ \\text{Leda} & 10 & 0,6 & 11,19 \\\\ \\hline \\end{array}$$\n\nFigura 5. Previsões de trânsitos, ocultações e eclipses dos quatro satélites galileanos de Júpiter\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q3-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "(2 points)\n\nBodies of the Solar System differ from other celestial objects in several ways. In general, they have no internal sources of energy and are detectable only because of the solar radiation that they reflect or re-emit thermally. One consequence of this is that the energy coming from the Sun is also largely responsible for the temperatures of these bodies. For bodies without an atmosphere and without internal heat sources, the highest possible temperature is obtained by assuming radiative equilibrium between the surface of the body and the incident solar radiation. If we assume that no heat is conducted to the interior of the body, we have:\n\n$$\\epsilon\\sigma T_{SS}^4 = \\frac{S_\\odot}{R^2}(1 - A)$$\n\nIn this equation:\n\n$T_{SS}$: temperature of the sub-solar point (the point on the surface of the body that would be crossed by an imaginary line joining the centre of the body to the centre of the Sun);\n$\\sigma$: Stefan–Boltzmann constant;\n$\\epsilon$: emissivity, which is the fraction of the thermal radiation that is actually emitted by the body and depends – weakly – on its composition. For an ideal emitter, called a \"black body\", we would have $\\epsilon = 1$; values of $\\epsilon \\approx 0.9$ are in general a good approximation for bodies of the Solar System;\n$S_\\odot$: solar constant, which is the total amount of energy emitted by the whole surface of the Sun in one second;\n$R$: the distance between the body and the Sun; and\n$A$: the hemispheric albedo of the body, which measures the fraction of the incident energy that is reflected by the body and depends on its composition.\n\nWith this, the equation states that the amount of thermal energy emitted in one second per unit area of the body ($\\epsilon\\sigma T_{SS}^4$) at a given point of its surface must be equal to the amount of energy per unit area that falls on that point ($\\frac{S_\\odot}{R^2}$) and is absorbed by it ($1 - A$). So the equation above, in practice, assumes conservation of energy.\n\nFrom the temperature, the total thermal flux of a body can be written as\n\n$$\\frac{\\pi\\mathcal{R}_{eff}^2}{2D^2}(\\epsilon\\sigma T_{SS}^4)$$\n\nwhere $D$ is the distance from the body to the observer and $\\mathcal{R}_{eff}$ is the effective radius of the body.\n\nDefine a constant $C = \\frac{S_\\odot}{\\sigma} = 2.411 \\times 10^{10}$ K$^4$ (AU)$^2$ (where K is the temperature in kelvin and AU is the astronomical unit, the mean distance from the Earth to the Sun), take a constant emissivity $\\epsilon = 0.9$ and use the table with the mean distances from the Sun and the hemispheric albedos of several bodies of the Solar System:\n\n$$\\begin{array}{|l|c|c|c|c|} \\hline \\text{Body} & R\\text{ (AU)} & A & T_{SS}\\text{ (K)} & T_{SS}\\text{ (K) }(A = 0.18) \\\\ \\hline \\text{Mercury} & 0.4 & 0.07 & & \\\\ \\text{Moon (sat. of the Earth)} & 1.0 & 0.11 & & \\\\ \\text{Phobos (sat. of Mars)} & 1.5 & 0.02 & & \\\\ \\text{Vesta} & 2.2 & 0.18 & & \\\\ \\text{Europa (sat. of Jupiter)} & 5.2 & 0.96 & & \\\\ \\text{Enceladus (sat. of Saturn)} & 9.5 & 0.99 & & \\\\ \\hline \\end{array}$$\n\na) Calculate the sub-solar temperatures $T_{SS}$ (K) for the objects of the table and complete the table. Calculate also the temperatures these objects would have if they all had the hemispheric albedo of Vesta, $T_{SS}$ (K) (A = 0.18), and complete the table with them too.\nDraw a graph of the values of $T_{SS}$ (K) (A = 0.18) as a function of the heliocentric distance in Astronomical Units, R (AU). Use the sheet of graph paper upright; put the respective names on the horizontal and vertical axes; make both axes start at 0; choose the scales so that at least half of the height and of the width of the paper is used, and write on the graph the scale used on each axis, for example: x cm of the horizontal axis corresponds to x′ AU and y cm of the vertical axis corresponds to y′ kelvin. Finally, draw the mean curve through the points marked on the graph.\n\nb) Water ice sublimates in vacuum (passes from the solid to the gaseous state) at a temperature of 150 K, and the hemispheric albedo of water ice is A = 0.9. From what distance from the Sun onwards is it possible to find water ice on the surface of a body without an atmosphere?",
+     "paper_label": "In-person theory test P1",
+     "problem_orig": "(2 pontos)\nCorpos do Sistema Solar se distinguem de outros astros de várias formas. Em geral, não têm fontes internas de energia, e só são detectáveis por conta da radiação solar que eles refletem ou re-emitem termicamente. Uma consequência deste fato é que a energia proveniente do Sol é também responsável em grande parte pelas temperaturas destes corpos. Para corpos sem atmosfera e sem fontes internas de calor a maior temperatura possível é obtida supondo-se o equilíbrio radiativo entre a superfície do corpo e a radiação solar incidente. Se supusermos que não há condução de calor para o interior do corpo, temos:\n\n$$\\epsilon\\sigma T_{SS}^4 = \\frac{S_\\odot}{R^2}(1 - A)$$\n\nNesta equação:\n\n$T_{SS}$: temperatura do ponto sub-solar (ponto na superfície do corpo que seria interceptado por uma linha imaginária ligando o centro do corpo ao centro do Sol);\n$\\sigma$: constante de Stefan-Boltzmann;\n$\\epsilon$: emissividade, que é a fração da radiação térmica que é de fato emitida pelo corpo e depende - de maneira fraca - da sua composição. Para um corpo emissor ideal, chamado \"corpo negro\", teríamos $\\epsilon = 1$; valores de $\\epsilon \\approx 0,9$ em geral são uma boa aproximação para corpos do Sistema Solar;\n$S_\\odot$: constante solar, que é a quantidade total de energia emitida por toda a superfície do Sol em um segundo;\n$R$: a distância entre o corpo e o Sol; e\n$A$: o albedo hemisférico do corpo, que mede a fração da energia incidente que é refletida pelo corpo e depende de sua composição.\n\nCom isto, a equação estabelece que a quantidade de energia térmica emitida em um segundo por unidade de área do corpo ($\\epsilon\\sigma T_{SS}^4$) em um dado ponto de sua superfície tem que ser igual à quantidade de energia por unidade de área que incide sobre este ponto ($\\frac{S_\\odot}{R^2}$) e é por ele absorvida ($1 - A$). Logo, a equação acima, na prática, considera que há conservação de energia.\n\nA partir da temperatura, o fluxo térmico total de um corpo pode ser escrito como\n\n$$\\frac{\\pi\\mathcal{R}_{eff}^2}{2D^2}(\\epsilon\\sigma T_{SS}^4)$$\n\nonde $D$ é a distância do corpo ao observador e $\\mathcal{R}_{eff}$ é o raio efetivo do corpo.\n\nDefinindo uma constante $C = \\frac{S_\\odot}{\\sigma} = 2,411 \\times 10^{10}$ K$^4$ (U.A.)$^2$ (onde K é temperatura em Kelvin e a U.A. é a unidade astronômica, que corresponde à distância média da Terra ao Sol), considerando uma emissividade constante $\\epsilon = 0,9$ e considerando a tabela com as distâncias médias ao Sol e albedos hemisféricos de diversos corpos do Sistema Solar:\n\n$$\\begin{array}{|l|c|c|c|c|} \\hline \\text{Corpo} & R\\text{ (UA)} & A & T_{SS}\\text{ (K)} & T_{SS}\\text{ (K) }(A = 0,18) \\\\ \\hline \\text{Mercúrio} & 0,4 & 0,07 & & \\\\ \\text{Lua (sat. da Terra)} & 1,0 & 0,11 & & \\\\ \\text{Phobos (sat. Marte)} & 1,5 & 0,02 & & \\\\ \\text{Vesta} & 2,2 & 0,18 & & \\\\ \\text{Europa (sat. Júpiter)} & 5,2 & 0,96 & & \\\\ \\text{Enceladus (sat. Saturno)} & 9,5 & 0,99 & & \\\\ \\hline \\end{array}$$\n\na) Calcule as temperatura sub-solar, $T_{SS}$ (K), para os objetos da Tabela e complete a tabela. Calcule também as temperaturas que estes objetos teriam se todos tivessem o albedo hemisférico de Vesta $T_{SS}$ (K) (A = 0,18) e complete a tabela também.\nConstrua um gráfico com os valores de $T_{SS}$ (K) (A = 0,18) em função da distância heliocêntrica, em Unidades Astronômicas R (UA). Utilize a folha de papel milimetrado que lhe foi fornecida. Use a folha de papel milimetrado na posição retrato (em pé); coloque os respectivos nomes nos eixos horizontal e vertical; faça com que os dois eixos comecem em 0; calculem as escalas horizontal e vertical de tal forma que utilizem metade ou mais da altura e da largura do papel e escreva no gráfico quais os valores das escala usadas em cada eixo, por exemplo: x cm do eixo horizontal corresponde a x′ UA e y cm do eixo vertical corresponde a y′ Kelvin. Por fim, trace a curva média passando pelos pontos assinalados no gráfico.\n\nb) Considerando que no vácuo o gelo de água sublima (passa do estado sólido para o estado gasoso) a uma temperatura de 150 K e que o albedo hemisférico de gelo de água é A = 0,9, a partir de qual distância ao Sol é possível encontrar gelo de água na superfície de um corpo sem atmosfera?",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "problem": "(2 points)\n\nRecently, researchers of the interferometric observatory LIGO (Laser Interferometer Gravitational-Wave Observatory) announced the first direct detection of gravitational waves, which had been predicted by the General Theory of Relativity of Albert Einstein. According to this theory, an asymmetry of mass generates a gravitational wave that propagates through space at the speed of light.\n\nThe measurement of gravitational waves gives direct information about the sources that emit them, opening a new \"window\" for the study of the universe and thus making it possible to observe astrophysical events that do not radiate electromagnetically. The astrophysical sources of gravitational waves can be divided into three main categories: (1) binary systems of objects, (2) mergers of compact objects, (3) explosions of objects at the end of their evolution.\n\nThe (dimensionless) amplitude of gravitational waves is given by:\n\n$$h \\sim \\frac{G^2}{c^4}\\frac{\\mu}{r}\\frac{M}{R}$$\n\nwhere $G$ is the Universal Gravitational Constant, $c$ is the speed of light, $M$ is the sum ($m_1 + m_2$) of the masses of the astrophysical objects involved, $R$ is the characteristic size of the source, $r$ is the distance from the source to the observer and $\\mu$ is the reduced mass of the system, given by $\\mu = \\frac{m_1m_2}{M}$.\n\na) Calculate the order of magnitude of the amplitude of the gravitational waves for the sources described below:\n\n**Source A**: A binary system of two neutron stars in a circular orbit of diameter $R = 100$ km, with equal masses $m_1 = m_2 = 1.4M_\\odot$, located in the Virgo cluster ($r \\sim 15$ Mpc);\n\n**Source B**: A binary system of two initial supermassive black holes, $m_1 = 10^3M_\\odot$ and $m_2 = 10^5M_\\odot$, in a circular orbit of diameter $R = 10^9$ m, located in the Virgo cluster ($r \\sim 15$ Mpc);\n\n**Source C**: A binary system of two white dwarfs of mass $m_1 = m_2 = 1.4M_\\odot$, in a circular orbit of diameter $R = 10000$ km, located near the centre of our galaxy ($r \\sim 10$ kpc).\n\nb) Calculate the order of magnitude of the frequency of the gravitational waves generated by the sources described in item a, considering the following:\n• The frequency of a gravitational wave can be estimated to a good approximation by Newtonian physics and will be twice the natural frequency, $f = 2f_0$, where the factor of two is due to the asymmetry of mass appearing alternately on the two sides of the rotation axis.\n• According to Newtonian physics, a body of mass $M$ and radius $R$ rotating with angular velocity $w_0$ around its centre of mass has a natural rotation frequency\n\n$$f_0 = \\frac{w_0}{4\\pi} = \\frac{1}{4\\pi}\\sqrt{\\frac{GM}{R^3}}$$\n\n• $M$ is the total mass of the binary system ($M = m_1 + m_2$), as in the previous item.\n• $R$ is the characteristic size of the source, as in the previous item.\n\nc) In the figure below, the dotted lines show the sensitivity curves of two interferometric observatories: the Laser Interferometer Space Antenna (LISA) and the Laser Interferometer Gravitational-Wave Observatory (LIGO), in terms of amplitude and frequency (Frequência). In the graph, **any point with an amplitude greater than the one defined by the frequency intervals will be detected by one or the other interferometer**. Mark on the graph the points **A, B, C**, according to the amplitudes and frequencies calculated for these sources.\n\nd) State which sources of gravitational waves (**A**, **B** and **C**) can be picked up by each interferometer (LISA and LIGO).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q5-1.png",
+     "paper_label": "In-person theory test P1",
+     "problem_orig": "(2 pontos)\nRecentemente, pesquisadores do observatório interferométrico Laser Interferometer Gravitational-Wave Observatory (LIGO, na sigla em inglês) anunciaram a primeira detecção direta de ondas gravitacionais, as quais haviam sido previstas pela Teoria da Relatividade Geral, postulada por Albert Einstein. De acordo com esta teoria, uma assimetria de massa gera uma onda gravitacional que se propaga à velocidade da luz pelo espaço.\n\nA medição de ondas gravitacionais fornece informações diretas sobre as fontes responsáveis pela emissão das mesmas, abrindo uma nova \"janela\" de estudo do universo, e assim, possibilitando a observação de eventos astrofísicos que não irradiam eletromagneticamente. As fontes astrofísicas de ondas gravitacionais podem ser divididas em três principais categorias: (1) sistemas binários de objetos, (2) fusão de objetos compactos, (3) explosão de objetos no final de sua fase evolutiva.\n\nA amplitude (adimensional) de ondas gravitacionais é dada por:\n\n$$h \\sim \\frac{G^2}{c^4}\\frac{\\mu}{r}\\frac{M}{R}$$\n\nOnde, $G$ é a Constante Gravitacional Universal, $c$ é a velocidade da luz, $M$ é a soma ($m_1 + m_2$) das massas dos objetos astrofísicos envolvidos, $R$ é o tamanho característico da fonte, $r$ é a distância da fonte até o observador e $\\mu$ é massa reduzida do sistema, dada por $\\mu = \\frac{m_1m_2}{M}$.\n\na) Calcule a ordem de grandeza da amplitude de ondas gravitacionais para as fontes descritas abaixo:\n\n**Fonte A**: Um sistema binário constituído por duas estrelas de nêutrons, em órbita circular de diâmetro R = 100 km, com massas iguais $m_1 = m_2 = 1,4M_\\odot$, localizado no aglomerado de Virgo (r ~15 Mpc);\n\n**Fonte B**: Sistema binário constituído de dois buracos negros iniciais supermassivos, $m_1 = 10^3M_\\odot$ e $m_2 = 10^5M_\\odot$, em órbita circular de diâmetro R = $10^9$ m, localizado no aglomerado de Virgo (r ~15 Mpc);\n\n**Fonte C**: Sistema binário constituído por duas anãs brancas de massa $m_1 = m_2 = 1,4M_\\odot$, em órbita circular de diâmetro R = 10000 km, localizadas próximo ao centro de nossa galáxia (r ~10 kpc).\n\nb) Calcule a ordem de grandeza da frequência das ondas gravitacionais geradas pelas fontes descritas no item a, considerando o seguinte:\n• A frequência produzida por uma onda gravitacional pode ser estimada com boa aproximação pela física newtoniana e será duas vezes a frequência natural: $f = 2f_0$, onde o fator dois é devido a assimetria de massa aparecer alternadamente em dois lados do eixo de rotação.\n• Segundo a física newtoniana, um corpo de massa M e raio R, em rotação com velocidade angular $w_0$ em torno do seu centro de massa, possui uma frequência natural de rotação\n\n$$f_0 = \\frac{w_0}{4\\pi} = \\frac{1}{4\\pi}\\sqrt{\\frac{GM}{R^3}}$$\n\n• M é a massa total do Sistema Binário ($M = m_1 + m_2$), como no item anterior.\n• R é o tamanho característico da fonte, como no item anterior.\n\nc) Na figura abaixo, as linhas pontilhadas mostram as curvas de sensibilidades das medidas de dois observatórios interferométricos: o Laser Interferometer Space Antenna (LISA) e Laser Interferometer Gravitational-Wave Observatory (LIGO), em termos de amplitude e frequência. No gráfico, **qualquer ponto que tiver uma amplititude maior do que o definido pelos intervalos de frequências será detectado por um ou outro interferômetro**. Marque no gráfico abaixo os pontos **A, B, C**, de acordo com as amplitudes e frequências calculadas para estas fontes.\n\nd) Indique quais fontes geradoras de ondas gravitacionais (**A**, **B** e **C**) podem ser captadas por cada interferômetro (LISA e LIGO).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2016-d4-q5-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "(0.4 point) Gamma Crucis, also known as Gacrux, is the third brightest star of the constellation of the Southern Cross and the 24th brightest of the night sky, with an apparent magnitude m = +1.63.\n\nMark the alternative that gives: how many times less bright it would become if it were four times farther away, and what its apparent magnitude would then be.\n\na) 4 and +3.14\nb) 16 and +4.64\nc) 16 and −1.38\nd) 4 and +0.12\ne) 8 and +3.89",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,4 ponto) Gamma Crucis, também conhecida como Gacrux, é a terceira estrela mais brilhante da constelação do Cruzeiro do Sul e a 24ª mais brilhante do céu noturno, com uma magnitude aparente m = +1,63.\nAssinale a alternativa que apresenta os valores de: quantas vezes menos brilhante ela ficaria se estivesse quatro vezes mais distante e qual seria, então, a sua magnitude aparente.\na) 4 e +3,14\nb) 16 e +4,64\nc) 16 e -1,38\nd) 4 e +0,12\ne) 8 e +3,89",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "(0.8 point) The asteroid 1036 Ganymed was discovered by the German astronomer Walter Baade on 23 October 1924. With a diameter of 32 kilometres, it is the largest asteroid of the Amor group (any of the asteroids with an orbit between Mars and the Earth).\n\nIt has an elliptical orbit whose aphelion is at 4.08 Astronomical Units (AU) from the Sun and whose perihelion is at 1.24 AU.\n\n**a)** Mark the alternative that gives the semi-major axis and the eccentricity of the orbit of 1036 Ganymed.\n\na) 5.32 AU and 0.77\nb) 2.66 AU and 0.35\nc) 2.84 AU and 0.44\nd) 2.66 AU and 0.53\ne) 5.32 AU and 0.23\n\n**b)** Mark the alternative that gives the sidereal period and the synodic period, relative to the Earth, of 1036 Ganymed.\n\na) 12.27 years and 1.08 years\nb) 3.04 years and 1.49 years\nc) 1.91 years and 2.10 years\nd) 4.79 years and 1.26 years\ne) 4.34 years and 1.30 years",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,8 ponto) O asteroide 1036 Ganymed foi descoberto pelo astrônomo alemão Walter Baade em 23 de outubro de 1924. Com 32 quilômetros de diâmetro, este é o maior asteroide do grupo Amor (qualquer um dos asteroides que têm uma órbita entre Marte e a Terra).\nEle possui uma órbita elíptica cujo afélio está a 4,08 Unidades Astronômicas do Sol (U.A.), e o periélio está a 1,24 U.A.\na) Assinale a alternativa que apresenta os valores do semi-eixo maior e da excentricidade da órbita de 1036 Ganymed.\na) 5,32 U.A. e 0,77\nb) 2,66 U.A. e 0,35\nc) 2,84 U.A. e 0,44\nd) 2,66 U.A. e 0,53\ne) 5,32 U.A. e 0,23\nb) Assinale a alternativa que apresenta os valores do período sideral e do período sinódico, em relação à Terra, de 1036 Ganymed.\na) 12,27 anos e 1,08 ano\nb) 3,04 anos e 1,49 ano\nc) 1,91 ano e 2,10 anos\nd) 4,79 anos e 1,26 ano\ne) 4,34 anos e 1,30 ano",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "(0.4 point) As it crossed the local meridian at midnight, the Sun was observed at an altitude of $+4^\\circ11'$.\n\nDetermine the latitude of the place of observation, knowing that the declination of the Sun on that day was $+22^\\circ08'$.",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,4 ponto) Ao cruzar o meridiano local à meia-noite, o Sol foi observado a uma altura de $+4^\\circ11'$.\nDetermine a latitude do local de observação sabendo que a declinação do Sol neste dia era $+22^\\circ08'$.",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "(0.4 point) Sirius (α CMa) has a heliocentric parallax of ~380 *mas* (milliarcseconds).\n\nMark the alternative that gives the value of the parallax of Sirius when it is observed by a telescope in a future colony on Mars.\n\na) 0.38″\nb) 0.57″\nc) 0.25″\nd) 0.85″\ne) 0.46″",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,4 ponto) Sirius (α CMa) tem uma paralaxe heliocêntrica de ~380 mas (milissegundos de arco).\nAssinale a alternativa que apresenta o valor da paralaxe de Sirius quando ela for observada por um telescópio numa futura colônia em Marte.\na) 0,38''\nb) 0,57''\nc) 0,25''\nd) 0,85''\ne) 0,46''",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "(1.6 points) The lifetime of a star is the ratio between the energy it has available and the rate at which it spends this energy, that is, its luminosity. The longest phase of the life of a star is when it is on the Main Sequence, generating energy by thermonuclear fusion. In the case of the Sun the main reaction transforms 4 protons into 1 helium nucleus, 2 positrons and 2 neutrinos, with a small negative difference in mass, which is transformed into energy according to Einstein's equation, $E = mc^2$, releasing $4.28 \\times 10^{-12}$ J.\n\nAssume that 0.7% of the mass that enters the thermonuclear reaction is transformed into energy and that only 10% of the mass of the star contributes to the generation of energy in this phase.\n\na) Calculate the main-sequence lifetime of the Sun.\n\nb) Calculate the ratio of the main-sequence lifetimes of the Sun and Spica (α Vir), knowing that this blue giant has 11 times more mass than the Sun, a radius 7.6 times larger, and is about 13000 times more luminous than the Sun.\n\nc) With these data, estimate the effective temperature of Spica.\n\nd) Use the luminosity of the Sun to estimate the number of neutrinos that cross each cm$^2$ of the room where you are every second. Assume that your distance from the Sun is 1 AU and that 35% of the neutrinos are transformed into other particles as they cross this space.",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(1,6 ponto) O tempo de vida de uma estrela é a razão entre a energia que ela tem disponível e a taxa com que ela gasta essa energia, ou seja, sua luminosidade. A fase mais longa da vida de uma estrela é quando ela está na Sequência Principal, gerando energia através de fusão termonuclear. No caso do Sol a principal reação transforma 4 prótons em 1 núcleo de Hélio, 2 pósitrons e 2 neutrinos, com uma pequena diferença negativa de massa, que se transforma em energia pela equação de Einstein: E = mc$^{2}$, liberando 4,28x10$^{-12}$ J.\nSuponha que 0,7% da massa que entra na reação termonuclear é transformada em energia e que apenas 10% da massa da estrela contribui para a geração de energia nesta fase.\na) Calcule o tempo de vida do Sol na sequência principal.\nb) Calcule a razão dos tempos de vida do Sol e Spica (α Vir) na sequência principal, sabendo que esta gigante azul tem 11 vezes mais massa do que o Sol, seu raio é 7,6 vezes maior e é cerca de 13000 vezes mais luminosa do que o Sol.\nc) Com estes dados, estime a temperatura efetiva de Spica.\nd) Utilize a luminosidade do Sol para estimar o número de neutrinos que atravessam cada cm$^{2}$ da sala onde você está a cada segundo. Suponha que sua distância ao Sol seja de 1 U.A. e que 35% dos neutrinos são transformados em outras partículas ao atravessarem este espaço.",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "(0.4 point) On 14 March 2016, at 21h, Jupiter and Regulus will have, respectively, the following equatorial coordinates:\nJupiter ($\\alpha = 11^{\\mathrm h}16^{\\mathrm m}09^{\\mathrm s}$, $\\delta = +6^\\circ19'09''$) and Regulus ($\\alpha = 10^{\\mathrm h}09^{\\mathrm m}14^{\\mathrm s}$, $\\delta = +11^\\circ53'16''$).\n\nCalculate the angular separation between them.",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,4 ponto) No dia 14 de março de 2016, às 21h, Júpiter e Regulus terão, respectivamente, as seguintes coordenadas equatoriais:\nJúpiter (α = 11$^{h}$ 16$^{m}$ 09$^{s}$, δ = +6º 19’ 09’’) e Regulus (α = 10$^{h}$ 09$^{m}$ 14$^{s}$, δ = +11º 53’ 16’’).\nCalcule a separação angular entre eles.",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "(1.2 points) Inside a material medium, the mean free path of a photon ($d_{photon}$) is given by:\n\n$$d_{photon} = \\frac{1}{\\kappa\\rho}$$\n\nwhere $\\kappa$ and $\\rho$ are, respectively, the mass absorption coefficient of the photon and the density of the medium.\n\na) Knowing that the mass absorption coefficient of the photon inside the Sun is $\\kappa = 10$ m$^2$ kg$^{-1}$, make an estimate of the mean free path of the photon inside the Sun.\n\nb) It can be shown that the total path $s$ travelled by a photon inside the Sun is given by:\n\n$$s_{photon} = \\frac{(\\text{Radius}_\\odot)^2}{d_{photon}}$$\n\nWith this information, calculate how long it takes for a photon generated at the centre of the Sun to reach its surface.\n\nc) How long would a neutrino take to cover the path of the previous item?",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(1,2 ponto) Dentro de um meio material, o livre caminho médio de um fóton ($d_{fóton}$) é dado por:\n\n$$d_{fóton} = \\frac{1}{\\kappa\\rho}$$\n\nonde κ e ρ são, respectivamente, o coeficiente de absorção de massa do fóton e a densidade do meio.\n\na) Sabendo que o coeficiente de absorção de massa do fóton no interior do Sol é κ = 10 m$^2$ kg$^{-1}$, faça uma estimativa do livre caminho médio do fóton dentro do Sol.\n\nb) É possível demonstrar que o caminho total *s* percorrido por um fóton dentro do Sol é dado por:\n\n$$s_{fóton} = \\frac{(\\text{Raio}_\\odot)^2}{d_{fóton}}$$\n\nCom esta informação, calcule quanto tempo leva para um fóton gerado no centro do Sol atingir sua superfície.\n\nc) Em quanto tempo um neutrino faria o percurso do item anterior?",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "(1.2 points) Barnard's star has a radial velocity $v_r$ of −108 km/s, a proper motion (µ) of 10.34″/year and a parallax of 0.546″.\n\na) What is the tangential velocity $v_T$ of Barnard's star?\n\nb) What is the space velocity $v$ of Barnard's star?\n\nc) What is the angle $\\theta$ that the velocity vector makes with the line of sight?",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(1,2 ponto) A estrela de Barnard tem uma velocidade radial v$_{r}$ de -108 km/s, movimento próprio (µ) de 10,34''/ano e paralaxe de 0,546''.\na) Qual é a velocidade tangencial v$_{T}$ da estrela de Barnard?\nb) Qual é a velocidade v espacial da estrela de Barnard?\nc) Qual o ângulo θ que o vetor velocidade faz com a linha de visada?",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "(0.4 point) Imagine that a sundial has been installed here at the Hotel Fazenda Ribeirão whose dial shows the true solar time with a precision of 1 min.\n\nMark the alternative that gives the correction that would be applied to the time shown on the dial for 11 March 2016, knowing that according to the Equation of Time, for that day, the Sun was \"slow\" by about 10 min with respect to the Official Brazilian Time.\n\nGiven: this sundial has the following coordinates: Latitude = −22° 24′ 40″ and Longitude = −43° 46′ 15″.\n\na) −10 min\nb) −5 min\nc) +5 min\nd) +10 min\ne) none",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,4 ponto) Imagine que aqui no Hotel Fazenda Ribeirão foi instalado um Relógio de Sol cujo mostrador indica a hora solar verdadeira com a precisão de 1 min.\nAssinale a alternativa que apresenta o valor da correção que seria aplicada à hora indicada no mostrador para o dia 11 de março de 2016, sabendo que pela Equação do Tempo, para este dia, o Sol estava “atrasado” cerca de 10 min em relação à Hora Oficial Brasileira.\nDado: Este Relógio tem as seguintes coordenadas: Latitude = -22º 24’ 40’’ e Longitude = -43º 46’ 15’’.\na) - 10 min\nb) - 5 min\nc) +5 min\nd) +10 min\ne) nenhuma",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "problem": "(0.8 point) The observed redshift of the Quasi-Stellar Object (QSO) LBQS 0042-2550 is z = 0.13.\n\na) Estimate its distance, in parsecs, and how many years its light took to reach us. Use $H_0 = 67.80$ km s$^{-1}$ Mpc$^{-1}$.\nNote: The usual redshift relation is $z = v/c$ (where $v$ is the relative velocity of the object and $c$ is the speed of light), but for $z > 0.1$ we have to use the relation with the relativistic correction $z = \\sqrt{\\frac{c+v}{c-v}} - 1$\n\nb) Determine the value of the wavelength shift observed for this object for the hydrogen emission line H$_\\beta$ (whose value measured in the laboratory is λ = 486.2 nm).",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,8 ponto) O desvio para o vermelho (redshift) observado do Objeto Quasi-Estelar (QSO) LBQS 0042-2550 é z = 0,13.\na) Estime sua distância, em parsecs, e quantos anos sua luz demorou para chegar até nós. Utilize H$_{0}$= 67,80 km s$^{-1}$ Mpc$^{-1}$\nObs: A relação usual de redshift é z = v/c (onde v é a velocidade relativa do objeto e c é a velocidade da luz), porém para z > 0,1 temos que usar a relação com correção relativística $z = \\sqrt{\\frac{c+v}{c-v}} - 1$\nb) Determine o valor do deslocamento do comprimento de onda observado para este objeto para a linha de emissão do Hidrogênio H$_{β}$ (cujo valor medido em laboratório é λ = 486,2 nm).",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 11,
+     "problem": "(1.2 points) We have a Cassegrain reflector 60 cm in diameter, with ratio F/D = 12.5, placed in an orbit outside the Earth's atmosphere. We select a (square) area of 2 mm × 2 mm of a CCD placed in the focal plane of the telescope; the pixels of the CCD are 10 µm on a side. Take 0.55 µm as the wavelength of the light.\n\na) Calculate the equivalent focal length of the telescope, in metres.\n\nb) Calculate what area of the sky, in square arcseconds, will be covered by the physical (geometric) area of 2 mm × 2 mm of the CCD in the focal plane of the telescope.\n\nc) If the visual photometric magnitude of 1 square arcsecond of sky is +20, what will be the corresponding magnitude recorded by the area of 2 mm × 2 mm on the CCD?",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(1,2 ponto) Dispomos de um refletor cassegrain de 60 cm de diâmetro, de razão F/D=12,5, que está colocado em uma órbita fora da atmosfera terrestre. Selecionamos uma área de 2 mm x 2 mm (quadrada) de um CCD colocado no plano focal do telescópio; os pixels do CCD têm 10 µm de lado. Admita no cálculo 0,55 µm como o comprimento de onda da luz.\na) Calcule a distância focal equivalente do telescópio, em metros.\nb) Calcule que área do céu em segundos quadrados de grau será abrangida pela área física (geométrica) de 2 mm x 2 mm do CCD no plano focal do telescópio.\nc) Sendo +20 a magnitude fotométrica no visual de 1\" quadrado de céu, qual será a magnitude correspondente registrada pela área de 2 mm x 2 mm no CCD?",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 12,
+     "problem": "(0.8 point) The Very Large Telescope Interferometer (VLTI) is one of the largest optical interferometers in the world. It is composed of four telescopes 1.8 metres in diameter, which can operate together with four other, larger telescopes, each 8.2 metres in diameter. In their widest configuration, the telescopes of the VLTI form a baseline of 130 metres. The VLTI is optimised for work in the infrared region. The maximum angular resolution is obtained working in the *J* band at λ = 1.25 µm.\n\na) Calculate the maximum angular resolution, in milliarcseconds, obtained with the VLTI in this configuration.\n\nb) Betelgeuse (α Ori) is a pulsating red supergiant whose radius varies between 950 and 1200 $R_\\odot$. The parallax of Betelgeuse measured with the Hipparcos satellite is 5.07 ± 1.10 *mas* (milliarcseconds). Determine whether the VLTI has sufficient angular resolution to resolve the diameter of Betelgeuse.",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,8 ponto) O Interferômetro do Very Large Telescope (VLTI) é um dos maiores interferômetros ópticos do mundo. É composto de quatro telescópios de 1,8 metros de diâmetro, que podem operar em conjunto com outros quatro telescópios maiores de 8,2 metros de diâmetro cada. Em sua configuração mais ampla, os telescópios que compõem o VLTI formam uma linha de base de 130 metros. O VLTI é otimizado para trabalhar na região do infravermelho. A resolução angular máxima é obtida trabalhando na banda J em λ=1,25 µm.\na) Calcule a resolução angular máxima, em milissegundos de arco, obtida com o VLTI nessa configuração.\nb) Betelgeuse (α Ori) é uma supergigante vermelha pulsante, cujo raio varia entre 950 e 1200 $R_\\odot$. A paralaxe de Betelgeuse medida com o satélite Hipparcos é de 5,07 ± 1,10 mas (milissegundos de arco). Determine se o VLTI possui resolução angular suficiente para resolver o diâmetro de Betelgeuse.",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 5,
+     "number": 13,
+     "problem": "(0.4 point) The New Horizons probe revealed important characteristics of the atmosphere of Pluto. We know that on the surface of the dwarf planet the temperature varies from 40 K to 60 K, with a pressure of approximately 10 µbar. The main atmospheric component is nitrogen gas (N$_2$), with traces of methane and carbon monoxide.\n\nThe presence of methane causes a greenhouse effect, producing higher temperatures in the upper layers of Pluto's atmosphere. At an altitude of 30 km the temperature reaches 110 K.\n\nThe glycolaldehyde molecule (C$_2$H$_4$O$_2$) is of special astrobiological interest; it is the simplest known sugar molecule. In 2012 radio astronomers detected glycolaldehyde around the young star IRAS 16293-2422.\n\nDetermine whether Pluto is able to retain glycolaldehyde molecules in its atmosphere, by calculating their mean molecular speed and comparing it with the escape velocity of the dwarf planet.\nData: in atomic mass units, C = 12 u, H ≈ 1 u and O ≈ 16 u.",
+     "paper_label": "In-person theory test P2",
+     "problem_orig": "(0,4 ponto) A sonda New Horizons revelou características importantes da atmosfera de Plutão. Sabemos que na superfície do planeta-anão a temperatura varia de 40 K a 60 K, com uma pressão aproximada de 10 µbar. O principal componente atmosférico é o gás Nitrogênio (N$_{2}$), com traços de Metano e Monóxido de Carbono.\nA presença de Metano causa efeito estufa, provocando temperaturas maiores nas camadas mais altas da atmosfera plutoniana. A 30 km de altitude, a temperatura atinge 110 K.\nA molécula de Glicoaldeído (C$_{2}$H$_{4}$O$_{2}$) é de especial interesse astrobiológico; trata-se da molécula de açúcar mais simples conhecida. Em 2012, radioastrônomos detectaram a presença de Glicoaldeído em torno da estrela jovem IRAS 16293-2422.\nDetermine se Plutão é capaz de reter as moléculas de Glicoaldeído em sua atmosfera, calculando sua velocidade molecular média e comparando com a velocidade de escape do planeta-anão. Dados: Em unidades de massa atômica, C = 12 u.m.a., H ≈ 1 u.m.a. e O ≈ 16 u.m.a.",
+     "orig_lang": "pt"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Take the obliquity of the ecliptic as $e = 23.5^\\circ$ and the latitude of São Paulo as 23.5° S. On which day of the year does the Sun pass through the nadir of São Paulo?\n\n(A) On the day of the March equinox\n(B) On the day of the December solstice\n(C) On the day of the June solstice\n(D) On the day of the September equinox",
+     "paper_label": "Online round 1",
+     "problem_orig": "Considere que a Obliquidade da Eclíptica seja e = 23,5º e que a latitude de São Paulo seja 23,5ºS. Em qual dia do ano o Sol passa pelo nadir de São Paulo?\n\n(A) No dia do Equinócio de março\n(B) No dia do Solstício de dezembro\n(C) No dia do Solstício de junho\n(D) No dia do Equinócio de setembro",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Take the obliquity of the ecliptic as $e = 23.5^\\circ$. What are the equatorial coordinates of the Sun at the March equinox and at the December solstice, respectively?\n\n(A) α = 12h, δ = 0° and α = 18h, δ = +23.5°\n(B) α = 0h, δ = 0° and α = 18h, δ = −23.5°\n(C) α = 0h, δ = +23.5° and α = 6h, δ = 0°\n(D) α = 6h, δ = 0° and α = 12h, δ = −23.5°",
+     "paper_label": "Online round 1",
+     "problem_orig": "Considere que a Obliquidade da Eclíptica seja e = 23,5º. Quais as coordenadas equatoriais do Sol no Equinócio de março e no Solstício de dezembro, respectivamente?\n\n(A) α = 12h, δ = 0º e α = 18h, δ = +23,5º\n(B) α = 0h, δ = 0º e α = 18h, δ = -23,5º\n(C) α = 0h, δ = +23,5º e α = 6h, δ = 0º\n(D) α = 6h, δ = 0º e α = 12h, δ = -23,5º",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The spectral line Hα has, in the laboratory, the wavelength $\\lambda_0 = 656.3$ nm. In the spectrum of a star this line is observed with a wavelength of $\\lambda = 655.0$ nm. Determine the radial velocity $V_r$ of this star, stating whether it is approaching or receding from the Solar System. Take the speed of light as c = 300 000 km/s.\n\n(A) $V_r \\approx +595.4$ km/s (approaching)\n(B) $V_r \\approx +595.4$ km/s (receding)\n(C) $V_r \\approx -594.2$ km/s (approaching)\n(D) $V_r \\approx -594.2$ km/s (receding)",
+     "paper_label": "Online round 1",
+     "problem_orig": "A linha espectral Hα tem, em laboratório, o comprimento de onda λ$_{0}$ = 656,3 nm. No espectro de uma estrela essa linha é observada com o comprimento de onda igual a λ = 655,0 nm. Determine a velocidade radial V$_{r}$ dessa estrela indicando se ela está se aproximando ou se afastando do Sistema Solar. Considere a velocidade da luz c = 300.000 km/s.\n\n(A) $V_r \\approx +595,4$ km/s (aproximando-se)\n(B) $V_r \\approx +595,4$ km/s (afastando-se)\n(C) $V_r \\approx -594,2$ km/s (aproximando-se)\n(D) $V_r \\approx -594,2$ km/s (afastando-se)",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "An astronomer measures the parallax of 3 stars A, B and C, obtaining the following values: A = 0.36″, B = 0.42″ and C = 0.2″.\n\nThe astronomer then makes three statements:\n\nI - Star A is the most distant, because it has the smallest parallax.\nII - Star C is about 5 parsecs from planet Earth.\nIII - Star B is closer to the Earth than star C.\n\nWhat is stated is correct only in:\n\n(A) I\n(B) I and II\n(C) II and III\n(D) III",
+     "paper_label": "Online round 1",
+     "problem_orig": "Um astrônomo mede a paralaxe de 3 estrelas A , B e C obtendo os seguintes valores: A = 0,36'', B = 0,42'' e C = 0,2''\nEm seguida, faz três afirmações:\nI - As estrela A é a mais distante, pois apresenta a menor paralaxe.\nII - A estrela C está a cerca de 5 parsecs do planeta Terra.\nIII - A estrela B está mais perto da Terra que a estrela C.\nÉ correto o que se afirma apenas em:\n\n(A) I\n(B) I e II\n(C) II e III\n(D) III",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Consider two bodies **A** and **B** of masses $m_A$ and $m_B$, where $m_A = 2m_B$, in circular orbits around a star **E**. It is known that, with respect to star E, the orbital period of **A** is two times shorter than that of **B**.\n\nMark the alternative that shows the value of the ratio between the gravitational force between the star **E** and the body **A** ($F_{GA}$) and the gravitational force between the star **E** and the body **B** ($F_{GB}$).\n\n(A) $4\\sqrt[3]{2}$\n(B) $\\sqrt[3]{2}$\n(C) $\\dfrac{1}{\\sqrt[3]{2}}$\n(D) $\\dfrac{1}{4\\sqrt[3]{2}}$",
+     "paper_label": "Online round 1",
+     "problem_orig": "Considere dois astros **A** e **B** de massas $m_A$ e $m_B$, onde $m_A = 2m_B$, em órbitas circulares em torno de uma estrela **E**. Sabe-se que, em relação à estrela E, o período orbital de **A** é duas vezes menor que de **B**.\nAssinale a alternativa que mostra o valor da razão entre a força gravitacional entre a estrela **E** e o astro **A** ($F_{GA}$) e a força gravitacional entre a estrela **E** e o astro **B** ($F_{GB}$).\n\n(A) $4\\sqrt[3]{2}$\n(B) $\\sqrt[3]{2}$\n(C) $\\dfrac{1}{\\sqrt[3]{2}}$\n(D) $\\dfrac{1}{4\\sqrt[3]{2}}$",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "At its closest approach to the Sun, the magnitude of the gravitational potential energy of a comet is smaller than the magnitude of its kinetic energy. We can state that the orbit of this comet around the Sun is:\n\n(A) Elliptical, because the mechanical energy is greater than zero.\n(B) Elliptical, because the mechanical energy is less than zero.\n(C) Parabolic, because the mechanical energy is always equal to zero.\n(D) Hyperbolic, because the mechanical energy is greater than zero.",
+     "paper_label": "Online round 1",
+     "problem_orig": "Em sua máxima aproximação ao Sol, o módulo da energia potencial gravitacional de um cometa é menor que o módulo da sua energia cinética. Podemos afirmar que a órbita deste cometa em torno do Sol é:\n\n(A) Elíptica, pois a energia mecânica é maior que zero.\n(B) Elíptica, pois a energia mecânica é menor que zero.\n(C) Parabólica, pois a energia mecânica é sempre igual a zero.\n(D) Hiperbólica, pois a energia mecânica é maior que zero.",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "The figure below shows a celestial body observed in the Northern Hemisphere. The coordinate **x**, highlighted by the red line and measured from the celestial equator (equador celeste), is called: (pólo celeste Norte = north celestial pole)\n\n(A) right ascension.\n(B) azimuth.\n(C) declination.\n(D) hour angle.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q7-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "A figura abaixo mostra um astro observado no Hemisfério Norte. A coordenada x, destacada na linha vermelha, medida a partir do Equador Celeste é chamada de:\n\n(A) ascensão reta.\n(B) azimute.\n(C) declinação.\n(D) ângulo horário.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q7-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Which of these points defines the origin of right ascension in the equatorial coordinate system?\n\n(A) Nadir\n(B) South Celestial Pole\n(C) Galactic centre\n(D) Vernal Point",
+     "paper_label": "Online round 1",
+     "problem_orig": "Qual destes pontos define a origem da Ascenção Reta no sistema de coordenadas equatorial?\n\n(A) Nadir\n(B) Pólo Sul Celeste\n(C) Centro galáctico\n(D) Ponto Vernal",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Compared with a galaxy of magnitude m = 12, a galaxy of magnitude m = 17 is:\n\n(A) 5 times brighter\n(B) 5 times fainter\n(C) 100 times brighter\n(D) 100 times fainter",
+     "paper_label": "Online round 1",
+     "problem_orig": "Comparada a uma galáxia de magnitude m = 12, uma galáxia de magnitude m = 17 é:\n\n(A) 5 vezes mais brilhante\n(B) 5 vezes mais fraca\n(C) 100 vezes mais brilhante\n(D) 100 vezes mais fraca",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "The visible region of the electromagnetic spectrum comprises approximately the following range of wavelengths:\n\n(A) 390 – 700 nanometres\n(B) 3900 – 7000 angstroms\n(C) 0.39 – 0.70 microns\n(D) a, b and c are correct",
+     "paper_label": "Online round 1",
+     "problem_orig": "A região visível do espectro eletromagnético compreende, aproximadamente, a seguinte faixa de comprimentos de onda:\n\n(A) 390 – 700 nanometros\n(B) 3900 – 7000 Angstroms\n(C) 0,39 – 0,70 mícrons\n(D) a, b e c estão corretas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Find the magnification of a Celestron C-8 (focal length = 2 m) when used with a 40 mm eyepiece.\n\n(A) 20×\n(B) 50×\n(C) 80×\n(D) 125×",
+     "paper_label": "Online round 1",
+     "problem_orig": "Encontre a magnificação, ou ampliação, de um Celestron C-8 (distância focal = 2 m) quando usado com uma ocular de 40 mm.\n\n(A) 20 X\n(B) 50 X\n(C) 80 X\n(D) 125 X",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "A young and keen astronomy student went to the countryside to observe the sky and deepen their knowledge.\n\nOn the first night, at about 22h, facing north, the student notices that the Moon is on their left and practically on the horizon. Is the student watching the rising or the setting of the Moon?\n\nThe next day, at the same time, our astronomer goes out again for another night of observation. Facing north again, will this attentive observer see the Moon? Where will the Moon be?\n\nMark the only alternative that contains the correct answers, respectively, to the questions above.\n\n(A) moonrise; will not see the Moon; the Moon will be below the horizon\n(B) moonrise; will see the Moon; in a position above the horizon\n(C) moonset; will see the Moon; on the horizon\n(D) moonset; will see the Moon; in a position above the horizon",
+     "paper_label": "Online round 1",
+     "problem_orig": "Um jovem e interessado estudante de Astronomia foi para o campo observar o firmamento e aprofundar seus conhecimentos.\nNa primeira noite, por volta das 22 horas, estando de frente para o norte ele verifica que a Lua encontra-se à sua esquerda e praticamente no horizonte. Ele está observando o nascer ou ocaso da Lua?\nNo dia seguinte, no mesmo horário, nosso astrônomo sai novamente para mais uma noite de observação. Posicionando-se novamente de frente para o norte, este atento observador verá a Lua? Onde estará a Lua?\nMarque a única alternativa que contem as respostas corretas, respectivamente, às perguntas anteriores.\n\n(A) nascer da Lua; não verá a Lua; a Lua estará abaixo do horizonte\n(B) nascer da Lua; verá a Lua; numa posição acima do horizonte\n(C) ocaso da Lua; verá a Lua; no horizonte\n(D) ocaso da Lua; verá a Lua; numa posição acima do horizonte",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "The main reason why professional optical observatories are built on top of mountains is:\n\n(A) to be far from city lights\n(B) to be above the rain clouds\n(C) the smaller atmospheric turbulence\n(D) to improve chromatic aberration",
+     "paper_label": "Online round 1",
+     "problem_orig": "A principal razão para os observatórios ópticos profissionais serem construídos no alto das montanhas é:\n\n(A) ficar longe das luzes das cidades\n(B) ficar acima das nuvens de chuva\n(C) a menor turbulência atmosférica\n(D) melhorar a aberração cromática",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "In the diagram we see the spectra of objects from a very distant galaxy to a nearby star (from top to bottom: a very distant galaxy, a galaxy at medium distance, a nearby galaxy, a nearby star). The spectral lines:\n\n(A) Remain constant\n(B) Are reduced to half\n(C) Are shifted towards the blue\n(D) Are shifted towards the red\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q14-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "No diagrama vemos os espectros de uma galáxia muito distante até uma estrela próxima. As linhas espectrais:\n\n(A) Se mantêm constantes\n(B) Se reduzem à metade\n(C) Se deslocam para o azul\n(D) Se deslocam para o vermelho\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q14-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Look at the map below and analyse the following statements:\n\nI – This is a map of the sky for an observer in the Southern Hemisphere.\nII – It is not possible to trace the ecliptic on this map.\nIII – The constellation of Lyra appears on this map.\nIV – The Three Marys (Orion's Belt) appear on this map.\n\nOnly the following are correct:\n\n(A) I and II\n(B) I and III\n(C) II and IV\n(D) I, II and IV\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q15-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "Observe o mapa abaixo e analise as afirmações abaixo:\nI – Trata-se de um mapa do céu para um observador no Hemisfério Sul.\nII – Não é possível traçar a eclíptica neste mapa.\nIII – A constelação da Lira aparece neste mapa.\nIV – As Três Marias (Cinturão de Órion) aparecem neste mapa.\nEstão corretas apenas:\n\n(A) I e II\n(B) I e III\n(C) II e IV\n(D) I, II e IV\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q15-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "The images show the main stars of the Southern Cross as we see them today and as they will be seen 20 thousand years from now. This \"change of shape\" of the Southern Cross is due to:\n\n(A) Stellar parallax\n(B) The precession of the equinoxes\n(C) Stellar evolution\n(D) The proper motion of the stars\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q16-1.png",
+     "paper_label": "Online round 1",
+     "problem_orig": "As imagens mostram as principais estrelas do Cruzeiro do Sul como as vemos hoje e como elas serão vistas daqui a 20 mil anos. Esta “mudança de forma” do Cruzeiro do Sul se deve:\n\n(A) À paralaxe estelar\n(B) À precessão dos Equinócios\n(C) À evolução estelar\n(D) Ao movimento próprio das estrelas\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d1-q16-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "On the night of 16 October 2016, at 20h00 (local legal time), which objects cannot be seen in the sky of the city of Curitiba (Latitude = 25° 25′ 47″ S, Longitude = 49° 16′ 19″ W)?\n\n(A) Objects with H < 0h (H = hour angle)\n(B) Objects with δ ≥ +65° (δ = declination)\n(C) Objects with A < 49° (A = azimuth)\n(D) Objects with a zenith angle greater than 55°",
+     "paper_label": "Online round 2",
+     "problem_orig": "Na noite de 16 de outubro de 2016, às 20h00(Hora Legal Local), quais objetos não podem ser vistos no céu da cidade de Curitiba (Latitude = 25° 25’ 47” S, Longitude = 49°16’19” O)?\n\n(A) Objetos com H < 0h (H = ângulo horário)\n(B) Objetos com δ ≥ + 65º(δ = declinação )\n(C) Objetos com A < 49º (A = azimute)\n(D) Objetos com ângulo zenital maior que 55º",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Consider the following statements:\n\nI - Star A appears brighter than star B, as seen from the Earth. Therefore, star A is closer to the Earth;\nII - A star of apparent magnitude +5 is brighter than one of apparent magnitude +2;\nIII - Red giants are very bright because they are extremely hot.\n\nNow mark the only correct alternative:\n\n(A) All are correct\n(B) Only II and III are correct\n(C) Only II is correct\n(D) All are wrong",
+     "paper_label": "Online round 2",
+     "problem_orig": "Considere as seguintes afirmações:\nI - A estrela A aparenta ser mais brilhante que a estrela B, vistas da Terra. Portanto, a estrela A está mais perto da Terra;\nII - Uma estrela de magnitude aparente +5 é mais brilhante do que uma de magnitude aparente +2;\nIII - Gigantes vermelhas são muito brilhantes porque elas são extremamente quentes.\nAgora marque a única alternativa certa:\n\n(A) Todas estão corretas\n(B) Apenas a II e III estão corretas\n(C) Apenas a II está correta\n(D) Todas estão erradas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "The largest refracting telescope in Brazil, the 46 cm Equatorial, has this name because its objective is 0.458 m in diameter. It is located on the campus of the National Observatory, in Rio de Janeiro, and has a focal ratio of f/14.2. Knowing that the Moon has an angular diameter of 30′, what should be the size of the Moon in the focal plane of this instrument?\n\n(A) 5.7 cm\n(B) 0.57 cm\n(C) 2.85 cm\n(D) 1.80 cm",
+     "paper_label": "Online round 2",
+     "problem_orig": "O maior telescópio refrator do Brasil, a Equatorial de 46 cm, tem este nome porque sua objetiva tem 0,458 m de diâmetro. Ela está localizada no campus do Observatório Nacional, no Rio de Janeiro, e tem razão focal f/14,2. Sabendo que a Lua apresenta um diâmetro angular de 30’, qual deve ser o tamanho da Lua no plano focal deste instrumento?\n\n(A) 5,7 cm\n(B) 0,57 cm\n(C) 2,85 cm\n(D) 1,80 cm",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "The figure represents the relative orbit of a binary star. A star of mass *m* moves around a star of mass *M* in the direction indicated (M ≫ m). The major axis of the ellipse is aligned with the direction of the observer and lies in the plane of the diagram. According to the observer, it is correct to say that: (Sentido de movimento da estrela m = direction of motion of star m; Direção do Observador = direction of the observer)\n\n(A) At points 3 and 5, star m will show identical spectra\n(B) At 1, the radial velocity of star m is maximum\n(C) At 4, the tangential velocity of star m is maximum\n(D) At 2 and 3, the spectral lines of star m will be shifted towards the blue\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q4-1.png",
+     "paper_label": "Online round 2",
+     "problem_orig": "A figura representa a órbita relativa de uma estrela binária. Uma estrela de massa *m* move-se ao redor de uma estrela de massa *M* no sentido indicado (M>>m). O eixo maior da elipse está alinhado na direção do observador e está no plano do diagrama. De acordo com o observador, é correto dizer que:\n\n(A) Nos pontos 3 e 5, a estrela m irá apresentar espectros idênticos\n(B) Em 1, a velocidade radial da estrela m é máxima\n(C) Em 4, a velocidade tangencial da estrela m é máxima\n(D) Em 2 e 3, teremos linhas espectrais da estrela m deslocados para o azul\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q4-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Two stars have magnitudes −2.0 and 1.5. The brighter one delivers to a telescope a luminosity of $5.0 \\times 10^{-4}$ W. What is the luminosity of the fainter star?\n\n(A) $2.5 \\times 10^{-6}$ W\n(B) $2.0 \\times 10^{-5}$ W\n(C) $1.2 \\times 10^{-2}$ W\n(D) $9.7 \\times 10^{-5}$ W",
+     "paper_label": "Online round 2",
+     "problem_orig": "Duas estrelas têm magnitudes -2,0 e 1,5. A mais brilhante fornece a um telescópio uma luminosidade de 5,0 x 10$^{-4}$ W. Qual é a luminosidade da estrela menos brilhante?\n\n(A) 2,5 x 10$^{-6}$ W\n(B) 2,0 x 10$^{-5}$ W\n(C) 1,2 x 10$^{-2}$ W\n(D) 9,7 x 10$^{-5}$ W",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "When several radio telescopes are used for interferometry, the resolving power will be greater if we increase:\n\n(A) the distance between the radio telescopes\n(B) the number of radio telescopes for a given area\n(C) the diameter of each radio telescope\n(D) the electrical supply of each radio telescope",
+     "paper_label": "Online round 2",
+     "problem_orig": "Quando múltiplos radiotelescópios são usados para interferometria, o poder de resolução será maior se aumentarmos:\n\n(A) a distância entre os radiotelescópios\n(B) o número de radiotelescópios para uma dada área\n(C) o diâmetro de cada radiotelescópio\n(D) o suprimento elétrico de cada radiotelescópio",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Cepheid stars are variable stars of the greatest importance for the development of astronomy. This is because there is a relation between their absolute magnitude M and their pulsation period P, given approximately by the equation:\n\n$$M = -3.125\\log(P) - 1.525$$\n\nFrom the relation between the absolute magnitude and the pulsation period of a Cepheid, it is possible to state that:\n\n(A) Cepheids that pulsate more slowly have a greater absolute magnitude and are therefore more luminous stars\n(B) Cepheids that pulsate faster have a greater absolute magnitude and are therefore less luminous stars\n(C) Cepheids that pulsate faster have a smaller absolute magnitude and are therefore more luminous stars\n(D) Cepheids that pulsate more slowly have a greater absolute magnitude and are therefore less luminous stars",
+     "paper_label": "Online round 2",
+     "problem_orig": "As estrelas Cefeidas são estrelas variáveis de suma importância para o desenvolvimento da Astronomia. Isto porque elas possuem uma relação entre sua magnitude absoluta M e seu período de pulsação P, dada aproximadamente pela equação:\n\n$$M = -3,125\\log(P) - 1,525$$\n\nA partir da relação entre magnitude absoluta e período de pulsação de uma Cefeida, é possível afirmar que:\n\n(A) estrelas Cefeidas que pulsam mais lentamente possuem magnitude absoluta maior e, portanto, são estrelas mais luminosas\n(B) estrelas Cefeidas que pulsam mais rapidamente possuem magnitude absoluta maior e, portanto, são estrelas menos luminosas\n(C) estrelas Cefeidas que pulsam mais rapidamente possuem magnitude absoluta menor e, portanto, são estrelas mais luminosas\n(D) estrelas Cefeidas que pulsam mais lentamente possuem magnitude absoluta maior e, portanto, são estrelas menos luminosas",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "A telescope is pointed at a star with the following coordinates:\nα = 0h 43min 35.52s / δ = −17° 59′ 11.2″.\n\nThe telescope is to be moved to a star with coordinates:\nα = 1h 37min 43s and δ = −57° 14′ 13.3″.\n\nWhat will be the angular displacement made by the telescope?\n\n(A) 18° 42′ 46.4″\n(B) 40° 31′ 37.5″\n(C) 50° 44′ 37.1″\n(D) 59° 16′ 57.6″",
+     "paper_label": "Online round 2",
+     "problem_orig": "Um telescópio está apontado para uma estrela com as seguintes coordenadas: α = 0h 43 min 35,52 s / δ = -17° 59’ 11,2”. Pretende-se movimentar o telescópio para uma estrela com coordenadas: α = 1h 37 min 43 s e δ = -57° 14’ 13,3”. Qual será o deslocamento angular realizado pelo telescópio?\n\n(A) 18° 42’ 46,4”\n(B) 40° 31’ 37,5”\n(C) 50° 44’ 37,1”\n(D) 59° 16’ 57,6”",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "At its opposition the planet Mars cannot be in conjunction with certain planets or dwarf planets. Of the options below, mark which.\n\n(A) Jupiter and/or Saturn\n(B) Venus and/or Mercury\n(C) Uranus and/or Neptune\n(D) Ceres and/or Pluto",
+     "paper_label": "Online round 2",
+     "problem_orig": "Em sua oposição o planeta Marte não pode estar em conjunção com certos planetas ou planetas anões. Das opções abaixo, assinale quais.\n\n(A) Júpiter e/ou Saturno\n(B) Vênus e/ou Mercúrio\n(C) Urano e/ou Netuno\n(D) Ceres e/ou Plutão",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "The analysis of impact craters on Earth reveals that, fortunately, the number of cosmic fragments (meteorites) today decreases as their size increases. That is why the probability of a collision of the Earth with a large object (dangerous for us) is small, though not zero. The figure below shows the theoretical probability of cosmic impact as a function of the size of the object (source: Jakosky, B.: The Search for Life on Other Planets, Cambridge University Press, 25, 1998). Vertical axis: time interval between impacts (years); horizontal axis: diameter of the asteroid.\n\nFrom the graph we can state that, in theory, the mean interval between falls of a cosmic object 100 m in diameter is of the order of:\n\n(A) 100 years\n(B) 1 000 years\n(C) 10 000 years\n(D) 100 000 years\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q10-1.png",
+     "paper_label": "Online round 2",
+     "problem_orig": "A análise das crateras de impacto na Terra revela que, felizmente, o número atual de fragmentos cósmicos (meteoritos) decresce conforme o tamanho deles aumenta. Por isso a probabilidade de colisão da Terra com um objeto grande (e perigosa para nós) é pequena, todavia não é nula. A figura a seguir traz a probabilidade teórica de impacto cósmico em função do tamanho do objeto (fonte: Jakosky, B.: The Search for Life on Other Planets, Cambridge University Press, 25, 1998).\nAnalisando o gráfico, podemos afirmar que, em teoria, o intervalo médio de queda de um objeto cósmico de 100 m de diâmetro é da ordem de:\n\n(A) 100 anos\n(B) 1.000 anos\n(C) 10.000 anos\n(D) 100.000 anos\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q10-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "There are several methods of calculating the resolving power of a telescope, and one of the most used is the \"Rayleigh Criterion\". To use it, just divide 138.4 by the size of the objective in millimetres (for λ = 550 nm). The result will be the resolving power, expressed in arcseconds. Take the diameter of the Moon as 3474 km.\n\nWhat should be the minimum size of the objective (or mirror) of a telescope for us to be able to distinguish (resolve) the lunar crater Santos Dumont, 8.7 km in diameter?\n\nTo make the calculation easier, as a first approximation, neglect atmospheric turbulence.\n\n(A) $D_{min} = 30.7$ mm\n(B) $D_{min} = 3.07$ mm\n(C) $D_{min} = 307$ mm\n(D) $D_{min} = 3070$ mm",
+     "paper_label": "Online round 2",
+     "problem_orig": "Existem diversos métodos para se calcular o poder de resolução de um telescópio e um dos mais usados é o \"Critério de Rayleigh\". Para usá-lo basta dividir 138,4 pelo tamanho da objetiva em milímetros (para λ = 550 nm). O resultado será o poder de resolução, expresso em segundos de arco. Considere que a Lua tem 3474 km de diâmetro.\nQual deve ser o tamanho mínimo da objetiva (ou espelho) de um telescópio para que possamos distinguir (resolver) a cratera lunar Santos Dumont, de 8,7 km de diâmetro?\nPara facilitar o cálculo, em primeira aproximação, despreze a turbulência atmosférica.\n\n(A) $D_{min} = 30,7$ mm\n(B) $D_{min} = 3,07$ mm\n(C) $D_{min} = 307$ mm\n(D) $D_{min} = 3070$ mm",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "Suppose that the galaxies are distributed as in the figure below. The recession velocities of these galaxies, with respect to the Milky Way (via láctea), are 70 km/s/Mpc.\n\nWhat velocity would an extraterrestrial (ET) living in galaxy E measure with respect to galaxy D and to the Milky Way?\n\n(A) 70 km/s approaching galaxy D and 0 km/s from the Milky Way\n(B) 70 km/s receding from galaxy D and 0 km/s from the Milky Way\n(C) 70 km/s approaching galaxy D and 140 km/s receding from the Milky Way\n(D) 70 km/s receding from galaxy D and 140 km/s receding from the Milky Way\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q12-1.png",
+     "paper_label": "Online round 2",
+     "problem_orig": "Suponha que as galáxias se encontrem distribuídas segundo a figura seguinte. As velocidades de afastamento destas galáxias, em relação à Via Láctea, valem 70 km/s/Mpc\nQue medida de velocidade obteria um extraterrestre (ET) vivendo na galáxia E em relação à galáxia D e à Via Láctea?\n\n(A) 70 km/s se aproximando da galáxia D e 0 km/s da Via Láctea\n(B) 70 km/s se afastando da galáxia D e 0 km/s da Via Láctea\n(C) 70 km/s se aproximando da galáxia D e 140 km/s se afastando da Via Láctea\n(D) 70 km/s se afastando da galáxia D e 140 km/s se afastando da Via Láctea\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q12-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "According to the left-hand figure below, the stars Vega and Arcturus have similar luminosities, although Vega is hotter than Arcturus.\n\nAccording to the right-hand figure, Arcturus, in relation to Vega: (axes: luminosity in solar units; surface temperature in K; spectral class. Sequência Principal = Main Sequence, Região das Anãs Brancas = white dwarf region, Anãs Vermelhas = red dwarfs)\n\n(A) is closer\n(B) is more evolved\n(C) has a larger radius\n(D) is of the same spectral type\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q13-1.png",
+     "paper_label": "Online round 2",
+     "problem_orig": "De acordo com a figura da esquerda, abaixo, as estrelas Vega e Arcturus possuem luminosidades semelhantes, apesar de Vega ser mais quente que Arcturus.\nSegundo a figura da direita, Arcturus, em relação a Vega:\n\n(A) está mais perto\n(B) é mais evoluída\n(C) possui um raio maior\n(D) é do mesmo tipo espectral\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q13-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "The graph below shows the distribution of temperature T and density ρ in the atmosphere of the Sun, where a height (altura) of 0 km corresponds to the base of the photosphere. Consider the following statements and mark the correct option. (Fotosfera = photosphere, Cromosfera = chromosphere, Coroa = corona, Zona de Transição = transition zone)\n\nI – The formal separation between the photosphere and the chromosphere is at the height where the temperature of the solar atmosphere is the lowest;\nII – The formal separation between the chromosphere and the corona is at the height where the temperature gradient is greatest;\nIII – The density of the Sun is directly proportional to the height;\nIV – The temperature of the atmosphere of the Sun is inversely proportional to the height.\n\n(A) Only statements II and III are correct\n(B) Only statements I and II are correct\n(C) Only statement IV is wrong\n(D) All the statements are correct\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q14-1.png",
+     "paper_label": "Online round 2",
+     "problem_orig": "O gráfico a seguir traz a distribuição de temperatura T e densidade ρ na atmosfera do Sol, onde 0 km de altura corresponde à base da fotosfera. Considere as afirmações a seguir e assinale a opção correta.\nI –A separação formal entre a fotosfera e a cromosfera se encontra à altura onde a temperatura da atmosfera solar é a menor;\nII – A separação formal entre a cromosfera e a coroa se encontra à altura onde o gradiente de temperatura é máximo;\nIII – A densidade do sol é diretamente proporcional à altura;\nIV – A temperatura da atmosfera do sol é inversamente proporcional à altura.\n\n(A) Apenas as afirmações II e III estão corretas\n(B) Apenas as afirmações I e II estão corretas\n(C) Apenas a afirmativa IV está errada\n(D) Todas as afirmativas estão corretas\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q14-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "The Stefan–Boltzmann law states that, if the temperature of the Sun were 50% higher than it is now, its emission of energy would be:\n\n(A) 50% greater\n(B) about two times greater\n(C) about three times greater\n(D) about five times greater",
+     "paper_label": "Online round 2",
+     "problem_orig": "A lei de Stefan-Boltzmann afirma que, se a temperatura do Sol fosse 50% maior do que a atual, a sua emissão de energia seria:\n\n(A) 50% maior\n(B) cerca de duas vezes maior\n(C) cerca de três vezes maior\n(D) cerca de cinco vezes maior",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "The graph below shows the relative intensity of some spectral lines (Intensidade da Linha) according to the surface temperature / spectral class (Classe Espectral) of the stars. Consider the following statements and mark the correct option.\n\nI – Helium lines dominate in stars of spectral type O and B;\nII – Stars with surface temperatures below 5 thousand K have more calcium than stars with surface temperatures above 8 thousand K;\nIII – Stars of spectral type A are \"richer\" in hydrogen;\nIV – Titanium oxide (TiO) exists only in stars with a surface temperature below 4 thousand K.\n\n(A) Only statements I and III are correct\n(B) Only statement I is correct\n(C) No statement is correct\n(D) Statements II, III and IV are correct\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q16-1.png",
+     "paper_label": "Online round 2",
+     "problem_orig": "O gráfico a seguir traz a intensidade relativa de algumas linhas espectrais segundo a temperatura superficial das estrelas/classe espectral. Considere as afirmações a seguir e assinale a opção correta.\nI – As linhas de Hélio dominam nas estrelas do tipo espectral O e B;\nII – As estrelas com temperaturas superficiais abaixo de 5 mil K têm mais Cálcio que as estrelas com temperaturas superficiais acima de 8 mil K;\nIII – As estrelas do tipo espectral A são mais “ricas” em Hidrogênio;\nIV – Apenas nas estrelas com temperatura superficial abaixo de 4 mil K é que existe óxido de Titânio (TiO).\n\n(A) Apenas as afirmações I e III estão corretas\n(B) Apenas a afirmação I está correta\n(C) Nenhuma afirmação está correta\n(D) As afirmações II, III e IV estão corretas\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d2-q16-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Two stars have the same apparent magnitude and are of the same spectral type. Star 1 is twice as far away as star 2. What is the ratio between the radii of these two stars?\n\n(A) $R_1/R_2 = 2$\n(B) $R_1/R_2 = 4$\n(C) $R_1/R_2 = 16$\n(D) $R_1/R_2 = \\log 4$",
+     "paper_label": "Online round 3",
+     "problem_orig": "Duas estrelas têm a mesma magnitude aparente e são do mesmo tipo espectral. A estrela 1 está duas vezes mais distante do que a estrela 2. Qual é a razão entre os raios destas duas estrelas?\n\n(A) $R_1/R_2 = 2$\n(B) $R_1/R_2 = 4$\n(C) $R_1/R_2 = 16$\n(D) $R_1/R_2 = \\log 4$",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "The graph below shows the spectrum of the quasar 3C 273 in the optical and near infrared (Fluxo = flux; Comprimento de onda = wavelength). It is dominated by hydrogen lines in emission, redshifted by the expansion of the Universe (cosmological redshift).\n\nUsing Hubble's Law ($v = H_0d$), calculate its distance *d*, in parsecs, knowing that the wavelength of the H-alpha line measured in the laboratory is Hα = 6562.8 Å. Take the constant $H_0 = 70$ km s$^{-1}$ Mpc$^{-1}$.\n\nFor the calculation you will need the relativistic redshift *z*, which is given by:\n\n$$z \\equiv \\frac{\\Delta\\lambda}{\\lambda} = \\sqrt{\\frac{1 + v/c}{1 - v/c}} - 1,$$\n\nwhere *v* is the recession velocity of the quasar and *c* the speed of light ($3 \\times 10^8$ m/s).\n\n(A) 500 Mpc < d < 549 Mpc\n(B) 550 Mpc < d < 599 Mpc\n(C) 600 Mpc < d < 649 Mpc\n(D) 650 Mpc < d < 699 Mpc\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q2-1.png",
+     "paper_label": "Online round 3",
+     "problem_orig": "O gráfico a seguir representa o espectro do quasar 3C 273 no óptico e infravermelho próximo. Ele é dominado pelas linhas do hidrogênio em emissão e deslocadas para o vermelho (*redshifted*) pela expansão do Universo (*redshift cosmológico*).\nUtilizando a Lei de Hubble ($v = H_0d$), calcule sua distância *d*, em parsecs, sabendo que o comprimento de onda da linha H-alfa medida em laboratório vale Hα = 6562,8 Å. Considere a constante de $H_0 = 70$ km s$^{-1}$ Mpc$^{-1}$.\nPara calcular você precisará usar o *redshift relativístico z*, que é dado por:\n\n$$z \\equiv \\frac{\\Delta\\lambda}{\\lambda} = \\sqrt{\\frac{1 + v/c}{1 - v/c}} - 1,$$\n\nonde *v* é a velocidade de recessão do quasar e *c*, a velocidade da luz ($3 \\times 10^8$ m/s).\n\n(A) 500 Mpc < d < 549 Mpc\n(B) 550 Mpc < d < 599 Mpc\n(C) 600 Mpc < d < 649 Mpc\n(D) 650 Mpc < d < 699 Mpc\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q2-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "In the book *The Martian* the astronaut Mark Watney, on realising that he was completely alone on the red planet, looks for a way of communicating with the Earth to say that he is alive. For this, Watney uses the antennas of the Pathfinder rover, which reached Mars in 1997.\n\nAssuming that Mars is at western quadrature with the Earth, if Mark sends a distress signal, what will be the time interval between sending it and receiving an answer from the Earth?\n\nFor this problem, assume: that the orbits of the Earth and Mars are circular; that the signals are sent at the speed of light ($c = 3 \\times 10^8$ m/s); that Mars is 1.52 AU from the Sun; that the Earth is 1 AU from the Sun; and that the mission engineers answer immediately on receiving the astronaut's call for help.\n\n(A) ~9 min\n(B) ~13 min\n(C) ~19 min\n(D) ~29 min",
+     "paper_label": "Online round 3",
+     "problem_orig": "No livro Perdido em Marte o astronauta Mark Watney, ao perceber que estava completamente sozinho no planeta vermelho, procura uma forma se comunicar com a Terra para dizer que está vivo. Para isso, Watney usa as antenas do rover Pathfinder, que chegou a Marte em 1997.\nSupondo que Marte esteja em Quadratura Oeste com a Terra, se Mark enviar um sinal de socorro, qual será o intervalo de tempo entre o envio e o recebimento de uma resposta da Terra?\nPara este problema, considere: as órbitas da Terra e de Marte como circulares; que os sinais são enviados na velocidade da luz (c = 3×10$^{8}$ m/s); que Marte está a 1,52 U.A. do Sol; que a Terra está a 1 U.A. do Sol e que os engenheiros da missão respondam imediatamente ao receber o pedido de socorro do astronauta.\n\n(A) ~ 9 min\n(B) ~ 13 min\n(C) ~ 19 min\n(D) ~ 29 min",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "Alpha Eridani, known as Achernar, is a curious star. Its rotation speed is so high that it is not spherical but oblate (see the artist's impression in the figure).\n\nIts equatorial radius ($R_e$) is 50% larger than its polar radius ($R_p$), and the star tends to throw off part of its mass at its equator, forming a disk of gas around itself. For the mass to be thrown off, the star must reach a critical rotation speed, which is expressed as $v_{crit} = \\frac{v_{esc}}{\\sqrt 2}$, where $v_{esc}$ is the escape velocity of the star.\n\nKnowing this, which of the formulas below corresponds to the value of the critical velocity? Take the mass of the star as *M*.\n\n(A) $v_{crit} = \\sqrt{\\dfrac{GM}{R_p}}$\n(B) $v_{crit} = \\sqrt{\\dfrac{2GM}{3R_p}}$\n(C) $v_{crit} = \\sqrt{\\dfrac{2GM}{R_e}}$\n(D) $v_{crit} = \\sqrt{\\dfrac{3GM}{2R_e}}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q4-1.png",
+     "paper_label": "Online round 3",
+     "problem_orig": "Alpha Eridani, conhecida como Achernar, é uma estrela curiosa. Sua velocidade de rotação é tão alta que ela não possui um formato esférico, mas sim, oblato (veja sua concepção artística na figura).\nSeu raio equatorial ($R_e$) é 50% maior do que seu raio polar ($R_p$), e a estrela tende a lançar parte de sua massa pelo seu equador, formando um disco de gás ao redor de si mesma. Para que a massa seja lançada, ela deve atingir uma velocidade de rotação crítica, que é expressa como $v_{crit} = \\frac{v_{esc}}{\\sqrt 2}$, sendo $v_{esc}$ a velocidade de escape da estrela.\nSabendo destas informações, qual das fórmulas abaixo corresponde ao valor da velocidade crítica? Considere que a estrela tenha massa M.\n\n(A) $v_{crit} = \\sqrt{\\dfrac{GM}{R_p}}$\n(B) $v_{crit} = \\sqrt{\\dfrac{2GM}{3R_p}}$\n(C) $v_{crit} = \\sqrt{\\dfrac{2GM}{R_e}}$\n(D) $v_{crit} = \\sqrt{\\dfrac{3GM}{2R_e}}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q4-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "The solar wind is a continuous flow of particles emitted from the Sun's corona that causes our star to lose mass at a rate of about $10^{-13}M_\\odot$ (solar masses) per year. Taking the mass of the Sun as about $3.3 \\times 10^5$ times the mass of the Earth, and assuming that the solar wind has been steady since the Sun entered the Main Sequence (4.5 billion years ago), estimate, in terms of mass, how many \"Earths\" the Sun has already lost since then.\n\n(A) About 5 Earths\n(B) About 50 Earths\n(C) About 100 Earths\n(D) About 150 Earths",
+     "paper_label": "Online round 3",
+     "problem_orig": "O vento solar é um fluxo contínuo de partículas emitidas da Coroa do Sol que acarreta uma perda de massa por parte da nossa estrela em torno de 10$^{−13}$M$_\\odot$ (massas solares) por ano. Considerando que a massa do Sol é cerca de 3,3×10$^{5}$ vezes a massa da Terra e que o vento solar está estável desde que o Sol entrou na Sequência Principal (há 4,5 bilhões de anos), estime, em termos de massa, quantas \"Terras\" o Sol já perdeu desde então.\n\n(A) Cerca de 5 Terras\n(B) Cerca de 50 Terras\n(C) Cerca de 100 Terras\n(D) Cerca de 150 Terras",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 6,
+     "problem": "A comet describes an elliptical orbit around the Sun, as shown in the figure below, not to scale.\n\nConsider points **A** and **B** of this orbit, point **A** being farther from the Sun than point **B**. Which of the following statements is correct?\n\n(A) At point **B** the comet has greater potential energy\n(B) At **A** and **B** the total mechanical energy is different, because **A** is farther from the Sun than **B**\n(C) The velocity at both points is the same, because the law of conservation of linear momentum says so\n(D) At **A** and **B** the comet has the same total mechanical energy and experiences different attractive forces\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q6-1.png",
+     "paper_label": "Online round 3",
+     "problem_orig": "Um cometa descreve uma órbita elíptica ao redor do Sol, como mostra a figura a seguir, fora de escala.\nConsidere os pontos A e B desta órbita, sendo que o ponto A está mais afastado do Sol do que o ponto B, quais das seguintes afirmações é correta:\n\n(A) No ponto B o cometa possui maior energia potencial\n(B) Em A e B a energia mecânica total é diferente, porque A está mais afastado do Sol do que B\n(C) A velocidade em ambos os pontos é a mesma, porque a lei de conservação do momento linear estabelece assim\n(D) Em A e B o cometa possui a mesma energia mecânica total e experimenta forças de atração diferentes\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q6-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 7,
+     "problem": "The density of craters (that is, the number of craters per unit area) on a planetary surface, or on a natural satellite, can give us data on the age of formation of the surface, especially if there are no erosion processes that erase the records of impacts, since the more heavily cratered surfaces will be older than the less cratered ones. Analysing the surface of a natural satellite of a planet of the Solar System, one finds a region A of area 900 000 km$^2$ with 3200 craters of radius greater than or equal to 100 metres. One also finds another region B with an area of 1 200 000 km$^2$ containing 2000 craters of radius greater than or equal to 100 metres. Assuming that the flux of projectiles is the same over the whole surface of the satellite and has been constant all the time, calculate the age of surface A in relation to that of B.\n\n(A) 1.33\n(B) 1.20\n(C) 2.13\n(D) 1.60",
+     "paper_label": "Online round 3",
+     "problem_orig": "A densidade de crateras (ou seja, o número de crateras por unidade de área) em uma superfície planetária, ou em um satélite natural, pode nos fornecer dados sobre a idade de formação da superfície, especialmente se não há processos de erosão que apaguem os registros de impactos, pois as superfícies mais craterizadas serão mais antigas que as menos craterizadas. Analisando a superfície de um satélite natural de um planeta no Sistema Solar, encontra-se que existe uma região A de 900.000 km$^{2}$ de área com 3200 crateras de raio maior ou igual a 100 metros. Também encontra-se que existe outra região B com uma área de 1.200.000 km$^{2}$ contendo 2000 crateras de raio maior ou igual a 100 metros. Assumindo que o fluxo de projéteis seja o mesmo em toda a superfície do satélite e que tem sido constante durante todo o tempo, calcule a idade da superfície A em relação com a de B.\n\n(A) 1,33\n(B) 1,20\n(C) 2,13\n(D) 1,60",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 8,
+     "problem": "At a place in the southern hemisphere whose latitude is unknown, an observer determined the maximum and the minimum zenith distance of a circumpolar star, finding the following values: $z_{max} = 81^\\circ$ and $z_{min} = 22^\\circ40'$.\n\nWhich of the options below represents the latitude of the place?\n\n(A) −76° 20′\n(B) −38° 10′\n(C) −60° 50′\n(D) −9°",
+     "paper_label": "Online round 3",
+     "problem_orig": "Em um lugar do hemisfério sul, cuja latitude se desconhece. Um observador determinou a distância zenital máxima e mínima de uma estrela circumpolar, encontrando os seguintes valores: z$_{max}$ = 81° e z$_{min}$ = 22°40'.\nQual das opções abaixo representa a latitude do lugar.\n\n(A) -76°20'\n(B) -38°10'\n(C) -60°50'\n(D) -9º",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 9,
+     "problem": "The Pioneer 10 spacecraft is currently at a distance of 117.30 AU from the Sun, which makes it the most distant object built by humanity. What is the solar flux at this distance? Take the luminosity of the Sun as $L_\\odot = 3.83 \\times 10^{26}$ W and 1 AU = $1.50 \\times 10^8$ km.\n\n(A) ~1 mW/m$^2$\n(B) ~1 cW/m$^2$\n(C) ~1 dW/m$^2$\n(D) ~1 W/m$^2$",
+     "paper_label": "Online round 3",
+     "problem_orig": "A espaçonave Pionner 10 está atualmente a uma distância de 117,30 U.A. do Sol, o que faz dela o objeto mais distante construído pela humanidade. Qual o fluxo solar a esta distância? Considere a luminosidade do Sol L$_\\odot$= 3,83 × 10$^{26}$W e 1 U. A. = 1,50 × 10$^{8}$km\n\n(A) ~ 1 mW/m$^{2}$\n(B) ~ 1 cW/m$^{2}$\n(C) ~ 1 dW/m$^{2}$\n(D) ~ 1 W/m$^{2}$",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 10,
+     "problem": "Under ideal conditions the human eye can detect a star of magnitude up to 6 (m = +6.0). What is the minimum distance we must be from the Sun in order no longer to see the Sun with the naked eye? Take the absolute magnitude of the Sun as $M_\\odot = +4.8$.\nData: 1 pc = $3.1 \\times 10^{16}$ m and 1 light year = $9.5 \\times 10^{15}$ m\n\n(A) ~1 light year\n(B) ~30 light years\n(C) ~60 light years\n(D) ~100 light years",
+     "paper_label": "Online round 3",
+     "problem_orig": "Nas condições ideais, o olho humano consegue detectar uma estrela de até magnitude 6 (m = +6,0). Qual a distância mínima que devemos estar do Sol para não mais enxergarmos o Sol a olho nu? Considere a magnitude absoluta do Sol M$_\\odot$= +4,8.\nDados: 1 pc = 3,1×10$^{16}$ m e 1 ano-luz = 9,5×10$^{15}$ m\n\n(A) ~ 1 ano-luz\n(B) ~ 30 anos-luz\n(C) ~ 60 anos-luz\n(D) ~ 100 anos-luz",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 11,
+     "problem": "The figures below show the path of light inside four reflecting telescopes. Mark the correct alternative with regard to the foci, respectively:\n\n(A) Newtonian focus, prime focus, Coudé focus, Cassegrain focus\n(B) prime focus, Newtonian focus, Cassegrain focus, Coudé focus\n(C) Newtonian focus, Coudé focus, prime focus, Cassegrain focus\n(D) prime focus, Coudé focus, Cassegrain focus, Newtonian focus\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q11-1.png",
+     "paper_label": "Online round 3",
+     "problem_orig": "As figuras abaixo mostram a trajetória da luz dentro de quatro telescópios refletores. Assinale a alternativa correta com relação aos focos, respectivamente:\n\n(A) foco Newtoniano, foco primário, foco Coudé, foco Cassegrain\n(B) foco primário, foco Newtoniano, foco Cassegrain, foco Coudé\n(C) foco Newtoniano, foco Coudé, foco primário, foco Cassegrain\n(D) foco primário, foco Coudé, foco Cassegrain, foco Newtoniano\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q11-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 12,
+     "problem": "The graph below shows the absorption spectra of the stars HD 222385 (star 1, left-hand curve) and Theta Aurigae A (star 2, right-hand curve). Both are of spectral type A. However, the profile of the hydrogen-alpha (Hα) absorption line of star 1 is quite narrow, while the profile of the same line for star 2 is broad. We can state that:\n\n(A) Star 1 is less hot than star 2.\n(B) The atmosphere of star 1 is less dense than the atmosphere of star 2.\n(C) Star 1 has less hydrogen than star 2.\n(D) The recession velocity of star 1 is smaller than that of star 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q12-1.png",
+     "paper_label": "Online round 3",
+     "problem_orig": "O gráfico a seguir traz os espectros de absorção das estrelas HD 222385 (estrela 1, curva a esquerda) e Theta Aurigae A (estrela 2, curva a direita). Ambas são do tipo espectral A. Entretanto, a estrela 1 possui perfil da linha de absorção de hidrogênio alfa (Hα) bastante estreito, enquanto o perfil da mesma linha para a estrela 2 é largo. Podemos afirmar que:\n\n(A) A estrela 1 é menos quente que a estrela 2.\n(B) A atmosfera da estrela 1 é menos densa que a atmosfera da estrela 2.\n(C) A estrela 1 possui menos hidrogênio que a estrela 2.\n(D) A velocidade de afastamento da estrela 1 é menor que a da estrela 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q12-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 13,
+     "problem": "What is the mean density (in kg/m$^3$) of a supermassive black hole of mass $M = 10^8$ solar masses within its Schwarzschild radius?\nHint: use the expression for the Schwarzschild radius $r = 2GM/c^2$, where G is the universal gravitational constant ($6.67 \\times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$) and c the speed of light in vacuum ($3 \\times 10^8$ m s$^{-1}$).\nUse $M_{sol} = 1.99 \\times 10^{30}$ kg.\n\n(A) $1.85 \\times 10^3$\n(B) $1.99 \\times 10^{30}$\n(C) $6.74 \\times 10^{26}$\n(D) $6.67 \\times 10^5$",
+     "paper_label": "Online round 3",
+     "problem_orig": "Qual a densidade média (em kg/m$^{3}$) de um buraco negro supermassivo com massa M = 10$^{8}$massas solares dentro de seu raio de Schwarzchild?\nDica: utilize a expressão para o raio de Schwarzchild r = 2GM/c$^{2}$, onde G é a constante gravitacional universal (6,67×10$^{-11}$ m$^{3}$ kg$^{-1}$ s$^{-2}$) e c, a velocidade da luz no vácuo (3×10$^{8}$ m s$^{-1}$).\nUse Msol = 1,99.10$^{30}$ kg.\n\n(A) $1,85 \\times 10^3$\n(B) $1,99 \\times 10^{30}$\n(C) $6,74 \\times 10^{26}$\n(D) $6,67 \\times 10^5$",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 14,
+     "problem": "Spectroscopic observations of the binary system of white dwarfs WD 1242-105 gave the radial velocity curves shown below.\n\nComponent A has the radial velocity curve in red, and B in blue. Which set of statements about the radial velocities (V), periods (P) and masses (M) is correct?\n\n(A) $V_A > V_B$, $P_A > P_B$, $M_A = M_B$\n(B) $V_A < V_B$, $P_A = P_B$, $M_A > M_B$\n(C) $V_A < V_B$, $P_A < P_B$, $M_A < M_B$\n(D) $V_A > V_B$, $P_A = P_B$, $M_A < M_B$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q14-1.png",
+     "paper_label": "Online round 3",
+     "problem_orig": "Observações espectroscópicas do sistema binário de anãs brancas WD 1242-105 forneceram as curvas de velocidade radiais apresentadas abaixo.\nA componente A tem a curva de velocidade radial em vermelho, e a B, em azul. Qual conjunto de afirmações sobre as Velocidades Radiais (V), Períodos (P) e Massas (M) é correto?\n\n(A) $V_A > V_B$, $P_A > P_B$, $M_A = M_B$\n(B) $V_A < V_B$, $P_A = P_B$, $M_A > M_B$\n(C) $V_A < V_B$, $P_A < P_B$, $M_A < M_B$\n(D) $V_A > V_B$, $P_A = P_B$, $M_A < M_B$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/brsel-2017-d3-q14-1.png",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 15,
+     "problem": "Which sequence of events correctly describes the evolution of the Universe after the Big Bang?\n\n(A) Formation of galaxies; Inflation; Primordial nucleosynthesis; Recombination\n(B) Primordial nucleosynthesis; Recombination; Formation of galaxies; Inflation\n(C) Inflation; Formation of galaxies; Recombination; Primordial nucleosynthesis\n(D) Inflation; Primordial nucleosynthesis; Recombination; Formation of galaxies",
+     "paper_label": "Online round 3",
+     "problem_orig": "Qual sequência de eventos descreve corretamente a evolução do Universo após o Big Bang?\n\n(A) Formação das galáxias; Inflação; Nucleossíntese primordial; Recombinação\n(B) Nucleossíntese primordial; Recombinação; Formação das galáxias; Inflação\n(C) Inflação; Formação das galáxias; Recombinação; Nucleossíntese primordial\n(D) Inflação; Nucleossíntese primordial; Recombinação; Formação das galáxias",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 16,
+     "problem": "The semi-major axis of the orbit of Mercury is 0.387 AU, and that of Venus is 0.719 AU. Seen from Venus, what would be the greatest angular separation between Mercury and the Sun? Assume circular orbits.\n\n(A) 15.5°\n(B) 28.2°\n(C) 32.6°\n(D) 42.9°",
+     "paper_label": "Online round 3",
+     "problem_orig": "O semieixo maior da órbita de Mercúrio é 0,387 UA, e o de Vênus é 0,719 U.A. Visto de Vênus, qual seria a maior separação angular entre Mercúrio e o Sol? Suponha as órbitas circulares.\n\n(A) 15,5°\n(B) 28,2°\n(C) 32,6°\n(D) 42,9°",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 17,
+     "problem": "On buying a Newtonian telescope, a child notices that on the box was printed the number 200 together with the letter x, that is, 200x. This inscription refers to:\n\n(A) the light-gathering power of the instrument.\n(B) the ratio between the focal length of the eyepiece and the focal length of the primary mirror of the telescope.\n(C) the ratio between the area of the primary mirror and the area of the eyepiece of the telescope.\n(D) the angular resolution.",
+     "paper_label": "Online round 3",
+     "problem_orig": "Ao comprar um telescópio newtoniano, um garoto percebe que na caixa aparecia impresso o número 200 acompanhado da letra x, ou seja, 200x. Esta inscrição se refere:\n\n(A) ao poder de captação de luz do aparelho.\n(B) a relação entre a distância focal da ocular e a distância focal do espelho primário do telescópio.\n(C) a relação entre a área do espelho primário e a área da ocular do telescópio.\n(D) a resolução angular.",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 18,
+     "problem": "On consulting the Yearbook of the National Observatory (Astronomical Ephemerides) we learn that the Sun rose on 20/03/2016 at 06h 10min in the city of São Paulo (23.5° S; 46.6° W). On that same day, at approximately what time did the Sun rise in the city of Bertioga (23.9° S; 46.1° W)?\n\n(A) 06h 08min\n(B) 06h 09min\n(C) 06h 10min\n(D) 06h 11min",
+     "paper_label": "Online round 3",
+     "problem_orig": "Consultando o Anuário do Observatório Nacional (Efemérides Astronômicas) ficamos sabendo que o Sol nasceu no dia 20/03/2016 às 06h 10 min na cidade de São Paulo (23,5º S ; 46,6º W). Neste mesmo dia, o Sol nasceu aproximadamente a que horas na cidade de Bertioga (23,9º S ; 46,1º W)?\n\n(A) 06h 08min\n(B) 06h 09min\n(C) 06h 10min\n(D) 06h 11min",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 19,
+     "problem": "When we have a permanently occupied colony on the Moon, it will be necessary to use satellites that are stationary with respect to the lunar surface for monitoring and communications. At about what height *h* above the surface of the Moon will these selenostationary satellites be?\nData: Solar day of the Moon $T_{Moon}$ = 29 days, 12 h, 44 min and 3 s; $M_{Moon} = 7.3 \\times 10^{22}$ kg; $r_{Moon} = 1738$ km; $G = 6.67 \\times 10^{-11}$ m$^3$ kg$^{-1}$ s$^{-2}$.\n\n(A) about 18 thousand km\n(B) about 36 thousand km\n(C) about 72 thousand km\n(D) about 91 thousand km",
+     "paper_label": "Online round 3",
+     "problem_orig": "Quando tivermos uma colônia permanentemente ocupada na Lua, será preciso o uso de satélites estacionários em relação à superfície lunar para serem usados em monitoramentos e comunicações. A cerca de que altura h da superfície da Lua ficarão estes satélites selenoestacionários?\nDados: Dia solar da Lua T$_{Lua}$ = 29 dias, 12 h, 44 min e 3 s; M$_{Lua}$ = 7,3×10$^{22}$ kg;\nr$_{Lua}$ = 1738 km; G = 6,67×10$^{-11}$ m$^{3}$ kg$^{-1}$ s$^{-2}$.\n\n(A) cerca de 18 mil km\n(B) cerca de 36 mil km\n(C) cerca de 72 mil km\n(D) cerca de 91 mil km",
+     "orig_lang": "pt"
+    },
+    {
+     "day": 3,
+     "number": 20,
+     "problem": "There is a Pythagorean relation between the tangential, radial and space velocities of stars. The tangential one corresponds to the proper motion determined astrometrically and is represented (projected) on the plane of the sky; the radial one is obtained spectroscopically (Doppler) and is perpendicular to the plane of the sky and aligned with the telescope, and the space velocity results from the trigonometric composition of the other two. Moreover, once the direction of the proper motion is known (position angle on the sky), the space velocity can immediately be established in a three-dimensional coordinate system.\n\nA star is 2 pc away from us, has a proper motion of 10″/year (ten arcseconds per year) and its radial velocity of approach is 100 km/s.\n\nMark the alternative that gives the approximate value of the space velocity of this star. Given: 1 pc = $3.0 \\times 10^{16}$ m\n\n(A) 1400 km/s\n(B) 140 km/s\n(C) 14 km/s\n(D) 1.4 km/s",
+     "paper_label": "Online round 3",
+     "problem_orig": "Existe uma relação pitagórica entre as velocidades tangencial, radial e espacial das estrelas. A tangencial corresponde ao movimento próprio determinado astrometricamente e é representada (projetada) no plano do céu; a radial é obtida espectroscopicamente (doppler) e é perpendicular ao plano do céu e alinhada com o telescópio, e a espacial decorre da composição trigonométrica das duas anteriores. Ainda, conhecida a direção do movimento próprio (ângulo de posição no céu) é imediato o estabelecimento da velocidade espacial num sistema de coordenadas tridimensional.\nUma estrela está situada a 2 pc de nós, tem movimento próprio de 10''/ano (dez segundos de arco por ano) e sua velocidade radial de aproximação é de 100 km/s.\nAssinale a alternativa que fornece o valor aproximado da velocidade espacial dessa estrela. Dados: 1 pc = 3,0×10$^{16}$m\n\n(A) 1400 km/s\n(B) 140 km/s\n(C) 14 km/s\n(D) 1,4 km/s",
+     "orig_lang": "pt"
+    }
+   ]
+  }
+ ]
+}
