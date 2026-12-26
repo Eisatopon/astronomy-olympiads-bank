@@ -1,0 +1,1433 @@
+{
+ "competition": "Moscow Astronomy Olympiad — distance (online) rounds, grades 5–11",
+ "years": [
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "How many stars are known in the composition of the Solar System? (give a number)",
+     "paper_label": "Distance round",
+     "problem_orig": "Сколько звёзд известно в составе Солнечной системы? (укажите число)",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "On which of these dates in 2015 will the Earth be at a greater distance from the Sun?\n1) 21 March\n2) 21 June\n3) 23 September\n4) 22 December",
+     "paper_label": "Distance round",
+     "problem_orig": "В какую из этих дат в 2015 году Земля будет находиться на большем расстоянии от Солнца?\n1) 21 марта\n2) 21 июня\n3) 23 сентября\n4) 22 декабря",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Which of these objects cannot be observed from the far side of the Moon?\n1) The Sun\n2) The Earth\n3) Meteors\n4) Stars\n5) Venus\n6) Jupiter",
+     "paper_label": "Distance round",
+     "problem_orig": "Какие из этих объектов нельзя наблюдать с обратной стороны Луны?\n1) Солнце\n2) Землю\n3) Метеоры\n4) Звёзды\n5) Венеру\n6) Юпитер",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "In which month of the year is the Pole Star observed longest in a dark sky at the latitude of Moscow? Neglect the influence of weather conditions.\n1) In January\n2) In April\n3) In July\n4) In October",
+     "paper_label": "Distance round",
+     "problem_orig": "В каком месяце года Полярная звезда дольше всего наблюдается на широте Москвы на тёмном небе? Влиянием погодных условий пренебречь.\n1) В январе\n2) В апреле\n3) В июле\n4) В октябре",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Suppose that, because of its conjunction with the Sun, the star Regulus is not visible in the sky. At what time of day will it be possible to observe it for the first time after the period of invisibility?\n1) Soon after sunset\n2) Close to midnight\n3) Shortly before sunrise",
+     "paper_label": "Distance round",
+     "problem_orig": "Пусть из-за соединения с Солнцем звезда Регул не видна на небе. В какое время суток удастся её пронаблюдать впервые после периода невидимости?\n1) Вскоре после захода Солнца\n2) Вблизи полуночи\n3) Незадолго до восхода Солнца",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "What is captured in the photograph?\n1) Clouds on Saturn\n2) Meteorite craters in a desert on the Earth\n3) A star-forming region\n4) Sunspots\n5) The black hole at the centre of the Galaxy\n6) The far side of the Moon\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2015-1-6-1.png",
+     "paper_label": "Distance round",
+     "problem_orig": "Что запечатлено на фотографии?\n1) Облака на Сатурне\n2) Метеоритные кратеры в пустыне на Земле\n3) Область звездообразования\n4) Солнечные пятна\n5) Чёрная дыра в центре Галактики\n6) Обратная сторона Луны\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2015-1-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Arrange the objects in order of increasing mass:\n1) The Sun\n2) The Earth\n3) The Moon\n4) Ceres\n5) Mars\n6) The Andromeda Nebula\n7) Comet Churyumov–Gerasimenko\n8) Betelgeuse\n(For example, the answer 12345678 means that object 1 has the smallest mass and object 8 the largest)",
+     "paper_label": "Distance round",
+     "problem_orig": "Расставьте объекты в порядке увеличения массы:\n1) Солнце\n2) Земля\n3) Луна\n4) Церера\n5) Марс\n6) туманность Андромеды\n7) комета Чурюмова-Герасименко\n8) Бетельгейзе\n(Например, ответ 12345678 означает, что у объекта 1 минимальная масса, а у объекта 8 – максимальная)",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Determine the type of the object from the photograph.\n1) A galaxy\n2) A globular star cluster\n3) An open star cluster\n4) A star-forming region\n5) A planetary nebula\n6) A comet\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2015-1-8-1.png",
+     "paper_label": "Distance round",
+     "problem_orig": "Определите тип объекта по фотографии.\n1) Галактика\n2) Шаровое звёздное скопление\n3) Рассеянное звёздное скопление\n4) Область звездообразования\n5) Планетарная туманность\n6) Комета\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2015-1-8-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Which planet of the Solar System will show an observer on the Earth the greatest variations of its apparent angular diameter (in arcseconds) during the 21st century?\n1) Mercury\n2) Venus\n3) Mars\n4) Jupiter\n5) Saturn\n6) Neptune",
+     "paper_label": "Distance round",
+     "problem_orig": "Какая планета Солнечной системы продемонстрирует наблюдателю на Земле наибольшие колебания видимого углового диаметра (в угловых секундах) в течение XXI века?\n1) Меркурий\n2) Венера\n3) Марс\n4) Юпитер\n5) Сатурн\n6) Нептун",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Estimate to what distance one has to approach Jupiter for its angular size to become equal to the mean angular size of the full Moon on the Earth. Express the answer in km.",
+     "paper_label": "Distance round",
+     "problem_orig": "Оцените, на какое расстояние нужно приблизиться к Юпитеру, чтобы его угловой размер сравнялся со средним угловым размером полной Луны на Земле? Ответ выразите в км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Determine the civil time (the time used in everyday life) of the local mean noon at the Caucasus Mountain Observatory of Moscow State University. The observatory is situated in the Karachay-Cherkess Republic, not far from Kislovodsk. Its latitude is 43°44′ and its longitude 42°40′. Write the answer in the form hh:mm.",
+     "paper_label": "Distance round",
+     "problem_orig": "Определите гражданское (используемое в повседневной жизни) время местного среднего полудня на Кавказской горной обсерватории МГУ. Обсерватория расположена в республике Карачаево-Черкесия, недалеко от Кисловодска. Широта 43°44′, долгота 42°40′. Запишите ответ в виде чч:мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Write the number of the object of the Messier catalogue that is most easily observed with the naked eye even under city light pollution.",
+     "paper_label": "Distance round",
+     "problem_orig": "Напишите номер наиболее легко наблюдаемого невооружённым глазом даже в условиях городской засветки объекта из каталога Мессье.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "Indicate the object of the Solar System with the greatest linear speed of the points of its equator relative to the centre of the body.\n1) The Sun\n2) Mercury\n3) Venus\n4) The Earth\n5) Jupiter\n6) Saturn",
+     "paper_label": "Distance round",
+     "problem_orig": "Укажите объект Солнечной системы с максимальной линейной скоростью точек экватора относительно центра тела.\n1) Солнце\n2) Меркурий\n3) Венера\n4) Земля\n5) Юпитер\n6) Сатурн",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "You are observing the Sun in a small telescope, with a filter of course. Calculate by how many per cent the surface brightness of the disc of the Sun is higher near the perihelion of the orbit than at aphelion. Neglect solar activity and atmospheric phenomena.",
+     "paper_label": "Distance round",
+     "problem_orig": "Вы наблюдаете Солнце в небольшой телескоп, конечно, с помощью фильтра. Вычислите, на сколько процентов поверхностная яркость диска Солнца вблизи перигелия орбиты выше, чем в афелии. Наличием солнечной активности, атмосферными явлениями пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Which of the classes of cosmic objects listed below can be seen with the naked eye in the sky at the latitude of Moscow?\n1) White dwarf\n2) Blue giant\n3) Yellow dwarf\n4) Red dwarf\n5) Brown dwarf\n6) Black hole",
+     "paper_label": "Distance round",
+     "problem_orig": "Какие из перечисленных ниже классов космических объектов можно увидеть невооружённым глазом на небе на широте Москвы?\n1) Белый карлик\n2) Голубой гигант\n3) Жёлтый карлик\n4) Красный карлик\n5) Коричневый карлик\n6) Чёрная дыра",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "Let the diameter of a celestial body be 3000 km and its mean density 3000 kg/m$^3$. Determine the free-fall acceleration on its surface. Express the answer in m/s$^2$.",
+     "paper_label": "Distance round",
+     "problem_orig": "Пусть диаметр небесного тела составляет 3000 км, а средняя плотность 3000 кг/м$^3$. Определите ускорение свободного падения на поверхности. Ответ выразите в м/с$^2$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "It is known that the speed of the upper cloud cover near the equator of Venus reaches 100 metres per second. Estimate the radius of the orbit of an artificial satellite for which it will revolve synchronously with the cloud cover. Neglect differential rotation. Express the answer in km.",
+     "paper_label": "Distance round",
+     "problem_orig": "Известно, что скорость верхнего облачного покрова вблизи экватора на Венере достигает 100 метров в секунду. Оцените радиус орбиты искусственного спутника, при котором он будет вращаться синхронно с облачным покровом. Дифференцированным вращением пренебречь. Ответ выразите в км.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Choose the largest body of the Solar System from those offered.\n1) Venus\n2) Ceres\n3) Ganymede\n4) Mercury\n5) Pluto\n6) Mars",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Выберите самое большое тело Солнечной системы из предложенных.\n1) Венера\n2) Церера\n3) Ганимед\n4) Меркурий\n5) Плутон\n6) Марс",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "A planet observed from the Earth is at the point opposite to the visible position of the Sun. Which planets from the list can be observed there?\n1) Venus\n2) Saturn\n3) Mercury\n4) Mars\n5) Jupiter",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Планета при наблюдении с Земли находится в точке, противоположной видимому положению Солнца. Какие планеты из списка могут там наблюдаться?\n1) Венера\n2) Сатурн\n3) Меркурий\n4) Марс\n5) Юпитер",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "In which constellation can Jupiter be observed during its opposition, if the opposition takes place in the first half of December?\n1) Ursa Major\n2) Sagittarius\n3) Lyra\n4) Taurus\n5) Pisces",
+     "paper_label": "Distance round 1",
+     "problem_orig": "В каком созвездии можно наблюдать Юпитер во время противостояния, если оно происходит в первой половине декабря?\n1) Большая Медведица\n2) Стрелец\n3) Лира\n4) Телец\n5) Рыбы",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "In which constellation was Saturn visible this summer?\n1) Draco\n2) Pisces\n3) Ophiuchus\n4) Octans\n5) Hydra\n\n[Editorial note, not printed in this question: the round was held on 1–12 December 2017, so “this summer” is the summer of 2017.]",
+     "paper_label": "Distance round 1",
+     "problem_orig": "В каком созвездии был виден Сатурн этим летом?\n1) Дракон\n2) Рыбы\n3) Змееносец\n4) Октант\n5) Гидра\n\n[Примечание редакции, в условии не напечатано: этап проходил 1–12 декабря 2017 года, «этим летом» – летом 2017 года.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Estimate the time in which “Lunokhod 2” could travel round the Moon along the equator, if its maximum speed is 2 km/h. Express the answer in days and round it to a whole number. The radius of the Moon is 1740 km.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Оцените время, за которое «Луноход-2» смог бы объехать Луну по экватору, если его максимальная скорость составляет 2 км/ч. Ответ выразите в сутках и округлите до целых. Радиус Луны равен 1740 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Determine the direction in which the camera was pointed, if it is known that the picture was taken in the Northern Hemisphere.\n1) North-west\n2) South\n3) West\n4) North-east\n\n[Editorial note, not printed in this question: the photograph (star trails above a hillside, printed without credit) is not reproduced; it is on page 2 of the paper linked as the source. The trails are arcs that run from the upper left to the lower right in the right-hand half of the frame.]",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Определите сторону света, куда был направлен фотоаппарат, если известно, что съёмка произведена в северном полушарии.\n1) Северо-запад\n2) Юг\n3) Запад\n4) Северо-восток\n\n[Примечание редакции, в условии не напечатано: фотография (следы звёзд над склоном холма, без указания автора) не воспроизводится; она находится на странице 2 файла, указанного как источник. В правой половине кадра дуги идут от верхнего левого угла к нижнему правому.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Arrange the objects in order of increasing distance to them.\nIn the answer field enter a sequence of digits without spaces, for example 123456.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-7-1.png",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Расставьте объекты в порядке увеличения расстояния до них.\nВ поле для ответа введите последовательность цифр без пробелов, например 123456.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-7-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Arrange the spacecraft in order of their distance from the Earth in the summer of this year.\nIn the answer field enter a sequence of digits without spaces, for example 12345678.\n\n[Editorial note, not printed in this question: the pictures of the spacecraft, printed without credit, are not reproduced. They show: 1 – Cassini near Saturn; 2 – the Hubble Space Telescope; 3 – Voyager; 4 – New Horizons near Pluto; 5 – the International Space Station; 6 – a rover of the Opportunity type on Mars; 7 – a Lunokhod; 8 – Juno near Jupiter. “This year” is 2017.]",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Расставьте космические аппараты в порядке удаления от Земли летом этого года.\nВ поле для ответа введите последовательность цифр без пробелов, например 12345678.\n\n[Примечание редакции, в условии не напечатано: изображения аппаратов, напечатанные без указания авторов, не воспроизводятся. На них: 1 – «Кассини» у Сатурна; 2 – телескоп «Хаббл»; 3 – «Вояджер»; 4 – «Новые горизонты» у Плутона; 5 – Международная космическая станция; 6 – марсоход типа «Оппортьюнити»; 7 – «Луноход»; 8 – «Юнона» у Юпитера. «Этот год» – 2017.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "How long will light travel from the Sun to an observer on the Earth?\n1) a few seconds\n2) 1 hour\n3) 8 minutes\n4) about 2 days\n5) 43 seconds",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Сколько времени будет идти свет от Солнца до наблюдателя на Земле?\n1) несколько секунд\n2) 1 час\n3) 8 минут\n4) около 2 суток\n5) 43 секунды",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Which constellation is shown in the photograph?\n1) Ursa Minor\n2) Draco\n3) Orion\n4) Ursa Major\n5) Centaurus\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-10-1.png",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Какое созвездие изображено на фотографии?\n1) Малая Медведица\n2) Дракон\n3) Орион\n4) Большая Медведица\n5) Центавр\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-10-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Estimate the phase of Venus in this photograph.\n1) 0.44\n2) 0.16\n3) 0.06\n4) 0.53\n5) 0.76\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-11-1.png",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Оцените фазу Венеры на этой фотографии.\n1) 0.44\n2) 0.16\n3) 0.06\n4) 0.53\n5) 0.76\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-11-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "If you are in Moscow (at latitude 56 degrees), the altitude of the celestial pole above the horizon is for you:\n1) 0 degrees\n2) 45 degrees\n3) 90 degrees\n4) 56 degrees\n5) 34 degrees",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Если Вы находитесь в Москве (на широте 56 градусов), то высота полюса Мира над горизонтом для Вас:\n1) 0 градусов\n2) 45 градусов\n3) 90 градусов\n4) 56 градусов\n5) 34 градуса",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "Determine what the maximum altitude of the Sun above the horizon will be on 21 December 2017 in St Petersburg (the latitude of the city is 60 degrees).\n1) 60 degrees\n2) 6.5 degrees\n3) 30 degrees\n4) 53.5 degrees\n5) -6.5 degrees",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Определите чему будет равна максимальная высота Солнца над горизонтом 21 декабря 2017 года в Санкт-Петербурге (широта города – 60 градусов).\n1) 60 градусов\n2) 6.5 градусов\n3) 30 градусов\n4) 53.5 градуса\n5) -6.5 градусов",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "The angular resolution of the human eye is approximately:\n1) 1 second of arc\n2) 1 degree of arc\n3) 1 minute of arc\n4) 1 radian\n5) 1 millisecond of arc",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Угловое разрешение человеческого глаза составляет примерно:\n1) 1 секунду дуги\n2) 1 градус дуги\n3) 1 минуту дуги\n4) 1 радиан\n5) 1 миллисекунду дуги",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Arrange these units of distance in order of increasing size. In the answer field enter a sequence of digits without spaces, for example 12345.\n1) parsec\n2) light year\n3) angstrom\n4) metre\n5) astronomical unit",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Распределите эти единицы измерения расстояния в порядке их увеличения. В поле для ответа введите последовательность цифр без пробелов, например 12345.\n1) парсек\n2) световой год\n3) ангстрем\n4) метр\n5) астрономическая единица",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "How will the period of revolution of the Earth around the Sun change if the mass of the Sun suddenly increases 3 times?\n1) it will increase 3 times\n2) it will decrease 3 times\n3) it will increase $\\sqrt{3}$ times\n4) it will decrease $\\sqrt{3}$ times\n5) it will increase $3^{3/2}$ times\n6) it will decrease $3^{3/2}$ times\n7) it will not change",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Как изменится период обращения Земли вокруг Солнца, если масса Солнца внезапно увеличится в 3 раза?\n1) увеличится в 3 раза\n2) уменьшится в 3 раза\n3) увеличится в $\\sqrt{3}$ раз\n4) уменьшится в $\\sqrt{3}$ раз\n5) увеличится в $3^{3/2}$ раз\n6) уменьшится в $3^{3/2}$ раз\n7) не изменится",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "Arrange the objects in order of increasing effective surface temperature.\nIn the answer field enter a sequence of digits without spaces, for example 1234567.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-17-1.png",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Расставьте объекты в порядке увеличения эффективной температуры поверхности.\nВ поле для ответа введите последовательность цифр без пробелов, например 1234567.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-1-17-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "The Hα line in the spectrum of a distant galaxy is observed at a wavelength of 6666 angstroms. Find the distance to this galaxy, if the wavelength of this line in the laboratory is 6563 angstroms. Express the answer in megaparsecs and round it to a whole number. The Hubble constant is 68 km/s/Mpc.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Линия Hα в спектре далёкой галактики наблюдается на длине волны 6666 ангстрем. Найдите расстояние до этой галактики, если длина волны этой линии в лаборатории 6563 ангстрема. Ответ выразите в мегапарсеках и округлите до целых. Постоянная Хаббла равна 68 км/с/Мпк.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "Arrange the objects in order of increasing eccentricity of their orbits. In the answer field enter a sequence of digits without spaces, for example 123456.\n1) Mars\n2) The Earth\n3) Venus\n4) Halley's Comet\n5) Apophis\n6) Comet Hale–Bopp",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Расположите объекты в порядке возрастания эксцентриситета их орбит. В поле для ответа введите последовательность цифр без пробелов, например 123456.\n1) Марс\n2) Земля\n3) Венера\n4) комета Галлея\n5) Апофис\n6) комета Хейла — Боппа",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "Arrange the telescopes in order of improving angular resolution.\nIn the answer field enter a sequence of digits without spaces, for example 123456.\n\n[Editorial note, not printed in this question: the photographs of the telescopes, printed without credit, are not reproduced; they are on page 8 of the paper linked as the source. They show: 1 – a small amateur refractor on a tripod; 2 – a single fully steerable radio dish; 3 – the dome of a large optical telescope with a laser beam directed at the sky; 4 – an optical reflector of a few metres in its dome; 5 – a large array of dish antennas in a high desert; 6 – a radio telescope with two long perpendicular arms.]",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Расставьте телескопы в порядке улучшения их угловой разрешающей способности.\nВ поле для ответа введите последовательность цифр без пробелов, например 123456.\n\n[Примечание редакции, в условии не напечатано: фотографии телескопов, напечатанные без указания авторов, не воспроизводятся; они находятся на странице 8 файла, указанного как источник. На них: 1 – небольшой любительский рефрактор на штативе; 2 – одиночная полноповоротная радиоантенна; 3 – башня крупного оптического телескопа с лазерным лучом, направленным в небо; 4 – оптический рефлектор под куполом; 5 – большая решётка антенн в высокогорной пустыне; 6 – радиотелескоп с двумя длинными перпендикулярными плечами.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Arrange these celestial bodies in order of their distance from the Sun. (For example, 123456)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-1-1.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Расставьте эти небесные тела в порядке удаления от Солнца. (Например, 123456)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "To which constellations do these stars belong?\nStars:\nA) Rigel\nB) Aldebaran\nC) Canopus\nD) Vega\nConstellations:\n1) Carina\n2) Cygnus\n3) Leo\n4) Lyra\n5) Orion\n6) Pegasus\n7) Perseus\n8) Taurus\n9) Centaurus\nWrite the answer as four pairs (letter of the star and number of the constellation) separated by spaces. (For example, A1 B2 C3 D4)",
+     "paper_label": "Distance round 2",
+     "problem_orig": "К каким созвездиям относятся эти звёзды?\nЗвёзды:\nА) Ригель\nБ) Альдебаран\nВ) Канопус\nГ) Вега\nСозвездия:\n1) Киль\n2) Лебедь\n3) Лев\n4) Лира\n5) Орион\n6) Пегас\n7) Персей\n8) Телец\n9) Центавр\nЗапишите ответ в виде четырёх пар (буква звезды и номер созвездия), разделённых пробелами. (Например, А1 Б2 В3 Г4)",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "You are given descriptions of several classes of objects.\nGrades 5-9:\n1) “These stars are very small and hot. Their sizes are comparable with the size of the Earth, and their mass is comparable with that of the Sun. Thermonuclear reactions died out in their interiors long ago. In billions of years our Sun will become such a star.”\n2) “These stars are very large and shine many times brighter than the Sun. Their surface is heated to temperatures of tens of thousands of degrees. They live for tens of millions of years and make up a small fraction of all the stars of the Galaxy. Thermonuclear fusion is going on in their interiors.”\n3) “These stars are very small and dim. The temperature of their surface is 3-4 thousand degrees. No less than 70% of the stars in the Galaxy belong to this type. Their lifetime is hundreds of billions and even trillions of years. In their interiors hydrogen is turned into helium.”\nGrades 10-11:\n1) These objects are cold and extremely dim. Their masses are insufficient to maintain constant thermonuclear reactions in the core. They radiate the energy obtained during gravitational collapse and slowly cool down. They are observed almost exclusively in the infrared range.\n2) These objects are divided into two types: some arise as a result of explosions of white dwarfs, and the others of stars at late stages of evolution. They have an enormous luminosity at maximum brightness and are rarely noticeable in the sky for longer than a year.\n3) The temperature of these objects is low – 3-4 thousand K, and their density is very small. At late stages of evolution they lose mass intensively. Their luminosity exceeds the luminosity of the Sun many times over.\nWhat objects are being described?\nA) Supernovae\nB) Red giants\nC) Blue giants\nD) White dwarfs\nE) Red dwarfs\nF) Brown dwarfs\nWrite the answer as three pairs (number of the statement and letter of the option) separated by spaces. (For example, 1A 2B 3C)",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Вам даны описания нескольких классов объектов.\n5-9 классы:\n1) «Эти звезды очень маленькие и горячие. Их размеры сравнимы с размерами Земли, а масса сравнима с солнечной. В их недрах давно погасли термоядерные реакции. Через миллиарды лет наше Солнце станет такой звездой».\n2) «Эти звезды очень большие и светят во много раз ярче Солнца. Их поверхность раскалена до температур в десятки тысяч градусов. Они живут десятки миллионов лет и составляют малую долю от всех звезд Галактики. В их недрах идет термоядерный синтез».\n3) «Эти звезды очень маленькие и тусклые. Температура их поверхности составляет 3-4 тысячи градусов. Не менее 70% звезд в Галактике относится к этому типу. Их время жизни составляет сотни миллиардов и даже триллионы лет. В их недрах водород превращается в гелий».\n10-11 классы:\n1) Эти объекты холодные и крайне тусклые. Их массы недостаточно, чтобы поддерживать в ядре постоянные термоядерные реакции. Они излучают энергию, полученную во время гравитационного коллапса, и медленно остывают. Их наблюдения ведутся почти исключительно в инфракрасном диапазоне.\n2) Эти объекты делятся на два типа: одни возникают в результате взрывов белых карликов, а другие – звезд на поздних стадиях эволюции. Они обладают огромной светимостью в максимуме блеска и редко заметны на небе дольше года.\n3) Температура этих объектов невелика – 3-4 тысячи К, а плотность очень мала. На поздних стадиях эволюции они интенсивно теряют массу. Их светимость во много раз превосходит светимость Солнца.\nО каких объектах идёт речь?\nА) Сверхновые звёзды\nБ) Красные гиганты\nВ) Голубые гиганты\nГ) Белые карлики\nД) Красные карлики\nЕ) Коричневые карлики\nЗапишите ответ в виде трёх пар (номер утверждения и буква варианта), разделённых пробелами. (Например, 1А 2Б 3В)",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "In which photographs are the listed objects shown?\nArrange their numbers in the corresponding order and write a sequence of digits in the answer (for example, 1234):\nThe “Coathanger” asterism – the “Cat's Eye” planetary nebula – Comet Lovejoy – the “Beehive” star cluster\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-4-1.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "На каких фотографиях изображены перечисленные объекты?\nРасставьте их номера в соответствующем порядке и запишите в ответ последовательность цифр (например, 1234):\n Астеризм «Вешалка» – Планетарная туманность «Кошачий глаз» – Комета Лавджоя – Звездное скопление «Ясли»\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Questions on one photograph of the Moon.\n(Grade 5) In what phase is the Moon in this photograph?\n1) New Moon\n2) Waxing Moon\n3) Full Moon\n4) Waning Moon\n(Grades 6-7) How many days passed from the full Moon to the day of the photograph? (the answer must be a whole number of days)\n(Grades 8-11) Determine the angular distance between the Moon and the Sun at the moment of the photograph (in degrees)\n(For all grades) Hint: The north pole of the Moon is at the upper right in the photograph.\n\n[Editorial note, not printed in this question: the photograph, printed without credit, is not reproduced; it is on page 4 of the paper linked as the source. It shows the disc of the Moon, partly hidden at the bottom by a wooded hill; a dark shadow with a blurred edge covers its upper left part.]",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Вопросы по одной фотографии Луны.\n(5 кл) В какой фазе Луна на этой фотографии?\n1) Новолуние\n2) Растущая Луна\n3) Полнолуние\n4) Стареющая Луна\n(6-7 кл) Сколько дней прошло от полнолуния до дня съемки? (ответом должно быть целое число дней)\n(8-11 кл) Определите угловое расстояние между Луной и Солнцем в момент съемки (в градусах)\n(для всех классов) Подсказка: Северный полюс Луны на фотографии – сверху справа.\n\n[Примечание редакции, в условии не напечатано: фотография, напечатанная без указания автора, не воспроизводится; она находится на странице 4 файла, указанного как источник. На ней диск Луны, снизу частично закрытый лесистым холмом; слева вверху на диск заходит тёмная тень с размытым краем.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "How many sidereal hours, sidereal minutes and sidereal seconds are there in a sidereal day? Write 3 numbers separated by spaces (for example: 1 2 3).",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Сколько звездных часов, звездных минут и звездных секунд в звёздных сутках? Напишите 3 числа через пробел (например, так: 1 2 3).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Determine the distance to the star nearest to the Earth in light years.\nHint: 1 au (the radius of the orbit of the Earth) = 500 light seconds",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Определите расстояние до ближайшей к Земле звезды в световых годах.\nПодсказка: 1 а.е (радиус орбиты Земли) = 500 световых секунд",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "You are given the phases of a certain planet of the Solar System, as seen in the Northern Hemisphere of the Earth.\nWrite the correct sequence of the phases, beginning with phase 1 (for example, 123456).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-8-1.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Вам даны фазы некоторой планеты Солнечной Системы, видимые в северном полушарии Земли. Напишите правильную последовательность фаз, начиная с фазы 1 (например, 123456).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-8-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "______ can be observed in the sky of the Earth all the year round.\n1) The Geminids\n2) The Perseids\n3) Cepheids\n4) The Leonids",
+     "paper_label": "Distance round 2",
+     "problem_orig": "______ можно наблюдать на небе Земли круглый год.\n1) Геминиды\n2) Персеиды\n3) Цефеиды\n4) Леониды",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "Which of the constellations is visible in January, not high above the south-eastern horizon, approximately one hour after sunset?\n1) Sagittarius\n2) Orion\n3) Ursa Major\n4) Pegasus",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Какое из созвездий видно в январе невысоко над юго-восточным горизонтом приблизительно через час после захода Солнца?\n1) Стрелец\n2) Орион\n3) Большая Медведица\n4) Пегас",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "What object is meant?\n(Grades 6-7) The altitude of a certain bright star above the horizon in Moscow varies in the course of a day within the limits of ±1° with respect to its mean value. In which constellation is it situated?\n1) Orion\n2) Draco\n3) Ursa Minor\n4) Pisces\n5) Sagittarius\n6) Virgo\n(Grades 8-9) The elongation of this object (with respect to the Sun) varies over several years within the limits from 0° to 47°\n(Grades 10-11) The angular diameter of this planet, when observed from the Earth over several years, varies within the limits of ±25″ (arcseconds) with respect to its mean value.",
+     "paper_label": "Distance round 2",
+     "problem_orig": "О каком объекте идет речь?\n(6-7 кл.) Высота некоторой яркой звезды над горизонтом в Москве в течение суток изменяется в пределах ±1° относительно среднего значения. В каком созвездии она находится?\n1) Орион\n2) Дракон\n3) Малая Медведица\n4) Рыбы\n5) Стрелец\n6) Дева\n(8-9 кл.) Элонгация этого объекта (относительно Солнца) в течение нескольких лет меняется в пределах от 0° до 47°\n(10-11 кл.) Угловой диаметр этой планеты при наблюдении с Земли в течение нескольких лет меняется в пределах ±25″ (угл. секунд) относительно среднего значения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "Questions on one photograph.\n(Grades 6-9) The meteors of which shower are shown in this photograph?\n1) Perseids\n2) Geminids\n3) Orionids\n4) Cepheids\n5) Quadrantids\n6) Draconids\n(Grades 10-11) Determine the month in which this photograph was taken\n\n[Editorial note, not printed in this question: the photograph, printed without credit, is not reproduced; it is on page 6 of the paper linked as the source. It shows many meteors above the domes of an observatory at night; Orion is seen on the right.]",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Вопросы по одной фотографии.\n(6-9 кл.) Метеоры какого потока изображены на этой фотографии?\n1) Персеиды\n2) Геминиды\n3) Ориониды\n4) Цефеиды\n5) Квадрантиды\n6) Дракониды\n(10-11 кл) Определите месяц, когда была сделана эта фотография\n\n[Примечание редакции, в условии не напечатано: фотография, напечатанная без указания автора, не воспроизводится; она находится на странице 6 файла, указанного как источник. На ней множество метеоров ночью над башнями обсерватории; справа виден Орион.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "The Earth is the _______ planet of the Solar System.\n1) largest\n2) densest\n3) closest to the Sun\n4) fastest rotating\n5) roundest",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Земля – самая _______ планета Солнечной Системы.\n1) большая\n2) плотная\n3) близкая к Солнцу\n4) быстровращающаяся\n5) круглая",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "Two stars situated on the celestial equator set below the horizon with an interval of 30 minutes. Determine the distance between them in degrees.\nWrite the answer to one digit after the decimal point.",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Две звезды, находящиеся на небесном экваторе, заходят за горизонт с интервалом в 30 минут. Определите расстояние между ними в градусах.\nЗапишите ответ с точностью до одной цифры после запятой.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "The star nearest to the Earth is _______ .\n1) a red dwarf\n2) a yellow dwarf (a main-sequence star)\n3) a white supergiant\n4) a brown dwarf",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Ближайшая к Земле звезда является _______ .\n1) красным карликом\n2) желтым карликом (звездой на главной последовательности)\n3) белым сверхгигантом\n4) коричневым карликом",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "Find in the photographs a galaxy of type SBb (a spiral galaxy with a bar)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-16-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-16-2.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Найдите на фотографиях галактику типа SBb (Спиральная галактика с баром)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-16-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-16-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "problem": "You are given a Hertzsprung–Russell (colour–luminosity) diagram for a certain object. What object may it be?\n1) An open star cluster\n2) A protoplanetary disc\n3) A globular star cluster\n4) An OB association\n5) A spiral galaxy\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-17-1.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Вам дана диаграмма Г-Р (Цвет-светимость) для некоторого объекта. Какой это может быть объект?\n1) Рассеянное звёздное скопление\n2) Протопланетарный диск\n3) Шаровое звездное скопление\n4) OB-ассоциация\n5) Спиральная галактика\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2018-2-17-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "problem": "The lifetime of the Sun on the main sequence is 10 billion years. During this time the Sun will use up almost all the reserves of hydrogen in its interior, increasing its luminosity by 10% every billion years. Estimate what fraction of its reserves of hydrogen the Sun has used up by the present moment. Give the answer in per cent (the per cent sign need not be written).",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Время жизни Солнца на главной последовательности составляет 10 млрд. лет. За это время Солнце израсходует почти все запасы водорода в своих недрах, увеличивая свою светимость на 10% каждый миллиард лет. Оцените, какую долю своих запасов водорода израсходовало Солнце на настоящий момент. Дайте ответ в процентах (символ процента писать не нужно).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "problem": "Under identical conditions, stars $x$ times fainter can be seen in a telescope of diameter 30 cm than in a telescope of diameter 10 cm. Find $x$.",
+     "paper_label": "Distance round 2",
+     "problem_orig": "В одинаковых условиях в телескоп диаметром 30 см можно увидеть в $x$ раз более слабые звёзды, чем в телескоп диаметром 10 см. Найдите $x$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "problem": "Choose from the list the stages of the evolution of the Sun and arrange them in the correct order (for example, 1234).\n1) Red dwarf\n2) White dwarf\n3) Main-sequence star\n4) Blue giant\n5) Red giant\n6) White supergiant\n7) Supernova\n8) Protostar\n9) Black hole",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Выберите из списка этапы эволюции Солнца и расставьте их в правильном порядке (например, 1234).\n1) Красный карлик\n2) Белый карлик\n3) Звезда на главной последовательности\n4) Голубой гигант\n5) Красный гигант\n6) Белый сверхгигант\n7) Сверхновая\n8) Протозвезда\n9) Черная дыра",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "This planet is never visible in the sky of Moscow (with the naked eye, in binoculars or in a telescope) at midnight:\n1) Jupiter\n2) Mars\n3) Mercury\n4) Saturn\n5) Neptune\nChoose one or several planets.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Эта планета никогда не бывает видна на небе Москвы (невооружённым глазом, в бинокль или телескоп) в полночь:\n1) Юпитер\n2) Марс\n3) Меркурий\n4) Сатурн\n5) Нептун\nВыберите одну или несколько планет.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Before you are photographs of objects of the Solar System. Match each object with the name of the spacecraft that carried out investigations of this object in the second decade of the 21st century.\nFor grades 5-7 (the first two pictures, objects 1-6). Names of the spacecraft in a drop-down list for each image:\nA) New Horizons\nB) Rosetta\nC) Dawn\nD) Juno\nE) Cassini\nFor grades 8-11 (the last two pictures, objects 1-8). Names of the spacecraft in a drop-down list for each image:\nA) New Horizons\nB) Hayabusa\nC) Rosetta\nD) Dawn\nE) Juno\nF) Cassini\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-4.png",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Перед вами фотографии объектов Солнечной системы. Сопоставьте каждому объекту название космического аппарата, проводившего исследования данного объекта во втором десятилетии XXI века.\nДля 5-7 классов (первые два рисунка, объекты 1-6). Названия космических аппаратов в выпадающем списке для каждого изображения:\nA) «Новые горизонты» (англ. New Horizons)\nB) «Розетта» (англ. Rosetta)\nC) «Рассвет» (англ. Dawn)\nD) «Юнона» (англ. Juno)\nE) «Кассини» (англ. Cassini)\nДля 8-11 классов (последние два рисунка, объекты 1-8). Названия космических аппаратов в выпадающем списке для каждого изображения:\nA) «Новые горизонты» (англ. New Horizons)\nB) «Хаябуса» (англ. Hayabusa)\nC) «Розетта» (англ. Rosetta)\nD) «Рассвет» (англ. Dawn)\nE) «Юнона» (англ. Juno)\nF) «Кассини» (англ. Cassini)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-1-2-4.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Among the listed cosmic objects indicate those that shine mainly by reflected light:\n1) Stars\n2) Planets\n3) Comets\n4) Galaxies\n5) Asteroids\n6) Meteors\n7) The Milky Way\n8) Globular star clusters\n9) Open star clusters",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Среди перечисленных космических объектов укажите те, которые светят в основном отражённым светом:\n1) Звёзды\n2) Планеты\n3) Кометы\n4) Галактики\n5) Астероиды\n6) Метеоры\n7) Млечный путь\n8) Шаровые звёздные скопления\n9) Рассеянные звёздные скопления",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "On 27 July 2018, at about midnight, a total lunar eclipse took place. During this eclipse bright Mars was observed in the sky near the disc of the Moon. In what configuration with the Sun was Mars?\n1) Conjunction\n2) Opposition\n3) Eastern quadrature\n4) Western quadrature\n5) Eastern elongation\n6) Western elongation",
+     "paper_label": "Distance round 1",
+     "problem_orig": "27 июля 2018 года около полуночи состоялось полное лунное затмение. Во время этого затмения вблизи лунного диска на небе наблюдался яркий Марс. В какой конфигурации с Солнцем находился Марс?\n1) Соединение\n2) Противостояние\n3) Восточная квадратура\n4) Западная квадратура\n5) Восточная элонгация\n6) Западная элонгация",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "On 27 July 2018, at about midnight, a total lunar eclipse took place. During this eclipse bright Mars was observed in the sky near the disc of the Moon. In what direction were Mars and the Moon observed in Moscow at midnight?\n1) Near the western horizon\n2) Near the eastern horizon\n3) At the zenith\n4) Near the southern horizon\n5) Near the northern horizon",
+     "paper_label": "Distance round 1",
+     "problem_orig": "27 июля 2018 года около полуночи состоялось полное лунное затмение. Во время этого затмения вблизи лунного диска на небе наблюдался яркий Марс. В каком направлении наблюдались Марс и Луна в Москве в полночь?\n1) У западного горизонта\n2) У восточного горизонта\n3) В зените\n4) У южного горизонта\n5) У северного горизонта",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "On 27 July 2018, at about midnight, a total lunar eclipse took place. During this eclipse bright Mars was observed in the sky near the disc of the Moon. In which constellation was Mars?\n1) Pisces\n2) Ophiuchus\n3) Ursa Major\n4) Sagitta\n5) Capricornus\n6) Cancer",
+     "paper_label": "Distance round 1",
+     "problem_orig": "27 июля 2018 года около полуночи состоялось полное лунное затмение. Во время этого затмения вблизи лунного диска на небе наблюдался яркий Марс. В каком созвездии находился Марс?\n1) Рыбы\n2) Змееносец\n3) Большая Медведица\n4) Стрела\n5) Козерог\n6) Рак",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Among the listed phenomena choose those that occur because the axis of the Earth is not perpendicular to the plane of the orbit of the Earth (the ecliptic):\n1) The alternation of day and night on the Earth\n2) The change of seasons on the Earth\n3) The change of the phases of the Moon\n4) Polar days and polar nights in the northern and southern regions of the Earth\n5) Aurorae\n6) Solar eclipses\n7) The change of the noon altitude of the Sun above the horizon at a given point of observation during the year\n8) High and low tides",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Среди перечисленных явлений выберите те, которые происходят из-за того, что земная ось не перпендикулярна плоскости земной орбиты (эклиптики):\n1) Смена дня и ночи на Земле\n2) Смена времён года на Земле\n3) Смена фаз Луны\n4) Полярные дни и полярные ночи в северных и южных регионах на Земле\n5) Полярные сияния\n6) Солнечные затмения\n7) Изменение полуденной высоты Солнца над горизонтом в данной точке наблюдения в течение года\n8) Приливы и отливы",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "On 9 December 2018 the Sun will rise at exactly 8 hours 49 minutes and set at exactly 15 hours 55 minutes Moscow time. On 1 December 2018 the Sun rose at exactly 8 hours 37 minutes and set at exactly 16 hours 00 minutes. By how many seconds did the length of daylight decrease during the time of the first distance round of the Moscow Astronomy Olympiad?",
+     "paper_label": "Distance round 1",
+     "problem_orig": "9 декабря 2018 года Солнце взойдёт точно в 8 часов 49 минут, а сядет точно в 15 часов 55 минут по московскому времени. 1 декабря 2018 года Солнце взошло точно в 8 часов 37 минут, а село точно в 16 часов 00 минут. На сколько секунд уменьшилась продолжительность светового дня за время проведения первого дистанционного тура Московской астрономической олимпиады?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "An observer moves on the Earth from the equator to the North Pole. Choose the correct statement:\n1) The Pole Star will set below the horizon in the west and rise in the east every day.\n2) The Pole Star will remain in the same place in the sky.\n3) The Pole Star will sink ever closer to the horizon.\n4) The Pole Star will rise ever higher above the horizon.\n5) The Pole Star will move in a circle whose centre will remain at a constant altitude above the horizon.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Наблюдатель движется по Земле от экватора к Северному полюсу. Выберите верное утверждение:\n1) Полярная звезда будет каждый день заходить за горизонт на западе и всходить на востоке.\n2) Полярная звезда будет оставаться на небе в том же месте.\n3) Полярная звезда будет опускаться всё ближе к горизонту.\n4) Полярная звезда будет подниматься всё выше над горизонтом.\n5) Полярная звезда будет двигаться по окружности, центр которой будет оставаться на неизменной высоте над горизонтом.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "In which constellations are the following astronomical objects situated (write the names of the constellations in the same order as the objects)?\n1) The Pole Star\n2) The red supergiant Betelgeuse\n3) The star nearest to the Sun\n4) The spiral galaxy nearest to the Milky Way galaxy\n5) The Horsehead Nebula\n6) The open star cluster the Pleiades\nThe names of all 88 constellations are in a drop-down list for each item.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "В каких созвездиях находятся следующие астрономические объекты (напишите названия созвездий в том же порядке, что и объекты)?\n1) Полярная звезда\n2) Красный сверхгигант Бетельгейзе\n3) Ближайшая к Солнцу звезда\n4) Ближайшая к галактике Млечный путь спиральная галактика\n5) Туманность Конская голова\n6) Рассеянное звёздное скопление Плеяды\nНазвания всех 88 созвездий в выпадающем списке для каждого пункта.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "In 2018 there was a clear, cloudless autumn in Moscow. It even became possible to take night photographs of the starry sky. Which star clusters did the photographer manage to capture?\n1) The Wild Duck\n2) The Pleiades\n3) h and χ Persei\n4) The Hyades\n5) The Beehive (Praesepe)\n6) The Trapezium of Orion\n\n[Editorial note, not printed in this question: the photograph (a reddish night sky with stars between trees, printed without credit) is not reproduced; it is on page 6 of the paper linked as the source.]",
+     "paper_label": "Distance round 1",
+     "problem_orig": "В 2018 году в Москве выдалась ясная, безоблачная осень. Появилась даже возможность делать ночные фотографии звёздного неба. Какие звёздные скопления удалось запечатлеть фотографу?\n1) Дикая утка\n2) Плеяды\n3) h и χ Персея\n4) Гиады\n5) Ясли\n6) Трапеция Ориона\n\n[Примечание редакции, в условии не напечатано: фотография (красноватое ночное небо со звёздами между деревьями, без указания автора) не воспроизводится; она находится на странице 6 файла, указанного как источник.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "The hooligan Sanyok got hold of a very powerful laser pointer and began to shine it anywhere at all. With one sweep of the hand he drew the laser beam exactly along the diameter of the disc of the Moon. With what mean speed did the laser spot move over the surface of the Moon, if it took 0.5 s to cross it? Take the diameter of the Moon to be 3500 km. Write the answer in km/s, rounded to thousands.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Хулиган Санёк раздобыл очень мощную лазерную указку и стал светить ей куда попало. Очередным взмахом руки он провёл лазерным лучом строго по диаметру лунного диска. С какой средней скоростью двигался «зайчик» от лазера по поверхности Луны, если для того, чтобы пересечь её, ему потребовалось 0,5 с? Диаметр Луны считайте равным 3500 км. Ответ запишите в км/с с округлением до тысяч.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "Which of the listed astronomical instruments will not work effectively on the surface of the Earth but need to be put into orbit (list all the correct answers)?\n1) Gamma-ray telescopes\n2) Radio telescopes\n3) X-ray telescopes\n4) Optical telescopes",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Какие из перечисленных астрономических приборов не будут эффективно работать на поверхности Земли, а нуждаются в выводе на орбиту (перечислите все правильные ответы)?\n1) Гамма-телескопы\n2) Радио-телескопы\n3) Рентгеновские телескопы\n4) Оптические телескопы",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "What angular distance separates the centre of the disc of the Moon and Mars in this photograph? Give the answer in degrees, rounded to a whole number.\n\n[Editorial note, not printed in this question: the photograph (the eclipsed Moon and Mars above a mountain and a bay with boats, printed without credit) is not reproduced; it is on page 8 of the paper linked as the source.]",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Какое угловое расстояние разделяет центр лунного диска и Марс на этой фотографии? Ответ дайте в градусах с округлением до целых.\n\n[Примечание редакции, в условии не напечатано: фотография (затмившаяся Луна и Марс над горой и бухтой с лодками, без указания автора) не воспроизводится; она находится на странице 8 файла, указанного как источник.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Calculate the free-fall acceleration on a planet whose mean density is 3 times greater than that of the Earth and whose radius is 4 times smaller. Express the answer in m/s$^2$ to the nearest tenth.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Вычислите, чему равно ускорение свободного падения на планете, средняя плотность которой в 3 раза больше, чем у Земли, а радиус – в 4 раза меньше? Ответ выразите в м/с$^2$ с точностью до десятых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "Bode's Galaxy M81 is situated in the direction of the constellation Ursa Major at a distance of 12 million light years. The Andromeda Galaxy M31 is situated in the direction of the constellation Andromeda at a distance of 2.5 million light years. The angular distance between these galaxies in the sky is about 60°. Find the distance between the galaxies M31 and M81 (give the distance in millions of light years, rounded to a whole number).",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Галактика Боде M81 находится в направлении созвездия Большая Медведица на расстоянии 12 млн св. лет. Галактика Андромеды M31 находится в направлении созвездия Андромеда на расстоянии 2,5 млн св. лет. Угловое расстояние между этими галактиками на небе около 60°. Найдите расстояние между галактиками M31 и M81 (расстояние укажите в млн св. лет, округлив до целых).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "A spot is observed at the centre of the solar disc. After how many days will the transverse angular size of the spot decrease by a factor of two owing to the rotation of the Sun about its axis? Round the answer to a whole number of days.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "В центре солнечного диска наблюдается пятно. Через сколько дней за счёт вращения Солнца вокруг своей оси поперечный угловой размер пятна уменьшится в два раза? Ответ округлите до целого числа дней.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "The magnitude of the star $\\alpha^1$ Capricorni is $4.3^m$ and its parallax is 0.0037″. The magnitude of the star $\\alpha^2$ Capricorni is $3.4^m$ and its parallax is 0.033″. How many times is the luminosity of one star greater than the luminosity of the other? Round the answer to a whole number.",
+     "paper_label": "Distance round 1",
+     "problem_orig": "Блеск звезды $\\alpha^1$ Козерога равен $4{,}3^m$, а параллакс 0,0037″. Блеск звезды $\\alpha^2$ Козерога равен $3{,}4^m$, а параллакс 0,033″. Во сколько светимость одной звезды больше, чем светимость другой? Ответ округлите до целых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "The farthest major planet of the Solar System from the Sun is\n1) Vesta\n2) Quaoar\n3) Neptune\n4) Orcus\n5) Sedna\n6) Uranus\n7) Charon",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Самая дальняя от Солнца большая планета Солнечной системы – это\n1) Веста\n2) Квавар\n3) Нептун\n4) Орк\n5) Седна\n6) Уран\n7) Харон",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "The Big Dipper, the Summer Triangle, Orion's Belt, the Great Square, the Teapot. Choose from the list the term that unites these names.\n1) Asterism\n2) Asteroid\n3) Astrolabe\n4) Bolide\n5) Meteor\n6) Meteorite\n7) Cluster\n8) Constellation",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Большой Ковш, Летний треугольник, Пояс Ориона, Большой Квадрат, Чайник. Выберите из списка термин, который объединяет эти названия.\n1) Астеризм\n2) Астероид\n3) Астролябия\n4) Болид\n5) Метеор\n6) Метеорит\n7) Скопление\n8) Созвездие",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "Before you is a photograph of the Moon and of a part of the starry sky. The image in the photograph is upright, and the direction to the north celestial pole is shown by an arrow. Determine which star will be occulted in the near future.\n1) Star No. 1\n2) Star No. 2\n3) Star No. 3\n4) Star No. 4\n5) There will be no occultation of the stars indicated\n\n[Editorial note, not printed in this question: in the figure “Звезда №1” … “Звезда №4” mean Star No. 1 … Star No. 4.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-3-1.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Перед Вами фотография Луны и части звёздного неба. Изображение на фотографии прямое, направление на северный полюс мира указано стрелкой. Определите, покрытие какой звезды произойдёт в ближайшее время.\n1) Звезды №1\n2) Звезды №2\n3) Звезды №3\n4) Звезды №4\n5) Покрытия указанных звёзд не будет\n\n[Примечание редакции, в условии не напечатано: на рисунке отмечены звёзды №1 – №4.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "In each pair of objects choose the more massive one.\nAs the answer write 4 letters, for example “aabb”, which means that in the first and second pairs the correct answer is “a”, and in the third and fourth “b”. The quotation marks need not be written. In images 1b and 4b the required object is marked by an arrow.\n\n[Editorial note, not printed in this question: the letters “а” and “б” in the pictures correspond to a and b.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-4-2.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "В каждой паре объектов выберите более массивный.\nВ качестве ответа запишите 4 буквы, например «аабб», что означает, в первой и второй паре правильный ответ «а», а в третьей и четвёртой – «б». Кавычки писать не надо. На изображениях 1б и 4б нужный объект отмечен стрелкой.\n\n[Примечание редакции, в условии не напечатано: буквы «а» и «б» напечатаны на рисунках.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-4-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "In which month is the Earth closest to the Sun?\n1) January\n2) March\n3) June\n4) September",
+     "paper_label": "Distance round 2",
+     "problem_orig": "В каком месяце Земля ближе всего к Солнцу?\n1) Январь\n2) Март\n3) Июнь\n4) Сентябрь",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "Which numbered circle in the photograph marks the Pole Star? Write the number of the required circle.\n\n[Editorial note, not printed in this question: the lower edge of the photograph, with trees and roofs, is cut off here.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-6-1.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Кружком с каким номером на фотографии отмечена Полярная звезда? Запишите номер нужного кружка.\n\n[Примечание редакции, в условии не напечатано: нижний край фотографии с деревьями и крышами здесь обрезан.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Light from van Maanen's star travels to the Earth for 14 years. How long will a spacecraft take to fly from this star, if its speed is 60 km/s? Give the answer in years. The speed of light is 300000 km/s.",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Свет от звезды ван Маанена к Земле идёт 14 лет. Сколько времени от этой звезды будет лететь космический аппарат, если его скорость будет 60 км/с? Ответ дайте в годах. Скорость света 300000 км/с.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "Write the name of the galaxy that can be seen with the naked eye from any point of the Earth.",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Напишите название галактики, которую видно глазом из любой точки Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "By what factor does the number of stars visible to the eye in the course of a year differ at the equator and at the north pole?\n1) by a factor of 1.5\n2) by a factor of 90\n3) by a factor of 2\n4) they are the same",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Во сколько раз отличается количество звёзд, видимых глазом в течение года, на экваторе и на северном полюсе?\n1) в 1,5 раза\n2) в 90 раз\n3) в 2 раза\n4) они одинаковы",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "An observer sees the full Moon in the constellation Virgo. In which month can this happen?\n1) January\n2) March\n3) September\n4) November",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Наблюдатель видит полную Луну в созвездии Девы. В каком месяце это может происходить?\n1) Январь\n2) Март\n3) Сентябрь\n4) Ноябрь",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "Calculate the speed with which the boundary between day and night moves along the equator of the Moon. Express the answer in metres per second and write it to the first digit after the decimal point. Take the radius of the Moon to be 1740 km.",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Вычислите скорость движения границы дня и ночи по экватору Луны. Ответ выразите в метрах в секунду и запишите с точностью до первого знака после запятой. Радиус Луны взять равным 1740 км.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "Jupiter is observed in the constellation Pisces. In which constellation can Ganymede be observed at this moment? Mark all the possible answers.\n1) Ursa Major\n2) Aquarius\n3) Draco\n4) Cetus\n5) Capricornus\n6) Equuleus\n7) Aries\n8) Orion\n9) Pegasus\n10) Pisces\n11) Sculptor\n12) Taurus\n13) Triangulum\n14) Piscis Austrinus",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Юпитер наблюдается в созвездии Рыб. В каком созвездии в этот момент может наблюдаться Ганимед? Отметьте все возможные ответы.\n1) Большая Медведица\n2) Водолей\n3) Дракон\n4) Кит\n5) Козерог\n6) Малый Конь\n7) Овен\n8) Орион\n9) Пегас\n10) Рыбы\n11) Скульптор\n12) Телец\n13) Треугольник\n14) Южная Рыба",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "Write on which planets of the Solar System a day lasts longer than a year (the period of revolution of the planet around the Sun).\n1) Mercury\n2) Venus\n3) The Earth\n4) Mars\n5) Jupiter\n6) Saturn\n7) Uranus",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Напишите, на каких планетах Солнечной системы день длится больше, чем год (период обращения планеты вокруг Солнца).\n1) Меркурий\n2) Венера\n3) Земля\n4) Марс\n5) Юпитер\n6) Сатурн\n7) Уран",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "Which of the planets has the greatest speed of motion along its orbit?\n1) Mercury\n2) Venus\n3) The Earth\n4) Mars\n5) Jupiter",
+     "paper_label": "Distance round 2",
+     "problem_orig": "У какой из планет самая большая скорость движения по орбите?\n1) Меркурий\n2) Венера\n3) Земля\n4) Марс\n5) Юпитер",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "Match the images with the names of the objects of the Solar System.\n1) The Moon\n2) Mars\n3) Mimas\n4) Titan\n5) Hyperion\n6) Mercury\n7) Iapetus\n8) Pan\nIn the answer line write 8 suitable pairs separated by commas, for example 1A, 2B, … and so on.\n\n[Editorial note, not printed in this question: the pictures carry the Russian letters А, Б, В, Г, Д, Е, Ж, З, which stand here for A, B, C, D, E, F, G, H.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-15-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-15-2.png",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Составьте соответствие между изображениями и названиями объектов Солнечной системы.\n1) Луна\n2) Марс\n3) Мимас\n4) Титан\n5) Гиперион\n6) Меркурий\n7) Япет\n8) Пан\nВ строке ответа запишите через запятую 8 подходящих пар, например, 1А, 2Б, … и т.д.\n\n[Примечание редакции, в условии не напечатано: рисунки обозначены буквами А, Б, В, Г, Д, Е, Ж, З.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-15-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2019-2-15-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "Two stars with different declinations rose above the horizon simultaneously in the Northern Hemisphere. Which of the stars will set below the horizon later?\n1) Both will set simultaneously\n2) The star with the smaller declination\n3) The star with the larger declination\n4) This cannot be determined from the conditions of the problem",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Две звезды с разными склонениями одновременно взошли над горизонтом в северном полушарии. Какая из звёзд зайдёт за горизонт позже?\n1) Обе зайдут одновременно\n2) Звезда с меньшим склонением\n3) Звезда с большим склонением\n4) Из условий задачи это нельзя определить",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "problem": "Against the background of which constellation can Mars be seen during great oppositions?\n1) Orion\n2) Leo\n3) Virgo\n4) Aquarius\n5) Sagittarius\n6) Ursa Major",
+     "paper_label": "Distance round 2",
+     "problem_orig": "На фоне какого созвездия может быть виден Марс во время великих противостояний?\n1) Орион\n2) Лев\n3) Дева\n4) Водолей\n5) Стрелец\n6) Большая Медведица",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "problem": "The colour index B-V of a giant star is negative. Choose the correct statements.\n1) it is a red giant\n2) it is a blue giant\n3) it is a red supergiant\n4) it is a low-mass main-sequence star\n5) it is a white dwarf\n6) there is no correct answer",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Показатель цвета звезды гиганта B-V отрицательный. Выберите верные утверждения.\n1) это красный гигант\n2) это голубой гигант\n3) это красный сверхгигант\n4) это маломассивная звезда главной последовательности\n5) это белый карлик\n6) нет правильного ответа",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "problem": "At which of the latitudes indicated can the maximum duration of a total solar eclipse be observed?\n1) The poles\n2) The polar circle\n3) The equator\n4) The same everywhere",
+     "paper_label": "Distance round 2",
+     "problem_orig": "На каких из указанных широтах можно наблюдать максимальную длительность полного солнечного затмения?\n1) Полюса\n2) Полярный круг\n3) Экватор\n4) Везде одинаково",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "problem": "The components of a close binary system have magnitudes $3^m$ and $4^m$. Determine the total magnitude of the system to the nearest tenth.",
+     "paper_label": "Distance round 2",
+     "problem_orig": "Компоненты тесной двойной системы имеют блеск $3^m$ и $4^m$. Определите суммарный блеск системы с точностью до десятых.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "Choose the correct names of constellations:\n• The Great Horse\n• The Little Bear\n• The Great Dog\n• The Little Horse\n• Berenice's Hair\n• Cassiopeia's Dog\n• The She-Crow\n• The Pizza of Paradise\n• The Hunting Dog\n• The Fish (singular)\n• The Virgins\n• The Northern Cow\n• The Drakkar\n• The Dining Room\n• The Goat's Horn\n• The Shooter\n\n[Editorial note, not printed in this question: the incorrect names in the list are distorted Russian names of constellations (a changed number, a changed word).]",
+     "paper_label": "Distance round 1, grade 5",
+     "problem_orig": "Выберите правильные названия созвездий:\n• Большой Конь\n• Малая Медведица\n• Большой Пёс\n• Малый Конь\n• Волосы Вероники\n• Пёс Кассиопей\n• Ворона\n• Райская Пицца\n• Гончий Пёс\n• Рыба\n• Девы\n• Северная Корова\n• Драккар\n• Столовая\n• Козий Рог\n• Стрелок\n\n[Примечание редакции, в условии не напечатано: неправильные названия в списке – искажённые названия созвездий.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "The Big Dipper, the Summer–Autumn Triangle, Orion's Belt, the Great Square, the Head of Draco, the Teapot, the Coathanger. Choose from the list the term that unites these names.\n• Asterism\n• Aster\n• Asterix\n• Astrograph\n• Asterisk\n• Astrolabe\n• Asteroid\n• Aphelion",
+     "paper_label": "Distance round 1, grade 5",
+     "problem_orig": "Большой Ковш, Летне-Осенний Треугольник, Пояс Ориона, Большой Квадрат, Голова Дракона, Чайник, Вешалка. Выберите из списка термин, который объединяет эти названия.\n• Астеризм\n• Астра\n• Астерикс\n• Астрограф\n• Астериск\n• Астролябия\n• Астероид\n• Афелий",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "Choose the correct statements about observations of the Moon from the territory of Russia. Assume that the weather is always favourable for observations.\n• The Moon is always visible in the sky at midnight.\n• During a solar eclipse the Moon always covers the Sun completely.\n• Any lunar eclipse is always visible simultaneously over the whole territory of Russia.\n• The Moon can be observed in the constellation Taurus.\n• An occultation of Arcturus by the Moon takes place with a period of about 18 years.\n• During a supermoon the apparent size of the Moon is more than twice its size during a full Moon.\n• The earthshine of the Moon is best seen near new Moon.\n• The Moon does not rotate about its axis.",
+     "paper_label": "Distance round 1, grade 5",
+     "problem_orig": "Выберите верные утверждения относительно наблюдений Луны с территории России. Считайте, что погода всегда благоприятствует наблюдениям.\n• Луна всегда видна на небе в полночь.\n• Во время солнечного затмения Луна всегда закрывает Солнце полностью.\n• Любое лунное затмение всегда видно одновременно на всей территории России.\n• Луну можно наблюдать в созвездии Тельца.\n• Покрытие Арктура Луной происходит с периодом около 18 лет.\n• Во время суперлуния видимый размер Луны более чем в два раза превышает её размер во время полнолуния.\n• Пепельный свет Луны лучше всего виден вблизи новолуний.\n• Луна не вращается вокруг своей оси.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "In what units is it customary to measure time?\n• Century\n• Kilogram\n• Kilometre per hour\n• Litre\n• Minute\n• Parsec\n• Light year\n• Second\n• Hour",
+     "paper_label": "Distance round 1, grade 5",
+     "problem_orig": "В каких единицах принято измерять время?\n• Век\n• Килограмм\n• Километр в час\n• Литр\n• Минута\n• Парсек\n• Световой год\n• Секунда\n• Час",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "The image shows a vertical sundial placed on the wall of a house. Using this photograph, answer the following two questions.\n(1) In what direction does the shadow move over the dial of this clock?\n• Clockwise\n• Anticlockwise\n• Clockwise on the upper dial, anticlockwise on the lower one\n• Anticlockwise on the upper dial, clockwise on the lower one\n(2) In what direction was the camera pointed during the shooting?\n• To the north\n• To the south\n• To the west\n• To the east\n\n[Editorial note, not printed in this question: the photograph, printed without credit, is not reproduced; it is on page 5 of the paper linked as the source. The wall carries two dials, one above the other. On the upper dial, headed “Prima del mezzodi” (before noon), the numerals VII, VIII, IX, X, XI, XII run along an arc from the upper left down to the right, with XII at the lower right; on the lower dial, headed “Dopo il mezzodi” (after noon), the numerals XII, I, II, III, IIII, V, VI run from the lower left to the upper right.]",
+     "paper_label": "Distance round 1, grade 5",
+     "problem_orig": "На изображении показаны вертикальные солнечные часы, размещённые на стене дома. С помощью этой фотографии ответьте на следующие два вопроса.\n(1) В каком направлении движется тень по циферблату этих часов?\n• По часовой стрелке\n• Против часовой стрелки\n• На верхнем циферблате по часовой стрелке, на нижнем – против\n• На верхнем циферблате против часовой стрелки, на нижнем – по часовой\n(2) В какую сторону был направлен фотоаппарат во время съёмки?\n• На север\n• На юг\n• На запад\n• На восток\n\n[Примечание редакции, в условии не напечатано: фотография, напечатанная без указания автора, не воспроизводится; она находится на странице 5 файла, указанного как источник. На стене два циферблата, один над другим. На верхнем («Prima del mezzodi», до полудня) цифры VII, VIII, IX, X, XI, XII идут по дуге слева сверху вниз и направо, XII – справа внизу; на нижнем («Dopo il mezzodi», после полудня) цифры XII, I, II, III, IIII, V, VI идут слева снизу направо вверх.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "The Russian astronomer Fyodor Aleksandrovich Bredikhin was born on 26 November 1831, a Thursday, according to the Julian calendar. What day of the week was it according to the Gregorian calendar?\n• Monday\n• Tuesday\n• Wednesday\n• Thursday\n• Friday\n• Saturday\n• Sunday",
+     "paper_label": "Distance round 1, grade 5",
+     "problem_orig": "Русский астроном Фёдор Александрович Бредихин родился 26 ноября 1831 года в четверг по юлианскому календарю. Какой это был день недели по григорианскому календарю?\n• Понедельник\n• Вторник\n• Среда\n• Четверг\n• Пятница\n• Суббота\n• Воскресенье",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "An open cluster consisting of 6000 stars loses 100 stars every 100 000 years at the first stage of its evolution. After the cluster had lost a quarter of its stars, it began to break up 3 times faster. In what time from the beginning of the evolution will only a fifth of the initial number of stars be left in the cluster? Give the answer in years.",
+     "paper_label": "Distance round 1, grade 5",
+     "problem_orig": "Рассеянное скопление, состоящее из 6000 звёзд, на первом этапе своей эволюции теряет по 100 звёзд каждые 100 000 лет. После того, как скопление потеряло четверть своих звёзд оно стало распадаться в 3 раза быстрее. За какое время от начала эволюции в скоплении останется лишь пятая часть первоначального числа звёзд? Ответ дайте в годах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "Gaius Aurelius Valerius Diocletianus became Roman emperor on 17 September 284. Of course, this date is given according to the Julian calendar. What date would it be if we used the modern Gregorian calendar? Write down the day of the month corresponding to this date. For example, if you think that the correct answer is 31 October 284, enter the answer 31.",
+     "paper_label": "Distance round 1, grades 6-7",
+     "problem_orig": "Гай Аврелий Валерий Диоклетиан стал римским императором 17 сентября 284 года. Разумеется, эта дата дана по юлианскому календарю. Какая это была бы дата, если бы мы использовали современный григорианский календарь? Запишите число месяца, соответствующее этой дате. Например, если Вы считаете, что правильный ответ 31 октября 284 года, то вводите ответ 31.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "An open cluster consisting of 1200 stars loses 60 stars every 100 000 years at the first stage of its evolution. After the cluster had lost a tenth of its stars, it began to break up 2 times faster. In what time from the beginning of the evolution will only 0.3 of the initial number of stars be left in the cluster? Give the answer in years.",
+     "paper_label": "Distance round 1, grades 6-7",
+     "problem_orig": "Рассеянное скопление, состоящее из 1200 звёзд, на первом этапе своей эволюции теряет по 60 звёзд каждые 100 000 лет. После того, как скопление потеряло десятую часть своих звёзд оно стало распадаться в 2 раза быстрее. За какое время от начала эволюции в скоплении останется лишь 0.3 от первоначального числа звёзд? Ответ дайте в годах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "Which of these photographs of cosmic objects could have been taken from the surface of the Earth or from a low Earth orbit?\n\n[Editorial note, not printed in this question: the photographs carry the Russian letters А, Б, В (top row), Г, Д, Е (middle row), Ж, З, И (bottom row).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-6-3-1.png",
+     "paper_label": "Distance round 1, grades 6-7",
+     "problem_orig": "Какие из этих фотографий космических объектов могли быть сделаны с поверхности Земли или с низкой околоземной орбиты?\n\n[Примечание редакции, в условии не напечатано: фотографии обозначены буквами А, Б, В (верхний ряд), Г, Д, Е (средний ряд), Ж, З, И (нижний ряд).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-6-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The figure shows a fragment of a star map with the trails of meteors plotted on it. The direction of an arrow coincides with the direction of motion of the meteor. Determine the name of the constellation in which the radiant of the meteor shower is situated.\n• Andromeda\n• Cetus\n• Perseus\n• Gemini\n• Canis Minor\n• Cancer\n• Auriga\n• Aries\n• Lynx\n• Monoceros\n• Orion\n• Taurus\n\n[Editorial note, not printed in this question: the names on the map are the Russian names of the constellations: Андромеда – Andromeda, Близнецы – Gemini, Возничий – Auriga, Единорог – Monoceros, Кит – Cetus, Малый Пёс – Canis Minor, Овен – Aries, Орион – Orion, Персей – Perseus, Рак – Cancer, Рысь – Lynx, Телец – Taurus.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-6-4-1.png",
+     "paper_label": "Distance round 1, grades 6-7",
+     "problem_orig": "На рисунке приведён фрагмент звёздной карты с нанесёнными на него следами метеоров. Направление стрелки совпадает с направлением движения метеора. Определите название созвездия, в котором находится радиант метеорного потока.\n• Андромеда\n• Кит\n• Персей\n• Близнецы\n• Малый Пёс\n• Рак\n• Возничий\n• Овен\n• Рысь\n• Единорог\n• Орион\n• Телец\n\n[Примечание редакции, в условии не напечатано: названия созвездий на карте даны по-русски.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-6-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "A spaceship of the future has flown to the star Altair, situated at a distance of 17 light years, with a constant speed of 1/20 of the speed of light. How many years after the start will the people on the Earth receive the report of the commander of the spaceship on the arrival at the given point?",
+     "paper_label": "Distance round 1, grades 6-7",
+     "problem_orig": "Космический корабль будущего полетел к звезде Альтаир, расположенной на расстоянии 17 св. лет, с постоянной скоростью 1/20 скорости света. Через сколько лет после старта земляне получат рапорт от командира космического корабля о прилёте в заданную точку?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "In what units is it customary to measure angles in astronomy?\n• Hertz\n• Gigabyte\n• Degree Fahrenheit\n• Degree Celsius\n• Minute\n• Parsec\n• Radian\n• Second\n• Hour",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "В каких единицах принято измерять углы в астрономии?\n• Герц\n• Гигабайт\n• Градус Фаренгейта\n• Градус Цельсия\n• Минута\n• Парсек\n• Радиан\n• Секунда\n• Час",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "The image shows a vertical sundial placed on the wall of a house.\nWhat is the difference of the longitudes of Moscow and Tobolsk in the opinion of the authors of this clock? Give the answer in degrees.\n\n[Editorial note, not printed in this question: the photograph, printed without credit, is not reproduced; it is on page 5 of the paper linked as the source. On the morning dial (numerals VII to XII) the names of cities are marked at the hours at which the shadow shows their noon: the mark of Tobolsk lies next to the numeral VIII, and the mark of Moscow next to the numeral X.]",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "На изображении показаны вертикальные солнечные часы, размещённые на стене дома.\nКакова разница долгот Москвы и Тобольска по мнению авторов этих часов? Ответ дайте в градусах.\n\n[Примечание редакции, в условии не напечатано: фотография, напечатанная без указания автора, не воспроизводится; она находится на странице 5 файла, указанного как источник. На утреннем циферблате (цифры VII – XII) отмечены города по времени их полудня: отметка Тобольска находится у цифры VIII, отметка Москвы – у цифры X.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "The capital of the Roman Empire was officially transferred to Byzantium, which soon came to be called Constantinople, on 11 May 330. Of course, this date is given according to the Julian calendar. What date would it be if we used the modern Gregorian calendar? Write down the day of the month corresponding to this date. For example, if you think that the correct answer is 30 June 330, enter the answer 30.",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "Столица Римской империи официально была перенесена в Византий, который вскоре стали называть Константинополем, 11 мая 330 года. Разумеется, эта дата дана по юлианскому календарю. Какая это была бы дата, если бы мы использовали современный григорианский календарь? Запишите число месяца, соответствующее этой дате. Например, если Вы считаете, что правильный ответ 30 июня 330 года, то вводите ответ 30.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "An open cluster initially consisted of 5000 stars. At the first stage of its evolution it lost 50 stars every 100 000 years. After the cluster had lost half of its stars, it began to lose 10 stars per 100 000 years. At a certain moment only 500 stars were left in it. Determine the mean rate of loss of stars by the cluster. Give the answer in stars per 100 000 years.",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "Рассеянное скопление изначально состояло из 5000 звёзд. На первом этапе своей эволюции оно теряло по 50 звёзд каждые 100 000 лет. После того, как скопление потеряло половину своих звёзд оно стало терять по 10 звёзд за 100 000 лет. В некоторый момент времени в нем осталось всего 500 звёзд. Определите средний темп потери звёзд скоплением. Ответ дайте в звёздах за 100 000 лет.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "The figure shows a fragment of a star map with the trails of meteors plotted on it. The direction of an arrow coincides with the direction of motion of the meteor. Determine the name of the constellation in which the radiant of the meteor shower is situated.\n• Ursa Major\n• Serpens\n• Hercules\n• Cygnus\n• Canes Venatici\n• Lyra\n• Bootes\n• Ursa Minor\n• Coma Berenices\n• Orion\n• Draco\n• Corona Borealis\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-8-5-1.png",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "На рисунке приведён фрагмент звёздной карты с нанесёнными на него следами метеоров. Направление стрелки совпадает с направлением движения метеора. Определите название созвездия, в котором находится радиант метеорного потока.\n• Большая Медведица\n• Змея\n• Геркулес\n• Лебедь\n• Гончие Псы\n• Лира\n• Волопас\n• Малая Медведица\n• Волосы Вероники\n• Орион\n• Дракон\n• Северная Корона\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-8-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "problem": "A spaceship of the future has flown to the star $\\chi$ Draconis with a constant speed of 1/10 of the speed of light. How many years after the start will the people on the Earth receive the report of the commander of the spaceship on the arrival at the given point, if the parallax of the star is 0.125″?",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "Космический корабль будущего полетел к звезде $\\chi$ Дракона с постоянной скоростью 1/10 скорости света. Через сколько лет после старта земляне получат рапорт от командира космического корабля о прилёте в заданную точку, если параллакс звезды составляет 0.125″?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 7,
+     "problem": "The photograph shows the position of Mars (marked by an arrow) among the stars shortly before its opposition. Into which constellation will Mars move from the present one in the course of its apparent motion?\n• Gemini\n• Aries\n• Libra\n• Orion\n• Aquarius\n• Cancer\n• Virgo\n• Pisces\n• Ophiuchus\n• Scorpius\n• Cassiopeia\n• Sagittarius\n• Capricornus\n• Taurus\n• Leo\n• Centaurus\n\n[Editorial note, not printed in this question: the photograph (the Milky Way above snow-covered mountains, signed by its author) is not reproduced; it is on page 15 of the paper linked as the source. Mars is marked in it in the constellation Scorpius.]",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "На фотографии показано положение Марса (отмечен стрелкой) среди звёзд незадолго до его противостояния. В какое созвездие переместится Марс в процессе своего видимого движения из текущего?\n• Близнецы\n• Овен\n• Весы\n• Орион\n• Водолей\n• Рак\n• Дева\n• Рыбы\n• Змееносец\n• Скорпион\n• Кассиопея\n• Стрелец\n• Козерог\n• Телец\n• Лев\n• Центавр\n\n[Примечание редакции, в условии не напечатано: фотография (Млечный Путь над заснеженными горами, с подписью автора) не воспроизводится; она находится на странице 15 файла, указанного как источник. Марс отмечен на ней в созвездии Скорпиона.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "problem": "On which of the days indicated does the Sun rise highest above the horizon in Singapore (latitude 1° 27′ N)?\n• 4 January\n• 10 March\n• 8 May\n• 20 June\n• 19 September\n• 4 November",
+     "paper_label": "Distance round 1, grades 8-9",
+     "problem_orig": "В какой из указанных дней Солнце поднимается выше всего над горизонтом в Сингапуре (широта 1° 27′ с.ш.)?\n• 4 января\n• 10 марта\n• 8 мая\n• 20 июня\n• 19 сентября\n• 4 ноября",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "On 26 August 79 a powerful eruption of Vesuvius destroyed Pompeii, Herculaneum and Stabiae. Of course, this date is given according to the Julian calendar. What date would it be if we used the modern Gregorian calendar? Write down the day of the month corresponding to this date. For example, if you think that the correct answer is 30 September 79, enter the answer 30.",
+     "paper_label": "Distance round 1, grades 10-11",
+     "problem_orig": "26 августа 79 года мощным извержением Везувия были уничтожены Помпеи, Геркуланум и Стабии. Разумеется, эта дата дана по юлианскому календарю. Какая это была бы дата, если бы мы использовали современный григорианский календарь? Запишите число месяца, соответствующее этой дате. Например, если Вы считаете, что правильный ответ 30 сентября 79 года, то вводите ответ 30.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "An open cluster consisting of 7000 stars lost 100 stars every 100 000 years at the beginning of its evolution. In the course of the evolution the rate of losses increased continuously by 50 stars per 100 000 years in 100 000 years. In what time did the cluster lose half of its stars? Give the answer in years.",
+     "paper_label": "Distance round 1, grades 10-11",
+     "problem_orig": "Рассеянное скопление, состоящее из 7000 звёзд, в начале своей эволюции теряло по 100 звёзд каждые 100 000 лет. В процессе эволюции темп потерь непрерывно возрастал на 50 звёзд за 100 000 лет в 100 000 лет. За какое время скопление потеряет половину своих звёзд? Ответ дайте в годах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "On which of the days indicated does the Sun rise highest above the horizon in Kinshasa (latitude 4° 20′ S)?\n• 4 January\n• 10 March\n• 8 May\n• 20 June\n• 19 September\n• 4 November",
+     "paper_label": "Distance round 1, grades 10-11",
+     "problem_orig": "В какой из указанных дней Солнце поднимается выше всего над горизонтом в Киншасе (широта 4° 20′ ю.ш.)?\n• 4 января\n• 10 марта\n• 8 мая\n• 20 июня\n• 19 сентября\n• 4 ноября",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 4,
+     "problem": "Using the table, make the correct matches between the stars and their properties. Several options may be chosen.\n$$\\begin{array}{|l|c|c|c|}\\hline \\text{Star} & m & M & B-V \\\\ \\hline \\beta\\ \\text{Ursae Majoris} & 2.3 & 0.36 & 0.04 \\\\ \\omega^2\\ \\text{Aquarii} & 4.45 & 1.16 & -0.03 \\\\ \\alpha\\ \\text{Leporis} & 2.55 & -6.61 & 0.22 \\\\ \\alpha\\ \\text{Serpentis} & 2.6 & 0.82 & 1.17 \\\\ \\gamma\\ \\text{Cassiopeiae} & 2.15 & -4.22 & -0.06 \\\\ \\delta\\ \\text{Pavonis} & 3.55 & 4.62 & 0.76 \\\\ \\beta\\ \\text{Hydri} & 2.8 & 3.44 & 0.60 \\\\ \\hline \\end{array}$$\nHere $m$ is the apparent magnitude, $M$ is the absolute magnitude, and $B-V$ is the colour index. Using the table, answer the following questions about these stars (in each question choose from the seven stars of the table).\n17.1. Choose all the stars that are circumpolar (never setting) for any point of Russia\n17.2. Choose all the stars whose light travels for less than 32.6 years\n17.3. Choose the star with the smallest parallax\n17.4. Choose the brightest star in the sky\n17.5. Choose the coolest star\n17.6. Choose the star with the greatest luminosity",
+     "paper_label": "Distance round 1, grades 10-11",
+     "problem_orig": "С помощью таблицы сделайте правильные соответствия между звездами и их свойствами. Можно выбирать несколько вариантов.\n$$\\begin{array}{|l|c|c|c|}\\hline \\text{Звезда} & m & M & B-V \\\\ \\hline \\beta\\ \\text{Большой Медведицы} & 2.3 & 0.36 & 0.04 \\\\ \\omega^2\\ \\text{Водолея} & 4.45 & 1.16 & -0.03 \\\\ \\alpha\\ \\text{Зайца} & 2.55 & -6.61 & 0.22 \\\\ \\alpha\\ \\text{Змеи} & 2.6 & 0.82 & 1.17 \\\\ \\gamma\\ \\text{Кассиопеи} & 2.15 & -4.22 & -0.06 \\\\ \\delta\\ \\text{Павлина} & 3.55 & 4.62 & 0.76 \\\\ \\beta\\ \\text{Южной Гидры} & 2.8 & 3.44 & 0.60 \\\\ \\hline \\end{array}$$\nЗдесь $m$ — видимая звёздная величина, $M$ — абсолютная звёздная величина, $B-V$ — показатель цвета. С помощью таблицы ответьте на следующие вопросы об этих звездах (в каждом вопросе выбор из семи звёзд таблицы).\n17.1. Выберите все звёзды, незаходящие для любой точки России\n17.2. Выберите все звёзды, свет от которых идет меньше 32.6 лет\n17.3. Выберите звезду с минимальным параллаксом\n17.4. Выберите самую яркую звезду на небе\n17.5. Выберите самую холодную звезду\n17.6. Выберите звезду с максимальной светимостью",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 5,
+     "problem": "From the photographs given choose those that show open star clusters.\n\n[Editorial note, not printed in this question: the photographs carry the Russian letters А, Б, В (top row), Г, Д, Е (middle row), Ж, З, И (bottom row).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-10-5-1.png",
+     "paper_label": "Distance round 1, grades 10-11",
+     "problem_orig": "Из приведенных фотографий выберите те, на которых запечатлены рассеянные звёздные скопления.\n\n[Примечание редакции, в условии не напечатано: фотографии обозначены буквами А, Б, В (верхний ряд), Г, Д, Е (средний ряд), Ж, З, И (нижний ряд).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-10-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 6,
+     "problem": "With an astrograph, stars down to $15^m$ are recorded in 10 s of accumulating light. How many seconds must light be accumulated to record stars of $18^m$? Neglect the background of the sky. Round the answer to whole numbers.",
+     "paper_label": "Distance round 1, grades 10-11",
+     "problem_orig": "На астрографе за 10 с накопления света регистрируются звезды до $15^m$. Сколько секунд надо копить свет, чтобы зарегистрировать звезды $18^m$? Фоном неба пренебречь. Ответ округлите до целых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 1,
+     "problem": "In what phase will the Moon be one week after a total lunar eclipse?\n• Approximately at new Moon\n• Approximately at first quarter\n• Approximately at full Moon\n• Approximately at third quarter",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "В какой фазе будет Луна через неделю после полного лунного затмения?\n• Примерно в новолунии\n• Примерно в первой четверти\n• Примерно в полнолунии\n• Примерно в третьей четверти",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 2,
+     "problem": "An observer noticed that a certain satellite, moving approximately from west to east, flew practically along the stars of Orion's Belt. Near which bright star will it fly within the next 5 minutes?\n• Sirius\n• Betelgeuse\n• Aldebaran\n• Capella\n• Vega\n• Pollux",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "Наблюдатель заметил, как некоторый спутник, двигаясь примерно с запада на восток, пролетел практически по звёздам пояса Ориона. Рядом с какой яркой звездой он пролетит в течение следующих 5 минут?\n• Сириус\n• Бетельгейзе\n• Альдебаран\n• Капелла\n• Вега\n• Поллукс",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 3,
+     "problem": "The period of revolution of Saturn around the Sun is approximately 30 years. What is the minimum amount of time that the American photographer Damian Peach may have needed to make this collage of photographs of Saturn?\n• Half a year\n• 6 years\n• 1 year\n• 12 years\n• 2 years\n• 29 years\n\n[Editorial note, not printed in this question: the collage of D. Peach is not reproduced; it is on page 3 of the paper linked as the source. It is a row of pictures of Saturn in chronological order: the rings are widely open at the beginning, close gradually until they are seen edge-on in the middle, and open widely again, turned the other way, at the end.]",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "Период вращения Сатурна вокруг Солнца – примерно 30 лет. Какое минимальное количество времени могло понадобиться американскому фотографу Дамиану Пичу, чтобы сделать этот коллаж из фотографий Сатурна?\n• Полгода\n• 6 лет\n• 1 год\n• 12 лет\n• 2 года\n• 29 лет\n\n[Примечание редакции, в условии не напечатано: коллаж Д. Пича не воспроизводится; он находится на странице 3 файла, указанного как источник. Это ряд снимков Сатурна по порядку времени: вначале кольца широко раскрыты, затем постепенно закрываются до вида с ребра в середине ряда и к концу снова широко раскрываются с другой стороны.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 4,
+     "problem": "Which of these objects are not satellites of planets?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-25-4-1.png",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "Какие из этих объектов не являются спутниками планет?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-25-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 5,
+     "problem": "Choose the constellation that is not in this image.\n• Ursa Major\n• Ursa Minor\n• Hercules\n• Taurus\n• Draco\n• Corona Borealis\n• Lyra\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-25-5-1.png",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "Выберите созвездие, которого нет на этом изображении.\n• Большая Медведица\n• Малая Медведица\n• Геркулес\n• Телец\n• Дракон\n• Северная Корона\n• Лира\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-25-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 6,
+     "problem": "Which of these heroes of ancient Greek legends can be seen in the night sky of Antarctica?\n• Perseus\n• Cepheus\n• Orion\n• Cassiopeia\n• Andromeda",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "Какого из этих героев древнегреческих легенд можно увидеть на ночном небе Антарктиды?\n• Персей\n• Цефей\n• Орион\n• Кассиопея\n• Андромеда",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 7,
+     "problem": "Which of these cosmonauts has spent the longest time in space?\n$$\\begin{array}{|c|l|l|}\\hline \\text{No.} & \\text{Cosmonaut} & \\text{Space station and time spent in it} \\\\ \\hline 63 & \\text{Manarov, Musa} & \\text{Mir: 21.12.1987 - 21.12.1988} \\\\ & & \\text{Mir: 02.12.1990 - 26.05.1991} \\\\ \\hline 66 & \\text{Polyakov, Valery} & \\text{Mir: 29.08.1988 - 27.04.1989} \\\\ & & \\text{Mir: 08.01.1994 - 22.03.1995} \\\\ \\hline 80 & \\text{Kondakova, Yelena} & \\text{Mir: 03.10.1994 - 22.03.1995} \\\\ & & \\text{Mir: 15.05.1997 - 24.05.1997} \\\\ \\hline 84 & \\text{Onufriyenko, Yury} & \\text{Mir: 21.02.1996 - 02.09.1996} \\\\ & & \\text{ISS: 05.12.2001 - 19.06.2002} \\\\ \\hline 117 & \\text{Ryazansky, Sergey} & \\text{ISS: 26.09.2013 - 11.03.2014} \\\\ & & \\text{ISS: 28.07.2017 - 14.12.2017} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "Кто из этих космонавтов дольше всех находился в космосе?\n$$\\begin{array}{|c|l|l|}\\hline \\text{№} & \\text{Космонавт} & \\text{Космическая станция и сколько времени находился в ней} \\\\ \\hline 63 & \\text{Манаров Муса Хираманович} & \\text{Мир: 21.12.1987 - 21.12.1988} \\\\ & & \\text{Мир: 02.12.1990 - 26.05.1991} \\\\ \\hline 66 & \\text{Поляков Валерий Владимирович} & \\text{Мир: 29.08.1988 - 27.04.1989} \\\\ & & \\text{Мир: 08.01.1994 - 22.03.1995} \\\\ \\hline 80 & \\text{Кондакова Елена Владимировна} & \\text{Мир: 03.10.1994 - 22.03.1995} \\\\ & & \\text{Мир: 15.05.1997 - 24.05.1997} \\\\ \\hline 84 & \\text{Онуфриенко Юрий Иванович} & \\text{Мир: 21.02.1996 - 02.09.1996} \\\\ & & \\text{МКС: 05.12.2001 - 19.06.2002} \\\\ \\hline 117 & \\text{Рязанский Сергей Николаевич} & \\text{МКС: 26.09.2013 - 11.03.2014} \\\\ & & \\text{МКС: 28.07.2017 - 14.12.2017} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 8,
+     "problem": "The size (diameter) of the Milky Way galaxy is 100 thousand light years. The distance from the Milky Way galaxy to the Andromeda Nebula is 2.5 million light years. How many times could the Milky Way galaxy be fitted between the Andromeda Nebula and the Milky Way?",
+     "paper_label": "Distance round 2, grade 5",
+     "problem_orig": "Размер (диаметр) галактики Млечный Путь 100 тыс. св. лет. Расстояние от галактики Млечный Путь до Туманности Андромеды 2,5 млн. св. лет. Сколько раз между Туманностью Андромеды и Млечным Путём можно было бы уместить галактику Млечный Путь?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "An observer noticed that a certain satellite, moving approximately from east to west, flew practically along the stars of Orion's Belt. Near which bright star will it fly within the next 5 minutes?\n• Sirius\n• Betelgeuse\n• Aldebaran\n• Capella\n• Vega\n• Pollux",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Наблюдатель заметил, как некоторый спутник, двигаясь примерно с востока на запад, пролетел практически по звёздам пояса Ориона. Рядом с какой яркой звездой он пролетит в течении следующих 5 минут?\n• Сириус\n• Бетельгейзе\n• Альдебаран\n• Капелла\n• Вега\n• Поллукс",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "The image presents sketches made by the scientists:\n1. G. Galilei in 1610,\n2. C. Scheiner in 1614,\n3. P. Gassendi in 1633,\nwhile observing a certain object of the Solar System. What object is it?\n1) Jupiter\n2) Saturn\n3) Uranus\n4) Ganymede\n5) Neptune\n6) Mars\n7) A comet\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-2-1.png",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "На изображении представлены зарисовки, которые сделали учёные:\n1. Г. Галилей в 1610 году,\n2. К. Шайнер в 1614 году,\n3. П. Гассенди в 1633 году,\nнаблюдая определённый объект Солнечной системы. Что это за объект?\n1) Юпитер\n2) Сатурн\n3) Уран\n4) Ганимед\n5) Нептун\n6) Марс\n7) Комета\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "What object is shown in this photograph?\n1. Ceres\n2. Charon\n3. Phobos\n4. Vesta\n5. Mimas\n6. Callisto\n7. Pallas\n8. Makemake\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-3-1.png",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Какой объект изображён на этой фотографии?\n1. Церера\n2. Харон\n3. Фобос\n4. Веста\n5. Мимас\n6. Каллисто\n7. Паллада\n8. Макемаке\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "Which constellations are present in this image?\n• Ursa Major\n• Orion\n• Auriga\n• Gemini\n• Leo\n• Canis Major\n• Lyra\n• Canis Minor\n• Aquila\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-4-1.png",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Какие созвездия присутствуют на этом изображении?\n• Большая Медведица\n• Орион\n• Возничий\n• Близнецы\n• Лев\n• Большой Пёс\n• Лира\n• Малый Пёс\n• Орёл\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 5,
+     "problem": "Scientists have devised a new model of a lunar rover, which can drive across the crater Harkhebi (diameter approximately 340 km) in 2 hours. In how many hours can the rover travel round the Moon along its equator? Round the answer to whole numbers.\nThe diameter of the Moon is 3400 km. The length of a circle $L$ can be calculated by the formula $L = 2\\pi R$, where $R$ is the radius of the circle and $\\pi \\approx 3.14$.",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Учёные придумали новую модель лунохода, который может проехать кратер Харкеби (диаметр примерно 340 км) за 2 часа. За сколько часов луноход сможет объехать Луну по её экватору? Ответ округлите до целых значений.\nДиаметр Луны – 3400 км. Длину окружности $L$ можно вычислить по формуле $L = 2\\pi R$, где $R$ – радиус окружности, а $\\pi \\approx 3.14$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 6,
+     "problem": "Which of these cosmonauts has spent the longest time in space?\n$$\\begin{array}{|c|l|l|}\\hline \\text{No.} & \\text{Cosmonaut} & \\text{Space station and time spent in it} \\\\ \\hline 34 & \\text{Grechko, Georgy} & \\text{Salyut: 10.01.1975 - 09.02.1975} \\\\ & & \\text{Salyut: 10.12.1977 - 16.03.1978} \\\\ & & \\text{Salyut: 17.09.1985 - 26.09.1985} \\\\ \\hline 40 & \\text{Kovalyonok, Vladimir} & \\text{Soyuz-25: 09.10.1977 - 11.10.1977} \\\\ & & \\text{Salyut: 15.06.1978 - 02.11.1978} \\\\ & & \\text{Salyut: 12.03.1981 - 26.05.1981} \\\\ \\hline 60 & \\text{Volkov, Aleksandr} & \\text{Salyut: 17.09.1985 - 21.11.1985} \\\\ & & \\text{Mir: 26.11.1988 - 27.04.1989} \\\\ & & \\text{Mir: 02.10.1991 - 25.03.1992} \\\\ \\hline 74 & \\text{Avdeyev, Sergey} & \\text{Mir: 27.07.1992 - 01.02.1993} \\\\ & & \\text{Mir: 03.09.1995 - 29.02.1996} \\\\ & & \\text{Mir: 13.08.1998 - 28.08.1999} \\\\ \\hline 112 & \\text{Ivanishin, Anatoly} & \\text{ISS: 14.11.2011 - 27.04.2012} \\\\ & & \\text{ISS: 07.07.2016 - 30.10.2016} \\\\ & & \\text{ISS: 09.04.2020 - 22.10.2020} \\\\ \\hline 118 & \\text{Artemyev, Oleg} & \\text{ISS: 25.03.2014 - 11.09.2014} \\\\ & & \\text{ISS: 21.03.2018 - 04.10.2018} \\\\ & & \\text{ISS: 18.03.2022 - 29.09.2022} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Кто из этих космонавтов дольше всех находился в космосе?\n$$\\begin{array}{|c|l|l|}\\hline \\text{№} & \\text{Космонавт} & \\text{Космическая станция и сколько времени находился в ней} \\\\ \\hline 34 & \\text{Гречко Георгий Михайлович} & \\text{Салют: 10.01.1975 - 09.02.1975} \\\\ & & \\text{Салют: 10.12.1977 - 16.03.1978} \\\\ & & \\text{Салют: 17.09.1985 - 26.09.1985} \\\\ \\hline 40 & \\text{Ковалёнок Владимир Васильевич} & \\text{Союз-25: 09.10.1977 - 11.10.1977} \\\\ & & \\text{Салют: 15.06.1978 - 02.11.1978} \\\\ & & \\text{Салют: 12.03.1981 - 26.05.1981} \\\\ \\hline 60 & \\text{Волков Александр Александрович} & \\text{Салют: 17.09.1985 - 21.11.1985} \\\\ & & \\text{Мир: 26.11.1988 - 27.04.1989} \\\\ & & \\text{Мир: 02.10.1991 - 25.03.1992} \\\\ \\hline 74 & \\text{Авдеев Сергей Васильевич} & \\text{Мир: 27.07.1992 - 01.02.1993} \\\\ & & \\text{Мир: 03.09.1995 - 29.02.1996} \\\\ & & \\text{Мир: 13.08.1998 - 28.08.1999} \\\\ \\hline 112 & \\text{Иванишин Анатолий Алексеевич} & \\text{МКС: 14.11.2011 - 27.04.2012} \\\\ & & \\text{МКС: 07.07.2016 - 30.10.2016} \\\\ & & \\text{МКС: 09.04.2020 - 22.10.2020} \\\\ \\hline 118 & \\text{Артемьев Олег Германович} & \\text{МКС: 25.03.2014 - 11.09.2014} \\\\ & & \\text{МКС: 21.03.2018 - 04.10.2018} \\\\ & & \\text{МКС: 18.03.2022 - 29.09.2022} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 7,
+     "problem": "Two asteroids in the Solar System revolve on circular orbits. At the moment when an observer on the inner asteroid sees the opposition of the outer one to the Sun, the distance between the asteroids is 2 au. At the moment of conjunction with the Sun the distance between the asteroids is 8 au. What is the radius of the orbit of the inner asteroid?",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Два астероида в Солнечной системе вращаются по круговым орбитам. В момент, когда наблюдатель на внутреннем астероиде видит противостояние внешнего с Солнцем, расстояние между астероидами равно 2 а. е. В момент соединения с Солнцем расстояние между астероидами равно 8 а. е. Чему равен радиус орбиты внутреннего астероида?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 8,
+     "problem": "In the figure you see a fragment of a topographic map of a certain object of the Solar System (a definite height is shown by a definite colour). To which object of the Solar System does the fragment of this map belong?\n1. The Earth\n2. Mars\n3. The Moon\n4. Ceres\n5. Venus\n6. Mercury\n7. Jupiter\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-8-1.png",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "На рисунке вы видите фрагмент топографической карты некоторого объекта Солнечной системы (определённым цветом показана определённая высота). Какому объекту Солнечной системы принадлежит фрагмент этой карты?\n1. Земля\n2. Марс\n3. Луна\n4. Церера\n5. Венера\n6. Меркурий\n7. Юпитер\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-8-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 9,
+     "problem": "Which planet is shown in the photograph?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-9-1.png",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Какая планета изображена на фотографии?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-9-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 10,
+     "problem": "The Canadian photographer Luca Vanzella photographed the sunset above one of the cities of Canada in the course of a year. Choose the track of the Sun marked in this photograph that corresponds to the day of the summer solstice.\n\n[Editorial note, not printed in this question: the photograph of L. Vanzella is not reproduced; it is on page 11 of the paper linked as the source. Seven tracks of the Sun, all going down to the right, are numbered on it from 1 (the leftmost) to 7 (the rightmost).]",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Канадский фотограф Лука Ванзелла в течение года фотографировал солнечный закат над одним из городов Канады. Выберите обозначенный на этой фотографии трек Солнца, который соответствует дню летнего солнцестояния.\n\n[Примечание редакции, в условии не напечатано: фотография Л. Ванзеллы не воспроизводится; она находится на странице 11 файла, указанного как источник. На ней семь треков Солнца, идущих вниз направо, с номерами от 1 (самый левый) до 7 (самый правый).]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 11,
+     "problem": "You see a graph from the blog of the amateur astronomer Fyodor Sharov. In which month was the comet closest to the Sun?\n\n[Editorial note, not printed in this question: translation of the inscriptions: title – “Magnitude and geo- and heliocentric distances for the comet C/2017K2 (PANSTARRS)”; blue – heliocentric distance; green – geocentric distance; left axis – distance in au; right axis – magnitude of the comet; horizontal axis – dates (day/month) of the year 2022.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-11-1.png",
+     "paper_label": "Distance round 2, grades 6-7",
+     "problem_orig": "Вы видите график из блога любителя астрономии Фёдора Шарова. В каком месяце комета была ближе всего к Солнцу?\n\n[Примечание редакции, в условии не напечатано: график построен для 2022 года, на горизонтальной оси даты (день/месяц).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-26-11-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "By what angular distance, on average, does the Moon in the phases before full Moon move away from the Sun in one day?\n• By 5.1°\n• By 10.5°\n• By 12.2°\n• By 13.2°\n• By 15°\n• By 23.4°\n• By 90°\n• By 180°",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "На какое угловое расстояние в среднем Луна в фазах до полнолуния удаляется за одни сутки от Солнца?\n• На 5.1°\n• На 10.5°\n• На 12.2°\n• На 13.2°\n• На 15°\n• На 23.4°\n• На 90°\n• На 180°",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "An observer noticed that a certain satellite flew from the star Rigel to the star Betelgeuse. Near which bright star will it fly within the next 5 minutes?\n• Sirius\n• Procyon\n• Aldebaran\n• Capella\n• Vega\n• Pollux",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Наблюдатель заметил, как некоторый спутник пролетел от звезды Ригель к звезде Бетельгейзе. Рядом с какой яркой звездой он пролетит в течении следующих 5 минут?\n• Сириус\n• Процион\n• Альдебаран\n• Капелла\n• Вега\n• Поллукс",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "The amateur astronomer Richard Orr looked through a small telescope (a refractor with an objective of diameter 85 mm) and sketched what they saw there. What object is it?\n1) Ursa Major\n2) Ursa Minor\n3) The Pleiades cluster\n4) The globular cluster in Hercules\n5) The Andromeda Nebula\n6) Mizar\n7) The shadow of a black hole\n\n[Editorial note, not printed in this question: the sketch of R. Orr is not reproduced; it is on page 3 of the paper linked as the source. It shows a round field of view with several bright stars in the middle and a few dozen fainter stars scattered around them.]",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Астроном любитель Ричард Орр посмотрел в небольшой телескоп (рефрактор, диаметр объектива 85 мм) и зарисовал то, что он там увидел. Что это за объект?\n1) Большая Медведица\n2) Малая Медведица\n3) Скопление Плеяды\n4) Шаровое скопление в Геркулесе\n5) Туманность Андромеды\n6) Мицар\n7) Тень чёрной дыры\n\n[Примечание редакции, в условии не напечатано: зарисовка Р. Орра не воспроизводится; она находится на странице 3 файла, указанного как источник. На ней круглое поле зрения с несколькими яркими звёздами в середине и несколькими десятками более слабых звёзд вокруг.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "What object of the Solar System is shown in the background of the photograph obtained with the infrared camera of an automatic interplanetary station?\n• Pluto\n• Europa\n• Jupiter\n• The Earth\n• Saturn\n• Uranus\n• Venus\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-28-4-1.png",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Какой объект Солнечной системы изображён на заднем плане на фотографии, полученной с помощью инфракрасной камеры одной автоматической межпланетной станции?\n• Плутон\n• Европа\n• Юпитер\n• Земля\n• Сатурн\n• Уран\n• Венера\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-28-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "The Spanish photographer Dani Caxete managed to photograph a beautiful halo around the Moon. In which constellation is the Moon in the photograph?\n• Orion\n• Auriga\n• Gemini\n• Aries\n• Taurus\n• Leo\n• Aries\n• Pisces\n• Canis Major\n• Andromeda\n\n[Editorial note, not printed in this question: the photograph of D. Caxete is not reproduced; it is on page 5 of the paper linked as the source. “Aries” is printed twice in the list.]",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Испанскому фотографу Дани Каксете удалось сфотографировать красивое гало вокруг Луны. В каком созвездии находится Луна на фотографии?\n• Орион\n• Возничий\n• Близнецы\n• Овен\n• Телец\n• Лев\n• Овен\n• Рыбы\n• Большой Пёс\n• Андромеда\n\n[Примечание редакции, в условии не напечатано: фотография Д. Каксете не воспроизводится; она находится на странице 5 файла, указанного как источник. «Овен» напечатан в списке дважды.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 6,
+     "problem": "Which automatic interplanetary station worked in orbit around Jupiter, with the study of Jupiter and its satellites as its main aim?\n• Rosetta\n• Cassini\n• Galileo\n• Vega-1\n• Mariner-10",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Какая автоматическая межпланетная станция работала на орбите вокруг Юпитера. Её основная цель была в изучении Юпитера и его спутников?\n• Розетта\n• Кассини\n• Галилео\n• Вега-1\n• Маринер-10",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 7,
+     "problem": "7 planets were discovered around the star TRAPPIST-1. These planets are named with Latin letters. Which of these planets revolves most slowly around the star TRAPPIST-1?\n$$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Planet} & \\text{Radius } (R_\\oplus) & \\text{Mass } (M_\\oplus) & \\text{Mean density (g/cm}^3) & \\text{Orbital period (days)} & \\text{Semi-major axis (au)} & \\text{Eccentricity} \\\\ \\hline b & 1.09 & 0.79 & 3.4 & 1.5 & 0.011 & 0.019 \\\\ c & 1.06 & 1.63 & 7.63 & 2.4 & 0.015 & 0.014 \\\\ d & 0.77 & 0.33 & 3.95 & 4.0 & 0.021 & 0.003 \\\\ e & 0.92 & 0.24 & 1.71 & 6.1 & 0.028 & 0.007 \\\\ f & 1.05 & 0.36 & 1.74 & 9.2 & 0.037 & 0.011 \\\\ g & 1.13 & 0.57 & 2.18 & 12.3 & 0.045 & 0.003 \\\\ h & 0.71 & 0.09 & 1.27 & 18.8 & 0.060 & 0.086 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "У звезды TRAPPIST-1 было обнаружено 7 планет. Эти планеты названы латинскими буквами. Какая из этих планет медленнее всего вращается вокруг звезды TRAPPIST-1?\n$$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Планета} & \\text{Радиус } (R_\\oplus) & \\text{Масса } (M_\\oplus) & \\text{Средняя плотность (г/см}^3) & \\text{Период обращения (суток)} & \\text{Большая полуось (а. е.)} & \\text{Эксцентриситет} \\\\ \\hline b & 1{,}09 & 0{,}79 & 3{,}4 & 1{,}5 & 0{,}011 & 0{,}019 \\\\ c & 1{,}06 & 1{,}63 & 7{,}63 & 2{,}4 & 0{,}015 & 0{,}014 \\\\ d & 0{,}77 & 0{,}33 & 3{,}95 & 4{,}0 & 0{,}021 & 0{,}003 \\\\ e & 0{,}92 & 0{,}24 & 1{,}71 & 6{,}1 & 0{,}028 & 0{,}007 \\\\ f & 1{,}05 & 0{,}36 & 1{,}74 & 9{,}2 & 0{,}037 & 0{,}011 \\\\ g & 1{,}13 & 0{,}57 & 2{,}18 & 12{,}3 & 0{,}045 & 0{,}003 \\\\ h & 0{,}71 & 0{,}09 & 1{,}27 & 18{,}8 & 0{,}060 & 0{,}086 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 8,
+     "problem": "Two asteroids in the Solar System revolve on circular orbits. At the moment when an observer on the inner asteroid sees the opposition of the outer one to the Sun, the distance between the asteroids is 2 au. At the moment of conjunction with the Sun the distance between the asteroids is 8 au. To which group of asteroids can the inner asteroid be assigned?\n1. The main asteroid belt\n2. The Trojan asteroids of Jupiter (the “Greeks” or the “Trojans”)\n3. The Kuiper belt\n4. The Oort cloud\n5. Near-Earth asteroids",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Два астероида в Солнечной системе вращаются по круговым орбитам. В момент, когда наблюдатель на внутреннем астероиде видит противостояние внешнего с Солнцем, расстояние между астероидами равно 2 а. е. В момент соединения с Солнцем расстояние между астероидами равно 8 а. е. К какой группе астероидов можно отнести внутренний астероид?\n1. Главный пояс астероидов\n2. Троянские астероиды Юпитера («Греки» или «Троянцы»)\n3. Пояс Койпера\n4. Облако Оорта\n5. Астероиды, сближающиеся с Землёй",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 9,
+     "problem": "This photograph is a composite of pictures taken by Makrem Larnaout at the end of July near the ancient Berber village of Zriba El Alia in Tunisia. The camera was pointed to the north-east during the shooting. Where was the radiant of the meteor shower at that time?\n• In the north-east\n• In the south-west\n• In the south-east\n• At the zenith\n• In the north-west\n• Below the horizon\n\n[Editorial note, not printed in this question: the photograph of M. Larnaout is not reproduced; it is on page 9 of the paper linked as the source. The trails of the meteors in it are almost parallel to one another and nearly horizontal; the meteors fly from right to left.]",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Эта фотография смонтирована из снимков, сделанных Макремом Ларно в конце июля около древней берберской деревни Зриба-Эль-Алия в Тунисе. Фотоаппарат при съёмке был направлен на северо-восток. Где в это время находился радиант метеорного потока?\n• На северо-востоке\n• На юго-западе\n• На юго-востоке\n• В зените\n• На северо-западе\n• Под горизонтом\n\n[Примечание редакции, в условии не напечатано: фотография М. Ларно не воспроизводится; она находится на странице 9 файла, указанного как источник. Следы метеоров на ней почти параллельны друг другу и почти горизонтальны; метеоры летят справа налево.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 10,
+     "problem": "An amateur astronomer photographed the Lagoon Nebula (M8) and the Trifid Nebula (M20) in the constellation Sagittarius for 4 years, from 2016 to 2019, on one and the same day and at one and the same time. If it is assumed that the nebula was in the south-west at that time and that the trees did not change at all during these years, choose the picture that was taken in 2019.\n• 1\n• 2\n• 3\n• 4\n\n[Editorial note, not printed in this question: the four photographs (nebulae between dark trees, printed without credit) are not reproduced; they are on page 10 of the paper linked as the source. In picture 1 the nebulae are farther to the left with respect to the trees than in the other pictures.]",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Один любитель астрономии фотографировал туманность Лагуна (М8) и туманность Трёхдольная (М20) в созвездии Стрельца в течении 4 лет с 2016 по 2019 в один и тот же день, в одно и тоже время. Если принять, что туманность в это время находилась на юго-западе и деревья никак не поменялись за эти годы, выберите снимок, который был сделан в 2019 году.\n• 1\n• 2\n• 3\n• 4\n\n[Примечание редакции, в условии не напечатано: четыре фотографии (туманности между тёмными деревьями, без указания автора) не воспроизводятся; они находятся на странице 10 файла, указанного как источник. На снимке 1 туманности расположены относительно деревьев левее, чем на остальных.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 11,
+     "problem": "During a total solar eclipse the Moon covers the Sun in approximately 1 hour. In how many seconds will the Moon completely cover a sunspot whose size is 2 times larger than the Earth and which is situated at the centre of the solar disc? The Sun is 109 times larger than the Earth.",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Во время полного солнечного затмения Луна покрывает Солнце примерно за 1 час. За сколько секунд Луна полностью закроет солнечное пятно, которое имеет размер в 2 раза больше Земли и располагается в центре солнечного диска? Солнце в 109 раз больше Земли.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 12,
+     "problem": "Which constellation will be next in the series Canis Major, Carina, Centaurus, Bootes…\n• Lyra\n• Gemini\n• Crux\n• Ursa Minor\n• Taurus\n• Scorpius\n• Aquila\n• Aquarius",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Какое созвездие будет следующим в ряду Большой Пёс, Киль, Центавр, Волопас…\n• Лира\n• Близнецы\n• Южный Крест\n• Малая Медведица\n• Телец\n• Скорпион\n• Орёл\n• Водолей",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 13,
+     "problem": "The brightest star of the constellation Draco is Eltanin (γ Draconis). Its equatorial coordinates are $17^h57^m$, +51°29′. An amateur astronomer from the city of Dubna observed it at local midnight at lower culmination. In which month did this happen?",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Самая яркая звезда созвездия Дракона – это Этамин (γ Дракона). Её экваториальные координаты $17^h57^m$, +51°29′. Любитель астрономии из города Дубны в местную полночь наблюдал её в нижней кульминации. В каком месяце это произошло?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 14,
+     "problem": "A person from the city of Lobnya (56° N, 37.5° E) very much wanted to watch the disc of the Sun touch the horizon for the last time and the Sun disappear completely behind it. It seemed to them that this process would be especially beautiful over the Volga from the viewing platform near the village of Ushakovka (Nizhny Novgorod Region) (56° N, 45° E). In Lobnya the last touch of the horizon by the disc of the Sun was on 22 June at 21:20. On 23 June this person left Lobnya at 12 o'clock and spent 9 hours on the road. Did they manage to see how the Sun began to set over the Volga from the viewing platform near the village of Ushakovka? On that day the Sun took 5 minutes to set below the horizon.\n• Yes, and they had 15 minutes to wait for it\n• Yes, and they had 20 minutes to wait for it\n• Yes, and they had 45 minutes to wait for it\n• Yes, and they had 50 minutes to wait for it\n• No, they were 10 minutes late\n• No, they were 15 minutes late\n• No, they were 40 minutes late\n• No, they were 45 minutes late",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Один человек из города Лобни (56° с. ш., 37.5° в. д.) очень захотел посмотреть как диск Солнца последний раз коснётся горизонта и Солнце окончательно исчезнет за ним. Ему показалось, что над Волгой со смотровой площадки рядом с д. Ушаковка (Нижегородская область) (56° с. ш., 45° в. д.) этот процесс будет особенно прекрасен. В Лобне последнее касание горизонта диском Солнца было 22 июня в 21:20. 23 июня этот человек выехал из Лобни в 12 часов и потратил на дорогу 9 часов. Удалось ли ему увидеть, как Солнце начало заходить над Волгой, со смотровой площадки рядом с д. Ушаковка? В этот день Солнце заходило за горизонт в течение 5 минут.\n• Да, и у него было 15 минут, чтобы дождаться его\n• Да, и у него было 20 минут, чтобы дождаться его\n• Да, и у него было 45 минут, чтобы дождаться его\n• Да, и у него было 50 минут, чтобы дождаться его\n• Нет, он опоздал на 10 минут\n• Нет, он опоздал на 15 минут\n• Нет, он опоздал на 40 минут\n• Нет, он опоздал на 45 минут",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 15,
+     "problem": "A young observer has a telescope (objective diameter 120 mm and focal length 600 mm), three eyepieces and two Barlow lenses (which increase the focal length of the objective $x$ times). Write out the numbers of the additional accessories that must be used to obtain a telescope magnification of 100×.\n1) Eyepiece 24 mm\n2) Eyepiece 10 mm\n3) Eyepiece 6 mm\n4) Barlow lens 2×\n5) Barlow lens 3×",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "У юного наблюдателя есть телескоп (диаметр объектива 120 мм и фокусное расстояние 600 мм), три окуляра и две линзы Барлоу (увеличивают фокусное расстояние объектива в $x$ раз). Выпишите номера дополнительных принадлежностей, которыми надо воспользоваться, чтобы получить увеличение телескопа 100 крат.\n1) Окуляр 24 мм\n2) Окуляр 10 мм\n3) Окуляр 6 мм\n4) Линза Барлоу 2×\n5) Линза Барлоу 3×",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 16,
+     "problem": "A certain asteroid revolves around the Sun on a circular orbit with a period of 2000.1 days. Around this asteroid, on a circular orbit lying in the plane of the orbit of the asteroid, revolves its satellite (in the same direction as the asteroid) with a period of 6 hours. What is the maximum number of times, during one revolution of the asteroid around the Sun, that the satellite can be observed from its surface on the disc of the Sun?",
+     "paper_label": "Distance round 2, grades 8-9",
+     "problem_orig": "Некоторый астероид вращается вокруг Солнца по круговой орбите с периодом 2000.1 суток. Вокруг этого астероида по круговой орбите, лежащей в плоскости орбиты астероида, вращается его спутник (в ту же сторону, что и астероид) с периодом 6 часов. Какое максимальное количество раз за один оборот астероида вокруг Солнца можно наблюдать с его поверхности спутник на диске Солнца?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 1,
+     "problem": "Determine the phase of the Moon in the photograph.\n1) 1 (Full Moon)\n2) 0.9\n3) 0.8\n4) 0.7\n5) 0.6\n6) 0.5 (First or last quarter)\n7) 0.4\n8) 0.3\n9) 0.2\n10) 0.1\n11) 0 (New Moon)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-1-1.png",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Определите фазу Луны на фотографии.\n1) 1 (Полнолуние)\n2) 0.9\n3) 0.8\n4) 0.7\n5) 0.6\n6) 0.5 (Первая или последняя четверть)\n7) 0.4\n8) 0.3\n9) 0.2\n10) 0.1\n11) 0 (Новолуние)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 2,
+     "problem": "An observer noticed that a certain satellite, moving approximately from east to west, flew practically along the stars of Orion's Belt. Near which bright object of the starry sky will it fly within the next 10 minutes?\n1) The Beehive (M44)\n2) The Pleiades (M45)\n3) The globular cluster M13\n4) The double cluster χ and h Persei\n5) The Andromeda Nebula (M31)\n6) The Orion Nebula (M42)",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Наблюдатель заметил, как некоторый спутник, двигаясь примерно с востока на запад, пролетел практически по звёздам пояса Ориона. Рядом с каким ярким объектом звёздного неба он пролетит в течении следующих 10 минут?\n1) Ясли (М44)\n2) Плеяды (М45)\n3) Шаровое скопление М13\n4) Двойное скопление χ и h Персея\n5) Туманность Андромеды (М31)\n6) Туманность Ориона (М42)",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 3,
+     "problem": "A certain satellite comes into opposition with a certain geostationary satellite relative to the Earth once a year. What is its sidereal period of revolution around the Earth?\n1) 1 solar day\n2) 365 days\n3) 365.2422 days\n4) 366 days\n5) 1 sidereal day",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Некоторый спутник вступает в противостояние с некоторым геостационарным спутником относительно Земли один раз в год. Какой его сидерический период обращения вокруг Земли?\n1) 1 солнечные сутки\n2) 365 дней\n3) 365.2422 дня\n4) 366 дней\n5) 1 звёздные сутки",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 4,
+     "problem": "What object of the Solar System is shown in the foreground of the photograph obtained with the infrared camera of an automatic interplanetary station?\n1) Pluto\n2) Europa\n3) Jupiter\n4) The Earth\n5) Titan\n6) Triton\n7) Venus\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-4-1.png",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Какой объект Солнечной системы изображён на переднем плане фотографии, полученной с помощью инфракрасной камеры одной автоматической межпланетной станции?\n1) Плутон\n2) Европа\n3) Юпитер\n4) Земля\n5) Титан\n6) Тритон\n7) Венера\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 5,
+     "problem": "The Spanish photographer Dani Caxete managed to photograph a beautiful halo around the Moon. In which month do you think this photograph was taken, if it is assumed that the Moon was in the phase of full Moon?\n1) January\n2) February\n3) March\n4) April\n5) May\n6) June\n7) July\n8) August\n9) September\n10) October\n11) November\n12) December\n\n[Editorial note, not printed in this question: the photograph of D. Caxete (a snow-covered landscape) is not reproduced; it is on page 5 of the paper linked as the source. The Moon in it is in the constellation Gemini.]",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Испанскому фотографу Дани Каксете удалось сфотографировать красивое гало вокруг Луны. Как вы думаете, в каком месяце была сделана эта фотография, если принять, что Луна находилась в фазе полнолуния?\n1) Январь\n2) Февраль\n3) Март\n4) Апрель\n5) Май\n6) Июнь\n7) Июль\n8) Август\n9) Сентябрь\n10) Октябрь\n11) Ноябрь\n12) Декабрь\n\n[Примечание редакции, в условии не напечатано: фотография Д. Каксете (заснеженный пейзаж) не воспроизводится; она находится на странице 5 файла, указанного как источник. Луна на ней находится в созвездии Близнецов.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 6,
+     "problem": "Which of these automatic interplanetary stations, after studying the gaseous envelope around a certain astronomical object, was able to land on its surface?\n1) Rosetta\n2) Cassini\n3) Galileo\n4) New Horizons\n5) Pioneer-10",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Какая из этих автоматических межпланетных станций, после изучения газовой оболочки вокруг некоторого астрономического объекта смогла опуститься на его поверхность?\n1) Розетта\n2) Кассини\n3) Галилео\n4) Новые Горизонты\n5) Пионер-10",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 7,
+     "problem": "An amateur astronomer decided to observe several objects of the Messier catalogue on the day of the autumn equinox, around local midnight. They began with the Andromeda Nebula ($00^h42.8^m$, +41°16′) and moved in the direction of increasing azimuth. Arrange the objects in the correct order.\n$$\\begin{array}{|c|c|l|c|c|l|l|}\\hline \\text{No.} & \\text{Messier No.} & \\text{Type of object} & \\alpha,\\ \\delta & \\text{Magnitude} & \\text{Constellation} & \\text{Remarks} \\\\ \\hline 1 & \\text{M13} & \\text{Globular cluster} & 16^h 41.4^m,\\ +36^\\circ 27' & 7.0^m & \\text{Hercules (Her)} & \\text{Hercules Cluster} \\\\ 2 & \\text{M15} & \\text{Globular cluster} & 21^h 30.0^m,\\ +12^\\circ 10' & 7.5^m & \\text{Pegasus (Peg)} & \\\\ 3 & \\text{M27} & \\text{Planetary nebula} & 19^h 59.6^m,\\ +22^\\circ 43' & 7.4^m & \\text{Vulpecula (Vul)} & \\text{Dumbbell Nebula} \\\\ 4 & \\text{M57} & \\text{Planetary nebula} & 18^h 53.6^m,\\ +33^\\circ 02' & 8.8^m & \\text{Lyra (Lyr)} & \\text{Ring Nebula} \\\\ 5 & \\text{M81} & \\text{Spiral galaxy} & 09^h 55.5^m,\\ +69^\\circ 04' & 6.8^m & \\text{Ursa Major (UMa)} & \\text{Bode's Galaxy} \\\\ 6 & \\text{M101} & \\text{Spiral galaxy} & 14^h 03.2^m,\\ +54^\\circ 21' & 7.7^m & \\text{Ursa Major (UMa)} & \\text{Pinwheel Galaxy} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Любитель астрономии решил провести наблюдение в день осеннего равноденствия нескольких объектов каталога Мессье в районе местной полуночи. Начал с Туманности Андромеды ($00^h42.8^m$, +41°16′) и двигался по направлению увеличения азимута. Расположите объекты в правильном порядке.\n$$\\begin{array}{|c|c|l|c|c|l|l|}\\hline \\text{№} & \\text{№ по каталогу Мессье} & \\text{Тип объекта} & \\alpha,\\ \\delta & \\text{Звёздн. велич.} & \\text{Созвездие} & \\text{Примеч.} \\\\ \\hline 1 & \\text{M13} & \\text{Шаровое скопление} & 16^h 41.4^m,\\ +36^\\circ 27' & 7{,}0^m & \\text{Геркулес (Her)} & \\text{Скопление Геркулеса} \\\\ 2 & \\text{M15} & \\text{Шаровое скопление} & 21^h 30.0^m,\\ +12^\\circ 10' & 7{,}5^m & \\text{Пегас (Peg)} & \\\\ 3 & \\text{M27} & \\text{Планетарная туманность} & 19^h 59.6^m,\\ +22^\\circ 43' & 7{,}4^m & \\text{Лисичка (Vul)} & \\text{Туманность Гантель} \\\\ 4 & \\text{M57} & \\text{Планетарная туманность} & 18^h 53.6^m,\\ +33^\\circ 02' & 8{,}8^m & \\text{Лира (Lyr)} & \\text{Туманность Кольцо} \\\\ 5 & \\text{M81} & \\text{Спиральная галактика} & 09^h 55.5^m,\\ +69^\\circ 04' & 6{,}8^m & \\text{Большая Медведица (UMa)} & \\text{Галактика Боде} \\\\ 6 & \\text{M101} & \\text{Спиральная галактика} & 14^h 03.2^m,\\ +54^\\circ 21' & 7{,}7^m & \\text{Большая Медведица (UMa)} & \\text{Галактика Вертушка} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 8,
+     "problem": "Two asteroids in the Solar System revolve on circular orbits. At the moment when an observer on the inner asteroid sees the opposition of the outer one to the Sun, the distance between the asteroids is 2 au. At the moment of conjunction with the Sun the distance between the asteroids is 8 au. To which group of asteroids can the outer asteroid be assigned?\n1. The main asteroid belt\n2. The “Greeks” or the “Trojans”\n3. The Kuiper belt\n4. The Oort cloud\n5. Near-Earth asteroids",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Два астероида в Солнечной системе вращаются по круговым орбитам. В момент, когда наблюдатель на внутреннем астероиде видит противостояние внешнего с Солнцем, расстояние между астероидами равно 2 а. е. В момент соединения с Солнцем расстояние между астероидами равно 8 а. е. К какой группе астероидов можно отнести внешний астероид?\n1. Главный пояс астероидов\n2. «Греки» или «Троянцы»\n3. Пояс Койпера\n4. Облако Оорта\n5. Астероиды, сближающиеся с Землёй",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 9,
+     "problem": "At what maximum altitude above the horizon could Ferdinand Magellan have observed the Small Magellanic Cloud (approximate equatorial coordinates: $00^h53^m$, -73°), if the southernmost point of the voyage was situated approximately at latitude 54° south? Write the answer in degrees.",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "На какой максимальной высоте Фернан Магеллан мог наблюдать Малое Магелланово облако (примерные экваториальные координаты: $00^h53^m$, -73°) над горизонтом, если самая южная точка его путешествия находилась примерно на широте 54° южной широты? Ответ напишите в градусах.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 10,
+     "problem": "An amateur astronomer photographed the Lagoon Nebula (M8) and the Trifid Nebula (M20) in the constellation Sagittarius in 2016 and in 2019 on one and the same day and at one and the same time. If it is assumed that the nebula was in the south-west at that time and that the trees did not change at all during these years, what is the shift of the nebula in these pictures? Write the answer in arcminutes, rounded to whole numbers.\n\n[Editorial note, not printed in this question: the two photographs (nebulae between dark trees, printed without credit) are not reproduced; they are on page 9 of the paper linked as the source.]",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Один любитель астрономии фотографировал туманность Лагуна (М8) и туманность Трёхдольная (М20) в созвездии Стрельца в 2016 и 2019 году в один и тот же день, в одно и тоже время. Если принять, что туманность в это время находилась на юго-западе и деревья никак не поменялись за эти годы, чему равен сдвиг туманности на этих снимках? Ответ напишите в угловых минутах, округлите до целых.\n\n[Примечание редакции, в условии не напечатано: две фотографии (туманности между тёмными деревьями, без указания автора) не воспроизводятся; они находятся на странице 9 файла, указанного как источник.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 11,
+     "problem": "In the photograph you see an analemma (pictures of the Sun taken at one and the same time from one and the same point, but on different days). You can also see images of the Sun taken on one day at certain intervals of time, approximately 10 minutes. Which statement about this photograph is correct?\n1) The photograph was taken in the Northern Hemisphere, the camera was pointed to the east.\n2) The photograph was taken in the Northern Hemisphere, the camera was pointed to the west.\n3) The photograph was taken in the Southern Hemisphere, the camera was pointed to the east.\n4) The photograph was taken in the Southern Hemisphere, the camera was pointed to the west.\n\n[Editorial note, not printed in this question: the photograph, signed by its author, is not reproduced; it is on page 10 of the paper linked as the source. In it the analemma leans, with its small loop at the upper right and its large loop at the lower left; the row of images of the Sun taken on one day runs parallel to it, from the upper left down to the right.]",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "На фотографии вы видите аналемму (снимок Солнца в одно и тоже время с одной и той же точки, но в разные дни). Также вы можете видеть изображения Солнца, сделанные в один день, но с некоторыми промежутками времени, примерно 10 минут. Какое утверждение про эту фотографию верно?\n1) Фотография сделана в северном полушарии, фотоаппарат был направлен на восток.\n2) Фотография сделана в северном полушарии, фотоаппарат был направлен на запад.\n3) Фотография сделана в южном полушарии, фотоаппарат был направлен на восток.\n4) Фотография сделана в южном полушарии, фотоаппарат был направлен на запад.\n\n[Примечание редакции, в условии не напечатано: фотография, подписанная автором, не воспроизводится; она находится на странице 10 файла, указанного как источник.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 12,
+     "problem": "These photographs, taken by Yuri Beletsky, show, besides the terrestrial landscape and stars, some interesting celestial phenomena or objects. Which photograph shows an object or phenomenon situated outside the Solar System?\n\n[Editorial note, not printed in this question: the seven photographs of Yu. Beletsky are not reproduced; they are on page 11 of the paper linked as the source.]",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "На этих фотографиях, сделанных Юрием Белецким, изображены, помимо земного пейзажа и звёзд, некоторые интересные небесные явления или объекты. На какой фотографии показан объект или явление, который(-ое) находится за пределами Солнечной системы?\n\n[Примечание редакции, в условии не напечатано: семь фотографий Ю. Белецкого не воспроизводятся; они находятся на странице 11 файла, указанного как источник.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 13,
+     "problem": "In this image of Jupiter, obtained with the James Webb telescope, a ring around Jupiter can be noticed. Determine the period of its revolution around Jupiter. Give the answer in hours, rounded to a whole number.\nIt may be assumed that the radius of the orbit of the satellite Io is 6 times larger than the radius of Jupiter, and that its period of revolution is 42 hours.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-13-1.png",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "На этом изображении Юпитера, полученном с помощью телескопа Джеймса Уэбба, можно заметить кольцо вокруг Юпитера. Определите период его обращения вокруг Юпитера. Ответ дайте в часах, округлив до целого.\nМожно принять, что радиус орбиты спутника Ио в 6 раз больше радиуса Юпитера, а его период обращения 42 часа.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-13-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 14,
+     "problem": "Two friends from the city of Lobnya (56° N, 37.5° E) very much wanted to watch the sunrise over the Kama from the viewing platform near the village of Izhevka (Republic of Tatarstan) (56° N). In Lobnya the sunrise on 22 June began at 3:43 (the first touch of the horizon by the Sun). On 22 June the two friends left Lobnya at 9 o'clock in the morning and spent 17 hours 30 minutes on the road. As a result they arrived 13 minutes before sunrise. At what longitude is the village of Izhevka situated?\n1) 45° E\n2) 47.5° E\n3) 50° E\n4) 52.5° E\n5) 55° E\n6) 57.5° E",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Два друга из города Лобня (56° с.ш., 37,5° в.д.) очень захотели посмотреть восход Солнца над Камой со смотровой площадки рядом с с. Ижевка (Республика Татарстан) (56° с.ш.). В Лобне восход Солнца 22 июня начинался в 3:43 (первое касание Солнца горизонтом). 22 июня два друга выехали из Лобни в 9 часов утра и потратили на дорогу 17 часов 30 минут. В итоге они приехали на 13 минут раньше восхода Солнца. На какой долготе находится с. Ижевка?\n1) 45° в. д.\n2) 47.5° в. д.\n3) 50° в. д.\n4) 52.5° в. д.\n5) 55° в. д.\n6) 57.5° в. д.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 15,
+     "problem": "A young observer has a telescope (diameter 120 mm and focal length 600 mm), three eyepieces and two Barlow lenses (which increase the focal length of the objective $x$ times). Choose the additional accessories that must be used to obtain a telescope magnification of 120×.\n1) Eyepiece 24 mm\n2) Eyepiece 10 mm\n3) Eyepiece 6 mm\n4) Barlow lens 2×\n5) Barlow lens 3×",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "У юного наблюдателя есть телескоп (диаметр 120 мм и фокусное расстояние 600 мм), три окуляра и две линзы Барлоу (увеличивают фокусное расстояние объектива в $x$ раз). Выберите дополнительные принадлежности, которыми надо воспользоваться, что бы получить увеличение телескопа 120 крат.\n1) Окуляр 24 мм\n2) Окуляр 10 мм\n3) Окуляр 6 мм\n4) Линза Барлоу 2×\n5) Линза Барлоу 3×",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 16,
+     "problem": "A long-period comet passes the perihelion of its orbit at a distance of 3 au. Not far from it there is an asteroid; the semi-major axis of its orbit is also 3 au and its eccentricity is close to 0. If we consider that the comet and the asteroid are approximately in opposition with respect to the Earth, which object will cover the greater distance in the sky in 1 day, and by how much?\n1) The comet, 4 times\n2) The comet, 2 times\n3) The comet, 1.4 times\n4) The same\n5) The asteroid, 1.4 times\n6) The asteroid, 2 times\n7) The asteroid, 4 times",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Долгопериодическая комета проходит свой перигелий орбиты на расстоянии 3 а. е. Недалеко от неё находится астероид, большая полуось его орбиты тоже 3 а. е. и эксцентриситет близок к 0. Если считать, что комета и астероид находятся примерно в противостоянии с Землёй, то какой объект на небе за 1 день пройдёт большее расстояние и на сколько?\n1) Комета в 4 раза\n2) Комета в 2 раза\n3) Комета в 1.4 раза\n4) Одинаково\n5) Астероид в 1.4 раза\n6) Астероид в 2 раза\n7) Астероид в 4 раза",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 17,
+     "problem": "The table presents some characteristics of stars that are on the main sequence of the Hertzsprung–Russell diagram.\n$$\\begin{array}{|c|c|c|}\\hline \\text{No.} & \\text{Apparent magnitude} & \\text{Spectral class} \\\\ \\hline 1 & 2.41 & \\text{A0} \\\\ 2 & 2.40 & \\text{K0} \\\\ 3 & 2.65 & \\text{G5} \\\\ 4 & 2.58 & \\text{F0} \\\\ 5 & 2.45 & \\text{B5} \\\\ 6 & 2.56 & \\text{A4} \\\\ 7 & 2.68 & \\text{G0} \\\\ \\hline \\end{array}$$\nOn the basis of these data, answer the following questions:\n17.1 Which of the listed stars is the farthest from the Earth?\n17.2 Which of the listed stars has the lowest temperature?",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "В таблице представлены некоторые характеристики звёзд, которые находятся на главной последовательности диаграммы Герцшпрунга-Рассела.\n$$\\begin{array}{|c|c|c|}\\hline \\text{№} & \\text{Видимая звездная величина} & \\text{Спектральный класс} \\\\ \\hline 1 & 2.41 & \\text{A0} \\\\ 2 & 2.40 & \\text{K0} \\\\ 3 & 2.65 & \\text{G5} \\\\ 4 & 2.58 & \\text{F0} \\\\ 5 & 2.45 & \\text{B5} \\\\ 6 & 2.56 & \\text{A4} \\\\ 7 & 2.68 & \\text{G0} \\\\ \\hline \\end{array}$$\nНа основании этих данных, ответьте на следующие вопросы:\n17.1 Какая из перечисленных звёзд самая дальняя от Земли?\n17.2 Какая из перечисленных звёзд обладает минимальной температурой?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 18,
+     "problem": "Which image shows a black hole?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-18-1.png",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "На каком изображении показана чёрная дыра?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/mskd-2023-30-18-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 19,
+     "problem": "The period of revolution of the ISS around the Earth is approximately 90 minutes. Approximately how many seconds does a sunrise last on the ISS? Round the answer to a whole number.",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Период вращения МКС вокруг Земли примерно 90 минут. Сколько секунд примерно длится восход Солнца на МКС? Ответ округлите до целого.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 30,
+     "number": 20,
+     "problem": "An astronomer observes a galaxy that is approaching us with a speed of 30 000 km/s. At what wavelength will the hydrogen line Hα (656 nm) be in the spectrum of this galaxy? Round the answer to whole numbers.",
+     "paper_label": "Distance round 2, grades 10-11",
+     "problem_orig": "Астроном наблюдает галактику, которая приближается к нам со скоростью 30 000 км/с. На какой длине волны будет находиться линия водорода Hα (656 нм) в спектре этой галактики? Ответ, округлите до целых значений.",
+     "orig_lang": "ru"
+    }
+   ]
+  }
+ ]
+}

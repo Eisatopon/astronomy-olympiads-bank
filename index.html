@@ -39,7 +39,7 @@
    "@type": "Dataset",
    "@id": "https://hipparchus.eisatopon.gr/#dataset",
    "name": "Hipparchus – World Astronomy & Astrophysics Olympiads Bank",
-   "description": "15862 astronomy and astrophysics olympiad problems from 69 competition series, 1991–2027, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Singapore (2013–2026); Nepal (2019); Belgium (Flanders) (2008–2026); Lithuania (2003–2026); Netherlands (2023); Costa Rica (2021–2022); Japan (2023–2026); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Poland Juniors (2024–2026); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Municipal (Moscow) (2012–2026); Russia Municipal (regions) (2019–2025); Russia Municipal (regions 2) (2019–2025); Russia Municipal (regions 3) (2024–2025); Russia School stage (Moscow) (2013–2026); Russia Invitational stage (Moscow) (2020–2026); Russia Struve (2022–2025); Russia Lomonosov Tournament (1991–2026); Russia St Petersburg (2012–2026); Russia St Petersburg 5-11 (2024–2025); Russia Moscow (2006–2026); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2027); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Argentina (2010–2026); Uruguay (2010–2025); Bolivia (2012–2014); Brazil (2004–2026); Brazil Selection (2015–2026); Brazil Level 3 (2004–2026); Brazil Levels 1-2 (2004–2026); Belarus (2000–2025); Belarus Regional (2005–2025); Belarus District (2005–2023); Belarus School (2009–2022); Bulgaria (2005–2025); Bulgaria Regional (2005–2025); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
+   "description": "16038 astronomy and astrophysics olympiad problems from 70 competition series, 1991–2027, in English with LaTeX (statements only, with their data and figures; translations from the official papers where the original is not in English). Competitions: IOAA (2007–2026); IOAA Data Analysis (2007–2026); Junior IOAA (2024–2025); UK BAAO (2015–2026); Sri Lanka (2007–2022); Sri Lanka Junior (2011–2019); Singapore (2013–2026); Nepal (2019); Belgium (Flanders) (2008–2026); Lithuania (2003–2026); Netherlands (2023); Costa Rica (2021–2022); Japan (2023–2026); India INAO (2008–2025); India INAO Junior (2009–2010); India NSEA (2016–2025); USA USAAAO (2014–2026); USA USAAAO First Round (2015–2026); IAO (1998–2015); UK BAAO Round 1 (2024–2026); UK BAAO Astro Challenge (2016–2024); APAO (2012–2015); OLAA (2009–2026); Russia (1994–2026); Russia Grades 9-10 (1994–2026); Turkey (2022–2025); Poland (2021–2024); Poland Juniors (2024–2026); Russia Regional (2006–2026); Russia Regional Grades 9-10 (2006–2026); Russia Municipal (Moscow) (2012–2026); Russia Municipal (regions) (2019–2025); Russia Municipal (regions 2) (2019–2025); Russia Municipal (regions 3) (2024–2025); Russia School stage (Moscow) (2013–2026); Russia Invitational stage (Moscow) (2020–2026); Russia Struve (2022–2025); Russia Lomonosov Tournament (1991–2026); Russia St Petersburg (2012–2026); Russia St Petersburg 5-11 (2024–2025); Russia Moscow (2006–2026); Moscow Distance (2015–2023); Slovakia (2016–2026); Norway (2022–2026); Norway Rounds 1-2 (2020–2027); Estonia (2009–2026); Estonia Junior (2016–2026); Czech Republic (2021–2026); Czech Republic Booklets (2016–2023); Greece (2012–2017); Argentina (2010–2026); Uruguay (2010–2025); Bolivia (2012–2014); Brazil (2004–2026); Brazil Selection (2015–2026); Brazil Level 3 (2004–2026); Brazil Levels 1-2 (2004–2026); Belarus (2000–2025); Belarus Regional (2005–2025); Belarus District (2005–2023); Belarus School (2009–2022); Bulgaria (2005–2025); Bulgaria Regional (2005–2025); Serbia (2012–2026); Croatia (2021–2025); Italy (2008–2025); Italy Interregional (2007–2025); Italy Junior (2008–2025); GeCAA (2020); IAAC (2019–2026).",
    "url": "https://hipparchus.eisatopon.gr/",
    "keywords": [
     "astronomy",
@@ -86,6 +86,7 @@
     "Russia St Petersburg",
     "Russia St Petersburg 5-11",
     "Russia Moscow",
+    "Moscow Distance",
     "Slovakia",
     "Norway",
     "Norway Rounds 1-2",
@@ -425,6 +426,12 @@
      "name": "Moscow Astronomy Olympiad (Moscow Olympiad for Schoolchildren in Astronomy), theoretical round, grades 8–11",
      "encodingFormat": "application/json",
      "contentUrl": "https://hipparchus.eisatopon.gr/Russia-moscow-astronomy-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Moscow Astronomy Olympiad — distance (online) rounds, grades 5–11",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://hipparchus.eisatopon.gr/Russia-moscow-distance-astronomy-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1344,7 +1351,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
 // Local copies (python -m http.server) read the files next to the page; the published site reads the raw files.
 const BASE = /^(localhost|127\.)/.test(location.hostname) ? './' : 'https://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261226-oaj-1';
+const DATA_VERSION = '20261226-mskd-1';
 const FIRST = 1990, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = {
@@ -1392,6 +1399,7 @@ const REGION_OF = {
     eej: 'europe',
     spb: 'europe',
     msk: 'europe',
+    mskd: 'europe',
     sk: 'europe',
     no: 'europe',
     no12: 'europe',
@@ -1464,6 +1472,7 @@ const COUNTRIES = [
     { key: 'spb', name: 'Russia St Petersburg', flag: '🇷🇺', file: 'Russia-stpetersburg-astronomy-problems.json', kind: 'years', full: 'St Petersburg Astronomy Olympiad, grade 11, theoretical and practical rounds — translated from the official Russian papers' },
     { key: 'spb510', name: 'Russia St Petersburg 5-11', flag: '🇷🇺', file: 'Russia-stpetersburg-grades5-10-astronomy-problems.json', kind: 'years', full: 'St Petersburg Astronomy Olympiad, theoretical round (grades 5-10) and selection round (grades 5-11) — translated from the official Russian papers' },
     { key: 'msk', name: 'Russia Moscow', flag: '🇷🇺', file: 'Russia-moscow-astronomy-problems.json', kind: 'years', full: 'Moscow Astronomy Olympiad, theoretical round, grades 8-11 — translated from the official Russian papers and the 2006-2015 collection' },
+    { key: 'mskd', name: 'Moscow Distance', flag: '🇷🇺', file: 'Russia-moscow-distance-astronomy-problems.json', kind: 'years', full: 'Moscow Astronomy Olympiad, distance (online) rounds, grades 5–11 — translated from the official Russian papers' },
     { key: 'sk', name: 'Slovakia', flag: '🇸🇰', file: 'Slovakia-astronomy-problems.json', kind: 'years', full: 'Slovak Astronomy Olympiad, upper-secondary category, regional and national rounds — translated from the official Slovak papers' },
     { key: 'no', name: 'Norway', flag: '🇳🇴', file: 'Norway-astronomy-problems.json', kind: 'years', full: 'Norwegian Olympiad on Astronomy and Astrophysics, final round (open questions; official English papers)' },
     { key: 'no12', name: 'Norway Rounds 1-2', flag: '🇳🇴', file: 'Norway-astronomy-rounds-problems.json', kind: 'years', full: 'Norwegian Olympiad on Astronomy and Astrophysics, rounds 1 and 2 (multiple choice and short answer; official English papers from 2021/22, earlier papers translated from Norwegian)' },
@@ -2753,6 +2762,7 @@ const ORGANISERS = {
     spb510: {comp: 'St Petersburg Astronomy Olympiad, grades 5–10', org: 'the St Petersburg Astronomy Olympiad (St Petersburg State University, school.astro.spbu.ru)', rights: 'the St Petersburg Astronomy Olympiad', short: 'the St Petersburg Astronomy Olympiad or St Petersburg State University', lang: () => 'Russian'},
     // 2016-2017: included with the organisers' written permission (5 Nov 2026), credited as they asked.
     msk: {comp: 'Moscow Astronomy Olympiad', org: 'the Moscow Department of Education and Science, with the Centre for Pedagogical Excellence (CPM), Moscow Astronomy Olympiad (mosastro.olimpiada.ru)', rights: p => p.year === 2016 || p.year === 2017 ? 'ГАОУ ДПО ЦПМ' : 'Moscow Astronomy Olympiad', link: p => p.year === 2016 || p.year === 2017 ? 'https://mosastro.olimpiada.ru/' : '', short: 'the Moscow Astronomy Olympiad or the Moscow Department of Education and Science', lang: () => 'Russian'},
+    mskd: {comp: 'Moscow Astronomy Olympiad, distance rounds', org: 'the Moscow Department of Education and Science, with the Centre for Pedagogical Excellence (CPM), Moscow Astronomy Olympiad (mosastro.olimpiada.ru)', rights: 'Moscow Astronomy Olympiad', short: 'the Moscow Astronomy Olympiad or the Moscow Department of Education and Science', lang: () => 'Russian'},
     sk: {comp: 'Slovak Astronomy Olympiad', org: 'the Slovak Astronomy Olympiad (Astronomicka olympiada, astronomickaolympiada.sk), organised with the Slovak Central Observatory in Hurbanovo and the Slovak Astronomical Society at the Slovak Academy of Sciences', rights: 'Astronomicka olympiada (Slovakia)', short: 'the Slovak Astronomy Olympiad or its organisers', lang: () => 'Slovak'},
     no: {comp: 'Norwegian Olympiad on Astronomy and Astrophysics', org: 'the Norwegian Olympiad on Astronomy and Astrophysics (Astronomiolympiaden), run by the Institute of Theoretical Astrophysics, University of Oslo', rights: 'Institute of Theoretical Astrophysics, University of Oslo', short: 'the University of Oslo or the Norwegian Astronomy Olympiad'},
     no12: {comp: 'Norwegian Olympiad on Astronomy and Astrophysics', org: 'the Norwegian Olympiad on Astronomy and Astrophysics (Astronomiolympiaden), run by the Institute of Theoretical Astrophysics, University of Oslo', rights: 'Institute of Theoretical Astrophysics, University of Oslo', short: 'the University of Oslo or the Norwegian Astronomy Olympiad'},
