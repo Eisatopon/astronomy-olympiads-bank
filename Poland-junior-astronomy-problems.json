@@ -1,0 +1,916 @@
+{
+ "competition": "Polish Junior Astronomy Olympiad (Olimpiada Astronomiczna Juniorów, OAJ) — stages I–III and sample sets",
+ "years": [
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "In which of the following cities can the Sun be observed at the zenith (φ – geographical latitude)?\na) Niepołomice φ = 50°\nb) Athens φ = 38°\nc) Cape Town φ = -34°\nd) Nuussuaq φ = 74°\ne) Lima φ = -12°",
+     "paper_label": "Stage I",
+     "problem_orig": "W którym z poniższych miast można zaobserwować Słońce w zenicie (φ – szerokość geograficzna)?\na) Niepołomice φ = 50°\nb) Ateny φ = 38°\nc) Kapsztad φ = -34°\nd) Nuussuaq φ = 74°\ne) Lima φ = -12°",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Which of the following sentences about the Earth is true?\na) Inside the whole Arctic Circle the polar day lasts exactly half a year\nb) All parallels of latitude are of equal length\nc) The magnetic and geographic poles of the Earth are exactly the same points\nd) The gravitational acceleration has the same value at every place on Earth\ne) All the above sentences are untrue",
+     "paper_label": "Stage I",
+     "problem_orig": "Które z poniższych zdań dotyczących Ziemi jest prawdziwe?\na) Wewnątrz całego północnego koła podbiegunowego dzień polarny trwa dokładnie pół roku\nb) Wszystkie równoleżniki są równej długości\nc) Magnetyczne i geograficzne bieguny Ziemi to dokładnie te same punkty\nd) Przyspieszenie grawitacyjne w każdym miejscu na Ziemi ma taką samą wartość\ne) Wszystkie powyższe zdania są nieprawdziwe",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "On the night of 10 to 11 May 2024 an aurora could be observed over the whole of Poland. It is accepted that such a phenomenon arises as a result of the interaction of charged particles coming from the Sun (the so-called solar wind) with the magnetic field and the atmosphere of the Earth. These particles can reach high speeds, about 3000 km/s. Knowing that light covers the distance between the Earth and the Sun in about 500 seconds (in other words, this distance is equal to 500 light seconds), and that the speed of light is 300000 km/s, estimate, to one significant figure, how long the journey of one particle of the solar wind from the Sun to the Earth lasts.\na) 0.5 s\nb) 500 s\nc) 0.5 h\nd) 10 h\ne) 6 d",
+     "paper_label": "Stage I",
+     "problem_orig": "W nocy z 10 na 11 maja 2024 roku nad całą Polską można było zaobserwować zorzę polarną. Uznaje się, że takie zjawisko powstaje w wyniku interakcji naładowanych cząsteczek pochodzących ze Słońca (tzw. wiatru słonecznego) z polem magnetycznym i atmosferą Ziemi. Cząsteczki te mogą osiągać duże prędkości, około 3000 km/s. Wiedząc, że światło pokonuje odległość między Ziemią a Słońcem w około 500 sekund (inaczej mówiąc, odległość ta jest równa 500 sekund świetlnych), a prędkość światła wynosi 300000 km/s, oszacuj, z dokładnością do jednej cyfry znaczącej, jak długo trwa podróż jednej cząsteczki wiatru słonecznego ze Słońca do Ziemi.\na) 0,5 s\nb) 500 s\nc) 0,5 h\nd) 10 h\ne) 6 d",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Hubble's law makes it possible to calculate the speed $v$ with which a galaxy at a distance $d$ from an observer recedes from the observer. It is given by the formula\n$$v = Hd,$$\nwhere $H$ is the Hubble constant, equal to approximately 70 km/(s Mpc) (Mpc denotes megaparsec). What is the unit of the Hubble constant in the SI system?\na) $\\frac{\\text{m}}{\\text{s}}$\nb) $\\frac{1}{\\text{s}}$\nc) pc\nd) $\\frac{\\text{m}}{\\text{s}^2}$\ne) $\\frac{\\text{m}^2}{\\text{s}}$",
+     "paper_label": "Stage I",
+     "problem_orig": "Prawo Hubble’a pozwala obliczyć prędkość $v$ z jaką oddala się od obserwatora galaktyka znajdująca się w odległości $d$ od niego. Dane jest ono wzorem:\n$$v = Hd,$$\ngdzie $H$ to stała Hubble’a równa w przybliżeniu 70 km/(s Mpc) (Mpc oznacza megaparsek). Jaka jest jednostka stałej Hubble’a w układzie SI?\na) $\\frac{\\text{m}}{\\text{s}}$\nb) $\\frac{1}{\\text{s}}$\nc) pc\nd) $\\frac{\\text{m}}{\\text{s}^2}$\ne) $\\frac{\\text{m}^2}{\\text{s}}$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Which of the following units is not used to measure distance?\na) gigametre\nb) light year\nc) sidereal year\nd) picometre\ne) parsec",
+     "paper_label": "Stage I",
+     "problem_orig": "Która z poniższych jednostek nie służy do pomiaru odległości?\na) gigametr\nb) rok świetlny\nc) rok gwiazdowy\nd) pikometr\ne) parsek",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Io is:\na) a rocky planet\nb) a dwarf planet\nc) a gas giant\nd) a natural satellite of a planet\ne) a centaur",
+     "paper_label": "Stage I",
+     "problem_orig": "Io to:\na) planeta skalista\nb) planeta karłowata\nc) gazowy olbrzym\nd) naturalny satelita planety\ne) centaur",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "For an observer at the equator, the Sun passes through the zenith:\na) only on the day of the autumn equinox\nb) only on the day of the spring equinox\nc) only on the day of the summer solstice\nd) during both equinoxes\ne) during both solstices",
+     "paper_label": "Stage I",
+     "problem_orig": "Dla obserwatora na równiku, Słońce przechodzi przez zenit:\na) tylko w dniu równonocy jesiennej\nb) tylko w dniu równonocy wiosennej\nc) tylko w dniu przesilenia letniego\nd) w trakcie obu równonocy\ne) w trakcie obu przesileń",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "What constellation is shown in the figures below? The left figure shows its stars together with the grid of equatorial coordinates, and in the right figure one of the popular ways of representing this constellation has been drawn in.\na) Hawk (Acc)\nb) Eagle (Aql)\nc) Painter (Pic)\nd) Swan (Cyg)\ne) Perseus (Per)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-1-8-1.png",
+     "paper_label": "Stage I",
+     "problem_orig": "Jaki gwiazdozbiór przedstawiono na poniższych rysunkach? Na lewym rysunku przedstawiono jego gwiazdy wraz z siatką współrzędnych równikowych, a na prawym rysunku dorysowano jeden z popularnych sposobów przedstawiania tego gwiazdozbioru.\na) Jastrząb (Acc)\nb) Orzeł (Aql)\nc) Malarz (Pic)\nd) Łabędź (Cyg)\ne) Perseusz (Per)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-1-8-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "We are given a planet with twice the mass and twice the radius of the Earth. What is the gravitational acceleration $g'$ on the surface of this planet, if the gravitational acceleration on the surface of the Earth is equal to $g$?\na) $g' = \\frac{1}{16}\\,g$\nb) $g' = \\frac{1}{2}\\,g$\nc) $g' = g$\nd) $g' = 2\\,g$\ne) $g' = 8\\,g$",
+     "paper_label": "Stage I",
+     "problem_orig": "Dana jest planeta o dwukrotnie większej masie i dwukrotnie większym promieniu od Ziemi. Ile wynosi przyspieszenie grawitacyjne $g'$ na powierzchni tej planety, jeśli przyspieszenie grawitacyjne na powierzchni Ziemi jest równe $g$?\na) $g' = \\frac{1}{16}\\,g$\nb) $g' = \\frac{1}{2}\\,g$\nc) $g' = g$\nd) $g' = 2\\,g$\ne) $g' = 8\\,g$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "An ellipse can be treated as a circle that has been rescaled along one axis. The attached picture shows an ellipse that arose from a circle of radius $b$ rescaled along the horizontal axis $x$ by the factor $\\frac{a}{b}$. What is the area of this ellipse?\na) $\\pi^2 \\frac{a}{b}$\nb) $\\pi \\frac{a^3}{b}$\nc) $\\pi ab$\nd) $2\\pi a$\ne) $2\\pi b^2$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-1-10-1.png",
+     "paper_label": "Stage I",
+     "problem_orig": "Elipsę można traktować jak okrąg, który został przeskalowany wzdłuż jednej osi. Na załączonym obrazku przedstawiono elipsę, która powstała z okręgu o promieniu $b$ przeskalowanego wzdłuż poziomej osi $x$ o czynnik $\\frac{a}{b}$. Ile wynosi pole tej elipsy?\na) $\\pi^2 \\frac{a}{b}$\nb) $\\pi \\frac{a^3}{b}$\nc) $\\pi ab$\nd) $2\\pi a$\ne) $2\\pi b^2$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-1-10-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "A hypothetical collection of dust, asteroids and long-period comets in a spherical region extending from several thousand to several tens of thousands of astronomical units from the Sun, marking the outer limits of the gravitational dominance of the Sun, is called:\na) the asteroid belt\nb) the Kuiper belt\nc) the Oort cloud\nd) the Cassini division\ne) the heliopause",
+     "paper_label": "Stage I",
+     "problem_orig": "Hipotetyczne zbiorowisko pyłu, asteroid i komet długookresowych w sferycznym obszarze rozciągającym się od kilku tysięcy do kilkudziesięciu tysięcy jednostek astronomicznych od Słońca, wyznaczające zewnętrzne granice grawitacyjnej dominacji Słońca jest nazywane:\na) pasem planetoid\nb) pasem Kuipera\nc) obłokiem Oorta\nd) przerwą Cassiniego\ne) heliopauzą",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Why is it warmer in Poland in summer than in winter?\na) The number of sunspots is larger in summer\nb) In summer the distance between the Earth and the Sun is smaller than in winter\nc) In summer the activity of the thermonuclear reactions inside the Sun is increased and the Sun is then hotter\nd) The angle of incidence (measured from the horizon) of the solar rays is larger in summer, and the Sun is above the horizon longer than in winter\ne) The number of sunspots is smaller in summer",
+     "paper_label": "Stage I",
+     "problem_orig": "Dlaczego w Polsce latem jest cieplej niż zimą?\na) Liczba plam na Słońcu jest większa latem\nb) Latem odległość pomiędzy Ziemią i Słońcem jest mniejsza niż zimą\nc) Latem aktywność reakcji termojądrowych wewnątrz Słońca jest zwiększona i Słońce jest wówczas gorętsze\nd) Kąt padania (mierzony od horyzontu) promieni słonecznych jest większy latem, a Słońce znajduje się nad horyzontem dłużej niż zimą\ne) Liczba plam na Słońcu jest mniejsza latem",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "The Moon is tidally locked to the Earth, which means that it is (approximately) constantly turned towards the Earth with the same side. Another consequence of this fact is that:\na) observations of the whole Moon are impossible without the use of probes on distant orbits\nb) the crater Copernicus is constantly illuminated\nc) the length of the day on the Earth and on the Moon is the same\nd) the Moon does not rotate about its own axis\ne) the Sun–Earth–Moon angle is constant",
+     "paper_label": "Stage I",
+     "problem_orig": "Księżyc jest związany pływowo z Ziemią co oznacza, że jest (w przybliżeniu) stale zwrócony do Ziemi tą samą stroną. Inną konsekwencją tego faktu jest to, że:\na) niemożliwe są obserwacje całego Księżyca bez użycia sond na odległych orbitach\nb) krater Kopernik jest stale oświetlony\nc) długość dnia na Ziemi i na Księżycu jest taka sama\nd) Księżyc nie obraca się wokół własnej osi\ne) Kąt Słońce – Ziemia – Księżyc jest stały",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "We define a day as the mean time between two successive culminations of the Sun, and at present it lasts 24 h. Let us suppose that the Earth began to rotate in the opposite direction, but with the same angular speed as until now. Then a day on the Earth rotating in the opposite direction will last:\na) 12 h\nb) a few minutes less than 24 h\nc) 24 h\nd) a few minutes more than 24 h\ne) 48 h",
+     "paper_label": "Stage I",
+     "problem_orig": "Dobę definiujemy jako średni czas pomiędzy dwoma kolejnymi górowaniami Słońca i obecnie trwa ona 24 h. Załóżmy, że Ziemia zaczęła obracać się w przeciwnym kierunku, jednak z taką samą prędkością kątowa, jak dotychczas. Wówczas, doba na Ziemi obracającej się w przeciwną stronę będzie trwała:\na) 12 h\nb) kilka minut krócej niż 24 h\nc) 24 h\nd) kilka minut dłużej niż 24 h\ne) 48 h",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Assume that the International Space Station has a mass of 450 tonnes and moves on a circular orbit at a height of 400 km above the surface of the Earth. Assume also that the radius of the Earth is $R_\\oplus$ = 6370 km and that its mass is $M_\\oplus = 5.97 \\times 10^{24}$ kg. The gravitational constant is $G = 6.67 \\times 10^{-11}\\ \\frac{\\text{N m}^2}{\\text{kg}^2}$, and we denote the vector of the gravitational force acting on the station by $\\vec{F_g}$. Then the acceleration vector of the station $\\vec{a_S}$:\na) Has the value 0 m/s$^2$\nb) Has the value 8.7 m/s$^2$ and is parallel to $\\vec{F_g}$\nc) Has the value 3915 m/s$^2$ and is parallel to $\\vec{F_g}$\nd) Has the value 9.8 m/s$^2$ and is perpendicular to $\\vec{F_g}$\ne) Has the value 3915000 m/s$^2$ and is perpendicular to $\\vec{F_g}$",
+     "paper_label": "Stage I",
+     "problem_orig": "Załóż, że Międzynarodowa Stacja Kosmiczna ma masę 450 ton i porusza się po kołowej orbicie na wysokości 400 km nad powierzchnią Ziemi. Przyjmij także, że promień Ziemi jest równy $R_\\oplus$ = 6370 km, a jej masa wynosi $M_\\oplus = 5{,}97 \\times 10^{24}$ kg. Stała grawitacji równa jest $G = 6{,}67 \\times 10^{-11}\\ \\frac{\\text{N m}^2}{\\text{kg}^2}$, a wektor siły grawitacji działający na stację oznaczamy jako $\\vec{F_g}$. Wówczas wektor przyspieszenia stacji $\\vec{a_S}$:\na) Ma wartość 0 m/s$^2$\nb) Ma wartość 8,7 m/s$^2$ i jest równoległy do $\\vec{F_g}$\nc) Ma wartość 3915 m/s$^2$ i jest równoległy do $\\vec{F_g}$\nd) Ma wartość 9,8 m/s$^2$ i jest prostopadły do $\\vec{F_g}$\ne) Ma wartość 3915000 m/s$^2$ i jest prostopadły do $\\vec{F_g}$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "An occultation of Betelgeuse (α Ori) by an asteroid in the Solar System was observed. This asteroid found itself between the observer and Betelgeuse, and both bodies had the same angular size during the occultation (a phenomenon similar to a total eclipse of the Sun). Knowing that the asteroid was then at a distance of 2.67 au = $4 \\times 10^{11}$ m from the Earth, that it has the shape of a sphere of radius 50 km, and that the distance to the occulted star is 420 ly = $4 \\times 10^{18}$ m, calculate the radius of Betelgeuse ($R_\\odot$ denotes the radius of the Sun).\na) $2.5 \\times 10^{8}$ m ≈ 0.36 $R_\\odot$\nb) $5 \\times 10^{8}$ m ≈ 0.72 $R_\\odot$\nc) $1 \\times 10^{9}$ m ≈ 1.44 $R_\\odot$\nd) $5 \\times 10^{11}$ m ≈ 720 $R_\\odot$\ne) $1 \\times 10^{12}$ m ≈ 1440 $R_\\odot$",
+     "paper_label": "Stage I",
+     "problem_orig": "Zaobserwowano zakrycie Betelegezy (α Ori) przez planetoidę znajdującą sie w Układzie Słonecznym. Planetoida ta znalazła się pomiędzy obserwatorem i Betelgezą, a oba ciała miały w trakcie zakrycia taki sam rozmiar kątowy (zjawisko podobne do całkowitego zaćmienia Słońca). Wiedząc, że planetoida znajdowała się wtedy w odległości 2,67 au = $4 \\times 10^{11}$ m od Ziemi, ma kształt kuli o promieniu 50 km, a odległość do przesłanianej gwiazdy jest równa 420 ly = $4 \\times 10^{18}$ m, oblicz promień Betelgezy ($R_\\odot$ oznacza promień Słońca).\na) $2,5 \\times 10^{8}$ m ≈ 0,36 $R_\\odot$\nb) $5 \\times 10^{8}$ m ≈ 0,72 $R_\\odot$\nc) $1 \\times 10^{9}$ m ≈ 1,44 $R_\\odot$\nd) $5 \\times 10^{11}$ m ≈ 720 $R_\\odot$\ne) $1 \\times 10^{12}$ m ≈ 1440 $R_\\odot$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "A cannon placed at the north geographic pole of the Earth fires a projectile vertically upwards with the speed $v = \\sqrt{\\frac{GM_\\oplus}{R_\\oplus}}$, where $M_\\oplus$, $R_\\oplus$ are respectively the mass and the mean radius of the Earth. Will the projectile return to the surface of the Earth? If so:\n• What maximum height will it reach before it begins to fall?\n• With what speed will it hit the Earth?\nNeglect the resistance to motion, and neglect the gravitation of bodies other than the Earth and the projectile.\n\n[Editorial note, not printed in this question: The data given with the paper: gravitational constant $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$, mass of the Earth $M_\\oplus = 5.97 \\times 10^{24}$ kg, mean radius of the Earth $R_\\oplus = 6371$ km.]",
+     "paper_label": "Stage II",
+     "problem_orig": "Umieszczona na północnym biegunie geograficznym Ziemi armata wystrzeliwuje pocisk pionowo w górę z prędkością $v = \\sqrt{\\frac{GM_\\oplus}{R_\\oplus}}$, gdzie $M_\\oplus$, $R_\\oplus$ to odpowiednio masa i średni promień Ziemi. Czy pocisk powróci na powierzchnię Ziemi? Jeśli tak, to:\n• Na jaką maksymalną wysokość doleci, zanim zacznie spadać?\n• Z jaką prędkością uderzy w Ziemię?\nPomiń opory ruchu, pomiń grawitację ciał innych niż Ziemia i pocisk.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: stała grawitacji $G = 6{,}67 \\times 10^{-11}$ N m$^2$/kg$^2$, masa Ziemi $M_\\oplus = 5{,}97 \\times 10^{24}$ kg, średni promień Ziemi $R_\\oplus = 6371$ km.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "The polar satellites of the OneWeb megaconstellation move on an almost circular orbit, at a height of 980 km above the surface of the Earth. Let $I_1$ denote the power of the signal received from a single satellite at the moment when it passes over the observer (the observer sees it at the zenith), and $I_2$ the power of the signal when the satellite is just above the observer's horizon. Determine the ratio $I_1/I_2$. In the solution assume that the Earth is a perfect sphere, and that the satellite considered sends the signal isotropically (with equal power in every direction). Neglect the influence of the Earth's atmosphere.\n\n[Editorial note, not printed in this question: The data given with the paper: mean radius of the Earth $R_\\oplus = 6371$ km.]",
+     "paper_label": "Stage II",
+     "problem_orig": "Satelity polarne megakonstelacji OneWeb poruszają się po niemal kołowej orbicie, na wysokości 980 km nad powierzchnią Ziemi. Przez $I_1$ oznaczmy moc sygnału odbieranego od pojedynczego satelity w momencie, gdy przelatuje on nad obserwatorem (obserwator widzi go w zenicie), a przez $I_2$ moc sygnału wtedy, gdy satelita znajduje się tuż nad horyzontem obserwatora. Wyznacz stosunek $I_1/I_2$. W rozwiązaniu przyjmij, że Ziemia jest idealną kulą, a rozpatrywany satelita wysyła sygnał izotropowo (z równą mocą w każdym kierunku). Pomiń wpływ atmosfery ziemskiej.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: średni promień Ziemi $R_\\oplus = 6371$ km.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "A spacecraft of mass $m$ = 40 000 kg is at a distance $r = 5.00 \\times 10^{10}$ m from the Sun. The engine of the spacecraft is switched on all the time and generates a force $F_S$ = 800 N with the sense opposite to that of the gravitational force of the Sun acting on the spacecraft, $F_G$. Calculate the value of the velocity, and its direction, that the spacecraft must have in order to move on a circular orbit around the Sun of radius $r$. Discuss whether maintaining a circular orbit around the Sun would be possible if $F_S = 2F_G$. Neglect the change of the mass of the spacecraft caused by the action of the engine and the influence of the gravitation of bodies other than the Sun on the spacecraft.\n\n[Editorial note, not printed in this question: The data given with the paper: gravitational constant $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$, mass of the Sun $M_\\odot = 1.99 \\times 10^{30}$ kg.]",
+     "paper_label": "Stage II",
+     "problem_orig": "Statek kosmiczny o masie $m$ = 40 000 kg znajduje się w odległości $r = 5{,}00 \\times 10^{10}$ m od Słońca. Silnik statku jest stale włączony i generuje siłę $F_S$ = 800 N o zwrocie przeciwnym do zwrotu siły grawitacji Słońca działającej na statek $F_G$. Oblicz wartość prędkości i jej kierunek, jaką musi mieć statek, aby poruszać się po kołowej orbicie wokół Słońca o promieniu $r$. Przedyskutuj, czy utrzymanie kołowej orbity wokół Słońca byłoby możliwe, gdyby $F_S = 2F_G$. Pomiń zmianę masy statku spowodowaną działaniem silnika i wpływ grawitacji ciał innych niż Słońce na statek.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: stała grawitacji $G = 6{,}67 \\times 10^{-11}$ N m$^2$/kg$^2$, masa Słońca $M_\\odot = 1{,}99 \\times 10^{30}$ kg.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "There are many ways of detecting extrasolar planets. The greatest number of them has been detected by the transit method, which consists in measuring the brightness of a star during the passage of a planet in front of it. This passage causes a drop in the brightness of the star, which makes it possible to determine some properties of the planet and of its orbit.\nFigure 1: Schematic representation of the transit of an exoplanet. The digits 1-4 denote the successive contacts, that is, the moments when the disc of the planet is tangent to the disc of the star (in the figure the planet moves to the right with respect to the star, i.e. the contact denoted by the digit 1 takes place first).\nBelow is shown a graph of the light intensity $I$ coming from a certain star during the transit of a planet across its disc (outside the transit $I/I_0 = 1$). The results of the observations are shown together with the measurement uncertainties. The measurements were made at equal intervals of time. The transit was central, that is, the chord along which the planet moved in front of the star is a diameter of the star.\nFigure 2: Graph of the ratio of the light intensity of the star to the intensity outside the transit as a function of time ($t$ in hours).\na) Assuming that the surface brightness of the star is constant and that the planet does not emit detectable radiation, determine the ratio of the radius of the planet to the radius of the star.\nb) When did the successive contacts take place? Read the values $t_1$, $t_2$, $t_3$, $t_4$ from the graph.\nc) On the basis of other measurements it was found that the planet moves on a circular orbit with a speed of 44 km/s. Using this information, determine the radius of the star and the radius of the planet. You may assume that the orbit of the transiting planet has a radius much larger than the radii of both bodies.\nd) Before the transit the observed brightness of the star was determined, $m = 14.71^m$ (magnitudes). During the transit the brightness changed by $0.01^m$. What was the observed brightness of the star during the transit?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-2-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-2-4-2.png",
+     "paper_label": "Stage II",
+     "problem_orig": "Istnieje wiele sposobów wykrywania planet pozasłonecznych. Najwięcej z nich zostało wykrytych metodą tranzytową, polegającą na pomiarach jasności gwiazdy podczas przejścia przed nią planety. Przejście to powoduje spadek jasności gwiazdy, co pozwala wyznaczyć niektóre właściwości planety i jej orbity.\nRysunek 1: Schematyczne przedstawienie tranzytu egzoplanety. Cyframi 1-4 oznaczono kolejne kontakty, czyli momenty, gdy tarcza planety jest styczna do tarczy gwiazdy (na rysunku planeta porusza się w prawo względem gwiazdy, tzn. kontakt oznaczony cyfrą 1 następuje jako pierwszy).\nPoniżej przedstawiono wykres natężenia światła $I$ pochodzącego od pewnej gwiazdy podczas tranzytu planety na tle jej tarczy (poza tranzytem $I/I_0 = 1$). Wyniki obserwacji przedstawiono wraz z niepewnościami pomiaru. Pomiary przeprowadzano w równych odstępach czasu. Tranzyt był centralny, czyli cięciwa po której poruszała się planeta przed gwiazdą jest średnicą gwiazdy.\nRysunek 2: Wykres stosunku natężenia światła gwiazdy do natężenia poza tranzytem od czasu ($t$ w godzinach).\na) Zakładając, że jasność powierzchniowa gwiazdy jest stała, a planeta nie emituje wykrywalnego promieniowania, wyznacz stosunek promienia planety do promienia gwiazdy.\nb) Kiedy nastąpiły kolejne kontakty? Odczytaj z wykresu wartości $t_1$, $t_2$, $t_3$, $t_4$.\nc) Na podstawie innych pomiarów stwierdzono, że planeta porusza się po orbicie kołowej z prędkością 44 km/s. Korzystając z tej informacji, wyznacz promień gwiazdy i promień planety. Możesz założyć, że orbita tranzytującej planety ma promień dużo większy od promieni obu ciał.\nd) Przed tranzytem wyznaczono jasność obserwowaną gwiazdy $m = 14{,}71^m$ (magnitudo). W trakcie tranzytu jasność zmieniła się o $0{,}01^m$. Jaka była jasność obserwowana gwiazdy w trakcie tranzytu?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-2-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-2-4-2.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "A red dwarf orbits a compact object (a massive, small body, very difficult to observe directly), being on an orbit so placed with respect to the line of sight that it was possible to measure its maximum and minimum speed on the orbit – the values of these speeds were respectively $v_{max}$ = 188 km s$^{-1}$ and $v_{min}$ = 71 km s$^{-1}$. In addition it was found that the orbital period of the star is equal to $P$ = 63 d. Calculate the semi-major axis of the orbit of the red dwarf and the mass of the compact object. State what it may be.\nHints: Red dwarfs are low-mass stars, and we expect the invisible companion of the star in the problem to be massive, so you may assume that the mass of the red dwarf in this system is negligible. The speed on an elliptical orbit of semi-major axis $a$ around a massive central body of mass $M$ at the distance $r$ is given by the formula:\n$$v = \\sqrt{GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right)}$$\n\n[Editorial note, not printed in this question: The data given with the paper: $G = 6.674 \\times 10^{-11}$ N m$^2$/kg$^2$, 1 au = $1.496 \\times 10^{11}$ m, $M_\\odot = 1.989 \\times 10^{30}$ kg; the distances of the apocentre and of the pericentre are $(1+e)a$ and $(1-e)a$; the limiting mass of a white dwarf is about $1.4 M_\\odot$, that of a neutron star about $2.5 M_\\odot$.]",
+     "paper_label": "Final (theory)",
+     "problem_orig": "Czerwony karzeł obiega obiekt zwarty (masywne, małe i bardzo trudne do bezpośredniej obserwacji ciało), znajdując się na orbicie ustawionej do linii patrzenia tak, że możliwe było zmierzenie jego maksymalnej i minimalnej prędkości na orbicie – wartości tych prędkości wynosiły odpowiednio $v_{max}$ = 188 km s$^{-1}$ i $v_{min}$ = 71 km s$^{-1}$. Ponadto stwierdzono, że okres orbitalny gwiazdy jest równy $P$ = 63 d. Oblicz wielką półoś orbity czerwonego karła i masę zwartego obiektu. Stwierdź, czym może on być.\nWskazówki: Czerwone karły to małomasywne gwiazdy, a oczekujemy, że niewidoczny towarzysz gwiazdy z zadania będzie masywny, dlatego możesz przyjąć, że masa czerwonego karła w tym układzie jest zaniedbywalna. Prędkość na orbicie eliptycznej o wielkiej półosi $a$ wokół masywnego ciała centralnego o masie $M$ w odległości $r$ dana jest wzorem:\n$$v = \\sqrt{GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right)}$$\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: $G = 6{,}674 \\times 10^{-11}$ N m$^2$/kg$^2$, 1 au = $1{,}496 \\times 10^{11}$ m, $M_\\odot = 1{,}989 \\times 10^{30}$ kg; odległości apocentrum i perycentrum wynoszą $(1+e)a$ i $(1-e)a$; graniczna masa białego karła to około $1{,}4 M_\\odot$, a gwiazdy neutronowej około $2{,}5 M_\\odot$.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "In research on the development of the early Universe one considers the existence of so-called primordial black holes, which might have arisen just after the Big Bang in the concentrations of matter that existed at that time.\na) We call the event horizon of a black hole (identical with its radius) the distance $R$ beyond which nothing, not even light, is able to escape the gravitational attraction of the black hole. Derive the formula for the radius of the event horizon as a function of the mass $M_{BH}$ of the black hole and of physical constants.\nHint: For the needs of the problem one may assume that a photon has a microscopic, but non-zero mass and is subject to the Newtonian gravitational interaction. Below the event horizon it has too small a speed to move away from the black hole. Neglect relativistic effects.\nb) It is hypothesised that black holes emit thermal radiation called Hawking radiation. The “temperature” of a black hole (that is, the temperature of a perfectly black body emitting radiation of the same flux) is equal to\n$$T_H = \\frac{\\hbar c^3}{8\\pi k_B G M_{BH}} \\approx \\frac{1}{M_{BH}} \\cdot 1.2 \\times 10^{23}\\ \\text{K kg}$$\nFor the needs of this problem we may leave aside the meaning and the names of the constants and use their calculated product. Determine the power of the radiation of a black hole of mass $M_{BH}$.\nc) After a long time, as a result of Hawking radiation, a black hole may evaporate, that is, its whole mass may be converted into radiation in accordance with the formula $E = mc^2$. Calculate the energy that would be radiated as a result of the evaporation of a black hole of radius $R$.\nd) The last moments of the life of a black hole (before its complete evaporation) should be characterised by its sudden brightening. Estimate the maximum radius, at the moment of formation, of such a primordial black hole whose end could be observed at the present time. Take the age of the Universe to be 13.7 billion years. Describe the approximations used.\n\n[Editorial note, not printed in this question: The data given with the paper: $G = 6.674 \\times 10^{-11}$ N m$^2$/kg$^2$, $c = 2.998 \\times 10^8$ m/s, $\\sigma = 5.670 \\times 10^{-8}$ W/(m$^2$ K$^4$), $\\hbar = 1.055 \\times 10^{-34}$ J s, $k_B = 1.381 \\times 10^{-23}$ J/K.]",
+     "paper_label": "Final (theory)",
+     "problem_orig": "W badaniach nad rozwojem wczesnego Wszechświata rozważa się istnienie tzw. pierwotnych czarnych dziur, które mogłyby powstać tuż po Wielkim Wybuchu w występujących ówcześnie zagęszczeniach materii.\na) Horyzontem zdarzeń czarnej dziury (tożsamym z jej promieniem) nazywamy odległość $R$, po której przekroczeniu nic, nawet światło, nie jest w stanie uciec przyciąganiu grawitacyjnemu czarnej dziury. Wyprowadź wzór na promień horyzontu zdarzeń w zależności od masy $M_{BH}$ czarnej dziury i stałych fizycznych.\nWskazówka: Na potrzeby zadania można założyć, że foton ma mikroskopijną, ale niezerową masę i podlega newtonowskiemu oddziaływaniu grawitacyjnemu. Poniżej horyzontu zdarzeń ma zbyt małą prędkość, żeby oddalić się od czarnej dziury. Pomiń efekty relatywistyczne.\nb) Hipotetyzuje się, że czarne dziury emitują promieniowanie termiczne zwane promieniowaniem Hawkinga. „Temperatura” czarnej dziury (czyli temperatura ciała doskonale czarnego emitującego promieniowanie o takim samym strumieniu) jest równa\n$$T_H = \\frac{\\hbar c^3}{8\\pi k_B G M_{BH}} \\approx \\frac{1}{M_{BH}} \\cdot 1{,}2 \\times 10^{23}\\ \\text{K kg}$$\nNa potrzeby tego zadania możemy pominąć znaczenie i nazwy stałych i używać wyliczonego ich iloczynu. Wyznacz moc promieniowania czarnej dziury o masie $M_{BH}$.\nc) Po długim czasie, w wyniku promieniowania Hawkinga czarna dziura może wyparować, czyli cała jej masa może zostać zamieniona na promieniowanie zgodnie ze wzorem $E = mc^2$. Oblicz energię, która zostałaby wypromieniowana w wyniku parowania czarnej dziury o promieniu $R$.\nd) Ostatnie chwile życia czarnej dziury (przed jej całkowitym wyparowaniem) powinny się charakteryzować jej gwałtownym pojaśnieniem. Oszacuj maksymalny promień w momencie powstania takiej pierwotnej czarnej dziury, której koniec mógłby zostać zaobserwowany współcześnie. Przyjmij wiek wszechświata równy 13,7 mld lat. Opisz zastosowane przybliżenia.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: $G = 6{,}674 \\times 10^{-11}$ N m$^2$/kg$^2$, $c = 2{,}998 \\times 10^8$ m/s, $\\sigma = 5{,}670 \\times 10^{-8}$ W/(m$^2$ K$^4$), $\\hbar = 1{,}055 \\times 10^{-34}$ J s, $k_B = 1{,}381 \\times 10^{-23}$ J/K.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Venus is the second planet from the Sun, and its period of revolution is $T$ = 224.7 days. Venus also rotates about its own axis with a surprisingly low angular speed: $\\omega = -1.481$°/day, where the negative value of this speed means that Venus rotates in the direction opposite to its orbital motion around the Sun. So, looking at the Solar System “from above”, the orbital motion of Venus takes place anticlockwise, while the motion about its own axis is clockwise.\na) Let us define the solar day as the time between two culminations of the Sun. How long is the solar day on Venus?\nb) Express the Venusian year (the period of revolution of Venus around the Sun) in Venusian days (solar days on Venus). Is it true that a day on Venus is longer than a year?",
+     "paper_label": "Final (theory)",
+     "problem_orig": "Wenus jest drugą planetą od Słońca, a jej okres obiegu wynosi $T$ = 224,7 dni. Wenus obraca się również dookoła własnej osi z zaskakująco niską prędkością kątową: $\\omega = -1{,}481$°/dzień, przy czym ujemna wartość tej prędkości oznacza, że Wenus obraca się przeciwnie do ruchu obiegowego wokół Słońca. Patrząc więc „z góry” na Układ Słoneczny ruch obiegowy Wenus odbywa się przeciwnie do wskazówek zegara, zaś ruch dookoła własnej osi jest zgodny ze wskazówkami zegara.\na) Zdefiniujmy dobę słoneczną jako czas pomiędzy dwoma górowaniami Słońca. Ile wynosi doba słoneczna na Wenus?\nb) Wyraź rok wenusjański (okres obiegu Wenus dookoła Słońca) w dniach wenusjańskich (dobach słonecznych na Wenus). Czy to prawda, że dzień na Wenus jest dłuższy od roku?",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "Cepheids are a kind of pulsating variable stars. They change their brightness with a constant amplitude and a period of mostly from a few to several tens of days. The change of brightness results from a change both of the radius and of the temperature of the star – all the time, however, a Cepheid keeps its spherical symmetry (it is approximately a sphere).\nThe relation between the logarithm of the period, $\\log P$, of Cepheids and the absolute magnitude $M$ is linear. This means that the graph of $M$ against $\\log P$ is a straight line. In this problem you will draw up a graph of this relation on the basis of graphs of the brightness changes of five Galactic Cepheids, the distances to which are known (thanks to parallax measurements). Then you will estimate the distance to a sixth, distant Cepheid, situated in the Large Magellanic Cloud.\na) On the basis of the graphs of the brightness changes of the five Galactic Cepheids read off their periods of brightness changes and estimate the mean magnitudes. Fill in the pulsation periods in the table on the separate sheet.\nb) In the table are also given the distances to the individual Cepheids and the distance moduli $\\Delta m$ calculated on their basis. They express the drop in brightness resulting from distance and make it possible to convert the observed magnitude to the absolute magnitude, according to the formula\n$$m = M + \\Delta m$$\nCalculate and fill in in the table the mean absolute magnitudes of the Cepheids.\nc) On the supplied paper with a logarithmic scale prepare a graph of the dependence of the absolute magnitude on the pulsation period and plot on it the Cepheids considered. Fit a straight line to the data.\nd) Below is shown the light curve of a Cepheid situated in the Large Magellanic Cloud (HV13064). Determine its distance modulus. Estimate the distance to it.\n$$\\begin{array}{|l|c|c|c|c|c|c|l|}\\hline \\text{Star} & \\text{Right ascension} & \\text{Declination} & \\text{Distance (pc)} & \\Delta m\\ \\text{(mag)} & \\text{Absolute magnitude (mag)} & \\text{Pulsation period (days)} & \\text{OGLE ID} \\\\ \\hline \\text{CV Ori} & 06^h\\ 12^m\\ 21.96^s & +13^\\circ 38' 11.8'' & 3445 & 12.7 & & & \\text{OGLE-GD-CEP-0028} \\\\ \\hline \\text{VZ Mon} & 06^h\\ 31^m\\ 14.54^s & +11^\\circ 51' 01.3'' & 5063 & 13.5 & & & \\text{OGLE-GD-CEP-0044} \\\\ \\hline \\text{NT Pup} & 07^h\\ 58^m\\ 46.33^s & -38^\\circ 59' 39.6'' & 6707 & 14.1 & & & \\text{OGLE-GD-CEP-0154} \\\\ \\hline \\text{V0656 Car} & 10^h\\ 36^m\\ 27.08^s & -62^\\circ 11' 33.1'' & 14706 & 15.8 & & & \\text{OGLE-GD-CEP-0548} \\\\ \\hline \\text{BH Vel} & 08^h\\ 29^m\\ 48.51^s & -41^\\circ 13' 25.6'' & 3697 & 12.8 & & & \\text{OGLE-GD-CEP-1272} \\\\ \\hline \\text{HV13064} & 05^h\\ 21^m\\ 55.32^s & -67^\\circ 46' 49.7'' & & & & & \\text{OGLE-LMC-CEP-1719} \\\\ \\hline \\end{array}$$\nThe table to be completed, containing data on the Cepheids described in the problem. Besides the proper names of the stars, their identifiers in the OGLE catalogue and their equatorial coordinates, that is, right ascension and declination, are also given. The distances, given in parsecs, were calculated on the basis of data collected within the Gaia mission (Gaia DR3).\n\n[Editorial note, not printed in this question: The graph paper with a logarithmic period axis supplied with the paper is not reproduced here; the paper also recalls Pogson's formula $m_1 - m_2 = 2.5 \\log\\frac{I_2}{I_1}$. The first figure shows the light curve of HV13064 (OGLE, I. Soszyński et al. 2015), the second those of the five Galactic Cepheids (OGLE, I. Soszyński et al. 2020).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-4-1-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-4-1-2.png",
+     "paper_label": "Final (practical)",
+     "problem_orig": "Cefeidy to rodzaj gwiazd zmiennych pulsujących. Zmieniają swoją jasność ze stałą amplitudą i okresem przeważnie od kilku do kilkudziesięciu dni. Zmiana jasności wynika ze zmiany zarówno promienia, jak i temperatury gwiazdy – cały czas jednak cefeida utrzymuje sferyczną symetrię (jest w przybliżeniu kulą).\nZależność między logarytmem okresu $\\log P$ cefeid i jasnością absolutną $M$ jest liniowa. Znaczy to, że wykres $M$ od $\\log P$ jest prostą. W tym zadaniu sporządzisz wykres tej zależności na podstawie wykresów zmian jasności pięciu cefeid galaktycznych, odległości do których są znane (dzięki pomiarom paralaksy). Następnie oszacujesz odległość do szóstej, odległej cefeidy, znajdującej się w Wielkim Obłoku Magellana.\na) Na podstawie wykresów zmian jasności pięciu cefeid galaktycznych odczytaj ich okresy zmian jasności i oszacuj średnie jasności. Uzupełnij okresy pulsacji w tabeli na oddzielnej kartce.\nb) W tabeli dodatkowo podano odległości do poszczególnych cefeid i wyliczone na ich podstawie moduły odległości $\\Delta m$. Wyrażają one spadek jasności wynikający z odległości i pozwalają przeliczyć jasność obserwowaną na jasność absolutną, według wzoru\n$$m = M + \\Delta m$$\nOblicz i uzupełnij w tabeli średnie jasności absolutne cefeid.\nc) Na dostarczonym papierze ze skalą logarytmiczną przygotuj wykres zależności jasności absolutnej od okresu pulsacji i nanieś na niego rozpatrywane cefeidy. Dopasuj do danych prostą.\nd) Poniżej przedstawiono krzywą blasku cefeidy znajdującej się w Wielkim Obłoku Magellana (HV13064). Wyznacz jej moduł odległości. Oszacuj odległość do niej.\n$$\\begin{array}{|l|c|c|c|c|c|c|l|}\\hline \\text{Gwiazda} & \\text{Rektascensja} & \\text{Deklinacja} & \\text{Odległość (pc)} & \\Delta m\\ \\text{(mag)} & \\text{Jasność absolutna (mag)} & \\text{Okres pulsacji (dni)} & \\text{OGLE ID} \\\\ \\hline \\text{CV Ori} & 06^h\\ 12^m\\ 21{,}96^s & +13^\\circ 38' 11{,}8'' & 3445 & 12{,}7 & & & \\text{OGLE-GD-CEP-0028} \\\\ \\hline \\text{VZ Mon} & 06^h\\ 31^m\\ 14{,}54^s & +11^\\circ 51' 01{,}3'' & 5063 & 13{,}5 & & & \\text{OGLE-GD-CEP-0044} \\\\ \\hline \\text{NT Pup} & 07^h\\ 58^m\\ 46{,}33^s & -38^\\circ 59' 39{,}6'' & 6707 & 14{,}1 & & & \\text{OGLE-GD-CEP-0154} \\\\ \\hline \\text{V0656 Car} & 10^h\\ 36^m\\ 27{,}08^s & -62^\\circ 11' 33{,}1'' & 14706 & 15{,}8 & & & \\text{OGLE-GD-CEP-0548} \\\\ \\hline \\text{BH Vel} & 08^h\\ 29^m\\ 48{,}51^s & -41^\\circ 13' 25{,}6'' & 3697 & 12{,}8 & & & \\text{OGLE-GD-CEP-1272} \\\\ \\hline \\text{HV13064} & 05^h\\ 21^m\\ 55{,}32^s & -67^\\circ 46' 49{,}7'' & & & & & \\text{OGLE-LMC-CEP-1719} \\\\ \\hline \\end{array}$$\nTabela do uzupełnienia zawierająca dane o cefeidach opisanych w zadaniu. Oprócz nazw własnych gwiazd podano również ich identyfikatory w katalogu OGLE oraz współrzędne równikowe, czyli rektascensję i deklinację. Odległości, podane w parsekach, obliczone zostały na podstawie danych zebranych w ramach misji Gaia (Gaia DR3).\n\n[Uwaga redakcji, nie ma jej w treści zadania: Nie zamieszczono tu dołączonego do zadania papieru z logarytmiczną osią okresu; w arkuszu przypomniano też wzór Pogsona $m_1 - m_2 = 2{,}5 \\log\\frac{I_2}{I_1}$. Pierwszy rysunek to krzywa blasku HV13064 (OGLE, I. Soszyński i in. 2015), drugi – krzywe pięciu cefeid galaktycznych (OGLE, I. Soszyński i in. 2020).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-4-1-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-4-1-2.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "Mars is the fourth planet of the Solar System, and its orbital period is $T_M$ = 1.88 years. An opposition is such an arrangement of the Earth and another planet (with an orbital radius larger than the radius of the orbit of the Earth) that the Sun, the Earth and this planet are on one straight line in the given order. We assume that both Mars and the Earth have circular, coplanar orbits.\n• The angular speed of a body with speed $v$ moving on a circular orbit of radius $r$ is equal to:\n$$\\omega = \\frac{v}{r} \\cdot \\frac{360^\\circ}{2\\pi}$$\nCalculate the angular speeds of the Earth and of Mars. Express the answers in degrees per day.\n• An opposition of Mars was observed. Through what angle will Mars move with respect to the Sun in the time $\\Delta t$ = 0.5 years? Through what angle will it move in this time with respect to the Earth (we consider the angle Earth – Sun – Mars)?\n• Every how many years can we observe an opposition of Mars?",
+     "paper_label": "Sample set, stage II",
+     "problem_orig": "Mars jest czwartą planetą Układu Słonecznego, a jego okres orbitalny wynosi $T_M$ = 1,88 roku. Opozycja to takie ułożenie Ziemi i innej planety (o promieniu orbity większym od promienia orbity Ziemi), że Słońce, Ziemia i ta planeta znajdują się na jednej prostej w podanej kolejności. Zakładamy, że zarówno Mars jak i Ziemia mają kołowe, współosiowe (leżące na jednej płaszczyźnie) orbity.\n• Prędkość kątowa ciała o prędkości $v$ poruszającego się po kołowej orbicie o promieniu $r$ jest równa:\n$$\\omega = \\frac{v}{r} \\cdot \\frac{360^\\circ}{2\\pi}$$\nOblicz prędkości kątowe Ziemi i Marsa. Wyraź odpowiedzi w stopniach na dzień.\n• Zaobserwowano opozycję Marsa. Jaki kąt przebędzie Mars względem Słońca w czasie $\\Delta t$ = 0,5 roku? Jaki kąt przebędzie on w tym czasie względem Ziemi (rozważamy kąt Ziemia – Słońce – Mars)?\n• Co ile lat możemy obserwować opozycję Marsa?",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "A solar sail is a non-standard, although sometimes used, alternative way of propelling spacecraft. It was successfully used for the first time by the IKAROS mission of the Japan Aerospace Exploration Agency (JAXA), launched in 2010. Its operation is based on making use of the fact that light (photons), like particles possessing mass, can exert pressure. The momentum of one photon $p_\\gamma$ is equal to:\n$$p_\\gamma = \\frac{E_\\gamma}{c}$$\nwhere $E_\\gamma$ is the energy of this photon, and $c$ is the speed of light. The momentum of a beam of photons of power $L$ in the time $t$ is therefore equal to\n$$p = \\frac{E}{c} = \\frac{Lt}{c}$$\nPressure in turn is, by definition, equal to:\n$$P = \\frac{F}{S} = \\frac{\\Delta p}{S \\Delta t}$$\nwhere $F$ is the force, $S$ is the area, and $\\Delta p$ is the change of momentum (in this case of the momentum of the photons) in the time $\\Delta t$.\n• Knowing that the solar constant is equal to $I$ = 1361 W/m$^2$, calculate the pressure that light coming from the Sun would exert on a perfectly black (that is, absorbing all the photons falling on it) solar sail situated at a distance of 1 au from the Sun and orbiting around it on an orbit in the shape of a circle. Assume that the light falls on the sail at a right angle.\n• Assuming in addition that the sail has the shape of a square with a side of 100 metres, calculate the force that the light of the Sun would exert on such a spacecraft.\n• Decide whether this force would make it necessary to change the speed of the spacecraft in order to maintain a circular orbit of radius 1 au, and if so, what change it would be – would its speed be greater or smaller? Only the sign of the change of speed has to be decided; a numerical value is not required.\nThe solar constant is the amount of energy produced by the Sun in the time of 1 second that passes through a unit area (e.g. 1 m$^2$) placed perpendicularly to the radiation at the Earth–Sun distance. This value is measured above the Earth's atmosphere.",
+     "paper_label": "Sample set, stage II",
+     "problem_orig": "Żagiel słoneczny jest niestandardowym, aczkolwiek czasem stosowanym, alternatywnym sposobem napędzania statków kosmicznych. Został po raz pierwszy skutecznie użyty przez wystrzeloną w 2010 roku misję Japońskiej Agencji Eksploracji Aerokosmicznej (JAXA) IKAROS. Jego działanie opiera się na skorzystaniu z faktu, że światło (fotony), podobnie jak cząstki posiadające masę, może wywierać ciśnienie. Pęd jednego fotonu $p_\\gamma$ jest równy:\n$$p_\\gamma = \\frac{E_\\gamma}{c}$$\ngdzie $E_\\gamma$ to energia tego fotonu, a $c$ to prędkość światła. Pęd wiązki fotonów o mocy $L$ w czasie $t$ jest w takim razie równy\n$$p = \\frac{E}{c} = \\frac{Lt}{c}$$\nZ kolei ciśnienie jest, z definicji, równe:\n$$P = \\frac{F}{S} = \\frac{\\Delta p}{S \\Delta t}$$\ngdzie $F$ to siła, $S$ to powierzchnia, $\\Delta p$ to zmiana pędu (w tym przypadku pędu fotonów) w czasie $\\Delta t$.\n• Wiedząc, że stała słoneczna jest równa $I$ = 1361 W/m$^2$, oblicz ciśnienie, jakie wywierałoby światło pochodzące ze Słońca na doskonale czarny (czyli absorbujący wszystkie padające na niego fotony) żagiel słoneczny znajdujący się w odległości 1 au od Słońca i orbitujący wokół niego na orbicie w kształcie okręgu. Załóż, że światło pada na żagiel pod kątem prostym.\n• Dodatkowo przyjmując, że żagiel ma kształt kwadratu o boku 100 metrów, oblicz siłę, jaką światło Słońca wywierałoby na taki statek kosmiczny.\n• Rozstrzygnij, czy ta siła sprawiłaby konieczność zmiany prędkości statku kosmicznego w celu utrzymania kołowej orbity o promieniu 1 au, a jeśli tak, to jaka byłaby to zmiana – czy jego prędkość byłaby większa, czy mniejsza? Należy rozstrzygnąć jedynie znak zmiany prędkości, wartość liczbowa nie jest wymagana.\nStała słoneczna to ilość energii wyprodukowanej przez Słońce w czasie 1 sekundy jaka przechodzi przez jednostkową powierzchnię (np. 1 m$^2$) ustawioną prostopadle do promieniowania w odległości Ziemia–Słońce. Wartość ta mierzona jest nad atmosferą Ziemi.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "Let us consider a hypothetical scenario in which aliens placed a basketball at a distance of 100 000 km from the centre of the Earth.\n• The ball was initially at rest with respect to the Earth, after which it began to fall freely onto it. Calculate what speed the ball will have when it is at a distance of 10 000 km from the centre of the Earth. Take into account only the gravitational force of the Earth, neglect the resistance to motion.\n• This time the aliens want to make the ball fly past close to the Earth and then escape from the Earth for ever (that is, that after the closest approach the ball should eternally increase its distance from the Earth). What speed must they give to the ball? When during the flight will the speed of the ball be greatest? Present a justification. Take into account only the gravitational force of the Earth, neglect the resistance to motion.",
+     "paper_label": "Sample set, stage II",
+     "problem_orig": "Rozważmy hipotetyczny scenariusz, w którym kosmici umieścili piłkę do koszykówki w odległości 100 000 km od środka Ziemi.\n• Piłka początkowo spoczywała względem Ziemi, po czym zaczęła swobodnie na nią spadać. Oblicz, jaką prędkość będzie miała piłka, gdy znajdzie się w odległości 10 000 km od centrum Ziemi. Uwzględnij wyłącznie siłę grawitacji Ziemi, pomiń opory ruchu.\n• Tym razem kosmici chcą sprawić, by piłka przeleciała w pobliżu Ziemi, a następnie na zawsze uciekła od Ziemi (a więc żeby piłka po największym zbliżeniu wiecznie zwiększała swoją odległość od Ziemi). Jaką prędkość muszą nadać piłce? Kiedy w trakcie lotu prędkość piłki będzie największa? Przedstaw uzasadnienie. Uwzględnij wyłącznie siłę grawitacji Ziemi, pomiń opory ruchu.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The Sun, like the Earth, rotates about its own axis. On the basis of this rotation we define the system of heliocentric coordinates – heliographic longitude and latitude. The heliographic latitude takes values from -90° to 90° (-90° at the south pole, 0° on the equator, 90° at the north pole).\nThe Sun, however, does not rotate like a rigid body; the speed of rotation at different heliographic latitudes is different. It turns out, however, that the dependence of the rotation period $P$ on the heliographic latitude $\\varphi$ for certain regions of the Sun can be approximated by a straight line. Using the data presented in the table below, make a graph of this dependence on graph paper. Then estimate the rotation period of the Sun at the heliographic latitude $\\varphi$ = 50°.\n$$\\begin{array}{|c|c|}\\hline \\varphi & P \\\\ \\hline 36^\\circ & 26.3 \\pm 2.5\\ \\text{d} \\\\ \\hline 42^\\circ & 27.1 \\pm 3.1\\ \\text{d} \\\\ \\hline 58^\\circ & 29.9 \\pm 1.9\\ \\text{d} \\\\ \\hline 70^\\circ & 32.1 \\pm 3.3\\ \\text{d} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Sample set, stage II",
+     "problem_orig": "Słońce, podobnie jak Ziemia, rotuje wokół własnej osi. Na podstawie tej rotacji definiujemy układ współrzędnych heliocentrycznych – długość i szerokość heliograficzną. Szerokość heliograficzna przyjmuje wartości od -90° do 90° (-90° na biegunie południowym, 0° na równiku, 90° na biegunie północnym).\nSłońce nie rotuje jednak jak bryła sztywna, prędkość rotacji na różnych szerokościach heliograficznych jest różna. Okazuje się jednak, że zależność okresu rotacji $P$ od szerokości heliograficznej $\\varphi$ dla pewnych rejonów Słońca może być przybliżona prostą. Korzystając z danych przedstawionych w tabeli poniżej, wykonaj wykres tej zależności na papierze milimetrowym. Następnie oszacuj okres rotacji Słońca na szerokości heliograficznej $\\varphi$ = 50°.\n$$\\begin{array}{|c|c|}\\hline \\varphi & P \\\\ \\hline 36^\\circ & 26{,}3 \\pm 2{,}5\\ \\text{d} \\\\ \\hline 42^\\circ & 27{,}1 \\pm 3{,}1\\ \\text{d} \\\\ \\hline 58^\\circ & 29{,}9 \\pm 1{,}9\\ \\text{d} \\\\ \\hline 70^\\circ & 32{,}1 \\pm 3{,}3\\ \\text{d} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "The Hohmann transfer is a manoeuvre that makes it possible to change the radius of the orbit of a given object. It consists in putting the body on an elliptical orbit that is tangent both to the initial and to the target circular orbit (see the figure).\nFigure 1: Diagram of the Hohmann transfer. The bold line marks the path of the object.\nA spacecraft launched from the Earth was put on a Hohmann transfer orbit in order to send it to Mars. You may assume that during the flight the gravitational influence of the planets is negligible in comparison with the gravitation of the Sun.\na) Calculate the time after which the spacecraft reached Mars. Assume that it was launched at such a moment that the mutual position of the planets was optimal and the journey lasted as short a time as possible.\nb) The instantaneous speed of a body on an orbit of semi-major axis $a$ at the distance $r$ from the central body of mass $M$ is given by the formula:\n$$v = \\sqrt{GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right)}.$$\nCalculate what the initial speed of the spacecraft with respect to the Earth was. Neglect the influence of its gravitation.\n\n[Editorial note, not printed in this question: The data given with the paper: $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$, 1 au = $1.496 \\times 10^{11}$ m, $M_\\odot = 1.99 \\times 10^{30}$ kg, radius of the orbit of Mars $r_M = 1.52$ au.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-7-1-1.png",
+     "paper_label": "Sample set, final (theory)",
+     "problem_orig": "Transfer Hohmanna to manewr pozwalający na zmianę promienia orbity danego obiektu. Polega on na wprowadzeniu ciała na orbitę eliptyczną, która jest styczna zarówno do początkowej, jak i docelowej orbity kołowej (patrz rysunek).\nRysunek 1: Schemat transferu Hohmanna. Pogrubioną linią zaznaczono tor ruchu obiektu.\nStatek kosmiczny, wystrzelony z Ziemi, wprowadzono na orbitę transferową Hohmanna w celu wysłania go na Marsa. Możesz założyć, że w czasie lotu wpływ grawitacyjny planet jest zaniedbywalny w porównaniu z grawitacją Słońca.\na) Oblicz czas, po jakim statek doleciał na Marsa. Załóż, że został on wystrzelony w takim momencie, że wzajemne położenie planet było optymalne i podróż trwała możliwie krótko.\nb) Chwilowa prędkość ciała na orbicie o półosi wielkiej $a$ w odległości $r$ od ciała centralnego o masie $M$ dana jest wzorem:\n$$v = \\sqrt{GM\\left(\\frac{2}{r} - \\frac{1}{a}\\right)}.$$\nOblicz, ile wynosiła początkowa prędkość statku względem Ziemi. Pomiń wpływ jej grawitacji.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: $G = 6{,}67 \\times 10^{-11}$ N m$^2$/kg$^2$, 1 au = $1{,}496 \\times 10^{11}$ m, $M_\\odot = 1{,}99 \\times 10^{30}$ kg, promień orbity Marsa $r_M = 1{,}52$ au.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-7-1-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "A star of observed magnitude $m = 9.83^m$ was observed. With the SALT telescope (Southern African Large Telescope) its spectrum was taken, on the basis of which it was found that it is very similar to the Sun.\na) Calculate the distance to this star.\nb) What observed magnitude would this star have if its effective temperature were 77.8% greater and its radius remained unchanged? Assume that the star radiates like a perfectly black body.\nc) On the Hertzsprung–Russell diagram mark with the letter A the present position of this star. With the letter B mark the position of this star if it were twice as hot, but still on the main sequence. With the letter C mark where this star will be several thousand years after the end of hydrogen burning in the core.\nFigure 2: Hertzsprung–Russell diagram. Source of data: Gaia.\n\n[Editorial note, not printed in this question: The data given with the paper: observed magnitude of the Sun $m_\\odot = -26.74$, absolute magnitude of the Sun 4.83.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-7-2-1.png",
+     "paper_label": "Sample set, final (theory)",
+     "problem_orig": "Zaobserwowano gwiazdę o jasności obserwowanej $m = 9{,}83^m$. Teleskopem SALT (Wielki Teleskop Południowoafrykański) wykonano jej widmo, na podstawie którego stwierdzono, że jest ona bardzo podobna do Słońca.\na) Oblicz odległość do tej gwiazdy.\nb) Jaką jasność obserwowaną miałaby ta gwiazda, gdyby jej temperatura efektywna była o 77,8% większa, a jej promień pozostał bez zmian? Przyjmij, że gwiazda promieniuje jak ciało doskonale czarne.\nc) Na diagramie Hertzsprunga–Russella zaznacz literą A obecne położenie tej gwiazdy. Literą B zaznacz położenie tej gwiazdy, gdyby była dwa razy gorętsza, ale dalej znajdowała się na ciągu głównym. Literą C zaznacz, gdzie znajdzie się ta gwiazda kilka tysięcy lat po zakończeniu spalania wodoru w jądrze.\nRysunek 2: Diagram Hertzsprunga–Russella. Źródło danych: Gaia.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: jasność obserwowana Słońca $m_\\odot = -26{,}74$, jasność absolutna Słońca 4,83.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-7-2-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "A comet orbits a star of effective temperature $T$ = 10 000 K and radius $R = 2.5 R_\\odot$ on an elliptical orbit of semi-major axis $a$ = 5 au and eccentricity $e$ = 0.9. Assume that at the moments considered the comet is in thermal equilibrium, that it radiates and absorbs radiation like a perfectly black body, and that its temperature is the same over its whole surface. Calculate the temperature of the comet and the wavelength at which the maximum of its radiation power falls when the comet is at pericentre. What do we call electromagnetic waves of such a wavelength, and with what instruments can we record them?\nHint: Thermal equilibrium means that the body must momentarily radiate as much energy as it receives. Its temperature then does not (momentarily) change.\n\n[Editorial note, not printed in this question: The data given with the paper: 1 au = $1.496 \\times 10^{11}$ m, $R_\\odot = 6.96 \\times 10^8$ m.]",
+     "paper_label": "Sample set, final (theory)",
+     "problem_orig": "Wokół gwiazdy o temperaturze efektywnej $T$ = 10 000 K i promieniu $R = 2{,}5 R_\\odot$ krąży kometa na orbicie eliptycznej o wielkiej półosi $a$ = 5 au i mimośrodzie (ekscentryczności) $e$ = 0,9. Załóż, że kometa w rozważanych momentach znajduje się w równowadze termicznej, promieniuje i absorbuje promieniowanie jak ciało doskonale czarne, a jej temperatura jest taka sama na całej jej powierzchni. Oblicz temperaturę komety i długość fali, w której przypada maksimum jej mocy promieniowania gdy kometa znajduje się w perycentrum. Jak nazywamy fale elektromagnetyczne o takiej długości i jakimi instrumentami możemy je rejestrować?\nWskazówka: Równowaga termiczna oznacza, że ciało chwilowo musi wypromieniowywać tyle samo energii, ile energii jest przez nie przyjmowane. Jego temperatura się wtedy (chwilowo) nie zmienia.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: 1 au = $1{,}496 \\times 10^{11}$ m, $R_\\odot = 6{,}96 \\times 10^8$ m.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "Quasars are objects emitting enormous amounts of electromagnetic radiation. The graph below shows the spectrum of such an object, taken within the Sloan Digital Sky Survey (SDSS) – the selected quasar has been designated SDSS J005205.57+003538.1.\nFigure 1: Spectrum of the quasar SDSS J005205.57+003538.1. Source: SDSS.\nThe X axis shows the wavelengths of the received light in angstroms (1 Å = $10^{-10}$ m = $10^{-1}$ nm), and the Y axis a value proportional to the intensity of the radiation of the quasar received by us at the particular wavelength. The characteristic narrow ranges of wavelength in which the object radiates decidedly more intensely in comparison with the background (the typical values recorded nearby) are called emission lines – on their basis one can, among other things, establish the chemical composition of the selected object.\nIn accordance with Hubble's law, the farther away an object is, the faster it recedes from us as a result of the expansion of the Universe. This speed causes the light emitted by the object to change its wavelength from our perspective (analogously to the Doppler effect for sound waves). This causes a lengthening of the waves emitted by the given object by a factor $z$ depending on the speed $v_r$ with which the object recedes from the observer. For speeds $v_r$ considerably smaller than the speed of light in vacuum $c$, and an object at the distance $d$ from the Earth:\n$$z = \\frac{v_r}{c}, \\quad v_r = Hd$$\nAt the same time we define the redshift $z$ in terms of the wavelength observed (recorded) by the measuring instruments $\\lambda_o$ and the wavelength originally emitted by the object (laboratory frame) $\\lambda_e$, in accordance with the formula:\n$$z = \\frac{\\lambda_o - \\lambda_e}{\\lambda_e}$$\nUsing the graph, match at least 3 spectral lines visible in the spectrum of SDSS J005205.57+003538.1, calculate their redshift and estimate the distance from the Earth to the quasar. Among the most frequently observed emission spectra of quasars are (data established in the laboratory frame): Hα (6565 Å), O III (5008 Å), O III (4960 Å), Hβ (4863 Å), Hγ (4342 Å), Hδ (4103 Å), Mg II (2799 Å).\nNote. Not all the spectral lines listed have to be present in the spectrum. Their occurrence depends, among other things, on the chemical composition of the quasar.\n\n[Editorial note, not printed in this question: The data given with the paper: Hubble constant $H = 70$ km/(s Mpc).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-8-1-1.png",
+     "paper_label": "Sample set, final (practical)",
+     "problem_orig": "Kwazary to obiekty emitujące ogromne ilości promieniowania elektromagnetycznego. Na poniższym wykresie przedstawiono widmo takiego obiektu, wykonane w ramach przeglądu nieba Sloan Digital Sky Survey (SDSS) – wybrany kwazar oznaczono jako SDSS J005205.57+003538.1.\nRysunek 1: Widmo kwazara SDSS J005205.57+003538.1. Źródło: SDSS.\nOś X przedstawia długości odbieranych fal światła w angstremach (1 Å = $10^{-10}$ m = $10^{-1}$ nm), zaś oś Y wartość proporcjonalną do natężenia promieniowania kwazara odbieranego przez nas w konkretnej długości fali. Charakterystyczne wąskie przedziały długości, w których obiekt promieniuje zdecydowanie bardziej intensywnie w porównaniu do tła (typowych wartości odnotowywanych w okolicy), nazywa się liniami emisyjnymi – na ich podstawie można m.in. ustalać skład chemiczny wybranego obiektu.\nZgodnie z prawem Hubble’a, im dalej znajduje się obiekt, tym szybciej się od nas oddala w wyniku rozszerzania się wszechświata. Prędkość ta powoduje, że, z naszej perspektywy, światło emitowane przez obiekt zmienia długość fali (analogicznie do efektu Dopplera dla fal dźwiękowych). Powoduje to wydłużenie długości fal emitowanych przez dany obiekt przez czynnik $z$ zależny od szybkości oddalania się obiektu $v_r$ od obserwatora. Dla prędkości $v_r$ istotnie mniejszych od prędkości światła w próżni $c$ i obiektu w odległości $d$ od Ziemi:\n$$z = \\frac{v_r}{c}, \\quad v_r = Hd$$\nZarazem przesunięcie ku czerwieni $z$ definiujemy w zależności od długości fali obserwowanej (rejestrowanej) przez przyrządy pomiarowe $\\lambda_o$ oraz długości fali emitowanej oryginalnie przez obiekt (układ laboratoryjny) $\\lambda_e$, zgodnie ze wzorem:\n$$z = \\frac{\\lambda_o - \\lambda_e}{\\lambda_e}$$\nKorzystając z wykresu dopasuj co najmniej 3 linie widmowe widoczne na widmie SDSS J005205.57+003538.1, oblicz ich przesunięcie ku czerwieni oraz oszacuj odległość od Ziemi do kwazara. Do najczęściej obserwowanych widm emisyjnych kwazarów należą (dane ustalone w układzie laboratoryjnym): Hα (6565 Å), O III (5008 Å), O III (4960 Å), Hβ (4863 Å), Hγ (4342 Å), Hδ (4103 Å), Mg II (2799 Å).\nUwaga. Nie wszystkie wymienione linie widmowe muszą znajdować się w widmie. Ich występowanie zależy m.in. od składu chemicznego kwazara.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: stała Hubble'a $H = 70$ km/(s Mpc).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2024-8-1-1.png",
+     "orig_lang": "pl"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "How many times a year does the Sun rise at the North Pole?\na) once\nb) 2 times\nc) about 182 times\nd) 365 times\ne) No answer is correct",
+     "paper_label": "Stage I",
+     "problem_orig": "Ile razy w roku na biegunie północnym wschodzi Słońce?\na) raz\nb) 2 razy\nc) około 182 razy\nd) 365 razy\ne) Żadna odpowiedź nie jest poprawna",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Which of the following planets does not have any discovered moons?\na) Venus\nb) Earth\nc) Mars\nd) Jupiter\ne) Uranus",
+     "paper_label": "Stage I",
+     "problem_orig": "Która z poniższych planet nie posiada żadnych odkrytych księżyców?\na) Wenus\nb) Ziemia\nc) Mars\nd) Jowisz\ne) Uran",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Where, on the day of the summer solstice in the northern hemisphere, does the day last longest?\na) on the Tropic of Cancer (φ = 23°26')\nb) on the Tropic of Capricorn (φ = -23°26')\nc) at the North Pole (φ = 90°)\nd) at the South Pole (φ = -90°)\ne) on the equator (φ = 0°)",
+     "paper_label": "Stage I",
+     "problem_orig": "Gdzie, w dzień przesilenia letniego na półkuli północnej, dzień trwa najdłużej?\na) na zwrotniku Raka (φ = 23°26' )\nb) na zwrotniku Koziorożca (φ = -23°26' )\nc) na biegunie północnym (φ = 90° )\nd) na biegunie południowym (φ = -90° )\ne) na równiku (φ = 0° )",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Which of the following units is not a unit of time?\na) sidereal day\nb) light year\nc) nanosecond\nd) minute\ne) gigahour",
+     "paper_label": "Stage I",
+     "problem_orig": "Która z poniższych jednostek nie jest jednostką czasu?\na) doba gwiazdowa\nb) rok świetlny\nc) nanosekunda\nd) minuta\ne) gigagodzina",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Which planet of the Solar System is always closest to the Earth?\na) Mercury\nb) Venus\nc) Mars\nd) Neptune\ne) No answer is correct",
+     "paper_label": "Stage I",
+     "problem_orig": "Która planeta Układu Słonecznego zawsze znajduje się najbliżej Ziemi?\na) Merkury\nb) Wenus\nc) Mars\nd) Neptun\ne) Żadna odpowiedź nie jest poprawna",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A message was sent from the Earth to an astronaut on Mars. Knowing that the radius of the orbit of Mars around the Sun is 1.5 astronomical units (au), that the speed of light is approximately 300 000 km/s, and that 1 au = 150 000 000 km, estimate the minimum time from the moment of sending the message after which a reply can be expected.\na) 250 seconds\nb) 500 seconds\nc) 750 seconds\nd) 1000 seconds\ne) 1500 seconds",
+     "paper_label": "Stage I",
+     "problem_orig": "Do astronauty znajdującego się na Marsie wysłano wiadomość z Ziemi. Wiedząc, że promień orbity Marsa wokół Słońca wynosi 1,5 jednostki astronomicznej (au), prędkość światła to w przybliżeniu 300 000 km/s, a 1 au = 150 000 000 km, oszacuj, jaki jest minimalny czas od chwili wysłania wiadomości, po jakim można się spodziewać odpowiedzi.\na) 250 sekund\nb) 500 sekund\nc) 750 sekund\nd) 1000 sekund\ne) 1500 sekund",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Pluto and Charon are an example of a doubly tidally locked system. Both bodies have a period of rotation about their own axis close to the period of revolution about the common centre of mass, so that Pluto is always turned with the same side towards Charon, and Charon towards Pluto. An example of a tidally locked system is:\na) the Earth and the Sun\nb) the Earth and the Moon\nc) Mars and the Sun\nd) Jupiter and Saturn\ne) Uranus and Neptune",
+     "paper_label": "Stage I",
+     "problem_orig": "Pluton i Charon to przykład układu podwójnie związanego pływowo. Oba ciała mają okres obrotu wokół własnej osi zbliżony do okresu obiegu wspólnego środka masy, przez co Pluton jest zawsze zwrócony tą samą stroną do Charona, a Charon do Plutona. Przykładem układu związanego pływowo jest:\na) Ziemia i Słońce\nb) Ziemia i Księżyc\nc) Mars i Słońce\nd) Jowisz i Saturn\ne) Uran i Neptun",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Mars is approximately ten times lighter than the Earth, and the Earth is about 300 000 times lighter than the Sun. One day Mars was at a distance of 0.5 astronomical units from the Earth. Estimate how many times weaker the gravitational force between the Earth and Mars is than the gravitational force between the Earth and the Sun in the situation described.\na) 750 000 times\nb) 1 200 000 times\nc) 1 500 000 times\nd) 6 000 000 times\ne) 12 000 000 times",
+     "paper_label": "Stage I",
+     "problem_orig": "Mars jest w przybliżeniu dziesięciokrotnie lżejszy od Ziemi, a Ziemia jest około 300 000 razy lżejsza od Słońca. Pewnego dnia Mars znalazł się w odległości 0,5 jednostki astronomicznej od Ziemi. Oszacuj, ile razy słabsza jest siła grawitacji między Ziemią a Marsem od siły grawitacji między Ziemią a Słońcem w opisanej sytuacji.\na) 750 000 razy\nb) 1 200 000 razy\nc) 1 500 000 razy\nd) 6 000 000 razy\ne) 12 000 000 razy",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "What constellation is shown in the figures below? The left figure shows its stars together with the constellation boundaries established by the IAU (International Astronomical Union) and the grid of equatorial coordinates, and in the right figure one of the popular ways of representing this constellation has been drawn in.\na) Scales (Lib)\nb) Cassiopeia (Cas)\nc) Seagull (Lar)\nd) Serpent (Ser)\ne) Andromeda (And)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-1-9-1.png",
+     "paper_label": "Stage I",
+     "problem_orig": "Jaki gwiazdozbiór przedstawiono na poniższych rysunkach? Na lewym rysunku przedstawiono jego gwiazdy wraz z naniesionymi granicami gwiazdozbioru ustalonymi przez IAU (ang. International Astronomical Union, Międzynarodowa Unia Astronomiczna) i siatką współrzędnych równikowych, a na prawym rysunku dorysowano jeden z popularnych sposobów przedstawiania tego gwiazdozbioru.\na) Waga (Lib)\nb) Kasjopea (Cas)\nc) Mewa (Lar)\nd) Wąż (Ser)\ne) Andromeda (And)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-1-9-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "The Stefan–Boltzmann law makes it possible to calculate the power radiated by a perfectly black body. For a perfectly black sphere:\n$$L = 4\\pi R^2 \\sigma T^4,$$\nwhere $L$ is the power expressed in watts (W), $R$ is its radius expressed in metres (m), $\\sigma$ is the Stefan–Boltzmann constant, and $T$ is its temperature expressed in kelvins (K). What is the unit of the Stefan–Boltzmann constant $\\sigma$?\na) W m$^2$ K$^4$\nb) W m$^{-2}$ K$^4$\nc) W m$^2$ K$^{-4}$\nd) W m$^{-2}$ K$^{-4}$\ne) W$^2$ m",
+     "paper_label": "Stage I",
+     "problem_orig": "Prawo Stefana-Boltzmanna pozwala obliczyć moc wypromieniowywaną przez ciało doskonale czarne. Dla doskonale czarnej kuli:\n$$L = 4\\pi R^2 \\sigma T^4,$$\ngdzie $L$ to moc wyrażana w watach (W), $R$ to jej promień wyrażany w metrach (m), $\\sigma$ to stała Stefana-Boltzmanna, a $T$ to jej temperatura wyrażana w kelwinach (K). Jaka jest jednostka stałej Stefana-Boltzmanna $\\sigma$?\na) W m$^2$ K$^4$\nb) W m$^{-2}$ K$^4$\nc) W m$^2$ K$^{-4}$\nd) W m$^{-2}$ K$^{-4}$\ne) W$^2$ m",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Between the orbits of which planets is the asteroid belt located?\na) Mercury and Venus\nb) Venus and the Earth\nc) the Earth and Mars\nd) Mars and Jupiter\ne) Jupiter and Saturn",
+     "paper_label": "Stage I",
+     "problem_orig": "Pomiędzy orbitami jakich planet znajduje się pas planetoid?\na) Merkurego i Wenus\nb) Wenus i Ziemi\nc) Ziemi i Marsa\nd) Marsa i Jowisza\ne) Jowisza i Saturna",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "The geographical longitude of Lisbon is $\\lambda_L$ = 9° W, and that of Warsaw $\\lambda_W$ = 21° E. The Sun culminates in Lisbon:\na) two hours earlier than in Warsaw.\nb) one hour earlier than in Warsaw.\nc) one hour later than in Warsaw.\nd) two hours later than in Warsaw.\ne) it depends on the season of the year.",
+     "paper_label": "Stage I",
+     "problem_orig": "Długość geograficzna Lizbony wynosi $\\lambda_L$ = 9° W, a Warszawy $\\lambda_W$ = 21° E. Słońce góruje w Lizbonie:\na) dwie godziny wcześniej niż w Warszawie.\nb) godzinę wcześniej niż w Warszawie.\nc) godzinę później niż w Warszawie.\nd) dwie godziny później niż w Warszawie.\ne) zależy to od pory roku.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "The square of the orbital period of a planet (equal to one year for the Earth) is directly proportional to the third power of the radius of the orbit of this planet. What is the orbital period of an object with an orbital radius five times larger than that of the Earth?\na) approx. 3 years\nb) approx. 4 years\nc) approx. 7 years\nd) approx. 11 years\ne) approx. 18 years",
+     "paper_label": "Stage I",
+     "problem_orig": "Kwadrat okresu orbitalnego planety (dla Ziemi równy jeden rok) jest wprost proporcjonalny do trzeciej potęgi promienia orbity tej planety. Ile wynosi okres orbitalny obiektu o pięciokrotnie większym promieniu orbity niż Ziemia?\na) ok. 3 lata\nb) ok. 4 lata\nc) ok. 7 lat\nd) ok. 11 lat\ne) ok. 18 lat",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "The rocket of the SpaceX company, Starship, has a mass of about 5000 tonnes after refuelling. The rocket is to be propelled by Raptor 3 engines, each of which is to have a thrust of 2800 kN. What is the minimum number of such engines that the rocket would have to have in order to be able to lift off from the ground?\na) 2\nb) 13\nc) 18\nd) 33\ne) 127",
+     "paper_label": "Stage I",
+     "problem_orig": "Rakieta firmy SpaceX, Starship, po zatankowaniu posiada masę około 5000 ton. Rakietę mają napędzać silniki Raptor 3, z których każdy ma mieć 2800 kN siły ciągu. Ile minimalnie takich silników musiałaby posiadać rakieta, aby mogła oderwać się od ziemi?\na) 2\nb) 13\nc) 18\nd) 33\ne) 127",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "How many times stronger is the gravitational attraction at a height of $1R_\\oplus$ (where $R_\\oplus$ denotes the radius of the Earth) above the surface of the Earth than the attraction at a height of $3R_\\oplus$?\na) $\\sqrt{3}$\nb) 2\nc) 3\nd) 4\ne) 9",
+     "paper_label": "Stage I",
+     "problem_orig": "Ile razy silniejsze jest przyciąganie grawitacyjne na wysokości $1R_\\oplus$ (gdzie $R_\\oplus$ oznacza promień Ziemi) nad powierzchnią Ziemi od przyciągania na wysokości $3R_\\oplus$?\na) $\\sqrt{3}$\nb) 2\nc) 3\nd) 4\ne) 9",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "Which is not a Galilean moon?\na) Europa\nb) Ganymede\nc) Io\nd) Callisto\ne) Titan",
+     "paper_label": "Stage I",
+     "problem_orig": "Księżycem galileuszowym nie jest:\na) Europa\nb) Ganimedes\nc) Io\nd) Kallisto\ne) Tytan",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "The Moon, during its total eclipse, has a reddish colour because:\na) the outer layers of the atmosphere of the Sun, not covered by the Earth, have a relatively low temperature, so they illuminate the Moon with red light\nb) the lights of the Earth's cities, which slightly illuminate the Moon, have a warm colour, which through their low brightness leads to the impression of a red colour\nc) during an eclipse the Moon is most often situated low above the horizon, so that the atmosphere makes it appear red\nd) during an eclipse, sunlight that has passed through the Earth's atmosphere reaches the Moon, and since red light is scattered most weakly, it is mainly this light that reaches the Moon\ne) the Moon is heated by sunlight, so we then see its thermal radiation, which is usually invisible because it is much weaker than the reflected sunlight",
+     "paper_label": "Stage I",
+     "problem_orig": "Księżyc, w trakcie swojego całkowitego zaćmienia, ma czerwonawy kolor dlatego, że:\na) zewnętrzne warstwy atmosfery Słońca, niezasłonięte przez Ziemię, mają stosunkowo niewielką temperaturę, więc oświetlają Księżyc czerwonym światłem\nb) światła ziemskich miast, oświetlające lekko Księżyc, mają ciepły kolor, który przez ich niewielką jasność prowadzi do wrażenia koloru czerwonego\nc) w czasie zaćmienia Księżyc jest najczęściej położony nisko nad horyzontem, przez co atmosfera sprawia, że wydaje się on czerwony\nd) podczas zaćmienia do Księżyca dochodzi światło słoneczne, które przeszło przez ziemską atmosferę, a że najsłabiej rozprasza się światło czerwone, to głównie takie dociera do Księżyca\ne) Księżyc jest rozgrzany przez światło słoneczne, więc widzimy wtedy jego promieniowanie cieplne, które zazwyczaj jest niewidoczne, ponieważ jest znacznie słabsze od odbijanego światła słonecznego",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "On the Earth a fall from a height of 20 metres takes two seconds. How long does a fall from the same height last on the Moon, where the gravitational acceleration is six times weaker than on the Earth? We neglect air resistance.\na) approx. 0.3 s\nb) 2 s\nc) approx. 5 s\nd) 12 s\ne) 72 s",
+     "paper_label": "Stage I",
+     "problem_orig": "Na Ziemi spadek z wysokości 20 metrów zajmuje dwie sekundy. Jak długo trwa spadek z takiej samej wysokości na Księżycu, gdzie przyspieszenie grawitacyjne jest sześciokrotnie słabsze od ziemskiego? Pomijamy opory powietrza.\na) ok. 0,3 s\nb) 2 s\nc) ok. 5 s\nd) 12 s\ne) 72 s",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "An observer in the northern hemisphere pointed their motionless camera at the southern part of the sky. Owing to the rotation of the Earth about its own axis and to the long exposure time, the stars on the photograph taken look like arcs. Besides the stars, several unmoved, not very bright points arranged one behind another can be seen on the photograph. What is the most probable explanation of what the observed points are?\na) objects from the asteroid belt\nb) Starlink satellites orbiting on a low Earth orbit\nc) remains of a comet that was torn apart during a passage close to the Sun\nd) rubbish thrown out from on board the International Space Station\ne) geostationary satellites",
+     "paper_label": "Stage I",
+     "problem_orig": "Pewien obserwator znajdujący się na półkuli północnej skierował swój nieruchomy aparat fotograficzny na południową część nieba. Ze względu na obrót Ziemi wokół własnej osi oraz długi czas naświetlania, na wykonanym zdjęciu gwiazdy przypominają łuki. Oprócz gwiazd na zdjęciu widać kilka nieporuszonych, niezbyt jasnych punktów ułożonych jeden za drugim. Jakie jest najbardziej prawdopodobne wytłumaczenie tego, czym są obserwowane punkty?\na) obiekty z pasa planetoid\nb) satelity Starlink krążące na niskiej orbicie okołoziemskiej\nc) pozostałości po komecie, która została rozerwana podczas przelotu blisko Słońca\nd) śmieci wyrzucone z pokładu Międzynarodowej Stacji Kosmicznej\ne) satelity geostacjonarne",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "One evening an observer admired the Moon at first quarter. Choose the true sentence:\na) Two days later the Moon will rise before sunset.\nb) In about a week a lunar eclipse will certainly occur.\nc) A week later the Moon was at third quarter.\nd) A week later an occultation of Mercury by the Moon may occur.\ne) Two weeks later an eclipse of the Sun may occur.",
+     "paper_label": "Stage I",
+     "problem_orig": "Pewnego wieczoru obserwator podziwiał Księżyc w pierwszej kwadrze. Wybierz zdanie prawdziwe:\na) Dwa dni później Księżyc wzejdzie przed zachodem Słońca.\nb) Za około tydzień na pewno dojdzie do zaćmienia Księżyca.\nc) Tydzień później Księżyc był w trzeciej kwadrze.\nd) Tydzień później może dojść do zakrycia Merkurego przez Księżyc.\ne) Dwa tygodnie później może wystąpić zaćmienie Słońca.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Let us denote the length of the equator by $s$. What is the length of the parallel φ = 60°?\na) 0\nb) $0.5\\,s$\nc) $\\frac{\\sqrt{2}}{2}\\,s$\nd) $\\frac{\\sqrt{3}}{2}\\,s$\ne) $1\\,s$",
+     "paper_label": "Stage I",
+     "problem_orig": "Oznaczmy długość równika jako $s$. Ile wynosi długość równoleżnika φ = 60° ?\na) 0\nb) $0{,}5\\,s$\nc) $\\frac{\\sqrt{2}}{2}\\,s$\nd) $\\frac{\\sqrt{3}}{2}\\,s$\ne) $1\\,s$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "Why do rockets most often take off from spaceports close to the equator?\na) the weather conditions are better there\nb) in order to be as far as possible from large urban centres\nc) because of the lower value of the gravitational acceleration at the equator\nd) so that the rocket can make use of the speed of the Earth's rotation\ne) it is a coincidence",
+     "paper_label": "Stage I",
+     "problem_orig": "Dlaczego rakiety najczęściej startują z kosmodromów blisko równika?\na) są tam lepsze warunki pogodowe\nb) aby być możliwie daleko od dużych ośrodków miejskich\nc) ze względu na niższą wartość przyspieszenia grawitacyjnego na równiku\nd) aby rakieta mogła wykorzystać prędkość rotacji Ziemi\ne) jest to zbieg okoliczności",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "We call opposition of an outer planet (orbiting the Sun farther than the Earth) the situation in which it is on the opposite side of the sky from the Sun. Knowing that the orbital period of Jupiter is about 12 years, and that it orbits the Sun in the same direction as the Earth, what is the interval between its successive oppositions?\na) approx. 11 months\nb) exactly one year\nc) approx. 13 months\nd) approx. 6 years\ne) approx. 12 years",
+     "paper_label": "Stage I",
+     "problem_orig": "Opozycją planety zewnętrznej (krążącej wokół Słońca dalej niż Ziemia) nazywamy sytuację, gdy znajduje się ona po przeciwnej stronie nieba niż Słońce. Wiedząc, że okres orbitalny Jowisza wynosi około 12 lat, i obiega on Słońce w tym samym kierunku, co Ziemia, ile wynosi odstęp między kolejnymi jego opozycjami?\na) ok. 11 miesięcy\nb) dokładnie jeden rok\nc) ok. 13 miesięcy\nd) ok. 6 lat\ne) ok. 12 lat",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "Eratosthenes, a Greek philosopher, estimated the radius of the Earth as early as 230 BC. For this purpose he observed the shadows cast at noon on the summer solstice in Alexandria and in Aswan, about 800 km to the south. In Aswan the rays fell on the ground perpendicularly (he observed no shadow), and in Alexandria at an angle of 7.2° from the vertical. What length of the circumference of the Earth follows from Eratosthenes' experiment?\na) 800 km\nb) 5760 km\nc) 6371 km\nd) 40 000 km\ne) 100 000 km",
+     "paper_label": "Stage I",
+     "problem_orig": "Eratostenes, grecki filozof, już w 230 r. p.n.e. oszacował promień Ziemi. W tym celu obserwował cienie rzucane w południe przesilenia letniego w Aleksandrii i, odległym o około 800 km na południe, Asuan. W Asuanie promienie padały na ziemię prostopadle (nie obserwował cienia), a w Aleksandrii pod kątem 7,2° od pionu. Jaka długość obwodu Ziemi wynika z eksperymentu Eratostenesa?\na) 800 km\nb) 5760 km\nc) 6371 km\nd) 40 000 km\ne) 100 000 km",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Orbital resonance is an interesting phenomenon in which two bodies orbiting a more massive object interact cyclically with each other gravitationally, and the ratio of their orbital periods is a ratio of two small integers. This means that to a given number of revolutions made by the first body there corresponds a certain other number of revolutions of the second body around the more massive star/planet.\nIn the Solar System many pairs of bodies show orbital resonance. An example is Neptune and Pluto, with orbital periods of 164.8 years and 247.1 years respectively, i.e. to three revolutions of Neptune around the Sun there correspond almost exactly two respective revolutions by Pluto. We therefore say that Neptune and Pluto show a 2:3 resonance. We observe the same phenomenon in the case of three moons orbiting Jupiter – Io, Europa and Ganymede, with periods of 1.77, 3.55 and 7.15 days in turn – here we have to do with a resonance of as many as three objects in the ratio 1:2:4.\nThe system of the star TRAPPIST-1 is a well-known planetary system possessing as many as 7 discovered exoplanets orbiting the central star of mass $M = 0.09 M_\\odot$. The orbits of all the exoplanets are very close to circular orbits. Assuming that planet d orbits the star TRAPPIST-1 on an orbit of radius $r_d$ = 0.0223 au, that the radius of the orbit of planet e is $r_e$ = 0.0293 au, and that the radius of the orbit of planet f is $r_f$ = 0.0385 au, calculate the orbital periods of these planets. Give the results in days. Do any pairs of planets show orbital resonance? If so, indicate which ones and write down what resonance it is (e.g. 2:3).",
+     "paper_label": "Stage II",
+     "problem_orig": "Rezonans orbitalny jest ciekawym zjawiskiem, w którym dwa ciała okrążające bardziej masywny obiekt cyklicznie oddziałują ze sobą grawitacyjnie, a stosunek ich okresów orbitalnych jest stosunkiem dwóch niedużych liczb całkowitych. Oznacza to, że na daną liczbę obiegów wykonanych przez pierwsze ciało przypada pewna inna liczba okrążeń ciała drugiego wokół bardziej masywnej gwiazdy/planety.\nW Układzie Słonecznym wiele par ciał wykazuje rezonans orbitalny. Przykładem jest Neptun i Pluton, o okresach orbitalnych odpowiednio 164,8 lat i 247,1 lat, tzn. na trzy okrążenia Neptuna wokół Słońca przypadają prawie dokładnie dwa odpowiednie okrążenia przez Plutona. Mówimy więc, że Neptun i Pluton wykazują rezonans 2:3. To samo zjawisko obserwujemy w przypadku trzech księżyców okrążających Jowisza – Io, Europy i Ganimedesa, o okresach kolejno 1,77, 3,55 i 7,15 dnia – tutaj mamy do czynienia z rezonansem aż trzech obiektów w stosunku 1:2:4.\nUkład gwiazdy TRAPPIST-1 to znany układ planetarny posiadający aż 7 odkrytych egzoplanet krążących wokół gwiazdy centralnej o masie $M = 0{,}09 M_\\odot$. Orbity wszystkich egzoplanet są bardzo bliskie orbitom kołowym. Zakładając, że planeta d obiega gwiazdę TRAPPIST-1 po orbicie o promieniu $r_d$ = 0,0223 au, promień orbity planety e wynosi $r_e$ = 0,0293 au, a promień orbity planety f wynosi $r_f$ = 0,0385 au, oblicz okresy orbitalne tych planet. Wyniki podaj w dniach. Czy któreś pary planet wykazują rezonans orbitalny? Jeśli tak, wskaż które i zapisz, jaki to rezonans (np. 2:3).",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "The International Space Station (ISS) was observed emerging from below the horizon.\na) At the moment of observation the ISS was at a distance $d$ = 2319 km from the observer. Calculate the height of the ISS above the surface of the Earth.\nb) Assuming that the ISS moves on a circular orbit around the Earth, calculate the speed of the ISS.\nLet us suppose that the observer is on the equator, at the geographical longitude $\\lambda$ = +40° (40° E). The observer sees the ISS emerging from below the horizon exactly in the south.\nc) At the same moment the ISS was at the zenith for an observer situated at the geographical coordinates $\\varphi$ = -20°, $\\lambda$ = +40°. Give the horizontal coordinates of the ISS observed there.\nd) There exists another point on the Earth, different from the one given in the text of the problem, from which the ISS can be observed at that moment exactly on the horizon. Give its geographical coordinates and the horizontal coordinates of the ISS observed from there. Justify the answer.\ne) Estimate what part of the globe is visible from on board the ISS. Give the result in per cent.\n\n[Editorial note, not printed in this question: The data given with the paper: $G = 6.67 \\times 10^{-11}$ N m$^2$/kg$^2$, $M_\\oplus = 5.97 \\times 10^{24}$ kg, $R_\\oplus = 6371$ km.]",
+     "paper_label": "Stage II",
+     "problem_orig": "Zaobserwowano Międzynarodową Stację Kosmiczną (ISS) wyłaniającą się spod horyzontu.\na) W momencie obserwacji ISS znajdowała się w odległości $d$ = 2319 km od obserwatora. Oblicz wysokość ISS nad powierzchnią Ziemi.\nb) Zakładając, że ISS porusza się po orbicie kołowej wokół Ziemi, oblicz prędkość ISS.\nZałóżmy, że obserwator znajduje się na równiku i długości geograficznej $\\lambda$ = +40° (40° E). Widzi on ISS wyłaniającą się spod horyzontu dokładnie na południu.\nc) W tym samym momencie ISS znajdowała się w zenicie dla obserwatora znajdującego się na współrzędnych geograficznych $\\varphi$ = -20°, $\\lambda$ = +40° . Podaj współrzędne horyzontalne ISS tam obserwowanej.\nd) Istnieje inny punkt na Ziemi niż ten podany w treści zadania, z którego ISS może być w tamtym momencie obserwowana dokładnie na horyzoncie. Podaj jego współrzędne geograficzne oraz współrzędne horyzontalne ISS stamtąd obserwowanej. Odpowiedź uzasadnij.\ne) Oszacuj, jaki fragment globu jest widoczny z pokładu ISS. Wynik podaj w procentach.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: $G = 6{,}67 \\times 10^{-11}$ N m$^2$/kg$^2$, $M_\\oplus = 5{,}97 \\times 10^{24}$ kg, $R_\\oplus = 6371$ km.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "An observer on the Earth sees a distant star (other than the Sun). Let us assume the approximation: 1 au $\\ll d$, where $d$ is the distance observer – star.\na) Explain the phenomenon of heliocentric parallax. Describe how an observer, making use of this phenomenon, could determine the distance to the star.\nb) Derive the formula needed to calculate the distance to the star, knowing the angle of (heliocentric) parallax to it.\nNow let us consider an observer in a satellite orbiting the Earth on an orbit of radius $r = 2R_\\oplus$, also observing a star situated at a distance $d$ from them. Let us assume the approximation: $r \\ll$ 1 au $\\ll d$.\nc) Let us now consider two measurements of the position of the star separated by half of the period of revolution of the satellite around the Earth. Can we, analogously to part b), define a parallax angle (this time geocentric)? If so, derive a formula for the distance observer – star similar to that in part b). You may neglect the influence of the motion of the Earth around the Sun on the measurement.\nd) Find the distance $d_h$ to another star, for which the angle of heliocentric parallax is equal to 1 second of arc. In the same way find the distance $d_g$ to a star for which the angle of geocentric parallax is equal to 1 second of arc.\n\n[Editorial note, not printed in this question: The data given with the paper: $R_\\oplus = 6371$ km, 1 au = $1.496 \\times 10^{11}$ m; for a right-angled triangle with legs $a$, $b$ and the angle $\\beta$ opposite to $b$, if $b \\ll a$ then $\\beta \\approx \\frac{b}{a} \\cdot \\frac{180^\\circ}{\\pi}$.]",
+     "paper_label": "Stage II",
+     "problem_orig": "Obserwator znajdujący się na Ziemi widzi odległą gwiazdę (różną od Słońca). Załóżmy przybliżenie: 1 au $\\ll d$, gdzie $d$ jest odległością obserwator – gwiazda.\na) Wytłumacz zjawisko paralaksy heliocentrycznej. Opisz w jaki sposób obserwator, wykorzystując to zjawisko, mógłby wyznaczyć odległość do gwiazdy.\nb) Wyprowadź wzór potrzebny do obliczenia odległości do gwiazdy znając kąt paralaksy (heliocentrycznej) do niej.\nTeraz rozważmy obserwatora znajdującego się w satelicie obiegającym Ziemię po orbicie o promieniu $r = 2R_\\oplus$, również obserwującego gwiazdę znajdującą się w odległości $d$ od niego. Załóżmy przybliżenie: $r \\ll$ 1 au $\\ll d$.\nc) Rozważmy teraz dwa pomiary położenia gwiazdy oddalone o pół okresu obiegu satelity wokół Ziemi. Czy możemy analogicznie do podpunktu b) zdefiniować kąt paralaksy (tym razem geocentrycznej)? Jeśli tak, wyprowadź podobny jak w podpunkcie b) wzór na odległość obserwator – gwiazda. Możesz pominąć wpływ ruchu Ziemi wokół Słońca na pomiar.\nd) Znajdź odległość $d_h$ od innej gwiazdy, dla której kąt paralaksy heliocentrycznej jest równy 1 sekundzie kątowej. Tak samo znajdź odległość $d_g$ do gwiazdy, dla której kąt paralaksy geocentrycznej jest równy 1 sekundzie kątowej.\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: $R_\\oplus = 6371$ km, 1 au = $1{,}496 \\times 10^{11}$ m; dla trójkąta prostokątnego o przyprostokątnych $a$, $b$ i kącie $\\beta$ naprzeciw $b$, jeśli $b \\ll a$, to $\\beta \\approx \\frac{b}{a} \\cdot \\frac{180^\\circ}{\\pi}$.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "At the end of the 15th century no sensible methods of measuring geographical longitude were known. The clocks of that time were not suitable for transport over long distances, and mainly sundials were used, making it possible to measure local time. A certain alternative was offered by observations of astronomical events whose time could be established at known places.\nIn the night of 12 October 1492, at 2:00 local time, the crew of the ship of Christopher Columbus noticed for the first time the island of Guanahaní in the Bahamas. On the sky map you have received, the position of the Moon observed at that time from on board the ship is shown. In the table below, in turn, are given the approximate angular distances of the Moon from Procyon and from Pollux respectively, measured for various days, always at 12:00 Greenwich time, Greenwich lying at the geographical longitude 0°. Estimate at what hour of Greenwich time and at what geographical longitude the crew of the ship caught sight of Guanahaní. In the calculations neglect the parallax of the Moon.\nHint: you may use compasses and a ruler.\n$$\\begin{array}{|c|c|c|}\\hline \\text{Day} & \\alpha_{\\text{Procyon}} & \\alpha_{\\text{Pollux}} \\\\ \\hline \\text{10.10.1492} & 27.5^\\circ & 25.5^\\circ \\\\ \\hline \\text{11.10.1492} & 16.5^\\circ & 16^\\circ \\\\ \\hline \\text{12.10.1492} & 10^\\circ & 12.5^\\circ \\\\ \\hline \\text{13.10.1492} & 15^\\circ & 19^\\circ \\\\ \\hline \\end{array}$$\nTable: Angular distances of the centre of the disc of the Moon from Procyon ($\\alpha_{\\text{Procyon}}$) and Pollux ($\\alpha_{\\text{Pollux}}$) measured on selected days at 12:00 Greenwich time ($\\lambda$ = 0°).\n\n[Editorial note, not printed in this question: On the map the words “Podziałka kątowa” mean angular scale, and “Księżyc” means the Moon.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-2-4-1.png",
+     "paper_label": "Stage II",
+     "problem_orig": "Pod koniec XV wieku nie były znane żadne sensowne sposoby pomiaru długości geograficznej. Ówczesne zegary nie nadawały się do transportu na dalekie dystanse i wykorzystywane były głównie zegary słoneczne pozwalające zmierzyć czas lokalny. Pewną alternatywę stanowiły obserwacje astronomicznych wydarzeń, których czas mógł być ustalony w znanych miejscach.\nW nocy 12 października 1492 o godzinie 2:00 czasu lokalnego załoga statku Krzysztofa Kolumba pierwszy raz zauważyła wyspę Guanahaní na Bahamach. Na otrzymanej mapie nieba przedstawiono pozycję Księżyca, zaobserwowaną wówczas z pokładu statku. W tabeli poniżej załączono natomiast przybliżone odległości kątowe Księżyca odpowiednio od Procjona i Polluksa zmierzone dla różnych dni, zawsze o godzinie 12:00 czasu Greenwich, leżącego na długości geograficznej 0°. Oszacuj o której godzinie czasu Greenwich oraz na jakiej długości geograficznej załoga statku dostrzegła Guanahaní. W obliczeniach pomiń paralaksę Księżyca.\nWskazówka: możesz skorzystać z cyrkla oraz linijki.\n$$\\begin{array}{|c|c|c|}\\hline \\text{Dzień} & \\alpha_{\\text{Procjon}} & \\alpha_{\\text{Polluks}} \\\\ \\hline \\text{10.10.1492} & 27{,}5^\\circ & 25{,}5^\\circ \\\\ \\hline \\text{11.10.1492} & 16{,}5^\\circ & 16^\\circ \\\\ \\hline \\text{12.10.1492} & 10^\\circ & 12{,}5^\\circ \\\\ \\hline \\text{13.10.1492} & 15^\\circ & 19^\\circ \\\\ \\hline \\end{array}$$\nTabela: Odległości kątowe środka tarczy Księżyca od Procjona ($\\alpha_{\\text{Procjon}}$) i Polluksa ($\\alpha_{\\text{Polluks}}$) zmierzone w wybrane dni o godzinie 12:00 czasu Greenwich ($\\lambda$ = 0°).\n\n[Uwaga redakcji, nie ma jej w treści zadania: Na mapie zaznaczono podziałkę kątową i położenie Księżyca.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-2-4-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "When speaking of flights to the Moon, one often considers the possibility of establishing on its surface a space base from which rockets would take off.\na) Taking the radius of the Moon $R_K$ = 1740 km and its mass $M_K = 7.35 \\times 10^{22}$ kg, calculate the gravitational acceleration on the surface of the Moon $g_K$. What is the ratio of $g_K$ to the acceleration on the Earth?\nb) Knowing that the Moon is tidally locked to the Earth, calculate the period of rotation of the Moon about its own axis $T$. What speed $v_0$, resulting from this motion, does a body on the equator of the Moon have? Assume that the Moon orbits the Earth on a circle of radius $d = 3.84 \\times 10^5$ km. Compare the result with the speed of a body on the Earth's equator.\nLet us consider the take-off of a rocket from the surface of the Earth and from the surface of the Moon. Let us neglect the change of the mass of the rocket and the change of the gravitational acceleration during the flight, as well as the influence of a possible atmosphere. Let us assume a constant mass of the rocket $m$ and a thrust of the engine $F > \\sqrt{2}\\,mg_K$. Let us also assume that the rocket, during its flight, is constantly pointed in one direction.\nc) Let the rocket take off vertically from a pole of the Moon. What speed $v$ will the rocket have after a time $t$ from take-off?\nd) What will be the speed $v$ of the rocket, for an inclination of the rocket from the vertical equal to 45°, after a time $t$ from take-off?\ne) Let us now consider a rocket taking off from the equator of the Moon. What speed $v$ will the rocket have after a time $t$ from take-off, for a take-off with an inclination to the vertical of 45° and an optimally chosen azimuth of flight? To what geographical direction does this azimuth correspond (we measure azimuth from the geographical direction of south towards the west)?\n\n[Editorial note, not printed in this question: The data given with the paper: $G = 6.674 \\times 10^{-11}$ N m$^2$/kg$^2$, $M_\\oplus = 5.972 \\times 10^{24}$ kg, $R_\\oplus = 6.371 \\times 10^6$ m.]",
+     "paper_label": "Final (theory)",
+     "problem_orig": "Mówiąc o lotach na Księżyc, często rozważa się możliwość założenia na jego powierzchni bazy kosmicznej, z której startowałyby rakiety.\na) Zakładając promień Księżyca $R_K$ = 1740 km oraz masę $M_K = 7{,}35 \\times 10^{22}$ kg, oblicz przyspieszenie grawitacyjne na powierzchni Księżyca $g_K$. Jaki jest stosunek $g_K$ do przyspieszenia ziemskiego?\nb) Wiedząc, że Księżyc jest związany pływowo z Ziemią, oblicz okres obrotu Księżyca wokół własnej osi $T$. Jaką prędkość $v_0$, wynikającą z tego ruchu, ma ciało na równiku Księżyca? Przyjmij, że Księżyc obiega Ziemię po okręgu o promieniu $d = 3{,}84 \\times 10^5$ km. Porównaj wynik z prędkością ciała na równiku ziemskim.\nRozważmy start rakiety z powierzchni Ziemi i z powierzchni Księżyca. Pomińmy zmianę masy rakiety i zmianę przyspieszenia grawitacyjnego podczas lotu oraz wpływ ewentualnej atmosfery. Przyjmijmy stałą masę rakiety $m$ oraz siłę ciągu silnika $F > \\sqrt{2}\\,mg_K$. Załóżmy także, że rakieta, w trakcie swojego lotu, jest stale skierowana w jednym kierunku.\nc) Niech rakieta startuje pionowo z bieguna Księżyca. Jaką prędkość $v$ będzie miała rakieta po czasie $t$ od startu?\nd) Ile będzie wynosiła prędkość rakiety $v$ dla odchylenia rakiety od pionu wynoszącego 45° po czasie $t$ od startu?\ne) Rozważmy teraz rakietę startującą z równika Księżyca. Jaką prędkość $v$ po czasie $t$ od startu będzie miała rakieta dla startu z nachyleniem do pionu 45°, przy optymalnie wybranym azymucie lotu? Jakiemu kierunkowi geograficznemu odpowiada ten azymut (azymut mierzymy od geograficznego kierunku południa na zachód)?\n\n[Uwaga redakcji, nie ma jej w treści zadania: Dane podane w arkuszu: $G = 6{,}674 \\times 10^{-11}$ N m$^2$/kg$^2$, $M_\\oplus = 5{,}972 \\times 10^{24}$ kg, $R_\\oplus = 6{,}371 \\times 10^6$ m.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "The Doppler phenomenon for sound consists in a change of the frequency of the received sound due to the relative motion of the source of sound and the observer. Sound is acoustic waves spreading circularly from the source, as in the figure below.\nAn observer who defines the wavelength as the distance between successive crests (or troughs) of the received wave hears a sound of a different wavelength (and therefore also frequency) from the sound emitted by the source. This effect can be observed, for example, by standing on the pavement and analysing the sound heard from a passing ambulance with its siren switched on.\na) Consider a vehicle emitting a sound of wavelength $\\lambda_p$ and moving away with speed $v$ from an observer standing at rest. The vehicle moves along the straight line joining the vehicle with the observer. Determine the wavelength of the sound $\\lambda'_p$ received by the observer. The speed of sound in air is equal to $c_{air}$.\nb) Calculate the frequency corresponding to the waves of wavelengths $\\lambda_0$ and $\\lambda$ from the previous part.\nOwing to the wave–particle nature of light we can analyse light both as a particle and as a wave. Regarding light as an electromagnetic wave moving with the speed $c$ makes it possible to state that the Doppler effect also occurs for electromagnetic waves. Now we shall consider a galaxy situated at a very large distance from an observer on the Earth, whose velocity perpendicular to the straight line joining the galaxy and the Earth is zero.\nc) The galaxy recedes from the observer with the speed $u$. A star in this galaxy emits an emission line of wavelength $\\lambda_0$. Analogously to part a), calculate at what wavelength $\\lambda'$ the observer mentioned observes this emission line.\nd) Hubble's law says that, owing to the expansion of the Universe, distant galaxies recede from the observer with the speed $u = H_0 d$, where $H_0$ is the Hubble constant and $d$ is the distance between the bodies. Assume that the Hubble constant is known. Calculate how the ratio $\\lambda'/\\lambda_0$ depends on the distance of the galaxy from the Earth.\ne) A consequence of the fact that the speed of light in vacuum is finite and equal to $c$ in every inertial frame is the occurrence of time dilation. It means a different rate of the passage of time for inertial observers moving with different speeds. In the case described in the previous part, while for the observer on the Earth the time $t_\\oplus$ passes, in the galaxy there passes the time\n$$t_G = t_\\oplus \\sqrt{1 - \\frac{u^2}{c^2}} = t_\\oplus \\sqrt{\\left(1 - \\frac{u}{c}\\right)\\left(1 + \\frac{u}{c}\\right)}.$$\nModify the formula for $\\lambda'/\\lambda_0$ obtained in part d), taking time dilation into account.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-3-2-1.png",
+     "paper_label": "Final (theory)",
+     "problem_orig": "Zjawisko Dopplera dla dźwięku polega na zmianie częstotliwości odbieranego dźwięku za sprawą względnego ruchu źródła dźwięku i obserwatora. Dźwięk to fale akustyczne rozchodzące się kołowo od źródła, jak na rysunku poniżej.\nObserwator definiujący długość fali jako odległość między kolejnymi grzbietami (lub dolinami) fali odbieranej słyszy dźwięk o innej długości fali (a więc też częstotliwości) niż dźwięk emitowany przez źródło. Efekt ten można obserwować na przykład stojąc na chodniku i analizując dźwięk słyszany od przejeżdżającej karetki z włączoną syreną alarmową.\na) Rozważ pojazd emitujący dźwięk o długości fali $\\lambda_p$ i oddalający się z prędkością $v$ od obserwatora stojącego w spoczynku. Pojazd porusza się wzdłuż prostej łączącej pojazd z obserwatorem. Wyznacz długość fali dźwiękowej $\\lambda'_p$ odbieranej przez obserwatora. Prędkość dźwięku w powietrzu jest równa $c_{air}$.\nb) Oblicz częstotliwość odpowiadającą falom o długościach $\\lambda_0$ i $\\lambda$ z poprzedniego podpunktu.\nZa sprawą korpuskularno-falowej natury światła możemy analizować światło zarówno jako cząstkę, jak i jako falę. Uznanie światła za falę elektromagnetyczną poruszającą się z prędkością $c$ pozwala stwierdzić, że efekt Dopplera występuje również dla fal elektromagnetycznych. Teraz rozważymy galaktykę znajdującą się w bardzo dużej odległości od obserwatora na Ziemi, której prędkość prostopadła do prostej łączącej galaktykę i Ziemię jest zerowa.\nc) Galaktyka oddala się od obserwatora z prędkością $u$. Gwiazda w tej galaktyce emituje linię emisyjną o długości fali $\\lambda_0$. Analogicznie do podpunktu a) oblicz, na jakiej długości fali $\\lambda'$ tę linię emisyjną obserwuje wspomniany obserwator.\nd) Prawo Hubble’a mówi, że za sprawą rozszerzania się wszechświata, odległe galaktyki oddalają się od obserwatora z prędkością $u = H_0 d$, gdzie $H_0$ to stała Hubble’a, a $d$ to odległość między ciałami. Przyjmij, że stała Hubble’a jest znana. Oblicz jak zależy stosunek $\\lambda'/\\lambda_0$ od odległości galaktyki od Ziemi.\ne) Konsekwencją tego, że prędkość światła w próżni jest skończona i w każdym inercjalnym układzie równa $c$ jest występowanie dylatacji czasu. Oznacza to różne tempo upływu czasu dla inercjalnych obserwatorów poruszających się z różnymi prędkościami. W przypadku opisanym w poprzednim podpunkcie w czasie, gdy dla obserwatora na Ziemi upływa czas $t_\\oplus$, w galaktyce upływa czas\n$$t_G = t_\\oplus \\sqrt{1 - \\frac{u^2}{c^2}} = t_\\oplus \\sqrt{\\left(1 - \\frac{u}{c}\\right)\\left(1 + \\frac{u}{c}\\right)}.$$\nZmodyfikuj otrzymany w podpunkcie d) wzór na $\\lambda'/\\lambda_0$ uwzględniając dylatację czasu.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-3-2-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "Astronomers noticed a new comet orbiting the Sun, on an orbit of semi-major axis $a$ = 3.12 au and an eccentricity very close to unity, although smaller than it. On the day of discovery the comet was at the distance $a$ from the Sun and was decreasing its distance from it, and in addition the comet, the Earth and the Sun were on one straight line. In the problem we consider only the influence of the gravitation of the Sun on the motion of the comet, and we assume that its orbit is stable.\na) Calculate the period of revolution of the comet around the Sun.\nb) Momentarily approximating the orbit of the comet by a circle of radius equal to the semi-major axis $a$ given in the text, calculate the angular speed of the comet.\nc) Still using the approximation from the previous part, estimate after what time the Earth will again be exactly between the comet and the Sun. Assess the correctness of this approximation, giving a justification of your assessment.\nd) Calculate strictly after what time from the observation the comet, the Earth and the Sun will again be on one straight line (not necessarily in this order). Assume that the comet will survive its closest approach to the Sun without any influence on its orbit.\n\n[Editorial note, not printed in this question: The paper also recalls the following: $\\omega = \\frac{\\Delta\\alpha}{\\Delta t} = \\frac{360^\\circ}{T}$; Kepler's second law $\\frac{\\Delta t_1}{\\Delta t_2} = \\frac{S_1}{S_2}$; the distances of the apocentre $(1+e)a$ and of the pericentre $(1-e)a$; $e = \\sqrt{1 - \\frac{b^2}{a^2}}$; the area of an ellipse $S = \\pi ab$.]",
+     "paper_label": "Final (theory)",
+     "problem_orig": "Astronomowie dostrzegli nową kometę okrążającą Słońce, po orbicie o wielkiej półosi $a$ = 3,12 au i ekscentryczności (mimośrodzie) bardzo zbliżonej do jedności, choć od niej mniejszej. Kometa w dniu odkrycia znajdowała się w odległości $a$ od Słońca i zmniejszała swoją odległość od niego, a dodatkowo kometa, Ziemia i Słońce znajdowały się na jednej prostej. W zadaniu rozważamy jedynie wpływ grawitacji Słońca na ruch komety i zakładamy, że jej orbita jest stabilna.\na) Oblicz okres obiegu komety wokół Słońca.\nb) Chwilowo przybliżając orbitę komety do okręgu o promieniu równym podanej w treści wielkiej półosi $a$, oblicz prędkość kątową komety.\nc) Dalej stosując przybliżenie z poprzedniego podpunktu, oszacuj, po jakim czasie Ziemia znów znajdzie się dokładnie pomiędzy kometą a Słońcem. Oceń poprawność tego przybliżenia, podając uzasadnienie swojej oceny.\nd) Ściśle oblicz, po jakim czasie od obserwacji kometa, Ziemia i Słońce znów znajdą się na jednej prostej (niekoniecznie w tej kolejności). Załóż, że kometa przetrwa maksymalne zbliżenie do Słońca bez wpływu na jej orbitę.\n\n[Uwaga redakcji, nie ma jej w treści zadania: W arkuszu przypomniano też: $\\omega = \\frac{\\Delta\\alpha}{\\Delta t} = \\frac{360^\\circ}{T}$; II prawo Keplera $\\frac{\\Delta t_1}{\\Delta t_2} = \\frac{S_1}{S_2}$; odległości apocentrum $(1+e)a$ i perycentrum $(1-e)a$; $e = \\sqrt{1 - \\frac{b^2}{a^2}}$; pole elipsy $S = \\pi ab$.]",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "In this problem we shall try to determine the shape of the orbit of Mars, relying on observations made from the Earth. The method we use for determining the position of Mars (or of any other planet) is based on the fact that this planet, after the lapse of one of its periods of revolution around the Sun, returns to the same point. So, having two measurements of the direction in which Mars is seen from the Earth, made at an interval of exactly one (or several) orbital periods of Mars, and knowing the positions of the Earth at these moments, one can determine the position of Mars. With several such pairs of measurements, one can attempt to determine the whole orbit of this planet.\nIn the table below are shown the observed ecliptic longitudes of the Sun ($\\lambda_\\odot$) and of Mars ($\\lambda_M$) on selected days. These measurements are presented in pairs, in which the moments of observation differ by a multiple of the period of revolution of Mars around the Sun, equal to $T$ = 687 d.\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Position of Mars} & \\text{Day} & \\lambda_\\odot & \\lambda_M \\\\ \\hline \\text{A} & \\text{15.09.2018} & 172^\\circ & 301^\\circ \\\\ & \\text{02.08.2020} & 130^\\circ & 18^\\circ \\\\ \\hline \\text{B} & \\text{01.10.2017} & 188^\\circ & 166^\\circ \\\\ & \\text{10.04.2025} & 20^\\circ & 116^\\circ \\\\ \\hline \\text{C} & \\text{12.12.2019} & 259^\\circ & 225^\\circ \\\\ & \\text{15.09.2023} & 172^\\circ & 192^\\circ \\\\ \\hline \\text{D} & \\text{01.01.2023} & 280^\\circ & 69^\\circ \\\\ & \\text{18.11.2024} & 236^\\circ & 124^\\circ \\\\ \\hline \\text{E} & \\text{01.12.2018} & 248^\\circ & 339^\\circ \\\\ & \\text{23.07.2024} & 120^\\circ & 61^\\circ \\\\ \\hline \\text{F} & \\text{23.07.2018} & 120^\\circ & 305^\\circ \\\\ & \\text{09.06.2020} & 78^\\circ & 347^\\circ \\\\ \\hline \\end{array}$$\nIn solving the problem you may assume that the orbits of Mars and of the Earth are coplanar. Assume also that the orbit of the Earth is almost circular, that is, that the changes of the distance of the Earth from the Sun are small in comparison with one astronomical unit. The ellipticity of the orbit of the Earth has, however, a noticeable influence on the position of the Earth on its orbit, which results in a non-uniform rate of change of the ecliptic longitude of the Sun during the year.\na) On graph paper mark the Sun and a circle representing the orbit of the Earth, and also the direction of the First Point of Aries. Then mark the positions of the Earth at the moments listed in the table and label them with the position of Mars and a number (for example “B1” for the position of the Earth on 01.10.2017). In order that the whole orbit of Mars may fit on the sheet, one astronomical unit should not, on the scale of the drawing, exceed five centimetres.\nb) For each position of the Earth draw the half-line on which Mars was situated at the moment of observation.\nc) Mark the positions of Mars at all the moments of observation.\nd) On the basis of the positions of Mars that you have determined, estimate the value of the semi-major axis and of the eccentricity of its orbit. Compare the semi-major axis you have determined with the value expected on the basis of the orbital period of Mars.",
+     "paper_label": "Final (practical)",
+     "problem_orig": "W tym zadaniu postaramy się wyznaczyć kształt orbity Marsa, opierając się na obserwacjach poczynionych z Ziemi. Wykorzystywana przez nas metoda wyznaczenia położenia Marsa (lub dowolnej innej planety) opiera się na fakcie, że planeta ta, po upływie jednego swojego okresu obiegu wokół Słońca, wraca do tego samego punktu. Mając więc dwa pomiary kierunku, w którym widziany jest z Ziemi Mars, wykonane w odstępie dokładnie jednego (lub kilku) okresów orbitalnych Marsa, i znając położenia Ziemi w tych momentach, można wyznaczyć położenie Marsa. Przy kilku takich parach pomiarów, można się pokusić o wyznaczenie całej orbity tejże planety.\nW poniższej tabelce przedstawiono zaobserwowane długości ekliptyczne Słońca ($\\lambda_\\odot$) i Marsa ($\\lambda_M$) w wybranych dniach. Pomiary te przedstawione są parami, w których momenty obserwacji różnią się o wielokrotność okresu obiegu Marsa wokół Słońca, wynoszącego $T$ = 687 d.\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Pozycja Marsa} & \\text{Dzień} & \\lambda_\\odot & \\lambda_M \\\\ \\hline \\text{A} & \\text{15.09.2018} & 172^\\circ & 301^\\circ \\\\ & \\text{02.08.2020} & 130^\\circ & 18^\\circ \\\\ \\hline \\text{B} & \\text{01.10.2017} & 188^\\circ & 166^\\circ \\\\ & \\text{10.04.2025} & 20^\\circ & 116^\\circ \\\\ \\hline \\text{C} & \\text{12.12.2019} & 259^\\circ & 225^\\circ \\\\ & \\text{15.09.2023} & 172^\\circ & 192^\\circ \\\\ \\hline \\text{D} & \\text{01.01.2023} & 280^\\circ & 69^\\circ \\\\ & \\text{18.11.2024} & 236^\\circ & 124^\\circ \\\\ \\hline \\text{E} & \\text{01.12.2018} & 248^\\circ & 339^\\circ \\\\ & \\text{23.07.2024} & 120^\\circ & 61^\\circ \\\\ \\hline \\text{F} & \\text{23.07.2018} & 120^\\circ & 305^\\circ \\\\ & \\text{09.06.2020} & 78^\\circ & 347^\\circ \\\\ \\hline \\end{array}$$\nRozwiązując zadanie możesz założyć, że orbity Marsa i Ziemi są współpłaszczyznowe. Przyjmij także, że orbita Ziemi jest niemalże kołowa, czyli zmiany odległości Ziemi od Słońca są niewielkie w porównaniu z jedną jednostką astronomiczną. Eliptyczność orbity Ziemi ma jednak zauważalny wpływ na położenie Ziemi na orbicie, co skutkuje niejednostajnym tempem zmiany długości ekliptycznej Słońca w ciągu roku.\na) Na papierze milimetrowym zaznacz Słońce oraz okrąg reprezentujący orbitę Ziemi, a także kierunek punktu Barana. Następnie zaznacz położenia Ziemi w momentach wymienionych w tabeli i oznacz je pozycją Marsa i numerem (przykładowo „B1” dla położenia Ziemi 01.10.2017). Aby cała orbita Marsa mogła zmieścić się na kartce, jedna jednostka astronomiczna nie powinna, w skali rysunku, przekraczać pięciu centymetrów.\nb) Dla każdego położenia Ziemi narysuj półprostą, na której znajdował się Mars w chwili obserwacji.\nc) Zaznacz położenia Marsa we wszystkich chwilach obserwacji.\nd) Na podstawie wyznaczonych położeń Marsa oszacuj wartość półosi wielkiej i mimośrodu jego orbity. Porównaj wyznaczoną przez siebie półoś wielką z wartością oczekiwaną na podstawie okresu orbitalnego Marsa.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "In which of the following cities does the phenomenon of the polar day occur (φ – geographical latitude)?\na) Oslo φ = 59°55'\nb) Melbourne φ = -37°50'\nc) Longyearbyen φ = 78°13'\nd) Ulaanbaatar φ = 47°55'\ne) Dhaka φ = 23°48'",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "W którym z poniższych miast dochodzi do zjawiska dnia polarnego (φ – szerokość geograficzna)?\na) Oslo φ = 59°55'\nb) Melbourne φ = -37°50'\nc) Longyearbyen φ = 78°13'\nd) Ułan Bator φ = 47°55'\ne) Dhaka φ = 23°48'",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "During which quarter is the brightness of the Moon for an observer on the Earth the smallest?\na) New Moon\nb) First quarter\nc) Full Moon\nd) Third quarter\ne) It is independent of the quarter",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "W trakcie której kwadry jasność Księżyca dla obserwatora na Ziemi jest najmniejsza?\na) Nów\nb) I kwadra\nc) Pełnia\nd) III kwadra\ne) Jest to niezależne od kwadry",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "Which of the planets of the Solar System is characterised by the largest number of discovered moons?\na) Saturn\nb) Uranus\nc) Mercury\nd) Jupiter\ne) Mars",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Która z planet Układu Słonecznego charakteryzuje się największą liczbą odkrytych księżyców?\na) Saturn\nb) Uran\nc) Merkury\nd) Jowisz\ne) Mars",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "Choose the answer in which the units have been ordered correctly. The abbreviations au, pc, ly denote respectively the astronomical unit, the parsec and the light year.\na) 1 au < 1 pc < 1 ly\nb) 1 km < 1 pc < 1 ly\nc) 1 ly < 1 au < 1 pc\nd) 1 km < 1 au < 1 pc\ne) 1 au < 1 pc < 1 Mm",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Wybierz odpowiedź, w której poprawnie uporządkowano jednostki. Skróty au, pc, ly oznaczają odpowiednio jednostkę astronomiczną, parsek i rok świetlny.\na) 1 au < 1 pc < 1 ly\nb) 1 km < 1 pc < 1 ly\nc) 1 ly < 1 au < 1 pc\nd) 1 km < 1 au < 1 pc\ne) 1 au < 1 pc < 1 Mm",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "What is the unit of the universal gravitational constant $G$ in the SI system?\na) m$^3$ kg$^{-1}$ s$^{-2}$\nb) kg m$^2$ s$^{-1}$\nc) m$^3$ K$^{-1}$ s$^{-2}$\nd) s$^3$ kg$^{-1}$ m$^{-2}$\ne) No answer is correct.",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Jaka jest jednostka uniwersalnej stałej grawitacji $G$ w układzie SI?\na) m$^3$ kg$^{-1}$ s$^{-2}$\nb) kg m$^2$ s$^{-1}$\nc) m$^3$ K$^{-1}$ s$^{-2}$\nd) s$^3$ kg$^{-1}$ m$^{-2}$\ne) Żadna odpowiedź nie jest poprawna.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "During which phase of the Moon can we observe its eclipse?\na) New Moon\nb) First quarter\nc) Full Moon\nd) Third quarter\ne) During any phase",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "W trakcie której fazy Księżyca możemy obserwować jego zaćmienie?\na) Nów\nb) I kwadra\nc) Pełnia\nd) III kwadra\ne) W trakcie dowolnej fazy",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "On the day of the autumn equinox we can observe the Sun at the zenith:\na) on the Tropic of Cancer (φ = 23°26')\nb) on the Tropic of Capricorn (φ = -23°26')\nc) at the North Pole (φ = 90°)\nd) at the South Pole (φ = -90°)\ne) on the equator",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "W dzień równonocy jesiennej Słońce w zenicie możemy obserwować:\na) na zwrotniku Raka (φ = 23°26' )\nb) na zwrotniku Koziorożca (φ = -23°26' )\nc) na biegunie północnym (φ = 90° )\nd) na biegunie południowym (φ = -90° )\ne) na równiku",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "At which of the following places does the Sun culminate lowest on 1 September 2025?\na) on the Tropic of Cancer (φ = 23°26')\nb) on the Tropic of Capricorn (φ = -23°26')\nc) at the North Pole (φ = 90°)\nd) at the South Pole (φ = -90°)\ne) on the equator",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "W którym z poniższych miejsc Słońce góruje najniżej dnia 1. września 2025?\na) na zwrotniku Raka (φ = 23°26' )\nb) na zwrotniku Koziorożca (φ = -23°26' )\nc) na biegunie północnym (φ = 90° )\nd) na biegunie południowym (φ = -90° )\ne) na równiku",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "One astronomical unit is approximately equal to the mean distance of the Earth from the Sun, which is about 150 million kilometres. Choose the answer in which this distance has been correctly written in scientific notation.\na) $1.5 \\times 10^{6}$ km\nb) $1.5 \\times 10^{11}$ m\nc) $1.5 \\times 10^{2}$ Mm\nd) $1.5 \\times 10^{10}$ dm\ne) $1.5 \\times 10^{8}$ mm",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Jedna jednostka astronomiczna jest w przybliżeniu równa średniej odległości Ziemi od Słońca, która wynosi około 150 milionów kilometrów. Wybierz odpowiedź, w której poprawnie zapisano tę odległość w notacji wykładniczej.\na) $1{,}5 \\times 10^{6}$ km\nb) $1{,}5 \\times 10^{11}$ m\nc) $1{,}5 \\times 10^{2}$ Mm\nd) $1{,}5 \\times 10^{10}$ dm\ne) $1{,}5 \\times 10^{8}$ mm",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "problem": "Planet A and planet B attract planet C gravitationally with the same force. Planet A is 4 times farther from planet C than planet B. Which sentence is true?\na) Planet A has the same mass as planet B.\nb) Planet A has twice the mass of planet B.\nc) Planet A has four times the mass of planet B.\nd) Planet A has eight times the mass of planet B.\ne) Planet A has sixteen times the mass of planet B.",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Planeta A i planeta B przyciągają grawitacyjnie planetę C z taką samą siłą. Planetę A jest 4-krotnie dalej od planety C niż planeta B. Które zdanie jest prawdziwe?\na) Planeta A ma taką samą masę jak planeta B.\nb) Planeta A ma dwa razy większą masę niż planeta B.\nc) Planeta A ma cztery razy większą masę niż planeta B.\nd) Planeta A ma osiem razy większą masę niż planeta B.\ne) Planeta A ma szesnaście razy większą masę niż planeta B.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 11,
+     "problem": "In the year 2006 Pluto lost the title of the ninth planet of the Solar System. To which group of objects, created at that time, was Pluto assigned?\na) Ice giants\nb) Dwarf planets\nc) Jupiters\nd) Exoplanets\ne) Free-floating planets",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "W 2006 roku Pluton stracił miano dziewiątej planety Układu Słonecznego. Do jakiej utworzonej wówczas grupy obiektów przyporządkowano Plutona?\na) Lodowe olbrzymy\nb) Planety karłowate\nc) Jowisze\nd) Egzoplanety\ne) Planety swobodne",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 12,
+     "problem": "Makemake is:\na) a gaseous planet\nb) a moon of a rocky planet\nc) a trans-Neptunian object\nd) a comet\ne) a Trojan",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Makemake to:\na) planeta gazowa\nb) księżyc planety skalistej\nc) obiekt transneptunowy\nd) kometa\ne) trojańczyk",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 13,
+     "problem": "What constellation is shown in the figures below? The left figure shows its stars together with the constellation boundaries established by the IAU (International Astronomical Union) and the grid of equatorial coordinates, and in the right figure one of the popular ways of representing this constellation has been drawn in.\na) Great Bear (UMa)\nb) Giraffe (Cam)\nc) Charioteer (Aur)\nd) Eagle (Aql)\ne) Perseus (Per)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-5-13-1.png",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Jaki gwiazdozbiór przedstawiono na poniższych rysunkach? Na lewym rysunku przedstawiono jego gwiazdy wraz z naniesionymi granicami gwiazdozbioru ustalonymi przez IAU (ang. International Astronomical Union, Międzynarodowa Unia Astronomiczna) i siatką współrzędnych równikowych, a na prawym rysunku dorysowano jeden z popularnych sposobów przedstawiania tego gwiazdozbioru.\na) Wielka Niedźwiedzica (UMa)\nb) Żyrafa (Cam)\nc) Woźnica (Aur)\nd) Orzeł (Aql)\ne) Perseusz (Per)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2025-5-13-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 14,
+     "problem": "As observed from Poland, during one year the Sun rises to the north of the geographical direction of east and sets to the north of the geographical direction of west:\na) 0 times\nb) 2 times\nc) about 91 times\nd) about 182 times\ne) 365 times",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Obserwowane z Polski Słońce podczas jednego roku wstaje na północ od geograficznego kierunku wschodu i zachodzi na północ od geograficznego kierunku zachodu:\na) 0 razy\nb) 2 razy\nc) około 91 razy\nd) około 182 razy\ne) 365 razy",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 15,
+     "problem": "On what does the altitude above the horizon of Polaris (that is, the Pole Star, α UMi) depend? Assume that the star is exactly at the north celestial pole.\na) The geographical latitude of the place of observation\nb) The geographical longitude of the place of observation\nc) The time of day\nd) The season of the year\ne) All of the above",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Od czego zależy wysokość nad horyzontem Polaris (inaczej Gwiazdy Polarnej, α UMi)? Przyjmij, że gwiazda znajduje się dokładnie na północnym biegunie niebieskim.\na) Szerokość geograficzna miejsca obserwacji\nb) Długość geograficzna miejsca obserwacji\nc) Pory dnia\nd) Pory roku\ne) Wszystkie z powyższych",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 16,
+     "problem": "Let us assume that the Earth moves around the Sun on an ideally circular orbit of radius $r$, and that the Moon moves on an ideally circular orbit around the Earth of radius $R$. Choose the true sentence:\na) The Moon is at rest with respect to the Sun\nb) The Moon moves on a circular orbit with respect to the Sun\nc) The distance of the Moon from the Sun is constant and equal to $r$\nd) During the second quarter the distance between the Sun and the Moon is equal to $\\sqrt{r^2 + R^2}$\ne) A total, central eclipse of the Sun occurs only when the distance between the Moon and the Sun is equal to $r - R$",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Przyjmijmy, że Ziemia porusza się wokół Słońca po idealnie kołowej orbicie o promieniu $r$, a Księżyc porusza się po idealnie kołowej orbicie wokół Ziemi o promieniu $R$. Wybierz zdanie prawdziwe:\na) Księżyc spoczywa względem Słońca\nb) Księżyc porusza się po kołowej orbicie względem Słońca\nc) Odległość Księżyca od Słońca jest stała i równa $r$\nd) W trakcie II kwadry odległość między Słońcem i Księżycem jest równa $\\sqrt{r^2 + R^2}$\ne) Do całkowitego, centralnego zaćmienia Słońca dochodzi wyłącznie wtedy, gdy odległość między Księżycem a Słońcem jest równa $r - R$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 17,
+     "problem": "It was observed that a certain star moves perpendicularly to the line of sight with a speed of 80 km/s. Later a spectrum of this star was taken, on the basis of which it was found that it also recedes from us along the line of sight with a speed of 60 km/s. In total, the star:\na) Moves with respect to us with a speed of 20 km/s\nb) Moves with respect to us with a speed of 60 km/s\nc) Moves with respect to us with a speed of 80 km/s\nd) Moves with respect to us with a speed of 100 km/s\ne) Moves with respect to us with a speed of 140 km/s",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Zaobserwowano, że pewna gwiazda porusza się prostopadle do kierunku patrzenia z prędkością 80 km/s. Później wykonano widmo tej gwiazdy, na podstawie którego stwierdzono, że ponadto oddala się ona od nas w kierunku patrzenia z prędkością 60 km/s. Sumarycznie, gwiazda:\na) Porusza się względem nas z prędkością 20 km/s\nb) Porusza się względem nas z prędkością 60 km/s\nc) Porusza się względem nas z prędkością 80 km/s\nd) Porusza się względem nas z prędkością 100 km/s\ne) Porusza się względem nas z prędkością 140 km/s",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 18,
+     "problem": "Planets A and B attract each other gravitationally. Planet B has twice the mass of planet A. Assuming that the initial speed of both planets is $v_p$ = 0, mark the **false** answer:\na) The value of the force that acts on planet A is equal to the value of the force acting on planet B\nb) The momenta of both planets will remain equal until their collision\nc) The maximum speed that the planets will reach before the collision is equal\nd) The acceleration of the planets changes in time\ne) The planets will begin to move towards the common centre of mass",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Planety A i B przyciągają się grawitacyjnie. Planeta B ma dwa razy większą masę od planety A. Zakładając że prędkość początkowa obu planet jest równa $v_p$ = 0, zaznacz odpowiedź **fałszywą**:\na) Wartość siły, jaka działa na planetę A, jest równa wartości siły działającej na planetę B\nb) Pędy obu planet pozostaną równe aż do ich zderzenia\nc) Maksymalna prędkość jaką osiągną planety przed zderzeniem jest równa\nd) Przyspieszenie planet zmienia się w czasie\ne) Planety zaczną się poruszać w stronę wspólnego środka masy",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 19,
+     "problem": "If the Sun halved its radiation power, then the ratio of the radiation power of the full Moon to that of the Sun, for an observer on the Earth:\na) would depend on the position of the Earth\nb) would decrease 2 times\nc) would increase 4 times\nd) would increase 2 times\ne) would be the same",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Gdyby Słońce zmniejszyło swoją moc promieniowania dwukrotnie, to stosunek mocy promieniowania Księżyca w pełni do Słońca, dla obserwatora na Ziemi:\na) zależałby od położenia Ziemi\nb) zmniejszyłby się 2-krotnie\nc) zwiększyłby się 4-krotnie\nd) zwiększyłby się 2-krotnie\ne) byłby taki sam",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 20,
+     "problem": "The distance to the Andromeda galaxy (M31) is about 0.77 megaparsecs. Assuming that one parsec is approx. 3.26 light years, that the speed of light in vacuum is 300 000 km/s, and that one Julian year lasts 365.25 days, the distance to the Andromeda galaxy is:\na) $4.0 \\times 10^{20}$ m\nb) $2.4 \\times 10^{22}$ m\nc) $2.4 \\times 10^{23}$ m\nd) $4.0 \\times 10^{23}$ m\ne) $2.4 \\times 10^{25}$ m",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Odległość do galaktyki Andromedy (M31) wynosi około 0,77 megaparseka. Zakładając, że jeden parsek to ok. 3,26 roku świetlnego, prędkość światła w próżni wynosi 300 000 km/s, jeden rok juliański trwa 365,25 dnia, odległość do galaktyki Andromedy wynosi:\na) $4{,}0 \\times 10^{20}$ m\nb) $2{,}4 \\times 10^{22}$ m\nc) $2{,}4 \\times 10^{23}$ m\nd) $4{,}0 \\times 10^{23}$ m\ne) $2{,}4 \\times 10^{25}$ m",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 21,
+     "problem": "Let us assume that the Earth moves on an ideally circular orbit around the Sun of radius $r$ and covers its orbit in the time $T$. Let $\\vec{r}$ denote a vector of length $r$ directed from the Earth to the Sun. Let us denote the velocity of the Earth by $\\vec{v}$. Choose the true sentence ($\\vec{a} \\parallel \\vec{b}$ means that the vectors $\\vec{a}, \\vec{b}$ are parallel, $\\vec{a} \\perp \\vec{b}$ means that the vectors $\\vec{a}, \\vec{b}$ are perpendicular).\na) $v = \\frac{2\\pi r}{T}$, $\\vec{v} \\parallel \\vec{r}$\nb) $v = \\frac{\\pi r^2}{T}$, $\\vec{v} \\parallel \\vec{r}$\nc) $v = \\frac{2\\pi r}{T}$, $\\vec{v} \\perp \\vec{r}$\nd) $v = \\frac{\\pi r^2}{T}$, $\\vec{v} \\perp \\vec{r}$\ne) $v = \\frac{\\pi r^2}{T}$, it is impossible to settle the relative direction and sense of the vectors $\\vec{v}, \\vec{r}$ without additional information.",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Przyjmijmy, że Ziemia porusza się po idealnie kołowej orbicie wokół Słońca o promieniu $r$ i pokonuje swoją orbitę w czasie $T$. Niech $\\vec{r}$ oznacza wektor o długości $r$ skierowany od Ziemi do Słońca. Oznaczmy prędkość Ziemi jako $\\vec{v}$. Wybierz zdanie prawdziwe ($\\vec{a} \\parallel \\vec{b}$ oznacza, że wektory $\\vec{a}, \\vec{b}$ są równoległe, $\\vec{a} \\perp \\vec{b}$ oznacza, że wektory $\\vec{a}, \\vec{b}$ są prostopadłe).\na) $v = \\frac{2\\pi r}{T}$, $\\vec{v} \\parallel \\vec{r}$\nb) $v = \\frac{\\pi r^2}{T}$, $\\vec{v} \\parallel \\vec{r}$\nc) $v = \\frac{2\\pi r}{T}$, $\\vec{v} \\perp \\vec{r}$\nd) $v = \\frac{\\pi r^2}{T}$, $\\vec{v} \\perp \\vec{r}$\ne) $v = \\frac{\\pi r^2}{T}$, niemożliwe jest rozstrzygnięcie względnego kierunku i zwrotu wektorów $\\vec{v}, \\vec{r}$ bez dodatkowych informacji.",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 22,
+     "problem": "Astronomers observed a spot on the equator of the Sun. After one day it was observed that the spot had moved along the equator of the Sun by 15°. Assuming that the spot moved only as a result of the rotation of the Sun, that the radius of the Sun at the equator is $R_\\odot$, that a day lasts d, and that the orbital motion of the Earth around the Sun can be neglected, what mean speed did the spot have during this day?\na) $24\\,\\frac{R_\\odot}{\\text{h}}$\nb) $\\frac{\\pi}{180}\\,\\frac{R_\\odot}{\\text{h}}$\nc) $\\pi\\,\\frac{R_\\odot}{\\text{d}}$\nd) $180\\pi\\,\\frac{R_\\odot}{\\text{d}}$\ne) $\\frac{\\pi}{12}\\,\\frac{R_\\odot}{\\text{d}}$",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Astronomowie zaobserwowali plamę na równiku Słońca. Po dobie zaobserwowano, że plama przesunęła się wzdłuż równika Słońca o 15° . Zakładając, że plama poruszała się wyłącznie w wyniku ruchu obrotowego Słońca, promień Słońca na równiku jest równy $R_\\odot$, doba trwa d, a ruch obiegowy Ziemi wokół Słońca można zaniedbać, jaką średnią prędkość miała plama przez tę dobę?\na) $24\\,\\frac{R_\\odot}{\\text{h}}$\nb) $\\frac{\\pi}{180}\\,\\frac{R_\\odot}{\\text{h}}$\nc) $\\pi\\,\\frac{R_\\odot}{\\text{d}}$\nd) $180\\pi\\,\\frac{R_\\odot}{\\text{d}}$\ne) $\\frac{\\pi}{12}\\,\\frac{R_\\odot}{\\text{d}}$",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 23,
+     "problem": "The angular distance between the centres of the discs of the Sun and of the full Moon is:\na) exactly 0°\nb) exactly 90°\nc) exactly 180°\nd) 179°29'\ne) this question cannot be answered unambiguously",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Odległość kątowa między środkami tarcz Słońca i Księżyca w pełni wynosi:\na) dokładnie 0°\nb) dokładnie 90°\nc) dokładnie 180°\nd) 179°29'\ne) nie da się jednoznacznie odpowiedzieć na to pytanie",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 5,
+     "number": 24,
+     "problem": "A rocket of mass $m$ = 900 000 kg is moving away from an asteroid of mass $M = 2 \\times 10^{11}$ kg with a constant velocity directed radially (along the straight line passing through the rocket and the centre of mass of the asteroid). The rocket is at a distance $r$ = 447.5 m from the asteroid. With what instantaneous force must the rocket engine act for this to be possible? The universal gravitational constant is $G = 6.674 \\times 10^{-11}$ N m$^2$ kg$^{-2}$.\na) 0.1 N\nb) 3 N\nc) 60 N\nd) 900 N\ne) 27 kN",
+     "paper_label": "Sample set, stage I",
+     "problem_orig": "Rakieta o masie $m$ = 900 000 kg oddala się od asteroidy o masie $M = 2 \\times 10^{11}$ kg ze stałą prędkością skierowaną radialnie (wzdłuż prostej przebiegającej przez rakietę i środek masy asteroidy). Rakieta znajduje się w odległości $r$ = 447,5 m od asteroidy. Z jaką chwilową siłą musi działać silnik rakiety, aby było to możliwe? Uniwersalna stała grawitacji jest równa $G = 6{,}674 \\times 10^{-11}$ N m$^2$ kg$^{-2}$ .\na) 0,1 N\nb) 3 N\nc) 60 N\nd) 900 N\ne) 27 kN",
+     "orig_lang": "pl"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "At which of the places listed below does the Sun culminate at the zenith twice in the course of the year?\na) At the North Pole\nb) On the Tropic of Cancer\nc) On the equator\nd) On the Tropic of Capricorn\ne) At the South Pole",
+     "paper_label": "Stage I",
+     "problem_orig": "W którym miejscu, z poniżej wymienionych, Słońce góruje w zenicie dwukrotnie w ciągu roku?\na) Na biegunie północnym\nb) Na zwrotniku Raka\nc) Na równiku\nd) Na zwrotniku Koziorożca\ne) Na biegunie południowym",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Which of the following celestial bodies is not a moon?\na) Titan\nb) Ganymede\nc) Pluto\nd) Phobos\ne) the Moon",
+     "paper_label": "Stage I",
+     "problem_orig": "Które z poniższych ciał niebieskich nie jest księżycem?\na) Tytan\nb) Ganimedes\nc) Pluton\nd) Fobos\ne) Księżyc",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Mercury:\na) is the densest planet of the Solar System\nb) is a dwarf planet\nc) is a gaseous planet\nd) has an atmosphere denser than that of the Earth\ne) does not have any discovered moons",
+     "paper_label": "Stage I",
+     "problem_orig": "Merkury:\na) jest najgęstszą planetą Układu Słonecznego\nb) jest planetą karłowatą\nc) jest planetą gazową\nd) posiada atmosferę gęstszą niż ziemska\ne) nie posiada żadnych odkrytych księżyców",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "What is the mean value of the speed of the orbital motion of the Earth around the Sun?\na) about 1 au/year\nb) about 3.14 au/year\nc) about 6.28 au/year\nd) about 12.56 au/year\ne) 0 au/year",
+     "paper_label": "Stage I",
+     "problem_orig": "Ile wynosi średnia wartość prędkości ruchu obiegowego Ziemi wokół Słońca?\na) około 1 au/rok\nb) około 3,14 au/rok\nc) około 6,28 au/rok\nd) około 12,56 au/rok\ne) 0 au/rok",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "A certain bored penguin, one metre tall, was observing its shadow. After 24 hours of observation it found that the maximum length of the shadow was 11.4 metres, and the minimum 1.1 metres. Where could this penguin be (φ denotes the geographical latitude)?\na) On the Galapagos Islands (φ = 0°)\nb) On Madagascar (φ = -25°)\nc) At Cape Horn (φ = -56°)\nd) On the coast of Antarctica (φ = -72°)\ne) At the South Pole (φ = -90°)",
+     "paper_label": "Stage I",
+     "problem_orig": "Pewien znudzony pingwin, o wysokości jednego metra, obserwował swój cień. Po 24 godzinach obserwacji stwierdził, że maksymalna długość cienia wynosiła 11,4 metra, a minimalna 1,1 metra. Gdzie mógł znajdować się ów pingwin (φ oznacza szerokość geograficzną)?\na) Na wyspach Galapagos (φ = 0° )\nb) Na Madagaskarze (φ = -25° )\nc) Na przylądku Horn (φ = -56° )\nd) Na wybrzeżu Antarktydy (φ = -72° )\ne) Na biegunie południowym (φ = -90° )",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Knowing that 1 light year is approximately equal to 63241 astronomical units, how much time does the flight of a beam of light from the Sun to the Earth take?\na) about 8 min\nb) about 200 min\nc) about 480 min\nd) about 1 year\ne) about 63241 years",
+     "paper_label": "Stage I",
+     "problem_orig": "Wiedząc że w przybliżeniu 1 rok świetlny jest równy 63241 jednostkom astronomicznym, ile czasu zajmuje przelot wiązki światła ze Słońca na Ziemię?\na) około 8 min\nb) około 200 min\nc) około 480 min\nd) około 1 rok\ne) około 63241 lat",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "What makes the surface temperature of Venus higher than the surface temperature of Mercury?\na) Human interference in the atmospheres of the planets\nb) The sizes of the planets\nc) The colours of the surfaces of the planets\nd) The occurrence of a strong greenhouse effect of the atmosphere of Venus\ne) The fact that Venus is closer to the Sun than Mercury",
+     "paper_label": "Stage I",
+     "problem_orig": "Co sprawia, że temperatura powierzchni Wenus jest wyższa niż temperatura powierzchni Merkurego?\na) Ingerencja ludzi w atmosfery planet\nb) Rozmiary planet\nc) Kolory powierzchni planet\nd) Występowanie silnego efektu cieplarnianego atmosfery Wenus\ne) To, że Wenus znajduje się bliżej Słońca niż Merkury",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "In April of this year, during the Artemis II mission, human beings for the first time in more than fifty years found themselves so close to the Moon that the force of its gravity was stronger than the force of the Earth's gravity. At what distance from the centre of the Moon, on the Earth–Moon line, do the gravitational forces of the two bodies balance, if the Moon is 380 000 km from our planet and the ratio of the masses of the two bodies is about 81:1?\na) 4600 km\nb) 4700 km\nc) 38 000 km\nd) 42 000 km\ne) 71 000 km",
+     "paper_label": "Stage I",
+     "problem_orig": "W kwietniu tego roku, podczas misji Artemis II, ludzie po raz pierwszy od ponad pięćdziesięciu lat znaleźli się na tyle blisko Księżyca, że siła jego grawitacji była silniejsza od siły grawitacji Ziemi. W jakiej odległości od środka Srebrnego Globu, na linii Ziemia–Księżyc, równoważą się siły grawitacji obu ciał, jeśli Księżyc znajduje się 380 000 km od naszej planety, a stosunek mas obu ciał wynosi około 81:1?\na) 4600 km\nb) 4700 km\nc) 38 000 km\nd) 42 000 km\ne) 71 000 km",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "What constellation is shown in the figures below? The left figure shows its stars together with the constellation boundaries established by the IAU (International Astronomical Union) and the grid of equatorial coordinates, and in the right figure one of the popular ways of representing this constellation has been drawn in.\na) Lyre (Lyr)\nb) Frog (Buf)\nc) Shield (Sct)\nd) Peacock (Pav)\ne) Goat (Cap)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2026-1-9-1.png",
+     "paper_label": "Stage I",
+     "problem_orig": "Jaki gwiazdozbiór przedstawiono na poniższych rysunkach? Na lewym rysunku przedstawiono jego gwiazdy wraz z naniesionymi granicami gwiazdozbioru ustalonymi przez IAU (ang. International Astronomical Union, Międzynarodowa Unia Astronomiczna) i siatką współrzędnych równikowych, a na prawym rysunku dorysowano jeden z popularnych sposobów przedstawiania tego gwiazdozbioru.\na) Lutnia (Lyr)\nb) Żaba (Buf)\nc) Tarcza (Sct)\nd) Paw (Pav)\ne) Koziorożec (Cap)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/oaj-2026-1-9-1.png",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "The first Friedmann equation describes the evolution of a homogeneous and isotropic universe. With certain simplifications it has the following form:\n$$H^2 = \\frac{8\\pi G\\rho}{3},$$\nwhere $H$ is the Hubble constant, expressed in a unit of inverse time (1/s), $G$ is the universal gravitational constant equal to $6.67 \\times 10^{-11}$ m$^3$/(kg s$^2$), and $\\rho$ is the energy density (not the mass density). Analysing the units that occur in the equation, determine in what unit the density $\\rho$ is expressed.\na) J/m$^3$\nb) kg/m$^3$\nc) s$^2$/m$^3$\nd) 1/m$^3$\ne) kg/(s$^2$ m$^3$)",
+     "paper_label": "Stage I",
+     "problem_orig": "Pierwsze równanie Friedmanna opisuje ewolucję jednorodnego i izotropowego wszechświata. Przy pewnych uproszczeniach ma ono następującą postać:\n$$H^2 = \\frac{8\\pi G\\rho}{3},$$\ngdzie $H$ to stała Hubble’a, wyrażana w jednostce odwrotności czasu (1/s), $G$ to uniwersalna stała grawitacji równa $6{,}67 \\times 10^{-11}$ m$^3$/(kg s$^2$), a $\\rho$ to gęstość energii (nie gęstość masy). Analizując jednostki występujące w równaniu określ, w jakiej jednostce wyrażana jest gęstość $\\rho$?\na) J/m$^3$\nb) kg/m$^3$\nc) s$^2$/m$^3$\nd) 1/m$^3$\ne) kg/(s$^2$ m$^3$)",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Below are given the approximate orbital parameters of selected celestial bodies of the Solar System, assuming that they move on circular orbits. The letter $r$ denotes the radius of the orbit, and the letter $P$ the orbital period. Which of the given objects moves with the greatest speed in the Solar System?\na) Mercury ($r$ = 0.39 au, $P$ = 88 d)\nb) Earth ($r$ = 1.00 au, $P$ = 365 d)\nc) Moon ($r$ = 0.0026 au, $P$ = 27 d)\nd) Uranus ($r$ = 19 au, $P$ = 84 yr)\ne) Pluto ($r$ = 39 au, $P$ = 248 yr)",
+     "paper_label": "Stage I",
+     "problem_orig": "Poniżej podano przybliżone parametry orbity wybranych ciał niebieskich Układu Słonecznego, przy założeniu, że poruszają się one po orbitach kołowych. Literą $r$ oznaczono promień orbity, zaś literą $P$ – okres orbitalny. Który z podanych obiektów porusza się z największą prędkością w Układzie Słonecznym?\na) Merkury ($r$ = 0,39 au, $P$ = 88 d)\nb) Ziemia ($r$ = 1,00 au, $P$ = 365 d)\nc) Księżyc ($r$ = 0,0026 au, $P$ = 27 d)\nd) Uran ($r$ = 19 au, $P$ = 84 yr)\ne) Pluton ($r$ = 39 au, $P$ = 248 yr)",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "The glow seen around the Sun during its total eclipse is:\na) lunar dust, thrown up by meteoroids hitting the surface of the Earth's satellite, lit from behind\nb) the solar corona, the outer layer of the atmosphere of the Sun\nc) the zodiacal light, that is, interplanetary dust situated around the plane of the ecliptic\nd) the result of the passage of the solar rays through regions of the Earth's atmosphere not covered by the total eclipse\ne) an optical illusion",
+     "paper_label": "Stage I",
+     "problem_orig": "Widziana wokół Słońca poświata w czasie jego całkowitego zaćmienia to:\na) pył księżycowy, podrywany do góry przez meteoroidy uderzające w powierzchnię satelity Ziemi, podświetlany od tyłu\nb) korona słoneczna, zewnętrzna warstwa atmosfery Słońca\nc) światło zodiakalne, czyli pył międzyplanetarny, położony wokół płaszczyzny ekliptyki\nd) skutek przejścia promieni słonecznych przez obszary atmosfery Ziemi nieobjęte zaćmieniem całkowitym\ne) złudzenie optyczne",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "On 12 August 2026 a total eclipse of the Sun took place, visible as a partial eclipse from Poland. Which of the following is necessary during an eclipse for a total eclipse of the Sun to occur?\na) It must be local noon at the place of observation\nb) The angular size of the Sun must be greater than or equal to the angular size of the Moon\nc) The angular size of the Moon must be greater than or equal to the angular size of the Sun\nd) The activity of the Sun must be at a minimum\ne) None of the above",
+     "paper_label": "Stage I",
+     "problem_orig": "12 sierpnia 2026 roku doszło do całkowitego zaćmienia Słońca, widocznego jako zaćmienie częściowe z Polski. Które z poniższych jest konieczne w trakcie zaćmienia aby doszło do całkowitego zaćmienia Słońca?\na) W miejscu obserwacji musi być południe lokalne\nb) Rozmiar kątowy Słońca musi być większy lub równy rozmiarowi kątowemu Księżyca\nc) Rozmiar kątowy Księżyca musi być większy lub równy rozmiarowi kątowemu Słońca\nd) Aktywność Słońca musi być minimalna\ne) Żadne z powyższych",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "An observer on the Earth watched an eclipse of the Sun with fascination. After what time, at the earliest, can the same observer be delighted by the sight of an eclipse of the Moon in the sky? Neglect the effects connected with the ellipticity and precession of the orbits of the Earth and the Moon.\na) about 14 days and 18 hours\nb) about 27 days and 7 hours\nc) about 29 days and 12 hours\nd) about 58 days and 1 hour\ne) about 365 days and 6 hours",
+     "paper_label": "Stage I",
+     "problem_orig": "Obserwator na Ziemi z fascynacją obserwował zaćmienie Słońca. Po jakim czasie najwcześniej tego samego obserwatora może zachwycić widok zaćmienia Księżyca na niebie? Pomiń efekty związane z eliptycznością i precesją orbit Ziemi i Księżyca.\na) około 14 dni i 18 godzin\nb) około 27 dni i 7 godzin\nc) około 29 dni i 12 godzin\nd) około 58 dni i 1 godzinę\ne) około 365 dni i 6 godzin",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "An observer who on 22 December is at the South Pole of the Earth, under a cloudless sky:\na) will not see the Sun\nb) will certainly be able to observe an aurora\nc) will see the Sun at the zenith\nd) will be able to observe the northern pole star (Polaris, α UMi)\ne) none of the above answers is correct",
+     "paper_label": "Stage I",
+     "problem_orig": "Obserwator znajdujący się 22 grudnia na południowym biegunie Ziemi, pod bezchmurnym niebem:\na) nie ujrzy Słońca\nb) na pewno będzie mógł obserwować zorzę polarną\nc) zobaczy Słońce w zenicie\nd) będzie mógł obserwować północną gwiazdę polarną (Polaris, α UMi)\ne) żadna z powyższych odpowiedzi nie jest poprawna",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "The diameter of a certain spherical planet X is three times smaller than the diameter of the Earth, and the mass of planet X is six times smaller than the mass of the Earth. The gravitational acceleration on the surface of planet X is exactly:\na) 18 times smaller than on the surface of the Earth\nb) 2 times smaller than on the surface of the Earth\nc) 2 times greater than on the surface of the Earth\nd) 18 times greater than on the surface of the Earth\ne) none of the above answers is correct",
+     "paper_label": "Stage I",
+     "problem_orig": "Średnica pewnej kulistej planety X jest trzykrotnie mniejsza od średnicy Ziemi, zaś masa planety X jest sześciokrotnie mniejsza od masy Ziemi. Przyspieszenie grawitacyjne na powierzchni planety X jest dokładnie:\na) 18 razy mniejsze niż na powierzchni Ziemi\nb) 2 razy mniejsze niż na powierzchni Ziemi\nc) 2 razy większe niż na powierzchni Ziemi\nd) 18 razy większe niż na powierzchni Ziemi\ne) żadna z powyższych odpowiedzi nie jest poprawna",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "The name great conjunction is given to the close alignment in the sky (conjunction) of Jupiter and Saturn. Knowing that the orbital periods of these two planets are approximately 12 years and 30 years respectively, and that the situation described last took place in the year 2020, in which year may one of the next great conjunctions occur?\na) 2032\nb) 2044\nc) 2050\nd) 2068\ne) 2080",
+     "paper_label": "Stage I",
+     "problem_orig": "Mianem wielkiej koniunkcji określa się bliskie ustawienie na niebie (koniunkcję) Jowisza i Saturna. Wiedząc, że okresy orbitalne tych dwóch planet wynoszą, w przybliżeniu, odpowiednio 12 lat i 30 lat, a opisana sytuacja miała po raz ostatni miejsce w roku 2020, w którym roku może nastąpić jedna z następnych wielkich koniunkcji?\na) 2032\nb) 2044\nc) 2050\nd) 2068\ne) 2080",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "According to most scientific studies, the increase of the mean temperature on the Earth over the last 100 years is caused mainly by:\na) periodic changes in the activity of the Sun\nb) geothermal processes inside the surface of the Earth\nc) the emission of greenhouse gases into the Earth's atmosphere\nd) the decrease in the number of trees on the Earth\ne) changes in the orbital motion of the Earth around the Sun",
+     "paper_label": "Stage I",
+     "problem_orig": "Według większości badań naukowych, wzrost średniej temperatury na Ziemi na przestrzeni ostatnich 100 lat spowodowany jest głównie przez:\na) okresowe zmiany w aktywności Słońca\nb) procesy geotermalne wewnątrz powierzchni Ziemi\nc) emisję gazów cieplarnianych do atmosfery ziemskiej\nd) spadek liczby drzew na Ziemi\ne) zmiany w ruchu obiegowym Ziemi wokół Słońca",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "A rocket of mass $m$ = 100 tonnes, just after take-off from the surface of the Earth, reached the speed $v$ = 360 km/h. With what power must its engines work in order to maintain this speed? Assume that a constant gravitational acceleration $g \\approx 10$ m/s$^2$ acts on the rocket, that during the time considered the mass of the rocket does not change, and neglect air resistance.\na) 10 MW\nb) 100 kW\nc) 100 MW\nd) 1 GW\ne) $1 \\times 10^{6}$ W",
+     "paper_label": "Stage I",
+     "problem_orig": "Rakieta o masie $m$ = 100 ton, tuż po starcie z powierzchni Ziemi osiągnęła prędkość $v$ = 360 km/h. Z jaką mocą muszą działać jej silniki aby utrzymać tę prędkość? Przyjmij, że na rakietę działa stałe przyspieszenie grawitacyjne $g \\approx 10$ m/s$^2$, w rozważanym czasie masa rakiety się nie zmienia, oraz zaniedbaj opór powietrza.\na) 10 MW\nb) 100 kW\nc) 100 MW\nd) 1 GW\ne) $1 \\times 10^{6}$ W",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The speed with which the surface of the Earth turns at the equator is about 465 m/s. With what speed does the surface of the Earth turn at the geographical latitude φ = -45°?\na) 233 m/s\nb) 329 m/s\nc) 465 m/s\nd) 656 m/s\ne) 930 m/s",
+     "paper_label": "Stage I",
+     "problem_orig": "Prędkość, z którą powierzchnia Ziemi obraca się na równiku jest równa około 465 m/s. Z jaką prędkością powierzchnia Ziemi obraca się na szerokości geograficznej φ = -45° ?\na) 233 m/s\nb) 329 m/s\nc) 465 m/s\nd) 656 m/s\ne) 930 m/s",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Although the mass of the Moon is much smaller than the mass of the Sun, the lunar tides are stronger than the solar ones. Why?\na) The Moon is much closer to the Earth than the Sun, so its force of gravitational attraction is stronger than the solar one\nb) The orbit of the Moon around the Earth departs much more from a circle than the orbit of the Earth around the Sun, which causes noticeable changes in the attraction of the Moon, more easily perceptible than the (relatively constant) solar attraction\nc) The period of revolution of the Moon around the Earth, noticeably shorter than one year, brings the tides into resonance, which increases their intensity\nd) Since the Moon is so close to the Earth, the difference of its force of attraction on the two sides of the Earth, which causes the tides, is greater than the analogous difference in the force of attraction of the more distant Sun\ne) All the above answers are incorrect",
+     "paper_label": "Stage I",
+     "problem_orig": "Mimo tego, że masa Księżyca jest znacznie mniejsza od masy Słońca, pływy księżycowe są silniejsze od słonecznych. Dlaczego?\na) Księżyc jest znacznie bliżej Ziemi niż Słońce, zatem jego siła przyciągania grawitacyjnego jest silniejsza od słonecznej\nb) Orbita Księżyca wokół Ziemi znacznie bardziej odstaje od okręgu niż orbita Ziemi wokół Słońca, co powoduje zauważalne zmiany w przyciąganiu Księżyca, łatwiej dostrzegalne od (względnie stałego) przyciągania słonecznego\nc) Okres obiegu Księżyca wokół Ziemi, zauważalnie krótszy od jednego roku, wprawia pływy w rezonans, który zwiększa ich intensywność\nd) Jako że Księżyc znajduje się tak blisko Ziemi, różnica jego siły przyciągania po dwóch stronach Ziemi, powodująca pływy, jest większa od analogicznej różnicy w sile przyciągania dalej położonego Słońca\ne) Wszystkie powyższe odpowiedzi są niepoprawne",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "At the end of the 18th century, two German astronomers – Johann Daniel Titius and Johann Elert Bode – formulated a hypothesis according to which the position of the successive planets in the Solar System was to be described by a simple mathematical formula. According to it, the semi-major axis (for a circular orbit, the radius) of the orbit of any planet in the Solar System was to be described by the formula\n$$a = (0.4 + 0.3 \\cdot x)\\ \\text{au},$$\nwhere $a$ is the semi-major axis of the orbit of the planet and $x$ = 0, 1, 2, 4, 8, 16, ... is a certain number equal to zero or being a successive integer non-negative power of two. For example, the Earth satisfies the Titius–Bode rule for $x$ = 2.\nCompare the real semi-major axes of the orbits of the following celestial bodies (given in brackets) with the lengths of the semi-major axes predicted by the Titius–Bode formula. For which of the following celestial bodies is the discrepancy between the results more than 0.5 au?\na) Venus ($a$ = 0.72 au)\nb) Ceres ($a$ = 2.77 au)\nc) Saturn ($a$ = 9.58 au)\nd) Uranus ($a$ = 19.19 au)\ne) Neptune ($a$ = 30.07 au)",
+     "paper_label": "Stage I",
+     "problem_orig": "Pod koniec XVIII wieku, dwóch niemieckich astronomów – Johann Daniel Titius i Johann Elert Bode – sformułowało hipotezę, wedle której położenie kolejnych planet w Układzie Słonecznym miało być opisywane prostym wzorem matematycznym. Zgodnie z nią, półoś wielka (dla orbity kołowej – promień) orbity dowolnej planety w Układzie Słonecznym miała być opisywana wzorem:\n$$a = (0{,}4 + 0{,}3 \\cdot x)\\ \\text{au},$$\ngdzie $a$ – półoś wielka orbity planety, $x$ = 0, 1, 2, 4, 8, 16, ... – pewna liczba równa zero lub będąca kolejną całkowitą nieujemną potęgą dwójki. Przykładowo, Ziemia spełnia regułę Titiusa-Bodego dla $x$ = 2.\nPorównaj rzeczywiste wielkie półosie orbit poniższych ciał niebieskich (podane w nawiasie) z długościami wielkich półosi przewidywanymi przez wzór Titiusa-Bodego. Dla którego z poniższych ciał niebieskich rozbieżność między wynikami wynosi ponad 0,5 au?\na) Wenus ($a$ =0,72 au)\nb) Ceres ($a$ =2,77 au)\nc) Saturn ($a$ =9,58 au)\nd) Uran ($a$ =19,19 au)\ne) Neptun ($a$ =30,07 au)",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "One day an eclipse of the Sun took place. With complete certainty there will be no eclipse of the Sun or the Moon:\na) about two weeks later\nb) about a month later\nc) about three months later\nd) about half a year later\ne) about a year later",
+     "paper_label": "Stage I",
+     "problem_orig": "Pewnego dnia miało miejsce zaćmienie Słońca. Z całą pewnością zaćmienia Słońca lub Księżyca nie będzie:\na) około dwa tygodnie później\nb) około miesiąc później\nc) około trzy miesiące później\nd) około pół roku później\ne) około rok później",
+     "orig_lang": "pl"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "Which of the following objects has the greatest mass?\na) A telescope with a mass of 20 kg on the Earth\nb) A geological hammer with a mass of 1.32 kg on the Moon\nc) The Canadarm arm with a mass of 410 kg on the International Space Station\nd) A robotic arm with a mass of 30 kg on the Curiosity rover on Mars\ne) It cannot be stated unambiguously",
+     "paper_label": "Stage I",
+     "problem_orig": "Który z poniższych przedmiotów ma największą masę?\na) Teleskop o masie 20 kg na Ziemi\nb) Młotek geologiczny o masie 1,32 kg na Księżycu\nc) Ramię Canadarm o masie 410 kg na Międzynarodowej Stacji Kosmicznej\nd) Robotyczne ramię o masie 30 kg na łaziku Curiosity na Marsie\ne) Nie da się tego jednoznacznie stwierdzić",
+     "orig_lang": "pl"
+    }
+   ]
+  }
+ ]
+}
