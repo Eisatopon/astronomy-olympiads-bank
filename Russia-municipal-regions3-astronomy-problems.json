@@ -1,0 +1,535 @@
+{
+ "competition": "All-Russian Olympiad of Schoolchildren in Astronomy — municipal (district) stage in further regions of Russia, grades 7–11",
+ "years": [
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 31,
+     "number": 1,
+     "problem": "An astronomy enthusiast claims once to have observed bright Venus high above the horizon exactly in the south at about one o'clock in the morning local time. Is this possible, if the observations were made from Yekaterinburg (latitude 56 degrees)? Make a drawing.",
+     "paper_label": "Chukotka Autonomous Area, municipal stage (grade 7)",
+     "problem_orig": "Любитель астрономии утверждает, что как-то ему удалось наблюдать яркую Венеру высоко над горизонтом ровно на юге около часа ночи по местному времени. Возможно ли это, если наблюдения производились из Екатеринбурга (широта – 56 градусов)? Сделайте рисунок.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 33,
+     "number": 1,
+     "problem": "It is known that stars form in giant molecular clouds, in which the concentration of particles is much greater than in the surrounding interstellar medium. In one of these clouds the number of hydrogen molecules in a volume equal to the volume of the globe is $2.2 \\cdot 10^{29}$. The radius of the cloud is 20 pc. What is the concentration of molecules in it? Taking the cloud to consist entirely of hydrogen molecules, determine its mass in solar masses. The radius of the Earth is $R_\\oplus = 6378.2$ km, the mass of the Sun $M_\\odot = 2 \\cdot 10^{30}$ kg, the mass of the proton $m_p = 1.67 \\cdot 10^{-27}$ kg.",
+     "paper_label": "Chukotka Autonomous Area, municipal stage (grade 9)",
+     "problem_orig": "Известно, что звёзды образуются в гигантских молекулярных облаках, в которых концентрация частиц намного больше, чем в окружающей межзвёздной среде. В одном из таких облаков число молекул водорода в объёме, равном объёму земного шара, составляет $2.2 \\cdot 10^{29}$. Радиус облака равен 20 пк. Чему равна концентрация молекул в нём? Считая, что облако полностью состоит из молекул водорода, определите его массу в массах Солнца. Радиус Земли $R_\\oplus = 6378.2$ км, масса Солнца $M_\\odot = 2 \\cdot 10^{30}$ кг, масса протона $m_p = 1.67 \\cdot 10^{-27}$ кг.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Determine how many times greater the distance from the Earth to Mars is at conjunction than at opposition.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 7)",
+     "problem_orig": "Определите, во сколько раз расстояние от Земли до Марса в соединении больше, чем в противостоянии.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Find the ratio of the angular size of the Sun to the angular size of the Moon for an observer on the Earth.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 7)",
+     "problem_orig": "Найдите отношение углового размера Солнца к угловому размеру Луны для наблюдателя на Земле.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "Determine how many times greater the distance from the Earth to Mars is at quadrature than at opposition.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 8)",
+     "problem_orig": "Определите, во сколько раз расстояние от Земли до Марса в квадратуре больше, чем в противостоянии.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "Determine how many times greater the angular velocity of the Moon's motion around the Earth is than the angular velocity of the Earth's motion around the Sun.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 8)",
+     "problem_orig": "Определите, во сколько раз угловая скорость движения Луны вокруг Земли больше, чем угловая скорость движения Земли вокруг Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "Somewhere in deep space there is a system consisting of a star and three small planets. The planets make a full revolution around the star in 1, 2 and 3 years respectively. It is known that all the planets revolve around the star in the same direction, and that their orbits are circular and lie in one plane. For which two planets is the synodic period the smallest? What is it equal to?",
+     "paper_label": "Kaliningrad region, municipal stage (grade 8)",
+     "problem_orig": "Где-то в далёком космосе находится система, состоящая из звезды и трёх небольших планет. Планеты делают полный оборот вокруг звезды за 1, 2 и 3 года соответственно. Известно, что все планеты вращаются вокруг звезды в одну сторону, а их орбиты круговые и лежат в одной плоскости. Для каких двух планет синодический период наименьший? Чему он равен?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "Before you is a photograph of comet C/2024 A1 (ATLAS) passing perihelion, the point nearest to the Sun. Estimate roughly at what distance from the surface of the Sun the comet is at this moment.\n\n[Editorial note, not printed in this question: The question calls the comet C/2024 A1; the caption in the picture reads \"Perihelion passage of comet C/2024 S1 (ATLAS), 28 October 2024\".]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-8-4-1.png",
+     "paper_label": "Kaliningrad region, municipal stage (grade 8)",
+     "problem_orig": "Перед вами фотография прохождения кометой C/2024 A1 (ATLAS) перигелия – ближайшей точки к Солнцу. Оцените примерно, на каком расстоянии от поверхности Солнца находится комета в этот момент?\n\n[Примечание редакции, в условии отсутствует: В условии комета названа C/2024 A1, а подпись на рисунке — «Прохождение перигелия кометой C/2024 S1 (ATLAS) 28 октября 2024 года».]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-8-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "Two satellites of the Earth move in circular orbits in the equatorial plane in the direction of the planet's rotation. At one moment both satellites were at the zenith for some point. It is known that the first satellite flies at a height of 5 000 km above the Earth, and the second at a height of 10 000 km. How many times greater is the angular velocity of the first satellite across the sky than the angular velocity of the second?",
+     "paper_label": "Kaliningrad region, municipal stage (grade 9)",
+     "problem_orig": "Два спутника Земли двигаются по круговым орбитам в экваториальной плоскости в направлении вращения планеты. В один момент оба спутника оказались в зените для некоторого пункта. Известно, что первый спутник летает на высоте 5 000 км над Землёй, а второй – на высоте 10 000 км. Во сколько раз угловая скорость движения первого спутника по небу больше угловой скорости второго?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "In a parallel universe an inverse Kepler's law operates: if in our world the period of revolution of planets around the Sun with orbital radius $a$ can be calculated as $T^2 = a^3$ ($T$ in years, $a$ in AU), then there the period of revolution is calculated as $T^2 = \\frac{1}{a^3}$ ($T$ in years, $a$ in AU). Assuming that in appearance the parallel universe is identical to ours (there is the same Solar System with the same planets and the same radii of their orbits), find the planets whose speed will exceed the speed of light. Take the orbits of the planets to be circular, and their radii to be equal to the semi-major axes of the orbits of the planets of the real Solar System.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 9)",
+     "problem_orig": "В параллельной вселенной работает обратный закон Кеплера – если в нашем мире период обращения планет вокруг Солнца с радиусом орбиты $a$ можно посчитать как $T^2 = a^3$ ($T$ в годах, $a$ в а. е.), то там период обращения считается как $T^2 = \\frac{1}{a^3}$ ($T$ в годах, $a$ в а. е.). Считая, что на вид параллельная вселенная идентична нашей (существует такая же Солнечная система с такими же планетами и такими же радиусами их орбит), найдите планеты, скорость которых превысит скорость света. Считать орбиты планет круговыми, а их радиусы – равными большим полуосям орбит планет реальной Солнечной системы.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "On a certain non-rotating body there is a school. In the middle school the acceleration of free fall is 10 m/s$^2$, and in the high school it is 9.81 m/s$^2$. Given that the high school is 3 metres higher than the middle school and that the height of the building is much smaller than the radius of the body, find the radius of the body. Can it be called a planet?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-9-3-1.png",
+     "paper_label": "Kaliningrad region, municipal stage (grade 9)",
+     "problem_orig": "На некотором не вращающемся теле находится школа. В средней школе ускорение свободного падения составляет 10 м/с$^2$, а в высшей – 9.81 м/с$^2$. Считая, что высшая школа находится выше средней на 3 метра, а высота здания сильно меньше радиуса тела, найдите радиус тела. Можно ли его назвать планетой?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-9-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "Two young astronomers decided to calculate the height of a certain type of clouds. To do this they moved to a distance $L = 170$ km from each other and, at the moment shown in the figure, measured the angle between the cloud and the Earth's surface. They obtained the angles $\\theta_1 = 55^\\circ$, $\\theta_2 = 35^\\circ$. Help the astronomers find the height of the cloud in kilometres. Take the Earth's surface between the observers to be flat.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-9-4-1.png",
+     "paper_label": "Kaliningrad region, municipal stage (grade 9)",
+     "problem_orig": "Два юных астронома решили вычислить высоту некоторого типа облаков. Для этого они разошлись на расстояние $L = 170$ км друг от друга и в момент, изображённый на рисунке, измерили угол между облаком и земной поверхностью. Они получили углы $\\theta_1 = 55^\\circ$, $\\theta_2 = 35^\\circ$. Помогите астрономам найти высоту облака в километрах. Земную поверхность между наблюдателями считать плоской.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-9-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "Before you is a graph of the density of the Earth's rocks (in g/cm$^3$) and of the acceleration of free fall against the distance from the centre of the Earth. Use it to estimate the mass of the Earth and its mean density. The radius of the Earth is 6 400 km.\nNote: the mass of the Earth must not be taken from the reference data.\nFormula: the volume of a sphere $V$ is calculated as $V = \\frac{4}{3}\\pi R^3$ ($R$ is the radius of the sphere).\n\n[Editorial note, not printed in this question: The caption under the graph reads \"Distance from the centre of the Earth, km\".]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-9-6-1.png",
+     "paper_label": "Kaliningrad region, municipal stage (grade 9)",
+     "problem_orig": "Перед вами график зависимости плотности земных пород (в г/см$^3$) и ускорения свободного падения от расстояния от центра Земли. С помощью него оцените массу Земли и её среднюю плотность. Радиус Земли 6 400 км.\nПримечание: брать массу Земли из справочных данных нельзя.\nФормула: Объём шара $V$ считается как $V = \\frac{4}{3}\\pi R^3$ ($R$ − радиус шара)\n\n[Примечание редакции, в условии отсутствует: Подпись под графиком: «Расстояние от центра Земли, км».]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-9-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "An astronomer who tends to get lost has accidentally ended up on an uninhabited island. All they have is an instrument for measuring the altitudes of stars. They set about studying the motions of some stars across the sky and noticed that a certain first star could have altitudes from 10° to 70°, that another star was at altitudes from 40° to 80°, and that Ursa Minor never appeared at night. At what latitude is the lost astronomer? Neglect refraction.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 10)",
+     "problem_orig": "Астроном-потеряшка случайно оказался на необитаемом острове. Всё что у него есть – это прибор для измерения высот звёзд. Он принялся исследовать движения некоторых звёзд по небу и заметил, что первая некоторая звезда могла иметь высоты от 10° до 70°, другая звезда была на высоте от 40° до 80°, а Малая Медведица ночью так и не появилась. На какой широте находится астроном-потеряшка? Рефракцией пренебречь.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "The parallactic ellipse looks different depending on the ecliptic latitude of the star: the smaller the absolute value of the ecliptic latitude, the greater the eccentricity of such an ellipse. Derive a formula for the eccentricity of the parallactic ellipse as a function of the ecliptic latitude. Assume that the ecliptic latitude of the star is many times greater than the parallactic displacement of the star.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 10)",
+     "problem_orig": "Параллактический эллипс выглядит по-разному в зависимости от того, какую эклиптическую широту имеет звезда - чем меньше по модулю эклиптическая широта, тем больше эксцентриситет такого эллипса. Выведите формулу для эксцентриситета параллактического эллипса в зависимости от эклиптической широты. Считать, что эклиптическая широта звезды во много раз превышает величину параллактического смещения звезды.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "The planets Tatooine and Coruscant move around a star in elliptical orbits. The pericentric and apocentric distances of the planets have been calculated: for Tatooine $q_\\text{T} = 3$ AU, $Q_\\text{T} = 7$ AU, for Coruscant $q_\\text{C} = 4$ AU, $Q_\\text{C} = 6$ AU. At one moment they were at the apocentres of their orbits. Which of them will be the first to be at a distance of 4 AU from the star?",
+     "paper_label": "Kaliningrad region, municipal stage (grade 10)",
+     "problem_orig": "Вокруг звезды двигаются по эллиптическим орбитам планеты Татуин и Корусант. Вычислены перицентрическое и апоцентрическое расстояния планет – для Татуина $q_т = 3$ а. е., $Q_т = 7$ а. е., для Корусанта $q_к = 4$ а. е., $Q_к = 6$ а. е. В один момент они оказались в апоцентрах своих орбит. Какая из них раньше окажется на расстоянии 4 а.е. от звезды?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "The following data are known for a certain star:\nEffective temperature in effective temperatures of the Sun: 2\nRadius in solar radii: 0.5\nParallax in seconds of arc: 0.0025\nBy how many magnitudes is the Sun brighter than this star?",
+     "paper_label": "Kaliningrad region, municipal stage (grade 10)",
+     "problem_orig": "Для некоторой звезды известны следующие данные:\nЭффективная температура в эффективных температурах Солнца: 2\nРадиус в радиусах Солнца: 0.5\nПараллакс в угловых секундах: 0.0025\nНа сколько звёздных величин Солнце ярче этой звезды?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "A crater of eternal darkness is a crater inside which there is a region never illuminated by the Sun. What minimum height $h$ must such a crater have if its radius is $r = 6.6$ km and it is on Mercury? The radius of Mercury is $k = 2440$ km, the radius of the Sun $R = 697000$ km, the inclination of Mercury's equator to the plane of its orbit $i = 0^\\circ$. Mercury moves in an orbit with semi-major axis $a = 0.3871$ AU and eccentricity $e = 0.2056$.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 10)",
+     "problem_orig": "Кратер вечной тьмы — это такой кратер, внутри которого есть область, никогда не освещаемая Солнцем. Какая минимальная высота $h$ должна быть у такого кратера с радиусом $r = 6.6$ км, находящегося на Меркурии? Радиус Меркурия $k = 2440$ км, радиус Солнца $R = 697000$ км, наклон экватора Меркурия к плоскости орбиты $i = 0^\\circ$. Меркурий двигается по орбите с большой полуосью $a = 0.3871$ а.е. и эксцентриситетом $e = 0.2056$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "problem": "You are given a frame by Dan Martland, who observed the rising of the Moon in the sky of New York and people on the top of a skyscraper. Using it, estimate the distance to the people. The Moon at this moment was at a distance of 373000 km from the Earth.\n\n[Editorial note, not printed in this question: The photograph is not reproduced here; it is in the paper linked as the source. It shows the disc of the full Moon behind the top of a skyscraper on which a group of people is standing; measured on the photograph, the diameter of the Moon's disc is about ten times the height of a standing person.]",
+     "paper_label": "Kaliningrad region, municipal stage (grade 10)",
+     "problem_orig": "Вам представлен кадр Дэна Мартланда, наблюдавшего восход Луны в небе Нью-Йорка и людей на вершине небоскреба. Используя его, оцените расстояние до людей. Луна в этот момент находилась на расстоянии 373000 км от Земли.\n\n[Примечание редакции, в условии отсутствует: Фотография здесь не воспроизводится; она есть в работе по ссылке на источник. На ней диск полной Луны за вершиной небоскреба, на которой стоит группа людей; по измерениям на снимке диаметр диска Луны примерно в десять раз больше роста стоящего человека.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "An astronomer on the Earth noticed that the angle between Jupiter and the full Moon was 60°. At what distance from the Earth was Jupiter on that day? The radius of Jupiter's orbit is 5.2 AU.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 11)",
+     "problem_orig": "Земной астроном заметил, что угол между Юпитером и Луной в полнолунии равен 60°. На каком расстоянии от Земли в этот день находился Юпитер? Радиус орбиты Юпитера 5.2 а.е.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "An artificial satellite of the Earth flew over Singapore (1°18' N, 103°51' E) and 30 minutes later was over Medan (3°40' N, 98°40' E). Find the radius of the satellite's orbit and its inclination to the equator. The satellite's orbit is circular.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 11)",
+     "problem_orig": "Искусственный спутник Земли пролетел над Сингапуром (1°18' с. ш. 103°51' в. д.) и через 30 минут оказался над Меданом (3°40' с. ш. 98°40' в.). Найдите радиус орбиты спутника и её наклон к экватору. Орбита спутника круговая.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "A rocket moves around the Sun in an elliptical orbit with eccentricity 0.5. The astronomers plan to eject at pericentre, in the direction opposite to the motion and with a speed of 0.5 of the circular speed for this point, such a part of the mass that the speed at the apocentre of the new orbit will be 2 times smaller than the speed at the apocentre of the old one. What part of the mass will have to be ejected for this?",
+     "paper_label": "Kaliningrad region, municipal stage (grade 11)",
+     "problem_orig": "По эллиптической орбите с эксцентриситетом 0.5 вокруг Солнца двигается ракета. По задумке астрономов в перицентре планируется со скоростью 0.5 от круговой скорости для этой точки выбросить в противоположную движению сторону такую часть массы, чтобы скорость в апоцентре новой орбиты оказалась в 2 раза меньше скорости в апоцентре старой. Какую часть массы для этого потребуется выбросить?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "In a homogeneous cluster with mass $M = 10^{33}$ kg and radius $R = 100$ pc two stars move in two circular orbits. The radius of the orbit of the first star is 10 pc, that of the second is 20 pc. By what factor do their periods of revolution differ? Take all the stars of this cluster to be identical to the Sun.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 11)",
+     "problem_orig": "В однородном скоплении с массой $M = 10^{33}$ кг и радиусом $R = 100$ пк по двум круговым орбитам двигаются две звезды. Радиус орбиты первой звезды 10 пк, второй – 20 пк. Во сколько раз отличаются их периоды обращения? Все звёзды этого скопления считать идентичными Солнцу.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Russian astronomers are observing a fairly large asteroid located near the pole of the Earth's orbit: the line Sun–asteroid is perpendicular to the plane of the Earth's orbit. The distance to it is 10000 AU. What is the radius of the circle which this asteroid describes during a year for an observer on the Earth? Take the Earth's orbit to be circular and the asteroid to be motionless relative to the Sun.",
+     "paper_label": "Kaliningrad region, municipal stage (grade 11)",
+     "problem_orig": "Российские астрономы наблюдают за достаточно большим астероидом, находящемся вблизи полюса орбиты Земли - линия Солнце-астероид перпендикулярна плоскости орбиты Земли. Расстояние до него составляет 10000 а.е. Какой радиус имеет окружность, которую описывает этот астероид в течение года для наблюдателя на Земле? Считать орбиту Земли круговой, а астероид – неподвижным относительно Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "In December 2024 the Geminids were observed, the most powerful meteor shower of the year, whose radiant is in the constellation Gemini. At maximum the activity of the shower reaches more than 150 meteors per hour! The cause of this shower is Phaethon, a small near-Earth asteroid.\nYou are given curves of a graph of radio data. The dark curve corresponds to the meteors observed on the Earth in 2024, the light curve shows the activity of the shower in 2023. The horizontal axis gives the ecliptic longitude of the Earth in degrees (with sufficiently good accuracy 1 degree of ecliptic longitude can be taken as equal to 1 day), and the vertical axis gives the number of meteors per hour. From these data determine the number of meteors observed in 2023.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-11-6-1.png",
+     "paper_label": "Kaliningrad region, municipal stage (grade 11)",
+     "problem_orig": "В декабре 2024 наблюдались Геминиды – самый мощный в году метеорный поток, радиант которого находится в созвездии Близнецы. Активность потока в максимуме достигает более 150 метеоров в час! Причиной такого потока является Фаэтон – небольшой околоземный астероид.\nВам приведены кривые графика радиоданных. Тёмная кривая соответствует метеорам, которые наблюдались на Земле в 2024г, светлая кривая показывает активность потока в 2023г. По горизонтали отложена эклиптическая долгота Земли в градусах (с достаточно хорошей точностью можно считать, что 1 градус эклиптической долготы равен 1 дню), а по вертикали – количество метеоров в час. По этим данным определите количество метеоров, наблюдавшееся в 2023г.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-kalin-2025-11-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "Every night one can see running little stars in the sky: these are artificial satellites. At middle latitudes there are especially many of them on summer nights, but in winter noticeably fewer. What explains the seasonal change in the number of satellites visible in the sky?",
+     "paper_label": "Tomsk region, municipal stage (grade 7)",
+     "problem_orig": "Каждую ночь на небе можно увидеть бегущие звездочки – это искусственные спутники. В средних широтах их особенно много видно летними ночами, но зимой становится заметно меньше. Чем объясняется сезонное изменение количество видимых на небе спутников?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "Sometimes one can observe occultations of some planets by others, in which a nearer planet partly covers a more distant one. Which planets can Venus cover for an observer on the Earth? Which planets can cover Venus? Justify the answer.",
+     "paper_label": "Tomsk region, municipal stage (grade 7)",
+     "problem_orig": "Иногда можно наблюдать покрытия одних планет другими, при которых более близко расположенная планета частично закрывает более далекую планету. Какие планеты для земного наблюдателя может закрывать Венера? Какие планеты могут покрывать Венеру? Ответ обосновать.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 1,
+     "problem": "Find the altitude of the Sun at the equator 1 hour after sunrise on 22 June. Do not take into account the blocking of the horizon by objects on the ground or atmospheric refraction. Assume that sunrise occurs at the moment when the centre of the solar disc crosses the horizon.",
+     "paper_label": "Tomsk region, municipal stage (grade 8)",
+     "problem_orig": "Найдите высоту Солнца на экваторе через 1 час после восхода 22 июня. Закрытие горизонта наземными ориентирами и атмосферную рефракцию не учитывайте. Считайте, что восход наступает в момент пересечения горизонта центром солнечного диска.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "problem": "A traveller moves along the Earth's equator to the east, covering 40 km from noon of one day to noon of the next day. How much time passes between two successive upper culminations of the Sun for this traveller?",
+     "paper_label": "Tomsk region, municipal stage (grade 8)",
+     "problem_orig": "Путешественник движется по земному экватору на восток, проходя от полудня одного дня до полудня другого дня 40 км. Сколько времени проходит между двумя соседними верхними кульминациями Солнца для данного путешественника?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "On the day of the vernal equinox a total lunar eclipse of the greatest possible duration takes place. Determine the greatest possible altitude of the Moon above the horizon at the Northern Tropic ($\\varphi = 23.5^\\circ$) at the middle of the eclipse. Do not take atmospheric refraction into account.",
+     "paper_label": "Tomsk region, municipal stage (grade 9)",
+     "problem_orig": "В день весеннего равноденствия происходит полное лунное затмение максимально возможной продолжительности. Определите максимально возможную высоту Луны над горизонтом на северном тропике ($\\varphi = 23{,}5^\\circ$) в середине затмения. Атмосферную рефракцию не учитывать.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "Star A with declination $\\delta = -20^\\circ$ is above the horizon for 8 hours. For how long is star B with declination $\\delta = +20^\\circ$ above the horizon at the same place? Do not take into account the blocking of the horizon by objects on the ground or atmospheric refraction.",
+     "paper_label": "Tomsk region, municipal stage (grade 9)",
+     "problem_orig": "Звезда А со склонением $\\delta = -20^\\circ$ находится над горизонтом в течение 8 часов. Сколько времени в этом же месте над горизонтом находится звезда Б со склонением $\\delta = +20^\\circ$. Закрытие горизонта наземными ориентирами и атмосферную рефракцию не учитывайте.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "The synodic period of Mercury is 116 days. If four inferior conjunctions of Mercury are observed during one calendar year, on what dates can the first of these inferior conjunctions occur? Take the orbits of the planets to be circular.",
+     "paper_label": "Tomsk region, municipal stage (grade 10)",
+     "problem_orig": "Синодический период Меркурия равен 116 суток. Если в течение одного календарного года наблюдается четыре нижних соединения Меркурия, то в какие даты может наступить первое из этих нижних соединений. Орбиты планет считать круговыми.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "From the superior conjunction of an asteroid to its eastern elongation twice as much time passes as from the eastern elongation to the inferior conjunction. Taking the orbit of the asteroid to be circular and to lie in the plane of the ecliptic, determine its radius.",
+     "paper_label": "Tomsk region, municipal stage (grade 10)",
+     "problem_orig": "От верхнего соединения астероида до восточной элонгации проходит в два раза больше времени, чем от восточной элонгации до нижнего соединения. Считая орбиту астероида круговой и лежащей в плоскости эклиптики, определите ее радиус.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "Planet X has the same radius as the Earth, but the acceleration of free fall on it is lower and amounts to 89% of the terrestrial one. Find the period of revolution of a satellite of planet X moving in a circular orbit at a height of 500 km. The mass of the satellite is small in comparison with the mass of the planet.",
+     "paper_label": "Tomsk region, municipal stage (grade 11)",
+     "problem_orig": "Планета X имеет такой же радиус, как и Земля. Но ускорение свободного падения на ней ниже и составляет 89% земного. Найдите период обращения спутника планеты X, движущегося по круговой орбите высотой 500 км. Масса спутника мала по сравнению с массой планеты.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "A refracting telescope of the Galilean system, when focused at infinity, has a length of 100 cm and a magnification of 25 times. Determine the focal length of the objective and the focal length of the eyepiece. Assume that the thickness of the lenses of the objective and the eyepiece is negligibly small.",
+     "paper_label": "Tomsk region, municipal stage (grade 11)",
+     "problem_orig": "Телескоп-рефрактор системы Галилея имеет при фокусировке на бесконечность длину 100 см и увеличение 25 крат. Определите фокусное расстояние объектива и фокусное расстояние окуляра. Считайте, что толщина линз объектива и окуляра пренебрежимо мала.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "A double star consists of two spherical stars of the same radius revolving in a circular orbit in the plane of the line of sight. Find the magnitude of component A if the magnitude outside eclipse is 3, and at the moment of total eclipse of component A it is 4.",
+     "paper_label": "Tomsk region, municipal stage (grade 11)",
+     "problem_orig": "Двойная звезда состоит из двух шарообразных звезд одинакового радиуса, обращающихся по круговой орбите в плоскости луча зрения. Найдите звездную величину компонента A, если звездная величина вне затмения равна 3, а в момент полного затмения компонента А – 4.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "A camera with a sensor of size 24×36 mm, fixed motionless on a tripod, photographs through a telephoto lens the setting of the vernal equinox point. Determine the latitude of the place of shooting if one of the sides of the frame is parallel to the horizon and the star trails are directed along the diagonal of the frame.",
+     "paper_label": "Tomsk region, municipal stage (grade 11)",
+     "problem_orig": "Неподвижно закрепленный на штативе фотоаппарат с размером сенсора 24×36 мм снимает через телеобъектив заход точки весеннего равноденствия. Определите широту места сьемки, если одна из сторон кадра параллельна горизонту, а треки звезд направлены вдоль диагонали кадра?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "The mass of the Moon was increased so that the centre of mass of the Earth–Moon system is on the surface of the Earth, while the radius of the orbit remained the same. Determine how the period of revolution changed. Take the Moon's orbit to be circular and do not take perturbations from the Sun into account. The mass of the Earth did not change.",
+     "paper_label": "Tomsk region, municipal stage (grade 11)",
+     "problem_orig": "Массу Луны увеличили так, чтобы центр масс системы Земля-Луна находился на поверхности Земли, радиус орбиты остался прежним. Определите, как изменился период обращения. Орбиту Луны считать круговой, возмущения со стороны Солнца не учитывать. Масса Земли не изменилась.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 14,
+     "number": 6,
+     "problem": "The ecliptic latitude of the star cluster M7 in Scorpius is $\\beta = -5.6^\\circ$. Taking the inclination of the equator to the ecliptic to be constant and equal to $\\varepsilon = 23.5^\\circ$, find the maximum altitude of the cluster in Tomsk ($\\varphi = 56.5^\\circ$) in the next 25 000 years. Do not take the apparent motion of the cluster into account.",
+     "paper_label": "Tomsk region, municipal stage (grade 11)",
+     "problem_orig": "Эклиптическая широта звездного скопления M7 в Скорпионе равна $\\beta = -5.6^\\circ$. Считая наклон экватора к эклиптике постоянным и равным $\\varepsilon = 23.5^\\circ$, найдите максимальную высоту скопления в Томске ($\\varphi = 56.5^\\circ$) в ближайшие 25 000 лет. Видимое движение скопления не учитывать.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 1,
+     "problem": "In winter the Earth is 5 million km closer to the Sun than in summer. Why then is it hot in summer and cold in winter?",
+     "paper_label": "Amur region, municipal stage (grades 7–8)",
+     "problem_orig": "Зимой Земля ближе к Солнцу, чем летом, на 5 млн. км. Почему же тогда летом жарко, а зимой холодно?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 18,
+     "number": 2,
+     "problem": "The length of a day on Mars is 24 hours 37 minutes. One Martian year lasts 1.88 Earth years. What is the length of the Martian year in Earth days?",
+     "paper_label": "Amur region, municipal stage (grades 7–8)",
+     "problem_orig": "Продолжительность суток на Марсе – 24 часа 37 минут. Один марсианский год длится 1,88 земного года. Чему равна продолжительность марсианского года в земных сутках?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 1,
+     "problem": "Justify how accurate or inaccurate, from the point of view of physics, the widespread name \"microgravity\" for the phenomenon of weightlessness is.",
+     "paper_label": "Amur region, municipal stage (grade 9)",
+     "problem_orig": "Обоснуйте насколько точным или неточным с физической точки зрения является распространённое название явления невесомости «микрогравитация».",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 2,
+     "problem": "It is generally accepted that the whole visible part of the Universe contains of the order of $10^{10}$ large galaxies such as ours, and each galaxy approximately $2 \\cdot 10^{11}$ stars. Estimate what volume of water will contain a number of molecules equal to the number of stars in the Universe.",
+     "paper_label": "Amur region, municipal stage (grade 9)",
+     "problem_orig": "Принято считать, что во всей видимой части Вселенной содержится порядка $10^{10}$ крупных галактик, таких, как наша, а в каждой галактике примерно $2 \\cdot 10^{11}$ звёзд. Оцените, какой объём воды будет содержать число молекул, равное числу звёзд во Вселенной.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 3,
+     "problem": "971 years ago a supernova exploded in the constellation Taurus, forming the famous Crab Nebula, at the centre of which is the remnant of the supernova, the pulsar NP 0531, with a rotation period $T = 0.033$ s. Estimate its density.",
+     "paper_label": "Amur region, municipal stage (grade 9)",
+     "problem_orig": "971 год тому назад в созвездии Тельца взорвалась сверхновая, образовав знаменитую Крабовидную туманность, в центре которой находится остаток сверхновой – пульсар NP 0531, с периодом вращения $T = 0{,}033$ с. Оцените его плотность.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 4,
+     "problem": "What thickness of the atmosphere does a ray of light from a star pass through when the star is observed near the horizon, if the height of the homogeneous atmosphere (i.e. a layer of air with the density and pressure at sea level and with a mass equal to that of the Earth's atmosphere) is 8 km?",
+     "paper_label": "Amur region, municipal stage (grade 9)",
+     "problem_orig": "Какую толщу атмосферы пронизывает луч света звезды при наблюдении её вблизи горизонта, если высота однородной атмосферы (т.е. слой воздуха с плотностью и давлением на уровне моря и массой равной атмосферы Земли) равна 8 км?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 19,
+     "number": 5,
+     "problem": "Taking Saturn to revolve around the Sun in a circular orbit with a radius of about 10 AU, determine the apparent magnitude of the Sun from one of Saturn's satellites. Take the magnitude of the Sun as observed from the Earth to be $-26.7^m$.",
+     "paper_label": "Amur region, municipal stage (grade 9)",
+     "problem_orig": "Принимая, что Сатурн обращается вокруг Солнца по круговой орбите с радиусом около 10 а.е., определите видимую звёздную величину Солнца с одного из спутников Сатурна. Звёздную величину Солнца при наблюдениях с Земли считать равной $-26{,}7^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 1,
+     "problem": "The extent of Blagoveshchensk (geographical latitude 50.3°) from east to west is about 18 km. How much earlier does the Sun rise at its eastern edge than at its western edge?",
+     "paper_label": "Amur region, municipal stage (grades 10–11)",
+     "problem_orig": "Протяженность Благовещенска (географическая широта равна 50,3°) с востока на запад составляет около 18 км. На сколько раньше солнце встаёт на его восточной окраине, чем на западной?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 2,
+     "problem": "With what maximum speed can meteoroids enter the Earth's atmosphere?",
+     "paper_label": "Amur region, municipal stage (grades 10–11)",
+     "problem_orig": "С какой максимальной скоростью метеорные тела могут попадать в атмосферу Земли?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 3,
+     "problem": "Through what maximum angle along the ecliptic do the planets Venus and the Earth move away from the Sun in the sky of Mars? Take the orbits of all the planets to be circular.",
+     "paper_label": "Amur region, municipal stage (grades 10–11)",
+     "problem_orig": "На какой максимальный угол по эклиптике отходят планеты Венера и Земля от Солнца на небе Марса? Орбиты всех планет считать круговыми.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 4,
+     "problem": "In February 2027 the comet with the shortest period of all those known, comet Encke (2P), will once again pass perihelion; it now recedes from the Sun to 4.09 AU, now approaches it to 0.336 AU. With which major planets of the Solar System could this comet theoretically collide if its orbit lay in the plane of the ecliptic? Determine the period of revolution of comet Encke around the Sun.",
+     "paper_label": "Amur region, municipal stage (grades 10–11)",
+     "problem_orig": "В феврале 2027 года в очередной раз пройдёт перигелий самая короткопериодическая из известных комет – комета Энке (2Р), которая то удаляется от Солнца на 4,09 а.е., то приближается к нему до 0,336 а.е. С какими главными планетами солнечной системы теоретически могла бы столкнуться эта комета, если бы её орбита лежала в плоскости эклиптики? Определите период обращения кометы Энке вокруг Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 21,
+     "number": 5,
+     "problem": "In 2013 a supernova flared up in the well-known spiral galaxy Messier 74 (M74) in the constellation Pisces, reaching $+12^m$ at maximum brightness. Estimate the distance to the galaxy M74 in light years, taking the absolute magnitude of the supernova at the maximum of the outburst to have been $-18^m$.",
+     "paper_label": "Amur region, municipal stage (grades 10–11)",
+     "problem_orig": "В 2013 году в известной спиральной галактике Мессье 74 (М74) в созвездии Рыб вспыхнула сверхновая звезда, достигшая в максимуме блеска $+12^m$. Оцените расстояние до галактики М74 в световых годах, приняв, что абсолютная звёздная величина сверхновой в максимуме вспышки составляла $-18^m$.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 1,
+     "problem": "Before you is the flag of Alaska, approved in 1959 and still in use today. Which star is depicted in the upper right corner? Can it be seen from the territory of the Komi Republic? What geographical point will you reach if you move in its direction?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-7-8-1-1.png",
+     "paper_label": "Komi Republic, municipal stage (grades 7–8)",
+     "problem_orig": "Перед вами флаг Аляски, утвержденный в 1959 году и использующийся до сих пор. Какая звезда изображена в правом верхнем углу? Можно ли увидеть ее на территории Республики Коми? В какую географическую точку вы попадете, если будете двигаться в ее направлении?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-7-8-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 2,
+     "problem": "Halley's Comet appeared in the Earth's sky in 1986. The next time it can be observed will be in 2062. How many times could Halley's Comet have been observed during *our era*? Describe the appearance of a bright comet in the night sky and the characteristic features it has.",
+     "paper_label": "Komi Republic, municipal stage (grades 7–8)",
+     "problem_orig": "Комета Галлея появлялась на земном небе в 1986 году. В следующий раз её можно будет пронаблюдать в 2062 году. Сколько раз можно было наблюдать комету Галлея в течение *нашей эры*? Опишите внешний вид яркой кометы на ночном небе, какие характерные признаки есть у нее?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 3,
+     "problem": "The Geminid meteor shower will be active from 4 to 20 December 2025. It is connected with the passage of the Earth through debris of the asteroid (3200) Phaethon and will give an observer on the Earth up to 150 meteors per hour. Find the width of the region of space filled with debris of the asteroid. (For simplicity we take the motion of the Earth to be perpendicular to the axis of the stream.)",
+     "paper_label": "Komi Republic, municipal stage (grades 7–8)",
+     "problem_orig": "Метеорный поток Геминиды будет активен с 4 по 20 декабря 2025 года. Он связан с прохождением Земли через обломки астероида (3200) Фаэтон и подарит земному наблюдателю до 150 метеоров в час. Найдите ширину космической области, заполненной обломками астероида. (Для простоты полагаем движение Земли перпендикулярно к оси потока).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 25,
+     "number": 4,
+     "problem": "Match the astronomical phenomenon in the left column with its main cause in the right column.\n**Phenomenon**\n1. The alternation of day and night\n2. The change of the seasons\n3. A solar eclipse\n4. A meteor shower\n**Cause**\nA) The entry of the Earth into a swarm of meteoric particles\nB) The passage of the Moon between the Earth and the Sun\nC) The rotation of the Earth about its axis\nD) The tilt of the Earth's axis and the revolution around the Sun",
+     "paper_label": "Komi Republic, municipal stage (grades 7–8)",
+     "problem_orig": "Сопоставь астрономическое явление из левого столбца с его основной причиной из правого.\n**Явление**\n1. Смена дня и ночи\n2. Смена времен года\n3. Солнечное затмение\n4. Метеорный поток\n**Причина**\nА) Вход Земли в рой метеорных частиц\nБ) Прохождение Луны между Землей и Солнцем\nВ) Вращение Земли вокруг своей оси\nГ) Наклон земной оси и обращение вокруг Солнца",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 1,
+     "problem": "The figure shows the appearance of an imaginary figure made of the bright stars of a constellation in historical perspective: what the figure was like 100000 years ago and what it will be like in 100000 years. Determine which asterism this is and to which constellation it belongs. What do the Greek names of the stars of the asterism denote? What causes the change in the shape of the asterism with time?\nIt is known that the star $\\alpha$ is at a distance of 123 light years from an observer on the Earth, and $\\zeta$ at 78 light years. What may be the reason why the nearer star is seen as the fainter one?\n\n[Editorial note, not printed in this question: The labels in the figure read \"100 000 years ago\" (top) and \"in 100 000 years\" (bottom).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-9-3-1.png",
+     "paper_label": "Komi Republic, municipal stage (grade 9)",
+     "problem_orig": "На рисунке изображен вид воображаемой фигуры из ярких звезд созвездия в исторической перспективе: какой была фигура 100000 лет назад и какой будет через 100000 лет. Определите, какой это астеризм и какому созвездию он принадлежит. Что обозначают греческие наименования звезд астеризма? С чем связано изменение формы астеризма со временем?\nИзвестно, что звезда $\\alpha$ находится на расстоянии 123 световых года от земного наблюдателя, а $\\zeta$ — на 78 световых лет. С чем может быть связано, что более близкая звезда видна как более тусклая?\n\n[Примечание редакции, в условии отсутствует: Подписи на рисунке: «100 000 лет назад» (вверху) и «через 100 000 лет» (внизу).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-9-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 2,
+     "problem": "Nikolai, an amateur astronomer from Syktyvkar, observes a certain object with a Newtonian reflector and sees it as a blurred roundish nebulous spot with a diameter of about 13–15 arcminutes (for comparison, the angular diameter of Jupiter does not exceed 50 arcseconds). 20 minutes after the beginning of the observation Nikolai notices that the nebulous spot has a complex structure: it is non-uniform, has a bright central part and a fainter peripheral one, and small points twinkle on its surface every now and then.\nSuggest what type of object Nikolai is observing.\nWhat is the change in the appearance of the object during the observation connected with?\nGiven that the declination of the object is 36° and the latitude of Syktyvkar is 61°40' north, assess whether the described observation can be carried out right near Syktyvkar.",
+     "paper_label": "Komi Republic, municipal stage (grade 9)",
+     "problem_orig": "Сыктывкарский любитель астрономии Николай наблюдает в рефлектор Ньютона некий объект и видит его как размытое округлое туманное пятно с диаметром около 13–15 угловых минут (для сравнения, угловой диаметр Юпитера не превышает 50 секунд). Спустя 20 минут от начала наблюдения Николай замечает, что туманное пятно имеет сложную структуру, оно неоднородное, имеет центральную яркую часть и более тусклую периферийную, на его поверхности то и дело мерцают небольшие точки.\nПредположите, объект какого типа наблюдает Николай?\nС чем связано изменение вида объекта в течение времени наблюдения?\nУчитывая, что склонение объекта составляет 36°, а широта Сыктывкара 61°40' северной широты, оцените, можно ли провести описанное наблюдение непосредственно под Сыктывкаром?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 3,
+     "problem": "Match the objects from list 1–7 with the distances from list A–G, guided by the characteristic scales in space.\n**List of objects:**\n1. The Oort cloud (the supposed outer boundary of the Solar System)\n2. The Helix Nebula (a nearby planetary nebula)\n3. The globular cluster Omega Centauri\n4. The Andromeda Galaxy (M31, the nearest large spiral galaxy)\n5. The Virgo cluster of galaxies (the core of the Local Supercluster)\n6. The quasar 3C 273 (one of the brightest quasars)\n**List of distances (in parsecs):**\nA) 4900\nB) 735000000\nC) 200\nD) 770000\nE) 0.3\nF) 20000000\n\n[Editorial note, not printed in this question: The question speaks of the lists 1–7 and A–G, but the paper gives six objects and six distances.]",
+     "paper_label": "Komi Republic, municipal stage (grade 9)",
+     "problem_orig": "Сопоставьте объектам из списка 1–7 расстояния из списка A-G, ориентируясь на характерные масштабы в космическом пространстве.\n**Список объектов:**\n1. Облако Оорта (предполагаемая внешняя граница Солнечной системы)\n2. Туманность Улитка (близкая планетарная туманность)\n3. Шаровое скопление Омега Центавра\n4. Галактика Андромеды (М31, ближайшая крупная спиральная галактика)\n5. Скопление галактик в Деве (ядро Местного сверхскопления)\n6. Квазар 3С 273 (один из самых ярких квазаров)\n**Список расстояний (в парсеках):**\nA) 4900\nB) 735000000\nC) 200\nD) 770000\nE) 0.3\nF) 20000000\n\n[Примечание редакции, в условии отсутствует: В условии названы списки 1–7 и A–G, но в работе даны шесть объектов и шесть расстояний.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 26,
+     "number": 4,
+     "problem": "On 07 September 2025 many inhabitants of the north-western part of Russia watched a total lunar eclipse with great pleasure. But let us remember the inhabitants of the Moon!\n— what astronomical phenomenon was observed on the Moon on 07 September 2025?\n— what is the duration of this phenomenon in comparison with its terrestrial version?\n— how often is the rising of the Earth seen on the Moon?\n— how does the Earth move across the lunar sky?",
+     "paper_label": "Komi Republic, municipal stage (grade 9)",
+     "problem_orig": "07 сентября 2025 года жители северо-западной части России многие с огромным удовольствием наблюдали полное лунное затмение. Но вспомним о жителях Луны!\n— какое астрономическое явление наблюдалось 07 сентября 2025 года на Луне?\n— какова длительность этого явления в сравнении с его земным вариантом?\n— как часто на Луне виден восход Земли?\n— как движется Земля по лунному небу?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 1,
+     "problem": "This picture was taken by Vladimir Gorbunov, an amateur astronomer from Syktyvkar. The photograph was taken from the balcony of a city building; the focal length of the telescope that served as the lens was 1800 mm.\n1. What type of construction did the telescope most probably have?\n2. The distance to one of the stars in the picture is about 40 million light years. Why are all the other stars in the picture at a distance of not more than 100 thousand light years from the observer? Where is the distant star most probably located, and why is it comparable in brightness with the nearer ones?\n\n[Editorial note, not printed in this question: The photograph is not reproduced here; it is in the paper linked as the source. It shows a field of stars with an elongated, inclined galaxy with a bright central part in the middle; a star-like point is seen on the galaxy next to its centre.]",
+     "paper_label": "Komi Republic, municipal stage (grades 10–11)",
+     "problem_orig": "Этот снимок сделан любителем астрономии из Сыктывкара Владимиром Горбуновым. Съемка производилась с балкона городского дома, фокусное расстояние телескопа, служившего объективом — 1800 мм.\n1. Какого типа конструкции, вероятнее всего, был телескоп?\n2. Расстояние до одной из звезд на снимке около 40 млн световых лет. Почему все прочие звезды на снимке находятся на расстоянии не более 100 тыс. световых лет от наблюдателя? Где вероятнее всего находится далекая звезда и почему она сопоставима по яркости с более близкими?\n\n[Примечание редакции, в условии отсутствует: Снимок здесь не воспроизводится; он есть в работе по ссылке на источник. На нем поле звезд, в середине которого видна вытянутая наклоненная галактика с яркой центральной частью; на фоне галактики рядом с ее центром заметна звездообразная точка.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 2,
+     "problem": "Before you is a sketch of the \"Owl\" planetary nebula made in 1848 by the astronomer William Parsons. How are planetary nebulae formed? The distance of the \"Owl\" is 2025 light years, its age is 6000 years, and its apparent size from the Earth is about $3.3' \\times 3.3'$. Estimate the mean linear speed of expansion of the matter in the planetary nebula (answer in SI units).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-10-11-2-1.png",
+     "paper_label": "Komi Republic, municipal stage (grades 10–11)",
+     "problem_orig": "Перед вами зарисовка планетарной туманности «Сова», сделанная в 1848 году астрономом Уильямом Парсонсом. Как образуются планетарные туманности? Расстояние «Совы» составляет 2025 световых лет, её возраст — 6000 лет, а видимые с Земли размеры около $3.3' \\times 3.3'$. Оцените среднюю линейную скорость разбегания вещества в планетарной туманности (ответ в системе СИ).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-10-11-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 3,
+     "problem": "The Milky Way consists of billions of stars, whose exact number is rather difficult to determine. Studies of nearby regions of the Galaxy have shown that the local density of stars is approximately 0.05 stars/(light year)$^3$. Taking for simplicity the Milky Way to have the shape of a cylinder with a diameter of 100000 light years and a height of 1000 light years, calculate the approximate number of stars in the Galaxy.",
+     "paper_label": "Komi Republic, municipal stage (grades 10–11)",
+     "problem_orig": "Млечный путь состоит из миллиардов звезд, точное число которых определить довольно сложно. Исследования близлежащих областей Галактики показали, что локальная плотность расположения звезд составляет примерно 0.05 звезды/(св.год)$^3$. Считая для простоты, что Млечный путь имеет форму цилиндра диаметром 100000 св. лет и высотой 1000 св. лет рассчитайте приблизительное число звезд в Галактике.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 4,
+     "problem": "The International Space Station (ISS) moves in an orbit at a height of about 410 km above the Earth's surface. With increasing distance from the Earth the acceleration of free fall decreases; the coefficient of its weakening $P$ can be found from the formula:\n$$P(z) = 1 - \\left(\\frac{1}{1 + \\frac{z}{R}}\\right)^2$$\nHere $z$ is the height above the Earth's surface and $R$ is the radius of the Earth. Derive this formula.\nDetermine the coefficient of weakening (as a fraction or in per cent) of the acceleration of free fall on the ISS. Why, although the acceleration of free fall remains non-zero, are the cosmonauts and objects on the Station in weightlessness?\nAt what distance from the Earth's surface is the acceleration of free fall 1% of its value on the Earth?",
+     "paper_label": "Komi Republic, municipal stage (grades 10–11)",
+     "problem_orig": "Международная космическая станция (МКС) движется по орбите, проходящей на высоте около 410 км над земной поверхностью. При удалении от Земли уменьшается ускорение свободного падения, коэффициент его ослабления $P$ можно найти по формуле:\n$$P(z) = 1 - \\left(\\frac{1}{1 + \\frac{z}{R}}\\right)^2$$\nЗдесь $z$ — высота над поверхностью Земли, $R$ — радиус Земли. Выведите эту формулу.\nОпределите коэффициент ослабления (в долях или процентах) ускорения свободного падения на МКС. Почему несмотря на то, что ускорение свободного падения остается ненулевым, космонавты и предметы на Станции пребывают в невесомости?\nНа каком расстоянии от земной поверхности ускорение свободного падения составляет 1% от значения на Земле?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 5,
+     "problem": "Calculate from geometrical considerations how fully the cosmonauts on the ISS can see the Earth's surface:\n— the viewing angle $\\theta$;\n— the fraction of the area of the Earth's surface that the cosmonauts can survey at each moment of time.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-10-11-5-1.png",
+     "paper_label": "Komi Republic, municipal stage (grades 10–11)",
+     "problem_orig": "Рассчитайте из геометрических соображений, с какой полнотой могут видеть земную поверхность космонавты на МКС:\n— угол обзора $\\theta$;\n— долю площади земной поверхности, доступной для обзора космонавтам в каждый момент времени.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rumunr3-komi-2025-10-11-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 28,
+     "number": 6,
+     "problem": "Maxim, an amateur astronomer from Syktyvkar, photographs the finest details of the spiral arms of galaxies from the Messier catalogue. For this work a Newtonian reflector with a diameter of 200 mm and a focal length of 1000 mm is used. The astronomical camera has a square sensor with a side of 11.31 mm and a resolution of 3008×3008 pixels. Why will the present configuration of the equipment not allow Maxim to photograph well the small details of the objects of interest? What minimum focal length of the telescope is required for this task? Take into account that for reliable preservation of information there must be at least 2 pixels of the sensor for one Rayleigh resolution element of the telescope.\nResolving power of the telescope (Rayleigh formula) $\\theta = 1.22 \\cdot \\lambda / D \\cdot (206265'')$\nWavelength of visible light $\\lambda = 550$ nm\nCoefficient for converting the angular size of an area of the sky into pixels $k = (p / F) \\cdot 206265$, $[k] = ''$/pixel, $p$ is the pixel size, $F$ is the focal length of the telescope.",
+     "paper_label": "Komi Republic, municipal stage (grades 10–11)",
+     "problem_orig": "Сыктывкарский любитель астрономии Максим фотографирует мельчайшие подробности спиральных рукавов галактик из каталога Мессье. Для работы он использует рефлектор Ньютона диаметром 200 мм и фокусным расстоянием 1000 мм. Астрокамера, которую он применяет, имеет квадратную матрицу со стороной 11,31 мм и разрешением 3008×3008 пикселей. Почему текущая конфигурация оборудования не позволит Максиму качественно отснять мелкие детали интересующих его объектов? Какое минимальное фокусное расстояние телескопа требуется для решения его задачи? Учтите, что для надежного сохранения информации требуется, чтобы на один элемент разрешения телескопа по Рэлею приходилось не менее 2 пикселей матрицы.\nРазрешающая способность телескопа (формула Рэлея) $\\theta = 1.22 \\cdot \\lambda / D \\cdot (206265'')$\nДлина волны видимого света $\\lambda = 550$ нм\nКоэффициент пересчета углового размера участка на небе в пиксели $k = (p / F) \\cdot 206265$, $[k] = ''$/пикс., $p$ — размер пикселя, $F$ — фокусное расстояние телескопа.",
+     "orig_lang": "ru"
+    }
+   ]
+  }
+ ]
+}
