@@ -1,5 +1,5 @@
 {
- "competition": "Bulgarian National Astronomy Olympiad — national (3rd) round (grades 7–12; theory and practical problems)",
+ "competition": "Bulgarian National Astronomy Olympiad — national (3rd) round (grades 7–12; theory and practical problems, second-day tests)",
  "years": [
   {
    "year": 2005,
@@ -1268,6 +1268,1014 @@
      "paper_label": "National round – grades 7–8",
      "problem_orig": "Небето на Тритон. Вие сте на Тритон недалеч от неговия северен полюс. Намирате се на полярната шапка от замръзнал азот и край Вас изригват ледени вулкани. Тритон е необичаен спътник на Нептун. За разлика от останалите големи спътници на планетите гиганти, той не е възникнал в околностите на своята планета. Вероятно Тритон е принадлежал към транснептуновите обекти, или дори към пояса на Кайпър, но в определен момент е бил захванат от Нептун. Затова орбитата му е наклонена към екваториалната равнина на планетата и Тритон се движи по нея в обратна посока, противоположна на въртенето на Нептун около оста му и на останалите спътници по техните орбити. Радиусът на орбитата му е по-малък от радиуса на орбитата на нашата Луна и спътникът е приливно заключен. Това означава, че той се върти около оста си в същата посока и със същия период, с който обикаля по своята орбита – $5.876854^d$ (денонощия), поради което винаги е обърнат към Нептун с една и съща страна. На картата на Фиг.1 се вижда част от небето около северния небесен полюс на Тритон. Приемаме наименованието на полюсите да се определя от това в коя еклиптична полусфера те се намират. На картата се вижда и Нептун с малка част от своите спътници. Виждат се и много познати съзвездия и звезди, както и екваториалната координатна мрежа, привързана към северния небесен полюс на Тритон. Звездите 1 и 2 са Вега и Денеб.\n• Вашата задача е да определите къде ще се виждат звездите Вега и Денеб след 5 часа. Нанесете новите им положения на картата и нарисувайте дъгите по които те ще се движат.\n[Фиг. 1. Карта на небето около Северния небесен полюс на Тритон. На картата са означени Нептун, Протей, Таласа и Галатея.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2019-3-q2-1.png",
      "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "Which of the listed stars will not be near the North celestial pole in the next 26 000 years:\nA) Vega\nB) Capella\nC) Alderamin\nD) Polaris\nE) Thuban",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Коя от изброените звезди няма да се намира близо до Северния небесен полюс в следващите 26 000 години:\nA) Вега\nB) Капела\nC) Алдерамин\nD) Полярната\nE) Тубан",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "By which of the listed methods have the most exoplanets been discovered:\nA) gravitational microlenses\nB) the transit method\nC) Doppler shift\nD) direct imaging\nE) astrometric displacement of the star",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "По кой от изброените методи са открити най-много екзопланети:\nA) гравитационни микролещи\nB) метод на транзитите (пасажите)\nC) Доплерово отместване\nD) директно заснемане\nE) астрометрично отместване на звездата",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "Herbig–Haro objects are observed in:\nA) regions with increased star formation\nB) elliptical galaxies\nC) globular star clusters\nD) intergalactic space\nE) active galactic nuclei",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Обектите на Хербиг-Аро (Herbig-Haro) се наблюдават в:\nA) райони с повишено звездообразуване\nB) елиптични галактики\nC) кълбовидни звездни купове\nD) междугалактичното пространство\nE) в активни галактични ядра",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "Which chemical element takes part in the reactions of the carbon–nitrogen–oxygen (CNO) cycle, which proceeds in the core of massive stars?\nA) Li (lithium)\nB) Si (silicon)\nC) He (helium)\nD) Mg (magnesium)\nE) Fe (iron)",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кой химичен елемент участва в реакциите от въглерод-азот-кислородния (CNO) цикъл, протичащ в ядрата на масивните звезди?\nA) Li (литий)\nB) Si (силиций)\nC) He (хелий)\nD) Mg (магнезий)\nE) Fe (желязо)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Which of the listed stars has the smallest radius?\nA) RR Lyrae (Lyra)\nB) Canopus (Carina)\nC) Mira (Cetus)\nD) Sirius A (Canis Major)\nE) η Aquilae (Aquila)",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Коя от изброените звезди има най-малък радиус?\nA) RR Lyrae (Лира)\nB) Канопус (Кил)\nC) Мира (Кит)\nD) Сириус A (Голямо куче)\nE) η Aquilae (Орел)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "The interval of time between two successive passages of the Moon through the perigee of its orbit is:\nA) the draconic month (27.21222 d)\nB) the anomalistic month (27.55455 d)\nC) the sidereal period (27.32166 d)\nD) the synodic period (29.53059 d)\nE) the tropical month (27.32158 d)",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Интервалът от време между две последователни преминавания на Луната през перигея на орбитата е:\nA) драконичен месец (27.21222 d)\nB) аномалистичен месец (27.55455 d)\nC) сидеричен период (27.32166 d)\nD) синодичен период (29.53059 d)\nE) тропически месец (27.32158 d)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "problem": "What is the main cause of the precession of the orbit of Mercury (the displacement of the perihelion with time)?\nA) the curvature of space near the Sun (an effect of the General theory of relativity)\nB) the deviation of the kinetic energy of Mercury from the value $mv^2/2$ at the high speed at perihelion (an effect of the Special theory of relativity)\nC) the large momentum of the solar rays reflected from the surface of Mercury (light pressure)\nD) the gravitational influence of the other planets\nE) the large inclination of the orbit relative to the plane of the solar equator",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Каква е основната причината за прецесията на орбитата на Меркурий (изместването на перихелия с времето)?\nA) изкривяването на пространството в близост до Слънцето (ефект от Общата теория на относителността)\nB) отклонението на кинетичната енергия на Меркурий от стойността $mv^2/2$ при високата скорост в перихелий (ефект от Специалната теория на относителността)\nC) големият импулс на отразените слънчеви лъчи от повърхността на Меркурий (светлинно налягане)\nD) гравитационното влияние на другите планети\nE) големият наклон на орбитата спрямо равнината на Слънчевия екватор",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "problem": "Which of the following objects can NOT be found in a globular star cluster with an age of 10 billion years?\nA) a planetary nebula\nB) a black hole with a mass of 10 thousand solar masses\nC) a star with a temperature of 7500 K\nD) a classical Cepheid\nE) a pulsar",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кой от следните обекти НЕ може да се срещне в кълбовиден звезден куп с възраст 10 милиарда години?\nA) планетарна мъглявина\nB) черна дупка с маса 10 хиляди слънчеви маси\nC) звезда с температура 7500 K\nD) класическа цефеида\nE) пулсар",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "problem": "A planet with 1 Earth mass revolves around a star with 1 solar mass at a distance of 1 astronomical unit in 1 year. In how many years does a planet with 2 Earth masses revolve around a star with 2 solar masses at a distance of 2 astronomical units?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Планета с 1 земна маса обикаля около звезда с 1 слънчева маса на разстояние 1 астрономическа единица за 1 година. За колко години планета с 2 земни маси обикаля около звезда с 2 слънчеви маси на разстояние 2 астрономически единици?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "problem": "The star Elnath (β Tau) is of spectral class B7III, with a photospheric temperature of 13800 K. Its annual parallax is 0.0244″, and its magnitude in the V filter is 1.65 mag. The bolometric correction for spectral class B7III is $BC_V = -1.05$ mag. How many solar radii is the radius of Elnath?\nThe bolometric correction $BC_V = m_{bol} - V$ gives the difference between the bolometric magnitude (corresponding to the total luminosity) and the magnitude in V, which is close to the visual one.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Звездата Ел Нат (β Tau) е от спектрален клас B7III, с фотосферна температура 13800 K. Годишният ѝ паралакс е 0.0244″, а звездната ѝ величина във филтър V е 1.65 mag. Болометричната корекция за спектрален клас B7III е $BC_V = -1.05$ mag. Колко слънчеви радиуса е радиусът на Ел Нат?\nБолометричната корекция $BC_V = m_{bol} - V$ дава разликата в болометричната звездна величина (съотвестваща на пълната светимост) и звездната величина във V, която е близка до визуалната.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "problem": "A brown dwarf with a mass of 40 Jupiter masses has a typical density of 70 g/cm$^3$. What is the typical density in g/cm$^3$ of a brown dwarf with a mass of 20 Jupiter masses? You may assume that for stars of the main sequence the relation $R \\sim M^{0.8}$ is valid ($M$ – mass, $R$ – radius).",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кафяво джудже с маса 40 Юпитерови маси има типична плътност 70 g/cm$^3$. Каква е типичната плътност в g/cm$^3$ на кафяво джудже с маса 20 Юпитерови маси? Може да приемете, че за звезди от главната последователност е валидна зависимостта $R \\sim M^{0.8}$ ($M$ – маса, $R$ – радиус).",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "problem": "The spectral line Hα with a wavelength of 6562.8 angstroms is formed in the electron transition from level 2 to level 3 in the hydrogen atom. The line Hδ is formed in the electron transition from level 2 to level 6. The line Hδ in the spectrum of a galaxy with an angular size of 72.1″ is observed at a wavelength of 4320.3 angstroms. How many kiloparsecs is the linear size of the galaxy?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Спектралната линия Hα с дължина на вълната 6562.8 ангстрьома се образува при електронен преход от 2-ро на 3-то ниво във водородния атом. Линията Hδ се образува при електронен преход от 2-ро на 6-то ниво. Линията Hδ в спектъра на галактика с ъглов размер 72.1″ се наблюдава при дължина на вълната 4320.3 ангстрьома. Колко килопарсека е линейният размер на галактиката?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "problem": "We observe a galaxy X with redshift z=1 and a galaxy Y with redshift z=4, immediately next to it in the sky. At the moment when the rays which we observe from galaxy X today were emitted, an observer in galaxy X observed galaxy Y. What was the redshift of galaxy Y for this observer?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Наблюдаваме галактика X с червено отместване z=1 и галактика Y с червено отместване z=4, непосредствено до нея по небето. В момента, в който лъчите, които наблюдаваме от галактика X в наши дни, са били излъчени, наблюдател в галактиката X e наблюдавал галактика Y. Какво е било червеното отместване на галактика Y за този наблюдател?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "problem": "How many degrees is the galactic latitude of a star at the north point of the horizon on 7 May 2016 at 09:00 UT in the town of Kyustendil (geographical coordinates 42.3° N, 22.7° E)?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Колко градуса е галактичната ширина на звезда в точката север на хоризонта на 7 май 2016 в 09:00 UT в град Кюстендил (географски координати 42.3° N, 22.7° E)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "Of all the known planets of the Solar System the Earth has:\nA) the greatest second cosmic velocity at the surface\nB) the longest sidereal day\nC) the greatest mean density\nD) the greatest eccentricity of the orbit\nE) the longest orbital period",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "От всички известни планети в Слънчевата система Земята има:\nA) най-голяма втора космическа скорост на повърхността\nB) най-дълго звездно денонощие\nC) най-голяма средна плътност\nD) най-голям ексцентрицитет на орбитата\nE) най-голям орбитален период",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "Which of the listed satellites of the Solar System has the greatest size:\nA) the Moon\nB) Io\nC) Triton\nD) Phobos\nE) Titan",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кой от изброените спътници в Слънчевата система има най-голям размер:\nA) Луната\nB) Йо\nC) Тритон\nD) Фобос\nE) Титан",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "Between which two stars (of those given) is the angular distance in the sky the greatest:\nA) Vega and Deneb\nB) Betelgeuse and Rigel\nC) Altair and Sirius\nD) Polaris and Dubhe\nE) Castor and Pollux",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Между кои две звезди (от дадените) ъгловото разстояние по небето е най-голямо:\nA) Вега и Денеб\nB) Бетелгейзе и Ригел\nC) Алтаир и Сириус\nD) Полярната звезда и Дубхе\nE) Кастор и Полукс",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "What is the temperature of a star of spectral class A0?\nA) 5 000 K\nB) 30 000 K\nC) 7 000 K\nD) 10 000 K\nE) 20 000 K",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Каква е температурата на звезда от спектрален клас А0?\nA) 5 000 K\nB) 30 000 K\nC) 7 000 K\nD) 10 000 K\nE) 20 000 K",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "The Wolf number is:\nA) a constant in thermodynamics\nB) a parameter in the Theory of Relativity\nC) an index of Solar activity\nD) the ratio between the numbers of asteroids and comets in the Solar System\nE) a unit of measurement of gravitational attraction",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Числото на Волф е:\nA) константа в термодинамиката\nB) параметър в Теорията на относителността\nC) индекс на Слънчевата активност\nD) отношение между броя на астероидите и кометите в Слънчевата система\nE) единица мярка за гравитационно привличане",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "problem": "The orbit with the greatest eccentricity is that of:\nA) Mercury\nB) Venus\nC) Mars\nD) Jupiter\nE) Saturn",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "С най-голям ексцентрицитет е орбитата на:\nA) Меркурий\nB) Венера\nC) Марс\nD) Юпитер\nE) Сатурн",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 7,
+     "problem": "What kind of object is M101?\nA) a globular star cluster\nB) a planetary nebula\nC) a spiral galaxy\nD) an open star cluster\nE) an emission nebula",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Какъв по вид е обектът М101?\nA) кълбовиден звезден куп\nB) планетарна мъглявина\nC) спирална галактика\nD) разсеян звезден куп\nE) емисионна мъглявина",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "problem": "What approximately is the characteristic period of variability of pulsating variable stars of Mira type (ο Cet)?\nA) 1 hour\nB) 1 day\nC) 1 week\nD) 1 month\nE) 1 year",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Какъв е приблизително характерният период на променливост на пулсиращите променливи звезди от тип Мира (ο Cet)?\nA) 1 час\nB) 1 ден\nC) 1 седмица\nD) 1 месец\nE) 1 година",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 9,
+     "problem": "The Sun has a radius 109 times greater than the Earth and a circular velocity at the surface (i.e. first cosmic velocity) 55 times greater than that of the Earth. How many times is the mean density of the Earth greater than that of the Sun?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Слънцето има 109 пъти по-голям радиус от Земята и кръгова скорост на повърхността (т.е. първа космическа скорост) 55 пъти по-голяма от тази на Земята. Колко пъти средната плътност на Земята е по-голяма от тази на Слънцето?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 10,
+     "problem": "The star Betelgeuse is at a distance of 222 pc from the Earth. Its radius is 900 times greater than that of the Sun. The proper motion of Betelgeuse relative to the other stars in the sky is 29.8″ (arcseconds) in 1000 years. In how many days does Betelgeuse move across the sky through an angular distance equal to its apparent angular size?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Звездата Бетелгейзе се намира на разстояние 222 pc от Земята. Нейният радиус е 900 пъти по-голям от този на Слънцето. Собственото движение на Бетелгейзе спрямо другите звезди по небето е 29.8″ (дъгови секунди) за 1000 години. За колко дни Бетелгейзе се премества по небето на ъглово разстояние, равно на видимия си ъглов размер?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 11,
+     "problem": "An observer whose telescope has an objective with a focal length of 1.2 metres wants to achieve a magnification of at least 50 times in visual observations. How many millimetres is the maximum possible focal length of the eyepiece used, for this condition to be fulfilled?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Наблюдател, чийто телескоп е с фокусно разстояние на обектива 1.2 метра, иска да постигне увеличение при визуални наблюдения поне 50 пъти. Колко милиметра е максималното възможно фокусно разстояние на използвания окуляр, така че това условие да бъде изпълнено?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 12,
+     "problem": "A planet with a very rarefied atmosphere, rotating about its axis in 1 day, revolves in a large orbit around its star. When it is nearest to the star, the mean temperature of the surface of the planet is -100°C, and when it is farthest the mean temperature is -150°C. What is the eccentricity of the orbit of the planet?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Планета с много разредена атмосфера, въртяща се около оста си за 1 ден, обикаля по голяма орбита около звездата си. Когато е най-близко до звездата, средната температура на повърхността на планетата е -100°C, а когато е най-далече средната температура е -150°C. Какъв е ексцентрицитетът на орбитата на планетата?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 13,
+     "problem": "The Moon rises on average 50.5 minutes later than on the preceding day. On average how many minutes later than on the preceding day would the Moon rise if its orbit around the Earth were twice as large in size?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Луната изгрява средно 50.5 минути по-късно, отколкото на предния ден. Средно колко минути по-късно би изгрявала Луната спрямо предния ден, ако орбитата ѝ около Земята беше двойно по-голяма на размер?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 14,
+     "problem": "How many minutes is the maximum duration of an occultation of a star by Jupiter at the time of an opposition of Jupiter, for an observer on the Earth? Assume that Jupiter moves in a circular orbit with a radius of 5.20 AU lying in the plane of the Earth's orbit, and has an equatorial diameter of 142 980 km.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Колко минути е максималната продължителност на окултация (покритие) на звезда от Юпитер по време на опозиция (противостояние) на Юпитер, за земен наблюдател? Приемете, че Юпитер се движи по кръгова орбита с радиус 5.20 AU, лежаща в равнината на земната орбита, и има екваториален диаметър 142 980 km.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "Which of the listed space objects is NOT a dwarf planet?\nA) Makemake\nB) Eris\nC) Encke\nD) Pluto\nE) Haumea",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените космически обекти НЕ е планета-джудже?\nA) Макемаке\nB) Ерида\nC) Енке\nD) Плутон\nE) Хаумея",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "For the inhabitants of Melbourne (on the southern coast of Australia) the constellation Ursa Minor (UMi) is:\nA) never rising\nB) never setting\nC) visible only in winter\nD) visible only in summer\nE) visible only low above the horizon",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "За жителите на Мелбърн (на южния бряг на Австралия) съзвездието Малка мечка (UMi) е:\nA) неизгряващо\nB) незалязващо\nC) видимо само през зимата\nD) видимо само през лятото\nE) видимо само ниско над хоризонта",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 3,
+     "problem": "At what time will a star rise 3 days from now if today it rises at 20:47?\nA) 17:47\nB) 23:47\nC) 20:59\nD) 23:59\nE) 20:35",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "В колко часа ще изгрее една звезда след 3 дни, ако днес изгрява в 20:47?\nA) 17:47\nB) 23:47\nC) 20:59\nD) 23:59\nE) 20:35",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 4,
+     "problem": "Which of the following objects is the nearest to us:\nA) The galaxy M31 in Andromeda\nB) The open star cluster M44 (Praesepe) in Cancer\nC) The globular star cluster M13 in Hercules\nD) The galaxy M77 in Pisces\nE) The Large Magellanic Cloud",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой е най-близкият до нас обект от следните:\nA) Галактиката М31 в Андромеда\nB) Разсеяният звезден куп M44 (Ясли) в Рак\nC) Кълбовидният звезден куп М13 в Херкулес\nD) Галактиката M77 в Риби\nE) Големият Магеланов облак",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 5,
+     "problem": "Which of the following stars has the greatest size:\nA) Sirius\nB) Proxima Centauri\nC) Altair\nD) Vega\nE) Betelgeuse",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Коя от следните звезди има най-голям размер:\nA) Сириус\nB) Проксима от Центавър\nC) Алтаир\nD) Вега\nE) Бетелгейзе",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 6,
+     "problem": "Approximately how many astronomical units (AU) on average is Saturn from the Sun?\n1 AU = $149.6 \\times 10^6$ km\nA) 2 AU\nB) 5 AU\nC) 10 AU\nD) 40 AU\nE) 80 AU",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Приблизително на колко астрономически единици (AU) средно е Сатурн от Слънцето?\n1 AU = $149.6 \\times 10^6$ km\nA) 2 AU\nB) 5 AU\nC) 10 AU\nD) 40 AU\nE) 80 AU",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 7,
+     "problem": "In which constellation is the bright star Achernar:\nA) Eridanus\nB) Orion\nC) Gemini\nD) Leo\nE) Ursa Major",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "В кое съзвездие се намира ярката звезда Ахернар:\nA) Еридан\nB) Орион\nC) Близнаци\nD) Лъв\nE) Голяма мечка",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 8,
+     "problem": "If on 21 June the Moon is at first quarter, then it is in the constellation:\nA) Pisces\nB) Gemini\nC) Virgo\nD) Sagittarius\nE) Orion",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Ако на 21 юни Луната е в първа четвърт, то тя се намира в съзвездието:\nA) Риби\nB) Близнаци\nC) Дева\nD) Стрелец\nE) Орион",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 9,
+     "problem": "How many kilometres is the straight-line distance through the air between the cities of Oslo (59.9° N, 10.7° E) and Uppsala (59.9° N, 17.6° E)?\nN – north geographical latitude, E – east geographical longitude",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко километра е разстоянието по въздушна линия между градовете Осло (59.9° N, 10.7° E) и Упсала (59.9° N, 17.6° E)?\nN – северна географска ширина, E – източна географска дължина",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 10,
+     "problem": "An asteroid moves in a circular orbit with a radius of 2.6 AU around the Sun in the plane of the Earth's orbit. Once in how many days does it happen that the Earth is in conjunction with the Sun as seen from the asteroid (that is, the Earth and the Sun are in one and the same direction)? Assume that the asteroid revolves around the Sun in the same direction as the Earth.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Астероид се движи по кръгова орбита с радиус 2.6 AU около Слънцето в равнината на земната орбита. Веднъж на колко дни се случва Земята да е в съединение със Слънцето гледано от астероида (тоест, Земята и Слънцето да са в една и съща посока)? Приемете, че астероидът обикаля около Слънцето в същата посока като Земята.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 11,
+     "problem": "What is the mean density of the star Sirius in g/cm$^3$, if it is known that its mass is 2.06 times greater than that of the Sun and its radius is 1.71 times the solar one? The mass of the Sun is $1.99 \\times 10^{30}$ kg, and the radius of the Sun is 696 000 km.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Каква е средната плътност на звездата Сириус в g/cm$^3$, ако е известно, че масата ѝ е 2.06 пъти по-голяма от тази на Слънцето, а радиусът ѝ е 1.71 пъти колкото слънчевия? Масата на Слънцето е $1.99 \\times 10^{30}$ kg, а радиусът на Слънцето е 696 000 km.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 12,
+     "problem": "On average, in how many minutes does the Moon cover one of its own diameters in its motion around the Earth?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Средно за колко минути Луната изминава един свой диаметър при своето движение около Земята?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 13,
+     "problem": "If a white dwarf has the same surface temperature as Vega and is observed at the same distance as Vega from the Earth, but has a radius 100 times smaller than that of Vega, what apparent magnitude would it have?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Ако бяло джудже има същата температура на повърхността като Вега и се наблюдава на същото разстояние като Вега от Земята, но има радиус, който е 100 пъти по-малък от този на Вега, то каква видима звездна величина би имало то?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 14,
+     "problem": "The spiral galaxy NGC 1560 has an angular size of 15.8′ (arcminutes) in the sky and is at a distance of 3.4 Mpc (megaparsecs) from us. The line of sight to NGC 1560 lies in the plane of its disc. The stars in the outermost parts of NGC 1560 turn around the centre of the galaxy in 620 million years. Let the star systems X and Y be at the two opposite ends of the visible disc of NGC 1560, with Y receding from us. We send a powerful radio signal to NGC 1560. How many years earlier will the signal arrive at system X than at system Y? Radio waves move with the speed of light.\n1 pc = 3.2616 ly (light years)",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Спиралната галактика NGC 1560 има ъглов размер 15.8′ (дъгови минути) по небето и е на разстояние 3.4 Mpc (мегапарсека) от нас. Зрителният лъч към NGC 1560 лежи в равнината на диска ѝ. Звездите в най-външните части на NGC 1560 се завъртат около центъра на галактиката за 620 милиона години. Нека звездните системи X и Y да се намират в двата срещуположни края на видимия диск на NGC 1560 като Y се отдалечава от нас. Изпращаме мощен радиосигнал към NGC 1560. Колко години по-рано сигналът ще пристигне в система X от пристигането си в система Y? Радиовълните се движат със скоростта на светлината.\n1 pc = 3.2616 ly (светлинни години)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 1,
+     "problem": "How many of the known satellites of planets in the Solar System are larger in size than the Moon?\nA) 2\nB) 3\nC) 4\nD) 5\nE) 6",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Колко от известните спътници на планети в Слънчевата система са по-големи на размер от Луната?\nA) 2\nB) 3\nC) 4\nD) 5\nE) 6",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 2,
+     "problem": "The line in the radio range with a length of 21 cm is used for detecting:\nA) atomic hydrogen\nB) molecular hydrogen\nC) ionised hydrogen\nD) deuterium ($^2$H)\nE) tritium ($^3$H)",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Линията в радиодиапазона с дължина 21 cm се използва за регистриране на :\nA) атомния водород\nB) молекулярния водород\nC) йонизирания водород\nD) деутерия ($^2$H)\nE) трития ($^3$H)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 3,
+     "problem": "Where on the Hertzsprung–Russell diagram are the most massive stars in globular clusters:\nA) at the turn-off point\nB) in the horizontal branch of the giants (HB)\nC) in the red giant branch (RGB)\nD) in the zone of the blue stragglers\nE) in the asymptotic giant branch (AGB)",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Къде по диаграмата на Херцшпрунг-Ръсел се намират най-масивните звезди в кълбовидните купове:\nA) в точката на обръщане\nB) в хоризонталния клон на гигантите (HB)\nC) в клона на червените гиганти (RGB)\nD) в зоната на сините бегълци (blue stragglers)\nE) в асимптотичния клон на гигантите (AGB)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 4,
+     "problem": "Which of the following processes, involving thermonuclear fusion, can generate energy in stars:\nA) fluorine → carbon\nB) neon → oxygen\nC) lithium → helium\nD) polonium → uranium\nE) aluminium → magnesium",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Кой от следните процеси, включващ термоядрен синтез, може да генерира енергия в звездите:\nA) флуор → въглерод\nB) неон → кислород\nC) литий → хелий\nD) полоний → уран\nE) алуминий → магнезий",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 5,
+     "problem": "The apparent visual magnitude of Bellatrix is:\nA) 1.22 mag\nB) 1.64 mag\nC) 1.93 mag\nD) 2.32 mag\nE) 2.67 mag",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Видимата визуална звездна величина на Белатрикс е:\nA) 1.22 mag\nB) 1.64 mag\nC) 1.93 mag\nD) 2.32 mag\nE) 2.67 mag",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 6,
+     "problem": "Which of the listed stars has the greatest galactic latitude (in absolute value)?\nA) Dubhe\nB) Kochab\nC) Albireo\nD) Rastaban\nE) Denebola",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Коя от изброените звезди има най-голяма галактична ширина (като абсолютна стойност)?\nA) Дубхе\nB) Кохаб\nC) Албирео\nD) Растабан\nE) Денебола",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 7,
+     "problem": "Of which spectral class is a star with a radius of 10 $R_\\odot$ and a luminosity of 25 $L_\\odot$?\nA) O\nB) B\nC) F\nD) K\nE) M",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "От кой спектрален клас е звезда с радиус 10 $R_\\odot$ и светимост 25 $L_\\odot$?\nA) O\nB) B\nC) F\nD) K\nE) M",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 8,
+     "problem": "Which of the following is an asteroid of the centaur type?\nA) Phobos\nB) Eros\nC) Chariklo\nD) Haumea\nE) Encke",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Кое от изброените е астероид от тип кентавър?\nA) Фобос\nB) Ерос\nC) Харикло\nD) Хаумея\nE) Енке",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 9,
+     "problem": "In the standard photometric system in the near infrared (NIR) range the filters J, H and K are used, whose effective wavelengths are respectively 1.2 μm, 1.6 μm and 2.2 μm. What is the redshift of a galaxy in whose spectrum the Hα emission falls in the middle of the K filter?",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "В стандартната фотометрична система в близкия инфрачервен (NIR) диапазон се използват филтри J, H и K, чиито ефективни дължини на вълната са съответно 1.2 μm, 1.6 μm и 2.2 μm. Какво е червеното отместване на галактика, в чийто спектър Hα емисията попада в средата на филтър K?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 10,
+     "problem": "A star of spectral class A0V (24 $L_\\odot$) has magnitudes V=21.2, J=18.5. At what distance is the star (in parsecs) if for the extinction A[mag] the relation A(J) = 0.28A(V) holds?",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Звезда от спектрален клас A0V (24 $L_\\odot$) има звездни величини V=21.2, J=18.5. На какво разстояние е звездата (в парсеци), ако за поглъщането A[mag] важи A(J) = 0.28A(V)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 11,
+     "problem": "The temperature of Titan is 93 K, the atmosphere is composed of 98.4% N$_2$, and its density is 5.3 kg/m$^3$. What is the ratio of the atmospheric pressure of Titan to that of the Earth (at sea level)?",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Температурата на Титан е 93 K, атмосферата е съставена от 98.4% N$_2$, а плътността ѝ е 5.3 kg/m$^3$. Какво е отношението на атмосферното налягане на Титан към това на Земята (на морското равнище)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 12,
+     "problem": "The geocentric (relative to the Earth) radial velocity of a single star varies from 33 to 77 km/s during the year. What is the maximum possible declination of such a star (in degrees)?",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Геоцентричната (спрямо Земята) лъчева скорост на единична звезда варира от 33 до 77 km/s през годината. Каква е максималната възможна деклинация на такава звезда (в градуси)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 13,
+     "problem": "What is the minimum orbital period (in days) of a circular orbit around the Sun from which an annular solar eclipse of the Sun by Jupiter can be observed? The radius of the orbit of Jupiter is 5.2 AU (take it as circular), and the radius of Jupiter is 71500 km.",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "Какъв е минималният орбитален период (в дни) на кръгова орбита около Слънцето, от която може да се наблюдава пръстеновидно слънчево затъмнение на Слънцето от Юпитер? Радиусът на орбитата на Юпитер е 5.2 AU (приемете я за кръгова), а радиусът на Юпитер е 71500 km.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 10,
+     "number": 14,
+     "problem": "In an exoplanetary system with two identical transiting planets (b and c, circular orbits) the orbital periods of the planets are in resonance, so that their ratio is b:c = 2:5. The radial velocity of the star during a double transit is 19.77 km/s. The maximum radial velocity of the star is 20.85 km/s. What is the radial velocity (in km/s) of the star at a moment when planet c moves exactly towards the Earth, and b in the opposite direction?",
+     "paper_label": "National round – grades 11–12, sample test 1",
+     "problem_orig": "В екзопланетна система с две еднакви транзитиращи планети (b и c, кръгови орбити) орбиталните периоди на планетите са в резонанс, така че отношението им е b:c = 2:5. Лъчевата скорост на звездата по време на двоен транзит е 19.77 km/s. Максималната лъчева скорост на звездата е 20.85 km/s. Каква е лъчевата скорост (в km/s) на звездата в момент, в който планетата c се движи точно към Земята, а b – в противоположната посока?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 1,
+     "problem": "Mimosa is a star of the constellation:\nA) Sagittarius\nB) Boötes\nC) Centaurus\nD) Crux\nE) Cygnus",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Мимоза е звезда от съзвездието:\nA) Стрелец\nB) Воловар\nC) Кентавър\nD) Южен кръст\nE) Лебед",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 2,
+     "problem": "Which type of variable stars are the most massive?\nA) UV Ceti\nB) Cepheids\nC) RR Lyr\nD) W UMa\nE) δ Scuti",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Кой тип променливи звезди са най-масивни?\nA) UV Ceti\nB) цефеиди\nC) RR Lyr\nD) W UMa\nE) δ Scuti",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 3,
+     "problem": "Which of the following appears for the first time latest after the Big Bang?\nA) galaxies\nB) red dwarfs\nC) type Ia supernovae\nD) white dwarfs\nE) the carbon nucleus",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Кое се появява за пръв път най-късно след Големия взрив?\nA) галактиките\nB) червените джуджета\nC) свръхновите от тип Ia\nD) белите джуджета\nE) въглеродното ядро",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 4,
+     "problem": "The stars of which spectral class have the strongest hydrogen lines in their spectrum (of those listed)?\nA) O\nB) B\nC) F\nD) G\nE) K",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Звездите от кой спектрален клас имат най-силни водородни линии в спектъра (от изброените)?\nA) O\nB) B\nC) F\nD) G\nE) K",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 5,
+     "problem": "Which of the listed satellites has the largest orbit in size around its planet?\nA) the Moon\nB) Deimos\nC) Callisto\nD) Titania\nE) Triton",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Кой от изброените спътници има най-голяма на размер орбита около планетата си?\nA) Луната\nB) Деймос\nC) Калисто\nD) Титания\nE) Тритон",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 6,
+     "problem": "The apparent visual magnitude of the star Phecda is:\nA) 0.78 mag\nB) 1.37 mag\nC) 2.44 mag\nD) 3.31 mag\nE) 4.96 mag",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Видимата визуална звездна величина на звездата Фекда е:\nA) 0.78 mag\nB) 1.37 mag\nC) 2.44 mag\nD) 3.31 mag\nE) 4.96 mag",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 7,
+     "problem": "Which of the listed objects did NOT exist 500 000 years ago?\nA) M4\nB) M27\nC) M45\nD) M51\nE) M110",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Кой от изброените обекти НЕ е съществувал преди 500 000 години?\nA) М4\nB) M27\nC) M45\nD) M51\nE) M110",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 8,
+     "problem": "Which of the listed stars has the greatest percentage content of molecules in its atmosphere?\nA) Vega\nB) Rigel\nC) the Sun\nD) Alioth\nE) Antares",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Коя от изброените звезди има най-голямо процентно съдържание на молекули в атмосферата?\nA) Вега\nB) Ригел\nC) Слънцето\nD) Алиот\nE) Антарес",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 9,
+     "problem": "Asteroid X and asteroid Y have an albedo (reflectivity) of 10% and 20% respectively. The two asteroids are at the same distance from the Sun. By how many per cent is the mean temperature of asteroid X higher than that of asteroid Y?",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Астероид X и астероид Y имат албедо (отражателна способност) съответно 10% и 20%. Двата астероида са на еднакво разстояние от Слънцето. С колко процента средната температура на астероид X е по-висока от тази на астероид Y?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 10,
+     "problem": "An artificial satellite moving in a circular orbit around a planet abruptly increases its speed by 30%. What is the eccentricity of its new orbit?",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Изкуствен спътник, движещ се по кръгова орбита около планета, рязко си повишава скоростта с 30%. Какъв е ексцентрицитетът на новата му орбита?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 11,
+     "problem": "The globular star cluster NGC 1904 has an apparent integrated bolometric magnitude of 7.69 mag. The cluster is at a distance of 12.9 kiloparsecs from the Earth. How many stars does the cluster contain, if we may assume that the arithmetic mean luminosity of a star of the cluster is 70% of the solar one?",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Кълбовидният звезден куп NGC 1904 има видима интегрална болометрична звездна величина 7.69 mag. Купът е на разстояние 12.9 килопарсека от Земята. Колко звезди съдържа купът, ако можем да приемем, че средноаритметичната светимост на звезда от купа е 70% от слънчевата?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 12,
+     "problem": "A body dropped from a height of 11 metres without initial velocity falls to the ground in 1.5 seconds. In how many seconds will a body dropped without initial velocity from a height 5 million times greater fall?",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Тяло, пуснато от височина 11 метра без начална скорост, пада на земята за 1.5 секунди. За колко секунди ще падне тяло, пуснато без начална скорост от 5 милиона пъти по-голяма височина?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 13,
+     "problem": "How many seconds is the orbital period of a binary system of black holes with masses of 20 and 30 solar masses, one Earth radius from each other?",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Колко секунди е орбиталният период на двойна система от черни дупки с маси 20 и 30 слънчеви маси, на един земен радиус една от друга?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 11,
+     "number": 14,
+     "problem": "How many times brighter is the Moon than Neptune, seen from Venus? Assume that the configuration of the objects at the observation is such that they are at their brightest.",
+     "paper_label": "National round – grades 11–12, sample test 2",
+     "problem_orig": "Колко пъти по-ярка е Луната спрямо Нептун, гледано от Венера? Приемете, че конфигурацията на обектите при наблюдението е такава, че те да са максимално ярки.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 1,
+     "problem": "Canopus is a star of the constellation:\nA) Crux (Cru)\nB) Canis Major (CMa)\nC) Vela (Vel)\nD) Puppis (Pup)\nE) Carina (Car)",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Канопус е звезда от съзвездието:\nA) Южен кръст (Cru)\nB) Голямо куче (CMa)\nC) Корабни платна (Vel)\nD) Кърма (Pup)\nE) Кил (Car)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 2,
+     "problem": "Which of the following types of variability is usually associated with an asymmetric light curve:\nA) W UMa\nB) gravitational microlenses\nC) Algol\nD) RR Lyr\nE) exoplanet transit",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Кой от следните типове променливост обикновено се асоциира с асиметрична крива на блясъка:\nA) W UMa\nB) гравитационни микролещи\nC) Алгол\nD) RR Lyr\nE) екзопланетен транзит",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 3,
+     "problem": "Type II supernovae do NOT flare up in:\nA) spiral galaxies\nB) elliptical galaxies\nC) irregular galaxies\nD) star clusters\nE) emission nebulae",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Свръхнови от тип II НЕ избухват в:\nA) спирални галактики\nB) елиптични галактики\nC) неправилни галактики\nD) звездни купове\nE) емисионни мъглявини",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 4,
+     "problem": "A star with a mass of 5 $M_\\odot$ can NOT be of spectral class:\nA) O\nB) B\nC) A\nD) F\nE) K",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Звезда с маса 5 $M_\\odot$ НЕ може да бъде от спектрален клас:\nA) O\nB) B\nC) A\nD) F\nE) K",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 5,
+     "problem": "The orbit of Sedna has a semi-major axis of:\nA) 3.2 AU\nB) 18.7 AU\nC) 47.1 AU\nD) 81.3 AU\nE) 506 AU",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Орбитата на Седна е с голяма полуос:\nA) 3.2 AU\nB) 18.7 AU\nC) 47.1 AU\nD) 81.3 AU\nE) 506 AU",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 6,
+     "problem": "The apparent visual magnitude of Altair is:\nA) 0.76 mag\nB) 1.35 mag\nC) 1.85 mag\nD) 2.12 mag\nE) 2.53 mag",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Видимата визуална звездна величина на Алтаир е:\nA) 0.76 mag\nB) 1.35 mag\nC) 1.85 mag\nD) 2.12 mag\nE) 2.53 mag",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 7,
+     "problem": "Which of the listed objects is a globular star cluster?\nA) M7\nB) M27\nC) M43\nD) M76\nE) M92",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Кой от изброените обекти е кълбовиден звезден куп?\nA) M7\nB) M27\nC) M43\nD) M76\nE) M92",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 8,
+     "problem": "Which of the listed satellites shows the strongest volcanic activity?\nA) Io\nB) Europa\nC) Titania\nD) Triton\nE) Charon",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Кой от изброените спътници проявява най-силна вулканична дейност?\nA) Йо\nB) Европа\nC) Титания\nD) Тритон\nE) Харон",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 9,
+     "problem": "Jupiter is observed 71 days before opposition. In how many seconds does the light from Jupiter reach the Earth? Take the orbit of Jupiter to be circular, with a radius of 5.2 AU.",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Юпитер се наблюдава 71 дни преди опозиция. За колко секунди светлината от Юпитер достига Земята? Орбитата на Юпитер приемете за кръгова, с радиус 5.2 AU.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 10,
+     "problem": "The gravitational acceleration at the surface of Pallas is 0.022g. The radius of Pallas is 256 km. What is the density of Pallas (in g/cm$^3$)?",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Гравитационното ускорение на повърхността на Палада е 0.022g. Радиусът на Палада е 256 km. Каква е плътността на Палада (в g/cm$^3$)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 11,
+     "problem": "How many parsecs is the diameter of a galaxy with an angular size of 0.73′ which is receding at 22400 km/s?",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Колко парсека е диаметърът на галактика с ъглов размер 0.73′, която се отдалечава с 22400 km/s?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 12,
+     "problem": "The angular dimensions of the spiral galaxy M65 are 7.8′×1.5′. What is the galactic latitude of our galaxy for an observer in the disc of M65? Give the absolute value, in degrees.",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Ъгловите размери на спиралната галактика M65 са 7.8′×1.5′. Каква е галактичната ширина на нашата галактика за наблюдател в диска на M65? Посочете абсолютна стойност, в градуси.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 13,
+     "problem": "A camera with a pixel size of 9 μm and a chip with 4000×4000 pixels is mounted on a telescope with a main mirror diameter of 1.3 m and a focal length of 5.2 m. How many arcminutes is the maximum angular distance between two stars that can be photographed simultaneously with this instrument?",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "На телескоп с диаметър на главното огледало 1.3 m и фокусно разстояние 5.2 m е монтирана камера с размер на пиксела 9 μm и чип с 4000×4000 пиксела. Колко дъгови минути е максималното ъглово разстояние между две звезди, които могат да се заснемат едновременно с този инструмент?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 12,
+     "number": 14,
+     "problem": "Two identical exoplanets (b and c) without atmospheres revolve around their star with orbital periods in resonance, so that their ratio is b:c = 2:5. If the mean temperature of the surface of b is 122 °C, how many degrees Celsius is the mean temperature of the surface of planet c?",
+     "paper_label": "National round – grades 9–10, sample test 1",
+     "problem_orig": "Две идентични екзопланети (b и c) без атмосфери обикалят около звездата си с орбитални периоди в резонанс, така че отношението им е b:c = 2:5. Ако средната температура на повърхността на b е 122 °C, колко градуса по Целзий е средната температура на повърхността на планетата c?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 1,
+     "problem": "Approximately how large is the diameter of Uranus?\nA) 3000 km\nB) 18000 km\nC) 33000 km\nD) 51000 km\nE) 97000 km",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Приблизително колко е диаметърът на Уран?\nA) 3000 km\nB) 18000 km\nC) 33000 km\nD) 51000 km\nE) 97000 km",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 2,
+     "problem": "Which constellation is NOT visible from Oslo?\nA) Canis Major\nB) Ursa Major\nC) Scutum\nD) Sagittarius\nE) Vela",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Кое съзвездие НЕ се вижда от Осло?\nA) Голямо куче\nB) Голяма мечка\nC) Щит\nD) Стрелец\nE) Корабни платна",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 3,
+     "problem": "At what distance in parsecs (pc) is the nearest star of spectral class B?\nA) 2.9 pc\nB) 24 pc\nC) 102 pc\nD) 356 pc\nE) 913 pc",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "На какво разстояние в парсеци (pc) е най-близката звезда от спектрален клас B?\nA) 2.9 pc\nB) 24 pc\nC) 102 pc\nD) 356 pc\nE) 913 pc",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 4,
+     "problem": "Which of the listed objects has the lowest mean density?\nA) a white dwarf\nB) a red dwarf\nC) a blue giant\nD) a red supergiant\nE) a neutron star",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Кой от изброените обекти има най-ниска средна плътност?\nA) бяло джудже\nB) червено джудже\nC) син гигант\nD) червен свръхгигант\nE) неутронна звезда",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 5,
+     "problem": "Which of the listed constellations borders on the constellation Eridanus?\nA) Orion\nB) Lynx\nC) Puppis\nD) Aquarius\nE) Libra",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Кое от изброените съзвездия граничи със съзвездието Еридан?\nA) Орион\nB) Рис\nC) Кърма\nD) Водолей\nE) Везни",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 6,
+     "problem": "What is the angular distance between the stars Cor Caroli and Arcturus?\nA) 3°\nB) 8°\nC) 26°\nD) 73°\nE) 155°",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Какво е ъгловото разстояние между звездите Кор Кароли и Арктур?\nA) 3°\nB) 8°\nC) 26°\nD) 73°\nE) 155°",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 7,
+     "problem": "Which of the listed galaxies is a satellite of the Andromeda Galaxy?\nA) the Small Magellanic Cloud\nB) the Large Magellanic Cloud\nC) M101\nD) M104\nE) M110",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Коя от изброените галактики е спътник на галактиката Андромеда?\nA) Малък Магеланов Облак\nB) Голям Магеланов Облак\nC) M101\nD) M104\nE) M110",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 8,
+     "problem": "Which process is NOT taking place in the Sun at present?\nA) thermonuclear fusion\nB) formation of a stellar wind\nC) convection\nD) radiative transfer\nE) degeneracy of the gas",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Кой процес НЕ протича при Слънцето в момента?\nA) термоядрен синтез\nB) образуване на звезден вятър\nC) конвекция\nD) лъчист пренос (радиативен трансфер)\nE) израждане (дегенерация) на газа",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 9,
+     "problem": "A planet at a distance of 30 parsecs is observed at 3 mas (milliarcseconds) from its star. How many solar radii is the minimum possible distance from the planet to the star at the moment of the observation?",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Планета на разстояние 30 парсека се наблюдава на 3 mas (милидъгови секунди) от звездата си. Колко слънчеви радиуса е минималното възможно разстояние от планетата до звездата в момента на наблюдението?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 10,
+     "problem": "An asteroid revolves around the Sun in an orbit with a semi-major axis of 3.8 AU. The orbit is in the plane of Jupiter's orbit (with a radius of 5.2 AU) but does not cross it. What is the minimum possible distance from the Earth to the asteroid in astronomical units?",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Астероид обикаля около Слънцето по орбита с голяма полуос 3.8 AU. Орбитата е в равнината на Юпитеровата орбита (с радиус 5.2 AU), но не я пресича. Какво е минималното възможно разстояние от Земята до астероида в астрономически единици?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 11,
+     "problem": "A typical star of spectral class F3V has a photospheric temperature of 6850 K and a radius 27% greater than the solar one. How many parsecs is the maximum distance to such a star that can be seen with the unaided eye?",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Типична звезда от спектрален клас F3V има фотосферна температура 6850 K и радиус с 27% по-голям от слънчевия. Колко парсека е максималното разстояние до такава звезда, която се вижда с невъоръжено око?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 12,
+     "problem": "The components of an optical double star have magnitudes 9.25 mag and 10.38 mag. What is the magnitude of the unresolved double star (i.e. of the whole system)?",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Компонентите на оптично-двойна звезда имат звездни величини 9.25 mag и 10.38 mag. Каква е звездната величина на неразделената двойна звезда (т.е. на цялата система)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 13,
+     "problem": "If we hypothetically observe Neptune in opposition at the vernal equinox point, at what declination would Neptune be at its next opposition? Take the orbit of Neptune to be circular, with a radius of 30.1 AU and with a negligible inclination to the ecliptic.",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Ако хипотетично наблюдаваме Нептун в опозиция в пролетната равноденствена точка, то на каква деклинация би бил Нептун при следващата си опозиция? Приемете орбитата на Нептун за кръгова, с радиус 30.1 AU и с пренебрежим наклон спрямо еклиптиката.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 13,
+     "number": 14,
+     "problem": "How many degrees is the maximum altitude of the star Capella observed from the pyramids at Giza (30° north latitude)?",
+     "paper_label": "National round – grades 9–10, sample test 2",
+     "problem_orig": "Колко градуса е максималната височина на звездата Капела, наблюдавано от пирамидите в Гиза (30° северна ширина)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 1,
+     "problem": "How large is the diameter of Venus? Choose the value closest to the correct answer:\nA) 6000 km\nB) 8000 km\nC) 10000 km\nD) 12000 km\nE) 14000 km",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Колко е диаметърът на Венера? Изберете най-близката до верния отговор стойност:\nA) 6000 km\nB) 8000 km\nC) 10000 km\nD) 12000 km\nE) 14000 km",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 2,
+     "problem": "From which of the following cities can the star Antares NOT be observed:\nA) Buenos Aires (Argentina)\nB) Rovaniemi (Finland)\nC) Liverpool (United Kingdom)\nD) Sydney (Australia)\nE) Santiago de Compostela (Spain)",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Звездата Антарес НЕ може да се наблюдава от кой от следните градове:\nA) Буенос Айрес (Аржентина)\nB) Рованиеми (Финландия)\nC) Ливърпул (Великобритания)\nD) Сидни (Австралия)\nE) Сантиаго де Компостела (Испания)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 3,
+     "problem": "A size of 50 pc is characteristic of:\nA) a planetary system\nB) a globular star cluster\nC) a galaxy\nD) a blue supergiant\nE) a red dwarf",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Размер от 50 pc е характерен за:\nA) планетна система\nB) кълбовиден звезден куп\nC) галактика\nD) син свръхгигант\nE) червено джудже",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 4,
+     "problem": "The Sun will never be:\nA) a red giant\nB) a planetary nebula\nC) a white dwarf\nD) a subgiant\nE) a neutron star",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Слънцето никога няма да бъде:\nA) червен гигант\nB) планетарна мъглявина\nC) бяло джудже\nD) субгигант\nE) неутронна звезда",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 5,
+     "problem": "The star Algieba is in the constellation:\nA) Cetus (Cet)\nB) Pisces (Psc)\nC) Ursa Major (UMa)\nD) Gemini (Gem)\nE) Leo (Leo)",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Звездата Алгиеба се намира в съзвездието:\nA) Кит (Cet)\nB) Риби (Psc)\nC) Голяма мечка (UMa)\nD) Близнаци (Gem)\nE) Лъв (Leo)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 6,
+     "problem": "Which of the listed constellations is the largest in area?\nA) Lyra (Lyr)\nB) Delphinus (Del)\nC) Monoceros (Mon)\nD) Virgo (Vir)\nE) Corona Borealis (CrB)",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Кое от изброените съзвездия е най-голямо по площ?\nA) Лира (Lyr)\nB) Делфин (Del)\nC) Еднорог (Mon)\nD) Дева (Vir)\nE) Северна корона (CrB)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 7,
+     "problem": "At a given moment Saturn is observed on the border between the constellations Cancer and Gemini and is at almost its minimum distance from the Earth. What is the date?\nA) 19 January\nB) 19 February\nC) 19 May\nD) 19 June\nE) 19 July",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "В даден момент Сатурн се наблюдава на границата между съзвездията Рак и Близнаци и е на почти минимално разстояние до Земята. Коя е датата?\nA) 19 януари\nB) 19 февруари\nC) 19 май\nD) 19 юни\nE) 19 юли",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 8,
+     "problem": "Which of the objects is NOT a star cluster?\nA) M3\nB) M13\nC) M35\nD) M77\nE) M92",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Кой от обектите НЕ е звезден куп?\nA) M3\nB) M13\nC) M35\nD) M77\nE) M92",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 9,
+     "problem": "In the spiral galaxy NGC 1365 the stars at a distance of 8.3 kpc from the centre move with a speed of about 300 km/s. In how many million years is such a star expected to make a revolution around the centre of the galaxy?",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "В спиралната галактика NGC 1365 звездите на разстояние от центъра 8.3 kpc се движат със скорост около 300 km/s. За колко милиона години се очаква такава звезда да направи обиколка около центъра на галактиката?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 10,
+     "problem": "On 21 March an aeroplane moves directly above the 45th parallel, due east, at 900 km/h. It takes off during the night and lands on the following night without changing its course. How many hours does the day last for the passengers of the aeroplane?",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "На 21 март самолет се движи директно над 45-тия паралел, право на изток, с 900 km/h. Тръгва през нощта и каца на следващата нощ без да си променя курса. Колко часа продължава денят за пътниците в самолета?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 11,
+     "problem": "It is supposed that there are about 180 globular star clusters in the Milky Way. How many globular clusters should there be in a galaxy with the same age and structure as ours which is 70% larger in diameter?",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Предполага се, че в Млечния път има около 180 кълбовидни звездни купа. Колко би трябвало да са кълбовидните купове в галактика със същата възраст и строеж като нашата, която е със 70% по-голяма на диаметър?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 12,
+     "problem": "What is the geographical latitude of the place of observation (in degrees) if the star Fomalhaut (α=22h 57m, δ=–29° 37′) is observed exactly at the south point, on the horizon?",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Каква е географската ширина на мястото на наблюдението (в градуси), ако звездата Фомалхаут (α=22h 57m, δ=–29° 37′) се наблюдава точно в точката юг, на хоризонта?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 13,
+     "problem": "If the semi-major axis of an orbit around the Sun is $a$ and the eccentricity is $e$, then the distance to the Sun at perihelion is $a(1-e)$, and at aphelion $a(1+e)$. The comet 7P/Pons–Winnecke is illuminated by the Sun 20 times more strongly at perihelion than at aphelion. What is the eccentricity of its orbit?",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Ако голямата полуос на орбита около Слънцето е $a$, а ексцентрицитетът – $e$, то разстоянието до Слънцето в перихелий е $a(1-e)$, а в афелий – $a(1+e)$. Кометата 7P/Pons-Winnecke е 20 пъти по-силно осветена от Слънцето, когато е в перихелий, отколкото, когато е в афелий. Какъв е ексцентрицитетът на орбитата ѝ?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 14,
+     "number": 14,
+     "problem": "The star Procyon is at a distance of 3.51 pc (= 11.46 light years). The spacecraft Voyager 1 leaves the Solar System with a speed of 17.5 km/s. In how many years would a craft with the characteristics of Voyager 1, but with a 1000 times greater kinetic energy, reach Procyon?",
+     "paper_label": "National round – grades 7–8, sample test 1",
+     "problem_orig": "Звездата Процион е на разстояние 3.51 pc (= 11.46 светлинни години). Апаратът Voyager 1 излиза от Слънчевата система със скорост 17.5 km/s. За колко години апарат с характеристиките на Voyager 1, но с 1000 пъти по-голяма кинетична енергия би достигнал Процион?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 1,
+     "problem": "How many planets (without the Earth) can be brighter than Polaris?\nA) 2\nB) 3\nC) 4\nD) 5\nE) 6",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Колко планети (без Земята) могат да бъдат по-ярки от Полярната звезда?\nA) 2\nB) 3\nC) 4\nD) 5\nE) 6",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 2,
+     "problem": "In which constellation can we NOT observe Mercury?\nA) Cancer\nB) Leo\nC) Virgo\nD) Sextans\nE) Ursa Minor",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "В кое съзвездие НЕ можем да наблюдаваме Меркурий?\nA) Рак\nB) Лъв\nC) Дева\nD) Секстант\nE) Малка мечка",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 3,
+     "problem": "At what minimum distance from the Earth in astronomical units (AU) are the asteroids of the group of the Jupiter trojans?\nA) 0.5 AU\nB) 1 AU\nC) 4.2 AU\nD) 10.3 AU\nE) 84 AU",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "На какво минимално разстояние от Земята в астрономически единици (AU) са астероидите от групата на Юпитеровите троянци?\nA) 0.5 AU\nB) 1 AU\nC) 4.2 AU\nD) 10.3 AU\nE) 84 AU",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 4,
+     "problem": "What is the apparent visual magnitude of the star Capella?\nA) 0.08 mag\nB) 1.43 mag\nC) 2.11 mag\nD) 3.78 mag\nE) 5.03 mag",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Каква е видимата визуална звездна величина на звездата Капела?\nA) 0.08 mag\nB) 1.43 mag\nC) 2.11 mag\nD) 3.78 mag\nE) 5.03 mag",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 5,
+     "problem": "Which of the listed planets has the greatest inclination of the equator relative to the plane of its orbit?\nA) Mercury\nB) Earth\nC) Mars\nD) Jupiter\nE) Uranus",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Коя от изброените планети има най-голям наклон на екватора спрямо равнината на орбитата си?\nA) Меркурий\nB) Земята\nC) Марс\nD) Юпитер\nE) Уран",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 6,
+     "problem": "In which city will the day be the longest on New Year's Day (compared with the others listed)?\nA) Varna (Bulgaria)\nB) Paris (France)\nC) Tripoli (Libya)\nD) Perth (Australia)\nE) Murmansk (Russia)",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "В кой град денят ще е най-дълъг на нова година (спрямо останалите изброени)?\nA) Варна (България)\nB) Париж (Франция)\nC) Триполи (Либия)\nD) Пърт (Австралия)\nE) Мурманск (Русия)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 7,
+     "problem": "On how many large (over 1000 km) bodies of the Solar System (without the Earth) does the surface temperature reach over 100°C?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 5",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "На колко на брой големи (над 1000 km) тела в Слънчевата система (без Земята) температурата на повърхността достига над 100°C?\nA) 1\nB) 2\nC) 3\nD) 4\nE) 5",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 8,
+     "problem": "Which is the brightest star in the constellation Cygnus?\nA) Deneb\nB) Sadr\nC) Altair\nD) Albireo\nE) Rasalgethi",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Коя е най-ярката звезда в съзвездието Лебед?\nA) Денеб\nB) Садр\nC) Алтаир\nD) Албирео\nE) Рас Алгети",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 9,
+     "problem": "The World Ocean makes up 71% of the whole area of the Earth. How many times more massive would the Earth be than a hypothetical planet with an area and a mean density equal to those of the World Ocean?",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Световният океан съставлява 71% от цялата земна площ. Колко пъти по-масивна би била Земята от хипотетична планета с площ и средна плътност колкото тези на Световния океан?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 10,
+     "problem": "How many kilometres is the distance from the northern to the southern polar circle along the Earth's surface?",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Колко километра е разстоянието от северната до южната полярна окръжност, по земната повърхност?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 11,
+     "problem": "To resolve an optical double star with a given telescope an eyepiece with a focal length of 20 mm is needed. If the same double star were farther from us, so that its light was 10 times weaker, with what maximum focal length of the eyepiece (in mm) would it be resolved with the same telescope?",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "За да се раздели оптично-двойна звезда с даден телескоп е необходим окуляр с фокусно разстояние 20 mm. Ако същата двойна звезда е по-далече от нас, така че светлината от нея да е 10 пъти по-слаба, то с какво максимално фокусно разстояние на окуляра (в mm) би се разделила тя със същия телескоп?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 12,
+     "problem": "In how many years would a spacecraft with a speed of 100 km/s reach Sirius?",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "За колко години космически кораб със скорост 100 km/s би стигнал до Сириус?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 13,
+     "problem": "An asteroid moves around the Sun in a circular orbit with a radius of 3 AU in the same direction as the Earth. How many degrees would the change of its ecliptic longitude be between two successive oppositions?",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Астероид се върти около Слънцето по кръгова орбита с радиус 3 AU в същата посока като Земята. Колко градуса би била промяната на еклиптичната му дължина между две последователни опозиции?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 15,
+     "number": 14,
+     "problem": "How many full revolutions around the Sun has Saturn made in the last 1000 years?",
+     "paper_label": "National round – grades 7–8, sample test 2",
+     "problem_orig": "Колко пълни обиколки около Слънцето е направил Сатурн за последните 1000 години?",
+     "orig_lang": "bg"
     }
    ]
   },
@@ -1571,6 +2579,342 @@
      "paper_label": "National round – grades 7–8",
      "problem_orig": "Нощ над Еренбург. Пред вас е снимка на нощното небе, направена на хълма Еренбург в югоизточната част на Германия. В приложението след задачите ще намерите същото изображение в негативен вид и с увеличен размер, което следва да използвате при решаването на задачата.\n• А) Снимката е направена с продължителна експонация. Поради видимото денонощно въртене на звездното небе изображенията на звездите са части от концентрични дъги – звездни трекове. Направете необходимите построения и измервания и определете колко време е продължила експонацията.\n• Б) Отбележете на снимката трековете на звездите Кохаб и Мицар.\n• В) Определете звездното време в момента на започването на експонацията. Екваториалните координати на звездата Дубхе са $\\alpha = 11^h 03^m 48^s$, $\\delta = 61^\\circ 44'$. Снимката е направена на 8 септември 2001 г. Приблизително колко часа е било по местното слънчево време? (Тясната страна на кадъра е успоредна на математическия хоризонт.)\n• Г) Параклисът на хълма има географски координати $\\varphi = 49^\\circ 43'$ N, $\\lambda = 0^h 44^m 37^s$ E. Определете положението на линията на математическия хоризонт и я начертайте върху даденото ви негативно изображение (тя може да не съвпада с видимия хоризонт и да се окаже по-високо или по-ниско от него, дори извън границата на снимката).\n\n[Снимката не е показана тук, защото е без посочен автор; тя е на страници 7 и 10 (увеличен негатив, на който е отбелязан трекът на Дубхе) на темата 2022-III-78.pdf в [архива на олимпиадата](https://my.pcloud.com/publink/show?code=kZVYO47ZNTqx8rCGDUhDAuiu0k6ScQnH6QMV).]",
      "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "A typical mass of a star of the Main Sequence and of spectral class M is:\nA) 5 solar masses\nB) 2 solar masses\nC) 1 solar mass\nD) 0.5 solar masses\nE) 0.05 solar masses",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Типична маса на звезда от Главната последователност и спектрален клас М е:\nA) 5 слънчеви маси\nB) 2 слънчеви маси\nC) 1 слънчева маса\nD) 0.5 слънчеви маси\nE) 0.05 слънчеви маси",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "Which of the following stars can be observed at the zenith from some place in Bulgaria?\nA) Almach (γ And)\nB) Castor (α Gem)\nC) Merak (β UMa)\nD) Tsih (γ Cas)\nE) Aldebaran (α Tau)",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Коя от следните звезди може да се наблюдава в зенит от някакъв пункт в България?\nA) Аламак (γ And)\nB) Кастор (α Gem)\nC) Мерак (β UMa)\nD) Цих (γ Cas)\nE) Алдебаран (α Tau)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "This year a lunar eclipse is due on 16 May 2022. On what date is a lunar eclipse expected next year?\nA) 17.04.2023\nB) 05.05.2023\nC) 27.05.2023\nD) 15.06.2023\nE) 16.07.2023",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Тази година предстои лунно затъмнение на 16 май 2022 г. На коя дата се очаква да има лунно затъмнение през следващата година?\nA) 17.04.2023 г.\nB) 05.05.2023 г.\nC) 27.05.2023 г.\nD) 15.06.2023 г.\nE) 16.07.2023 г.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "Which of the listed objects of the Solar System has a high reflectivity and contains large quantities of water?\nA) Mercury\nB) Ceres\nC) Enceladus\nD) Phobos\nE) Callisto",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кой от изброените обекти в Слънчевата система има висока отражателна способност и съдържа големи количества вода?\nA) Меркурий\nB) Церера\nC) Енцелад\nD) Фобос\nE) Калисто",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Which of the listed phenomena or objects is NOT used as a standard candle for determining distances?\nA) type Ia supernovae\nB) quasars\nC) variables of RR Lyrae type\nD) classical Cepheids\nE) the brightest individual stars in spiral galaxies",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кое от изброените явления или обекти НЕ се използва като стандартна свещ за определяне на разстояния?\nA) свръхнови от тип Ia\nB) квазари\nC) променливи от тип RR Lyrae\nD) класически цефеиди\nE) най-ярки отделни звезди в спирални галактики",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "Which of the following chemical elements is formed mainly in the phenomenon of a kilonova (an outburst in the merger of neutron stars)?\nA) Be\nB) O\nC) Fe\nD) Ge\nE) U",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кой от следните химични елементи се образува основно при явлението килонова (избухване при сливане на неутронни звезди)?\nA) Be\nB) O\nC) Fe\nD) Ge\nE) U",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "problem": "It is possible for the apparent path of a trans-Neptunian object to pass through all of:\nA) Perseus, Orion, Lynx\nB) Corvus, Leo Minor, Canis Major\nC) Cygnus, Scorpius, Boötes\nD) Aquila, Monoceros, Cetus\nE) Cancer, Aries, Lepus",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Видимият път на транснептунов обект е възможно да мине едновременно през:\nA) Персей, Орион, Рис\nB) Гарван, Малък лъв, Голямо куче\nC) Лебед, Скорпион, Воловар\nD) Орел, Еднорог, Кит\nE) Рак, Овен, Заек",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "problem": "In which row are all the listed objects galaxies?\nA) M15, M41, M87\nB) M31, M57, M97\nC) M33, M71, M92\nD) M42, M65, M103\nE) M51, M66, M95",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "На кой ред всички изброени обекти са галактики?\nA) M15, M41, M87\nB) M31, M57, M97\nC) M33, M71, M92\nD) M42, M65, M103\nE) M51, M66, M95",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "problem": "Two stars have proper motions of 3″/year and 5″/year respectively. How many arcseconds is the maximum possible change of the apparent angular distance between them over an interval of 30 months?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Две звезди имат собствени движения съответно 3″/година и 5″/година. Колко дъгови секунди е максималната възможна промяна на видимото ъгловото разстояние между тях за интервал от 30 месеца?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "problem": "How many kilometres per second is the maximum radial velocity of an asteroid revolving around the Sun in a circular orbit with a radius of 4 au in the plane of the ecliptic?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Колко километра в секунда е максималната лъчева скорост на астероид, обикалящ около Слънцето по кръгова орбита с радиус 4 au в равнината на еклиптиката?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "problem": "How many times brighter is the star Sirius (α CMa) than the star Procyon (α CMi) in the night sky?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Колко пъти по-ярка е звездата Сириус (α CMa) от звездата Процион (α CMi) на нощното небе?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "problem": "By how many per cent does the brightness of the Sun fall during a transit of Venus seen from the Earth? The photospheric temperature of the Sun is 5772 K.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "С колко процента спада блясъкът на Слънцето по време на пасаж на Венера, гледан от Земята? Фотосферната температура на Слънцето е 5772 K.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "problem": "For a comet falling from the Oort cloud, the radius vector Sun–comet sweeps out in one year an area equal to the area enclosed by the Earth's orbit. How many astronomical units (au) is the perihelion distance of the comet?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "За комета, падаща от облака на Оорт, радиус-векторът Слънце-комета описва за една година площ, равна на площта, заключена в земната орбита. Колко астрономически единици (au) е перихелийното разстояние на кометата?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "problem": "The star Ran (ε Eri) has a radius of 0.735 solar radii, a temperature of 5084 K and is at a distance of 3.21 pc. For a spacecraft travelling from the Earth to Ran the colours of the Sun and Ran look absolutely the same. In how many years will the craft reach Ran?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Звездата Ран (ε Eri) има радиус 0.735 слънчеви радиуса, температура 5084 K и е на разстояние 3.21 pc. За космически кораб, пътуващ от Земята към Ран, цветовете на Слънцето и Ран изглеждат абсолютно еднакви. За колко години корабът ще достигне Ран?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "In order to have a total solar eclipse of the longest duration, the Earth and the Moon must be respectively close to:\nA) aphelion and apogee\nB) perihelion and apogee\nC) aphelion and perigee\nD) perihelion and perigee\nE) it does not matter",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "За да имаме пълно слънчево затъмнение с най-голяма продължителност, е необходимо Земята и Луната да бъдат съответно близо до:\nA) афелий и апогей\nB) перихелий и апогей\nC) афелий и перигей\nD) перихелий и перигей\nE) няма значение",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "Which of the following objects is NOT a satellite of Uranus?\nA) Oberon\nB) Ariel\nC) Titania\nD) Triton\nE) Miranda",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кой от следните обекти НЕ е спътник на Уран?:\nA) Оберон\nB) Ариел\nC) Титания\nD) Тритон\nE) Миранда",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "Which of the following stars is circumpolar for the city of Stockholm (59° north latitude)?\nA) Antares\nB) Sirius\nC) Capella\nD) Sadalmelik\nE) Betelgeuse",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Коя от следните звезди е незалязваща за гр. Стокхолм (59° северна ширина)?\nA) Антарес\nB) Сириус\nC) Капела\nD) Садалмелик\nE) Бетелгейзе",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "The size of the Local Group of galaxies is closest to:\nA) 20 kiloparsecs\nB) 2 000 kiloparsecs\nC) 20 000 kiloparsecs\nD) 200 000 kiloparsecs\nE) 2 000 000 kiloparsecs",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Размерът на Местната група галактики е най-близо до:\nA) 20 килопарсека\nB) 2 000 килопарсека\nC) 20 000 килопарсека\nD) 200 000 килопарсека\nE) 2 000 000 килопарсека",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "For which of the listed stars does one square metre of the surface radiate most weakly?\nA) Deneb\nB) Rigel\nC) the Sun\nD) Betelgeuse\nE) Sirius",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "За коя от изброените звезди един квадратен метър от повърхността излъчва най-слабо?\nA) Денеб\nB) Ригел\nC) Слънцето\nD) Бетелгейзе\nE) Сириус",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "problem": "In which row are all the listed objects open star clusters?\nA) M1, M15, M26\nB) M7, M13, M42\nC) M11, M31, M51\nD) M27, M41, M97\nE) M35, M45, M52",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "На кой ред всички изброени обекти са разсеяни звездни купове?\nA) M1, M15, M26\nB) M7, M13, M42\nC) M11, M31, M51\nD) M27, M41, M97\nE) M35, M45, M52",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 7,
+     "problem": "Which of the listed constellations borders on Gemini (Gem)?\nA) Canis Minor (CMi)\nB) Aries (Ari)\nC) Draco (Dra)\nD) Cetus (Cet)\nE) Eridanus (Eri)",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кое от изброените съзвездия граничи с Близнаци (Gem)?\nA) Малко куче (CMi)\nB) Овен (Ari)\nC) Дракон (Dra)\nD) Кит (Cet)\nE) Еридан (Eri)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "problem": "Which of the following statements is NOT true?\nA) The Sun is a star of spectral class G2.\nB) Neutron stars form in a supernova explosion.\nC) The Sun sometimes looks larger as seen from Pluto than from Neptune.\nD) The star nearest to the Sun cannot be seen with the naked eye from the Earth.\nE) Because of the expansion of the Universe, all galaxies are receding from us.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кое от следните твърдения НЕ е вярно?\nA) Слънцето е звезда от спектрален клас G2.\nB) Неутронните звезди се образуват при взрив на свръхнова.\nC) Слънцето понякога изглежда по-голямо, гледано от Плутон, отколкото от Нептун.\nD) Най-близката звезда до Слънцето не се вижда с просто око от Земята.\nE) Заради разширението на Вселената, всички галактики се отдалечават от нас.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 9,
+     "problem": "How many degrees does Neptune cover along its orbit in the time in which Venus makes a revolution around the Sun?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Колко градуса изминава Нептун по орбитата си за времето, за което Венера прави обиколка около Слънцето?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 10,
+     "problem": "The magnitude of the star Megrez (δ UMa) is 3.31. How many times closer must Megrez be in order to look as bright as Sirius (-1.46)?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Звездната величина на звездата Мегрец (δ UMa) e 3.31. Колко пъти по-близо трябва да бъде Мегрец, за да изглежда ярка, колкото Сириус (-1.46)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 11,
+     "problem": "How many kilometres is the diameter of Ganymede?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Колко километра е диаметърът на Ганимед?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 12,
+     "problem": "Two planets move in circular orbits around a star with a mass of 2 solar masses. One has the same orbital speed as the Earth around the Sun, and the other has an orbital period of 1 year. How many million kilometres is the minimum possible distance between the two planets?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Около звезда с маса 2 слънчеви маси по кръгови орбити се движат две планети. Едната има орбитална скорост, колкото Земята около Слънцето, а другата има орбитален период 1 година. Колко милиона километра е минималното възможно разстояние между двете планети?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 13,
+     "problem": "The Andromeda Galaxy is at a distance of 780 000 pc from us. How many thousandths of an arcsecond is the apparent angular size of the event horizon of the black hole at its centre? The mass of this black hole is 150 million times greater than the mass of the Sun.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Галактиката Андромеда се намира на разстояние 780 000 pc от нас. Колко хилядни части от дъговата секунда е видимият ъглов размер на хоризонта на събитията на черната дупка в нейния център? Масата на тази черна дупка е 150 милиона пъти по-голяма от масата на Слънцето.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 14,
+     "problem": "How many magnitudes is the difference between the brightest and the faintest opposition of Mars? The eccentricity of the orbit of Mars is 0.093.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Колко звездни величини е разликата между най-ярката и най-слабата опозиция на Марс? Ексцентрицитетът на орбитата на Марс е 0.093.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "Seen from Bulgaria, the constellation Hercules is best visible in:\nA) spring\nB) summer\nC) autumn\nD) winter\nE) it is circumpolar",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Гледано от България, съзвездието Херкулес се вижда най-добре през:\nA) пролетта\nB) лятото\nC) есента\nD) зимата\nE) то е незалязващо",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "If the Moon is observed from Bulgaria exactly in the south at 18 h, to which of its phases is it closest?\nA) 1 day before new moon\nB) first quarter\nC) full moon\nD) last quarter\nE) 1 day after new moon",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Ако Луната се наблюдава от България точно на юг в 18 ч., то най-близо до коя своя фаза се намира тя?\nA) 1 ден преди новолуние\nB) първа четвърт\nC) пълнолуние\nD) последна четвърт\nE) 1 ден след новолуние",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 3,
+     "problem": "If Saturn is observed in the constellation Gemini on 1 January, with which planet can it NOT be in conjunction?\nA) Neptune\nB) Mars\nC) Mercury\nD) Jupiter\nE) Uranus",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Ако Сатурн се наблюдава в съзвездието Близнаци на 1 януари, то с коя планета той НЕ може да бъде в съединение?\nA) Нептун\nB) Марс\nC) Меркурий\nD) Юпитер\nE) Уран",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 4,
+     "problem": "Which of the listed space objects is in the Main asteroid belt?\nA) Eris\nB) Vesta\nC) Pluto\nD) Makemake\nE) Enceladus",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените космически обекти се намира в Главния астероиден пояс?\nA) Ерида\nB) Веста\nC) Плутон\nD) Макемаке\nE) Енцелад",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 5,
+     "problem": "Which of these stars has the greatest northern declination?\nA) Sirius\nB) Canopus\nC) Vega\nD) Capella\nE) Mizar",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Коя от тези звезди има най-голяма северна деклинация?\nA) Сириус\nB) Канопус\nC) Вега\nD) Капела\nE) Мицар",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 6,
+     "problem": "Which of the listed objects formed most recently?\nA) The supernova remnant M1\nB) The Andromeda Galaxy (M31)\nC) The Pleiades (M45)\nD) The globular star cluster M15\nE) The Large Magellanic Cloud",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените обекти се е образувал най-скоро?\nA) Остатъкът от свръхнова M1\nB) Галактиката Андромеда (M31)\nC) Плеядите (M45)\nD) Кълбовидният звезден куп M15\nE) Големият Магеланов облак",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 7,
+     "problem": "At the end of its life the Sun will turn into:\nA) a black hole\nB) a neutron star\nC) a white dwarf\nD) a red dwarf\nE) a type II supernova",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "В края на живота си, Слънцето ще се превърне в:\nA) черна дупка\nB) неутронна звезда\nC) бяло джудже\nD) червено джудже\nE) свръхнова от тип II",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 8,
+     "problem": "The constellation Draco does NOT border on:\nA) Ursa Major\nB) Ursa Minor\nC) Cygnus\nD) Orion\nE) Boötes",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Съзвездието Дракон НЕ граничи с:\nA) Голяма мечка\nB) Малка мечка\nC) Лебед\nD) Орион\nE) Воловар",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 9,
+     "problem": "What is the speed of rotation about the axis of a point on the lunar equator in km/h? The equatorial radius of the Moon is 1738 km.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Каква е скоростта на въртене около оста на точка от лунния екватор в km/h? Екваториалният радиус на Луната е 1738 km.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 10,
+     "problem": "What is the apparent visual magnitude of the star Procyon (Canis Minor)?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко е видимата визуална звездна величина на звездата Процион (Малко куче)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 11,
+     "problem": "At what smallest altitude (in degrees) is the Sun observed at noon in the city of Bobo-Dioulasso, Burkina Faso (geographical latitude 11.2° north)?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "На каква най-малка височина (в градуси) се наблюдава Слънцето по пладне в град Бобо Диуласо, Буркина Фасо (географска ширина 11.2° север)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 12,
+     "problem": "How many kilometres is the diameter of Pluto?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко километра е диаметърът на Плутон?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 13,
+     "problem": "The galaxy NGC 6946 has an angular size of 0.2 degrees in the sky and is at a distance of 25.2 million light years from the Earth. If you are an inhabitant of a planet at one end of the galaxy and observe a star at the other end, how many years back in the past do you see the star?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Галактиката NGC 6946 е 0.2 градуса на ъглов размер по небето и се намира на разстояние 25.2 милиона светлинни години от Земята. Ако сте жител на планета в единия край на галактиката и наблюдавате звезда в другия край, колко години назад в миналото виждате звездата?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 14,
+     "problem": "When Jupiter is in opposition, an asteroid forms an equilateral triangle with Jupiter and the Earth. The asteroid revolves in a circular orbit around the Sun in the plane of the Earth's orbit. In how many years does the asteroid make a revolution around the Sun? The radius of Jupiter's orbit is 5.2 AU.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Когато Юпитер е в опозиция, астероид образува равностранен триъгълник с Юпитер и Земята. Астероидът обикаля по кръгова орбита около Слънцето в равнината на земната орбита. За колко години астероидът прави обиколка около Слънцето? Радиусът на орбитата на Юпитер е 5.2 AU.",
+     "orig_lang": "bg"
     }
    ]
   },
@@ -1672,6 +3016,342 @@
      "paper_label": "National round – grades 7–8",
      "problem_orig": "Парад на планетите.\nПрез месец април 2022г. имахме възможността да наблюдаваме красиво подреждане на планетите Сатурн, Марс, Венера и Юпитер.\nРазполагате със снимка, заснета малко преди изгрева на Слънцето на 21-ви април, на която това явление е показано.\nА) От кое полукълбо на Земята и кой континент е заснето изображението?  Обосновете своя отговор.\nБ) Ако знаете, че датите на последните до този момент опозиции на Юпитер и Сатурн са съответно: 20 август 2021г. и 2 август 2021г., то начертайте в мащаб орбитите на Марс, Земята и Венера и нанесете максимално точно взаимните положенията на Земята, Марс и Венера по техните орбити, за датата, на която е получено изображението. Подробно опишете всяка стъпка от Вашето решение.\nВ) Кои са следващите във времето основни конфигурации на Марс и на Венера, за наблюдател на Земята?\nПриемете, че всички орбити са кръгови и лежат в една равнина.\nСправочни данни:\nРадиус на орбитата на Венера – 0.72 au\nРадиус на орбитата на Марс – 1.52 au\nРадиус на орбитата на Юпитер – 5.2 au\nРадиус на орбитата на Сатурн – 9.6 au\nОрбитален период на Земята – $365^d$\n\n[Снимката липсва във файла на темата 2023-III-78.pdf в [архива на олимпиадата](https://my.pcloud.com/publink/show?code=kZVYO47ZNTqx8rCGDUhDAuiu0k6ScQnH6QMV).]",
      "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "The stars of which spectral class show the strongest H$_2$O absorptions in their spectrum?\nA) O\nB) A\nC) G\nD) K\nE) M",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Звездите от кой спектрален клас показват в спектъра си най-силни абсорбции на H$_2$O?\nA) O\nB) A\nC) G\nD) K\nE) M",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "In which row are all the listed objects in the constellation Sagittarius?\nA) M8, M9, M20, M26, M35\nB) M15, M16, M17, M18, M41\nC) M8, M11, M19, M20, M27\nD) M8, M16, M17, M37, M65\nE) M8, M17, M20, M28, M70",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "На кой ред всички изброени обекти се намират в съзвездието Стрелец?\nA) M8, M9, M20, M26, M35\nB) M15, M16, M17, M18, M41\nC) M8, M11, M19, M20, M27\nD) M8, M16, M17, M37, M65\nE) M8, M17, M20, M28, M70",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "A variable star of W UMa type may have amplitude A and period P:\nA) A = 0.3 mag, P = 1 h\nB) A = 0.2 mag, P = 9 h\nC) A = 0.6 mag, P = 5 d\nD) A = 1.5 mag, P = 5 h\nE) A = 2.8 mag, P = 10 d",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Променлива звезда от тип W UMa може да има амплитуда A и период P:\nA) A = 0.3 mag, P = 1 h\nB) A = 0.2 mag, P = 9 h\nC) A = 0.6 mag, P = 5 d\nD) A = 1.5 mag, P = 5 h\nE) A = 2.8 mag, P = 10 d",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "In which pair are the constellations situated in approximately opposite parts of the sky and contain the two of the large clusters of galaxies that are nearest to us?\nA) Fornax and Virgo\nB) Camelopardalis and Lepus\nC) Orion and Ophiuchus\nD) Aquarius and Lynx\nE) Sagittarius and Gemini",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "В коя двойка съзвездията са разположени в приблизително срещуположни части по небето и съдържат двата най-близки до нас измежду големите купове от галактики?\nA) Пещ и Дева\nB) Жираф и Заек\nC) Орион и Змиеносец\nD) Водолей и Рис\nE) Стрелец и Близнаци",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Which of the listed bodies of the Solar System is NOT a satellite of a planet?\nA) Miranda\nB) Varuna\nC) Amalthea\nD) Hyperion\nE) Nereid",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кое от изброените тела в Слънчевата система НЕ е спътник на планета?\nA) Миранда\nB) Варуна\nC) Амалтея\nD) Хиперион\nE) Нереида",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "Which of the following stars does not rise for Bulgaria?\nA) Benetnasch\nB) Zubeneschamali\nC) Mimosa\nD) Deneb Kaitos\nE) Bellatrix",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Коя от следните звезди не изгрява за България?\nA) Бенетнаш\nB) Зубен-ел-Шемали\nC) Мимоза\nD) Денеб Кайтос\nE) Белатрикс",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "problem": "At which of the listed geographical latitudes can the visible disc of the Sun pass through the zenith (cover it with some part of itself) on the greatest number of days in one calendar year?\nA) –23.5°\nB) –23.2°\nC) 0°\nD) 23.2°\nE) 23.5°",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "На коя от изброените географски ширини видимият диск на Слънцето може да мине през зенита (да го покрие с някоя своя част) в най-много дни за една календарна година?\nA) –23.5°\nB) –23.2°\nC) 0°\nD) 23.2°\nE) 23.5°",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "problem": "Which of the listed statements about exoplanets is NOT true:\nA) More than 4000 exoplanets are known.\nB) There are at least 6 known systems with 6 or more exoplanets each.\nC) The first confirmed exoplanet revolves around a neutron star.\nD) An exoplanet with the mass of Jupiter cannot form at a distance of 4 solar radii from a G star.\nE) There are no known exoplanets hotter than stars.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кое от изброените твърдения за екзопланети НЕ е вярно:\nA) Известни са повече от 4000 екзопланети.\nB) Има поне 6 известни системи с по 6 или повече екзопланети.\nC) Първата потвърдена екзопланета обикаля около неутронна звезда.\nD) Екзопланета с масата на Юпитер не може да се образува на разстояние 4 слънчеви радиуса от G-звезда.\nE) Няма известни екзопланети, по-горещи от звезди.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "problem": "If there are 17 spots on the Sun, separated into 5 different groups, what is the Wolf number for the day? The coefficient of proportionality is to be taken as 1.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Ако на Слънцето има 17 петна обособени в 5 различни групи, то колко е числото на Волф за деня? Коефициентът на пропорционалност да се приеме за 1.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "problem": "The fastest-rotating white dwarf has a rotation period of 24.9 seconds. What is its minimum possible mean density in g/cm$^3$?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Най-бързовъртящото се бяло джудже има ротационен период 24.9 секунди. Каква е минималната му възможна средна плътност в g/cm$^3$?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "problem": "The distance from the Sun to the centre of our galaxy is 8200 pc. What percentage of the mass enclosed within this radius of the centre of the galaxy is made up by the supermassive black hole in it?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Разстоянието от Слънцето до центъра на нашата галактика е 8200 pc. Колко процента от масата, заключена в този радиус от центъра на галактиката, съставлява свръхмасивната черна дупка в него?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "problem": "A galaxy has a redshift of 0.041 in its spectrum and a radius of 32 000 light years. How many arcminutes is its angular size in the sky?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Галактика има червено отместване в спектъра си 0.041 и радиус 32 000 светлинни години. Колко дъгови минути е ъгловият ѝ размер на небето?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "problem": "The Metonic cycle of exactly 19 years is the interval of time over which the lunar phases occur on approximately the same dates of the year. If we predict the phases of the Moon by means of the Metonic cycle, starting from the phases known to us in 2023, for which year in the future shall we for the first time obtain full moons on the dates on which in reality there will be new moons? The synodic period of the Moon is 29.530589 d.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Метоновият цикъл от точно 19 години представлява интервала от време, през който лунните фази се случват приблизително в едни и същи дати от годината. Ако предсказваме фазите на Луната посредством Метоновия цикъл, започвайки от известните ни фази през 2023 г., то за коя година в бъдещето за пръв път ще получим пълнолунията на датите, на които в действителност ще има новолуния? Синодичният период на Луната е 29.530589 d.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "problem": "From what distance (in astronomical units) must we observe Neptune in full phase for it to look brighter than two of the stars of the Square of Pegasus and fainter than the other two?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "От какво разстояние (в астрономически единици) трябва да наблюдаваме Нептун в пълна фаза, за да ни изглежда по-ярък от две от звездите от квадрата на Пегас и по-слаб по блясък от другите две?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "The object M33 in the constellation Triangulum is:\nA) a spiral galaxy\nB) a planetary nebula\nC) an elliptical galaxy\nD) a globular star cluster\nE) an irregular galaxy",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Обектът M33 в съзвездието Триъгълник е:\nA) спирална галактика\nB) планетарна мъглявина\nC) елиптична галактика\nD) кълбовиден звезден куп\nE) неправилна галактика",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "Which of the following objects can NOT be a final stage of the evolution of a star?\nA) a white dwarf\nB) a black hole\nC) an HII region\nD) a planetary nebula\nE) a neutron star",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кой от следните обекти НЕ може да е краен стадий от еволюцията на звезда?\nA) бяло джудже\nB) черна дупка\nC) HII регион\nD) планетарна мъглявина\nE) неутронна звезда",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "Which of the following is not part of the Sun?\nA) the chromosphere\nB) the corona\nC) the heliopause\nD) the photosphere\nE) the convective zone",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кое от изброените не е част от Слънцето?\nA) хромосфера\nB) корона\nC) хелиопауза\nD) фотосфера\nE) конвективна зона",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "For an observer on which of the listed planets does the Earth come most often into the configuration \"inferior conjunction\" with the Sun?\nA) Mars\nB) Neptune\nC) Saturn\nD) Uranus\nE) Jupiter",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "За наблюдател на коя от изброените планети Земята попада най-често в конфигурация „долно съединение” със Слънцето?\nA) Марс\nB) Нептун\nC) Сатурн\nD) Уран\nE) Юпитер",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "Which is the second largest of all the satellites of planets in the Solar System?\nA) Ganymede\nB) Titan\nC) the Moon\nD) Europa\nE) Io",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кой е вторият по големина от всички спътници на планети в Слънчевата система?\nA) Ганимед\nB) Титан\nC) Луната\nD) Европа\nE) Йо",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "problem": "Which of the listed stars is not visible from Bulgaria?\nA) Acrux\nB) Antares\nC) Vega\nD) Sadalmelik\nE) Denebola",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Коя от изброените звезди не се вижда от България?\nA) Акрукс\nB) Антарес\nC) Вега\nD) Садалмелик\nE) Денебола",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 7,
+     "problem": "In which of the listed pairs do the constellations have no common border?\nA) Draco – Ursa Minor\nB) Cassiopeia – Andromeda\nC) Orion – Taurus\nD) Gemini – Boötes\nE) Cygnus – Lyra",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "В коя от изброените двойки съзвездията нямат обща граница?\nA) Дракон – Малка мечка\nB) Касиопея – Андромеда\nC) Орион – Бик\nD) Близнаци – Воловар\nE) Лебед – Лира",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "problem": "From spectra alone of an eclipsing binary star one can NOT determine:\nA) the surface temperature of the two components\nB) the masses of the components\nC) the chemical composition of the atmospheres of the components\nD) the speed of the system in space\nE) the absorption of the radiation of the components by interstellar dust",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Само по спектри на затъмнително-двойна звезда НЕ може да се определи:\nA) температурата на повърхността на двете компоненти\nB) масите на компонентите\nC) химичен състав на атмосферите на компонентите\nD) скоростта на системата в пространството\nE) поглъщането на лъчението на компонентите от междузвездния прах",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 9,
+     "problem": "If a star with the mass of the Sun is dying at this moment, how many million years was the age of the Universe when this star was born?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Ако звезда с масата на Слънцето умира в момента, то колко милиона години е била възрастта на Вселената, когато тази звезда се е родила?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 10,
+     "problem": "For a given place of observation the Sun has one and the same altitude above the horizon at noon on the days of the winter and the summer solstice. How many kilometres along the Earth's surface is the place with this property that is farthest from Plovdiv?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "За дадено място на наблюдение Слънцето има една и съща височина над хоризонта, по пладне, в дните на зимно и лятно слънцестоене. На колко километра по земната повърхност е най-далечното от Пловдив място с това свойство?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 11,
+     "problem": "If the Moon were 1.5 times farther from the Earth, how many days would the period between two successive full moons be?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Ако Луната беше 1.5 пъти по-далече от Земята, то колко дни щеше да бъде периодът между две последователни пълнолуния?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 12,
+     "problem": "The star HD 209458 is of spectral class G0V and has a mass of 1.15 solar masses and a radius of 1.20 solar radii. By the transit method a planet with an orbital period of 3.52 days is observed around the star. The brightness of the star falls by 1.5% when the planet passes in front of its disc. What is the radius of the planet in Jupiter radii? The radius of Jupiter is approximately 1/10 of the solar radius.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Звездата HD 209458 е от спектрален клас G0V, има маса 1.15 слънчеви маси и радиус 1.20 слънчеви радиуса. Чрез пасажния метод се наблюдава планета около звездата с орбитален период 3.52 дни. Блясъкът на звездата спада с 1.5%, когато планетата премине пред диска ѝ. Колко е радиусът на планетата в Юпитерови радиуси? Радиусът на Юпитер е приблизително 1/10 от слънчевия.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 13,
+     "problem": "Phobos revolves around Mars in a circular orbit at a height of 1.76 Martian radii above the surface of Mars. The mass of Phobos is $1.06 \\times 10^{16}$ kg, and the escape velocity (second cosmic velocity) from the surface of Mars is 5.03 km/s. How many joules of kinetic energy must be added to Phobos so that it escapes from the gravitational field of Mars?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Фобос обикаля около Марс по кръгова орбита на височина 1.76 марсиански радиуса над повърхността на Марс. Масата на Фобос е $1.06 \\times 10^{16}$ kg, а скоростта за избягване (втора космическа) от повърхността на Марс е 5.03 km/s. Колко джаула кинетична енергия трябва да се добавят на Фобос, така че той да избяга от гравитационното поле на Марс?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 14,
+     "problem": "With what delay (in seconds) will the operators of the Mars rovers in Houston see the execution of the commands they have given, if Mars is at a Great opposition (in opposition near perihelion)? The semi-major axis of the orbit of Mars is 1.52 au, and the eccentricity is 0.093.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "С какво закъснение (в секунди) операторите на марсоходите в Хюстън ще видят изпълнението на зададените от тях команди, ако Марс се намира във Велико противостояние (в опозиция близо до перихелий)? Голямата полуос на орбитата на Марс е 1.52 au, а ексцентрицитетът е 0.093.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "In which row are given only stars brighter than magnitude 1?\nA) Sirius, Deneb, Polaris\nB) Vega, Scheat, Sadalmelik\nC) Proxima, Betelgeuse, Regulus\nD) Arcturus, Capella, Rigel\nE) Procyon, Pollux, Mira",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "На кой ред са дадени само звезди, по-ярки от 1-ва звездна величина?\nA) Сириус, Денеб, Полярната звезда\nB) Вега, Шеат, Садалмелик\nC) Проксима, Бетелгейзе, Регул\nD) Арктур, Капела, Ригел\nE) Процион, Полукс, Мира",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "In which row are given only constellations that are well observed at midnight in winter from Bulgaria?\nA) Gemini, Monoceros, Canis Major, Canis Minor\nB) Virgo, Cassiopeia, Orion, Sagitta\nC) Orion, Ursa Major, Scutum, Pisces\nD) Orion, Pegasus, Canis Major, Cygnus\nE) Gemini, Leo, Virgo, Capricornus",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "На кой ред са дадени само съзвездия, които се наблюдават добре в полунощ през зимата, от България?\nA) Близнаци, Еднорог, Голямо куче, Малко куче\nB) Дева, Касиопея, Орион, Стрела\nC) Орион, Голяма мечка, Щит, Риби\nD) Орион, Пегас, Голямо куче, Лебед\nE) Близнаци, Лъв, Дева, Козирог",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 3,
+     "problem": "The phenomenon of \"annual parallax\", by which we calculate the distances to nearby stars, is due to:\nA) the precession of the Earth's axis\nB) the rotation of the Earth about its axis\nC) the gravitational influence of Jupiter on the Earth\nD) the orbital motion of the Earth around the Sun\nE) the tidal forces that the Moon exerts on the Earth",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Явлението „годишен паралакс”, чрез което пресмятаме разстоянията до близки звезди, се дължи на:\nA) прецесията на земната ос\nB) въртенето на Земята около оста ѝ\nC) гравитационното въздействие на Юпитер върху Земята\nD) орбиталното движение на Земята около Слънцето\nE) приливните сили, които Луната оказва на Земята",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 4,
+     "problem": "Which of the listed star clusters is not visible from Bulgaria?\nA) The Great Globular Cluster in Hercules (M13)\nB) Ptolemy's Cluster (M7)\nC) Omega Centauri (NGC 5139)\nD) The Wild Duck Cluster (M11)\nE) Praesepe (the Beehive) (M44)",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените звездни купове не се вижда от България?\nA) Големият кълбовиден куп в Херкулес (M13)\nB) Купът на Птолемей (M7)\nC) Омега от Кентавър (NGC 5139)\nD) Дива патица (M11)\nE) Яслите (Пчелен кошер) (M44)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 5,
+     "problem": "How many natural satellites does Mars have?\nA) 0\nB) 1\nC) 2\nD) 3\nE) 4",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко естествени спътника има Марс?\nA) 0\nB) 1\nC) 2\nD) 3\nE) 4",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 6,
+     "problem": "Which of the listed objects comes closest to the Earth?\nA) Ceres\nB) Mercury\nC) Venus\nD) Saturn\nE) Mars",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените обекти се доближава най-много до Земята?\nA) Церера\nB) Меркурий\nC) Венера\nD) Сатурн\nE) Марс",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 7,
+     "problem": "On 15 May the Moon is at first quarter. In which constellation is it observed?\nA) Taurus\nB) Leo\nC) Aquarius\nD) Capricornus\nE) Sagittarius",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "На 15 май Луната е във фаза първа четвърт. В кое съзвездие се наблюдава?\nA) Бик\nB) Лъв\nC) Водолей\nD) Козирог\nE) Стрелец",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 8,
+     "problem": "Which of the listed objects has the greatest size?\nA) The Pleiades (M45)\nB) The globular star cluster M22\nC) The Large Magellanic Cloud\nD) The North America Nebula (NGC 7000)\nE) The Andromeda Galaxy (M31)",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените обекти има най-голям размер?\nA) Плеядите (M45)\nB) Кълбовидният звезден куп M22\nC) Големият Магеланов облак\nD) Мъглявината Северна Америка (NGC 7000)\nE) Галактиката Андромеда (M31)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 9,
+     "problem": "A twin planet of the Earth revolves around a rogue planet that is a twin of Jupiter at a distance of 4.2 au (equal to the minimum distance to Jupiter). How many years will the orbital period of the system (the time for one revolution) be? The mass of Jupiter is 1/1047 of the mass of the Sun.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Планета-двойник на Земята обикаля около блуждаеща планета-двойник на Юпитер на разстояние 4.2 au (колкото е минималното разстояние до Юпитер). Колко години ще бъде орбиталният период на системата (времето за една обиколка)? Масата на Юпитер е 1/1047 от масата на Слънцето.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 10,
+     "problem": "How many kilometres is the size (the equatorial diameter) of Uranus?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко километра е размерът (екваториалният диаметър) на Уран?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 11,
+     "problem": "Montreal and Turin are at approximately 45° geographical latitude. The stars reach their maximum altitude for Montreal 5h 25min after they have reached their maximum altitude for Turin. How many kilometres is the distance between the two cities if we move only along the 45th parallel? The mean radius of the Earth is 6370 km.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Монреал и Торино са приблизително на 45° географска ширина. Звездите достигат максимална височина за Монреал 5h 25min след като са достигнали максимална височина за Торино. Колко километра е разстоянието между двата града, ако се движим само по 45-тия паралел? Средният радиус на Земята е 6370 km.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 12,
+     "problem": "If the Moon were twice as far from the Earth, by how many per cent would the brightness of the Sun decrease during a central solar eclipse?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Ако Луната беше двойно по-далече от Земята, то с колко процента щеше да намалява блясъкът на Слънцето при централно слънчево затъмнение?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 13,
+     "problem": "A satellite of the Earth moves in a circular orbit exactly above the equator with a period of 90 minutes, in the direction of the axial rotation of the Earth. At every pass over a point where the local solar time is 0h, the satellite emits a radio greeting. How many radio greetings will the satellite emit in 100 days (1 day = 24 hours)?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Спътник на Земята се движи по кръгова орбита, точно над екватора, с период 90 минути, в посоката на околоосното въртене на Земята. При всяко прелитане над точка, за която местното слънчево време е 0h, спътникът излъчва радиопоздрав. Колко радиопоздрава ще излъчва спътникът за 100 дни (1 ден = 24 часа)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 14,
+     "problem": "The spiral galaxy NGC 1365 has a diameter of 205 000 light years and is at a distance of 56.2 million light years. If you assume that the Milky Way has a size of 100 000 light years, at how many million light years from us is the point from which the two galaxies look equally large and are seen at two opposite points of the sky?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Спиралната галактика NGC 1365 има диаметър 205 000 светлинни години и е на разстояние 56.2 милиона светлинни години. Ако приемете, че Млечният път има размер 100 000 светлинни години, то на колко милиона светлинни години от нас е точката, гледано от която двете галактики изглеждат еднакво големи и се виждат в две срещуположни точки по небето?",
+     "orig_lang": "bg"
     }
    ]
   },
@@ -1764,6 +3444,342 @@
      "problem": "**The Moon and the Pleiades**\nOne evening, after buying four-dimensional space cucumbers and making the best tarator in the Solar System, the Bulgarian astronomer Nikola Karavasilev set off for home. In the sky Karavasilev saw the thin crescent of the Moon, and close to it the open star cluster of the Pleiades. Nikola quickly took out a camera and took the picture that you have.\nDetermine:\n• A) Approximately how many days before was the Moon in the phase of new Moon?\n• B) In which month was the picture taken?\n• C) If you assume that the orbit of the Moon is exactly in the plane of the ecliptic, mark where the Moon was three hours before the picture was taken. The apparent angular diameter of the Moon is 0.5°, the sidereal lunar month is 27.32 days, and the synodic lunar month is 29.53 days.\nFor this part use the negative picture. Hand it in together with your written work! For your convenience, a scheme is given next to the photograph, which shows exactly how the Moon looked on the date on which the picture was taken.\nIn the picture it can be seen that from the dark side of the Moon (the one that is not lit by the Sun) a faint glow is seen.\n• D) What is this phenomenon called, and what is the cause of it?\n[The figure: the Moon on this date.]\n\n[The photograph of the Moon and the Pleiades by Nikola Karavasilev is not reproduced here; it is on pages 8 and 9 (negative) of the paper 2024-III-78.pdf in the [archive of the olympiad](https://my.pcloud.com/publink/show?code=kZVYO47ZNTqx8rCGDUhDAuiu0k6ScQnH6QMV).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2024-3-q3-1.png",
      "paper_label": "National round – grades 7–8",
      "problem_orig": "Луна и Плеяди.\nЕдна вечер, след като си купил четиримерни космически краставици и приготвил най-хубавия таратор в Слънчевата система, българският астроном Никола Каравасилев тръгнал да се прибира към дома си. В небето той видял тънкия лунен сърп, а близо до него разсеяния звезден куп Плеяди. Никола бързо извадил своя фотоапарат и заснел кадъра, с който разполагате.\nОпределете:\n• А) Преди колко дни приблизително Луната е била във фаза новолуние?\n• Б) През кой месец е заснет кадърът?\n• В) Ако приемете, че орбитата на Луната се намира точно в равнината на еклиптиката, нанесете къде се е намирала Луната три часа преди да бъде заснет кадърът. Видимият ъглов диаметър на Луната е 0.5°, сидеричният лунен месец е 27.32 денонощия, a синодичният лунен месец е 29.53 денонощия.\nЗа изпълнение на това подусловие използвайте негативния кадър. Предайте го заедно с писмената работа! За Ваше улеснение, до снимката, е дадена схема, на която се вижда точно как е изглеждала Луната на датата, на която е заснет кадърът.\nНа кадъра се вижда, че от тъмната страна на Луната (тази, която не е огряна от Слънцето) се вижда слабо сияние.\n• Г) Как се нарича това явление и каква е причината за него?\n[Фигурата: Луната на тази дата.]\n\n[Снимката на Луната и Плеядите от Никола Каравасилев не е показана тук; тя е на страници 8 и 9 (негатив) на темата 2024-III-78.pdf в [архива на олимпиадата](https://my.pcloud.com/publink/show?code=kZVYO47ZNTqx8rCGDUhDAuiu0k6ScQnH6QMV).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2024-3-q3-1.png",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "Which of the listed stars is the brightest in the Earth's sky compared with the others in a narrow filter with a central wavelength of 2 μm?\nA) Spica\nB) Rigel\nC) Vega\nD) Capella\nE) Antares",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Коя от изброените звезди е най-ярка на земното небе спрямо останалите в тесен филтър с централна дължина на вълната 2μm?\nA) Спика\nB) Ригел\nC) Вега\nD) Капела\nE) Антарес",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "Which of the listed black holes is the closest to the Solar System?\nA) Sagittarius A\nB) Cygnus X-1\nC) M87*\nD) GW150914 (LIGO)\nE) 3C 273",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Коя от изброените черни дупки е най-близо до Слънчевата система?\nA) Sagittarius A\nB) Cygnus X-1\nC) M87*\nD) GW150914 (LIGO)\nE) 3C 273",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "The Sun contains about 2% of \"heavy\" chemical elements. Which of those listed is the most abundant of them?\nA) nitrogen\nB) oxygen\nC) calcium\nD) silicon\nE) iron",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "В Слънцето се съдържат около 2% „тежки” химични елементи. Кой от изброените е най-изобилен от тях?\nA) азот\nB) кислород\nC) калций\nD) силиций\nE) желязо",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "There is a constellation that borders simultaneously on:\nA) Cancer, Puppis, Libra\nB) Orion, Corona Borealis, Lepus\nC) Boötes, Leo, Ursa Minor\nD) Andromeda, Cetus, Lacerta\nE) Delphinus, Taurus, Hercules",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Съществува съзвездие, което граничи едновременно с:\nA) Рак, Кърма, Везни\nB) Орион, Северна корона, Заек\nC) Воловар, Лъв, Малка мечка\nD) Андромеда, Кит, Гущер\nE) Делфин, Бик, Херкулес",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Which row contains only globular star clusters?\nA) M4, M5, M6, M7\nB) M3, M8, M13, M20\nC) M3, M11, M13, M27\nD) M10, M12, M15, M55\nE) M13, M22, M33, M57",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кой ред съдържа само кълбовидни звездни купове?\nA) M4, M5, M6, M7\nB) M3, M8, M13, M20\nC) M3, M11, M13, M27\nD) M10, M12, M15, M55\nE) M13, M22, M33, M57",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "In which row are Wolf–Rayet stars (WR), neutron stars (NS), brown dwarfs (BD) and the spectral classes A, B, K arranged in descending order of photospheric temperature?\nA) WR, NS, B, A, BD, K\nB) NS, B, WR, A, K, BD\nC) WR, NS, B, A, K, BD\nD) WR, B, A, K, NS, BD\nE) NS, WR, B, A, K, BD",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "На кой ред са подредени низходящо по фотосферна температура Волф-Райе звездите (WR), неутронните звезди (NS), кафявите джуджета (BD) и спектралните класове A, B, K?\nA) WR, NS, B, A, BD, K\nB) NS, B, WR, A, K, BD\nC) WR, NS, B, A, K, BD\nD) WR, B, A, K, NS, BD\nE) NS, WR, B, A, K, BD",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "problem": "Which two bodies are satellites of one and the same planet?\nA) Titan, Titania\nB) Rhea, Amalthea\nC) Prometheus, Epimetheus\nD) Ganymede, Enceladus\nE) Charon, Chiron",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кои две тела са спътници на една и съща планета?\nA) Титан, Титания\nB) Рея, Амалтея\nC) Прометей, Епиметей\nD) Ганимед, Енцелад\nE) Харон, Хирон",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "problem": "Which of the listed angles in the sky is the largest? The interior angles are compared, i.e. up to 180°.\nA) Pollux–Rigel–Bellatrix\nB) Alkaid–Regulus–Polaris\nC) Mirach–Algol–Caph\nD) Mizar–Kochab–Alderamin\nE) Arcturus–Spica–Capella",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Кой от изброените ъгли по небето е най-голям? Сравняват се вътрешните ъгли, т.е. до 180°.\nA) Полукс-Ригел-Белатрикс\nB) Алкаид-Регул-Полярната звезда\nC) Мирах-Алгол-Каф\nD) Мицар-Кохаб-Алдерамин\nE) Арктур-Спика-Капела",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "problem": "How many g/cm$^3$ is the mean density of a star of spectral class A0 of the Main Sequence?\nGravitational constant: $G = 6.67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Колко g/cm$^3$ е средната плътност на звезда от спектрален клас A0 на Главната последователност?\nГравитационна константа: $G = 6{,}67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "problem": "What must be the radius (in AU) of the orbit of an outer planet in the plane of the ecliptic so that during opposition, for an observer on the Earth, it covers 10′ per day across the sky? The outer planet moves on its orbit in the same direction as the Earth.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Какъв трябва да бъде радиусът (в AU) на орбитата на външна планета в равнината на еклиптиката, така че по време на опозиция за наблюдател на Земята тя да изминава 10′ на ден по небето? Външната планета се движи орбитално в същата посока като Земята.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "problem": "What is the expected visual magnitude at maximum of a type Ia supernova in a galaxy at redshift 0.15?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Каква е очакваната визуална звездна величина в максимум на свръхнова от тип Ia в галактика на червено отместване 0,15?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "problem": "How many times is the kinetic energy of the axial rotation of the Earth greater than the mean kinetic energy of the Moon from its orbital motion? Both kinetic energies are to be considered in an inertial reference frame in which the centre of the Earth is motionless.\nGravitational constant: $G = 6.67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Колко пъти кинетичната енергия на околоосното въртене на Земята е по-голяма от средната кинетична енергия на Луната от орбиталното ѝ движение. Двете кинетични енергии да се разглеждат в инерциална отправна система, в която центърът на Земята е неподвижен.\nГравитационна константа: $G = 6{,}67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "problem": "If on 21 December we launch, with an initial speed of 50.0 km/s, an object in the direction with equatorial coordinates (0, 0), in how many days will the object make one revolution around the Sun? The gravitational influence of the Earth on the object is to be neglected.\nGravitational constant: $G = 6.67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Ако на 21 декември изстреляме с начална скорост 50,0 km/s обект в посока с екваториални координати (0, 0), за колко дни обектът ще направи една обиколка около Слънцето? Гравитационното влияние на Земята върху обекта да се пренебрегне.\nГравитационна константа: $G = 6{,}67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "problem": "A spacecraft approaches a planet at high speed and, as a result of passing close to the planet, deflects its direction by 3.7°. The engines of the craft remain off during the whole time. What is the eccentricity of the orbit of the craft relative to the planet?\nHint: The distance $r$ from the craft to the focus of the hyperbolic orbit is:\n$$r = \\frac{l}{1 + e\\cos(\\theta)}$$\nHere $l$ is half of the chord through the focus perpendicular to the major axis (semi-latus rectum), and $\\theta$ is the angle between the radius vector planet–craft and the direction planet–pericentre.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Космически кораб доближава планета с висока скорост и в следствие на преминаването си близо до планетата отклонява посоката си със 3,7°. Двигателите на кораба остават изключени през цялото време. Какъв е ексцентрицитетът на орбитата на кораба спрямо планетата?\nУпътване: Разстоянието $r$ от кораба до фокуса на хиперболичната орбита е:\n$$r = \\frac{l}{1 + e\\cos(\\theta)}$$\nТук $l$ е половината на хордата през фокуса, перпендикулярна на главната ос (semi-latus rectum), а $\\theta$ е ъгълът между радиус-вектора планета-кораб и посоката планета-перицентър.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "The constellation Ursa Major does not border on:\nA) Camelopardalis\nB) Draco\nC) Boötes\nD) Lynx\nE) Eridanus",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Съзвездието Голяма мечка не граничи с:\nA) Жираф\nB) Дракон\nC) Воловар\nD) Рис\nE) Еридан",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "\"North America\" is:\nA) a nebula in the constellation Cygnus\nB) an object of the Messier catalogue\nC) a region on the surface of Mars\nD) a galaxy of the Local Group\nE) a space mission to the Kuiper belt",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "„Северна Америка” е:\nA) мъглявина в съзвездието Лебед\nB) обект от каталога на Месие\nC) област на повърхността на Марс\nD) галактика в Местната група\nE) космическа мисия до пояса на Кайпер",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "In which of its phases can the Moon remain below the horizon for a whole day and night, observed from Oulu, Finland, on 18 March?\nA) first quarter\nB) full moon\nC) last quarter\nD) new moon\nE) in every phase",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "В коя своя фаза Луната може да остане под хоризонта за цяло денонощие, наблюдавано от Оулу, Финландия, на 18 март?\nA) първа четвърт\nB) пълнолуние\nC) последна четвърт\nD) новолуние\nE) във всяка фаза",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "Which of the listed stars could the observers from Mexico of the solar eclipse of 8 April 2024 not see?\nA) Hamal (α Ari)\nB) Sadalmelik (α Aqr)\nC) Alpheratz (α And)\nD) Spica (α Vir)\nE) Menkar (α Cet)",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Коя от изброените звезди не са успели да видят наблюдателите от Мексико на слънчевото затъмнение на 8 април 2024 г.?\nA) Хамал (α Ari)\nB) Садалмелик (α Aqr)\nC) Алферац (α And)\nD) Спика (α Vir)\nE) Менкар (α Cet)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "Which two bodies are satellites of one and the same planet?\nA) Titan, Titania\nB) Rhea, Amalthea\nC) Triton, Nereid\nD) Ganymede, Enceladus\nE) Charon, Chiron",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кои две тела са спътници на една и съща планета?\nA) Титан, Титания\nB) Рея, Амалтея\nC) Тритон, Нереида\nD) Ганимед, Енцелад\nE) Харон, Хирон",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "problem": "With what speed does the Sun move relative to the centre of the Galaxy?\nA) 20 km/s\nB) 30 km/s\nC) 110 km/s\nD) 220 km/s\nE) 550 km/s",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "С каква скорост се движи Слънцето спрямо центъра на Галактиката?\nA) 20 km/s\nB) 30 km/s\nC) 110 km/s\nD) 220 km/s\nE) 550 km/s",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 7,
+     "problem": "In which row are listed only stars that are the first in brightness in their constellations?\nA) Achernar, Hamal, Pollux, Alderamin\nB) Rigel, Mimosa, Procyon, Algieba\nC) Scheat, Markab, Aldebaran, Sadr\nD) Deneb, Altair, Saiph, Adhara\nE) Vega, Sirius, Thuban, Mizar",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "На кой ред са изброени само звезди, които са първи по яркост в съзвездията си?\nA) Ахернар, Хамал, Полукс, Алдерамин\nB) Ригел, Мимоза, Процион, Алгиеба\nC) Шеат, Маркаб, Алдебаран, Садр\nD) Денеб, Алтаир, Саиф, Адара\nE) Вега, Сириус, Тубан, Мицар",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "problem": "In which of the listed mass ranges is there the largest number of red giants?\nA) 0.1–0.6\nB) 1.1–1.6\nC) 4.1–4.6\nD) 30–35\nE) 250–300 (everything in solar masses)",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "В кой от изброените диапазони от маси има най-много на брой червени гиганти?\nA) 0,1–0,6\nB) 1,1–1,6\nC) 4,1–4,6\nD) 30–35\nE) 250–300 (всичко в слънчеви маси)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 9,
+     "problem": "At a given moment both Mars and Uranus are as close as possible to the Earth. What is the difference in the visual magnitudes of Uranus and Mars at this moment? Give the absolute value, that is, a positive number.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "В даден момент и Марс, и Уран са възможно най-близо до Земята. Колко е разликата във визуалните звездни величини на Уран и Марс в този момент? Посочете абсолютната стойност, тоест положително число.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 10,
+     "problem": "Two spherical satellites of one and the same planet move in circular orbits and have the same density and the same kinetic energy (in a reference frame in which the planet is motionless). If one has a 50% greater area than the other, how many times greater is its orbital period?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Два сферични спътника на една и съща планета се движат по кръгови орбити и имат еднаква плътност и еднаква кинетична енергия (в отправна система, в която планетата е неподвижна). Ако единият е с 50% по-голяма площ от другия, то колко пъти по-голям е орбиталният му период?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 11,
+     "problem": "By how many per cent less would we weigh at the equator than at the pole if the Earth rotated about its axis in 4h, keeping its present shape?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "С колко процента по-малко щяхме да тежим на екватора отколкото на полюса, ако Земята се въртеше около оста си за 4h, запазвайки настоящата си форма?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 12,
+     "problem": "We observe the Sun from an asteroid. At perihelion it moves against the background of the stars exactly 2 times faster than at aphelion. By how many magnitudes is the Sun brighter at perihelion than at aphelion, seen from the asteroid?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Наблюдаваме Слънцето от астероид. В перихелий то се движи на фона на звездите точно 2 пъти по-бързо, отколкото в афелий. С колко звездни величини по-ярко е Слънцето в перихелий, отколкото в афелий, гледано от астероида?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 13,
+     "problem": "A spacecraft is launched from the surface of a planet with radius R = 7500 km and mean density 4.15 g/cm$^3$ with the second cosmic velocity (escape velocity). What is the speed of the craft (in km/s) at the moment when it is at a distance 4R from the centre of the planet?\nGravitational constant: $G = 6.67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Космически кораб е изстрелян от повърхността на планета с радиус R = 7500 km и средна плътност 4,15 g/cm$^3$ с втора космическа скорост (скорост на избягване). Каква е скоростта на кораба (в km/s) в момента, в който е на разстояние от центъра на планетата 4R?\nГравитационна константа: $G = 6{,}67 \\cdot 10^{-11}$ m$^3$/(kg·s$^2$)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 14,
+     "problem": "On 8 April 2024 a Bulgarian team of astronomers from the Bulgarian Academy of Sciences observed the total solar eclipse from the city of Monclova, Mexico (26.9° north latitude, 101.4° west longitude). The maximum phase of the eclipse was exactly in the south for the observers. At what altitude, in degrees, was the centre of the Moon for them at that moment?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "На 8 април 2024 г. български екип астрономи от БАН наблюдава пълното слънчево затъмнение от град Монклова, Мексико (26,9° северна ширина, 101,4° западна дължина). Максималната фаза на затъмнението е точно на юг за наблюдателите. На каква височина, в градуси, е центърът на Луната за тях в този момент?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "The constellation Orion does not border on:\nA) Cassiopeia\nB) Taurus\nC) Gemini\nD) Eridanus\nE) Monoceros",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Съзвездието Орион не граничи с:\nA) Касиопея\nB) Бик\nC) Близнаци\nD) Еридан\nE) Еднорог",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "The \"diamond ring\" is a phenomenon observed during:\nA) a solar halo\nB) a lunar eclipse\nC) a solar eclipse\nD) the opposition of an outer planet\nE) an increase of solar activity",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "„Диамантен пръстен” е явление, което се наблюдава при:\nA) слънчево хало\nB) лунно затъмнение\nC) слънчево затъмнение\nD) опозиция на външна планета\nE) повишение на слънчевата активност",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 3,
+     "problem": "Which is the next object in the sequence: the Moon, Phobos, Ganymede, Titan, Titania, ...\nA) Deimos\nB) Io\nC) Enceladus\nD) Triton\nE) Nereid",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой е следващият обект в редицата: Луна, Фобос, Ганимед, Титан, Титания,...\nA) Деймос\nB) Йо\nC) Енцелад\nD) Тритон\nE) Нереида",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 4,
+     "problem": "On 20 April 2024 a conjunction of Jupiter with Uranus is observed (Jupiter and Uranus were as close as possible to each other in the sky), 21.2 degrees east of the Sun. On what date is the opposition of Uranus in 2024?\nA) 17 February\nB) 17 April\nC) 17 June\nD) 17 September\nE) 17 November",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "На 20 април 2024 г. се наблюдава съединение на Юпитер с Уран (Юпитер и Уран бяха максимално близо един до друг по небето), на 21,2 градуса източно от Слънцето. На коя дата е опозицията на Уран през 2024 г.?\nA) 17 февруари\nB) 17 април\nC) 17 юни\nD) 17 септември\nE) 17 ноември",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 5,
+     "problem": "Which of the listed stars is the brightest?\nA) Polaris\nB) Dubhe\nC) Canopus\nD) Deneb\nE) Vega",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Коя от изброените звезди е най-ярка?\nA) Полярната\nB) Дубхе\nC) Канопус\nD) Денеб\nE) Вега",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 6,
+     "problem": "Which of the listed planets has the longest period of rotation about its axis?\nA) Venus\nB) Earth\nC) Mars\nD) Jupiter\nE) Saturn",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Коя от изброените планети има най-голям период на въртене около оста?\nA) Венера\nB) Земя\nC) Марс\nD) Юпитер\nE) Сатурн",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 7,
+     "problem": "In which row are given only spring constellations (best visible at night during spring)?\nA) Boötes, Virgo, Perseus, Cassiopeia\nB) Leo, Virgo, Boötes, Corvus\nC) Leo, Coma Berenices, Taurus, Cygnus\nD) Coma Berenices, Virgo, Delphinus, Pegasus\nE) Pisces, Aries, Andromeda, Pegasus",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "На кой ред са дадени само пролетни съзвездия (видими най-добре нощем през пролетта)?\nA) Воловар, Дева, Персей, Касиопея\nB) Лъв, Дева, Воловар, Гарван\nC) Лъв, Косите на Вероника, Бик, Лебед\nD) Косите на Вероника, Дева, Делфин, Пегас\nE) Риби, Овен, Андромеда, Пегас",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 8,
+     "problem": "Which pair of stars is in one and the same constellation?\nA) Vega, Deneb\nB) Sirius, Procyon\nC) Rasalhague, Rasalgethi\nD) Dubhe, Mizar\nE) Deneb Kaitos, Deneb Algedi",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Коя двойка звезди е в едно и също съзвездие?\nA) Вега, Денеб\nB) Сириус, Процион\nC) Рас Алхаг, Рас Алгети\nD) Дубхе, Мицар\nE) Денеб Кайтос, Денеб Алгеди",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 9,
+     "problem": "How many planets of the Solar System have a size over 100 000 km?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко планети в Слънчевата система имат размер над 100 000 km?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 10,
+     "problem": "This year, during the maximum of the Perseid meteor shower (12 August), the Moon is exactly at first quarter. How many days after new moon will the Moon be during the maximum of the Geminid meteor shower, on 14 December?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Тази година по време на максимума на метеорния поток Персеиди (12 август) Луната е точно във фаза първа четвърт. Колко дни след новолуние ще бъде Луната по време на максимума на метеорния поток Геминиди, на 14 декември?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 11,
+     "problem": "Tonight the Sun sets for Pleven (43.4° north latitude, 24.6° east longitude) at 20:20 zone time. If we catch the international express train to Sofia (42.7° north latitude, 23.3° east longitude) at 17:35, which covers the distance in 3 h 2 min, how many minutes after sunset shall we arrive in Sofia?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Довечера Слънцето залязва за Плевен (43,4° северна ширина, 24,6° източна дължина) в 20:20 поясно време. Ако хванем международния бърз влак за София (42,7° северна ширина, 23,3° източна дължина) в 17:35, който изминава разстоянието за 3 h 2 min, то колко минути след залез ще пристигнем в София?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 12,
+     "problem": "How many million kilometres is the minimum possible distance Uranus–Neptune?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко милиона километра е минималното възможно разстояние Уран-Нептун?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 13,
+     "problem": "Amphitrite is an approximately spherical asteroid of the Main belt with a diameter of 210 km. How many times smaller is the area of Amphitrite than the area of Mongolia (1.564 million square kilometres)?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Амфитрита е приблизително сферичен астероид от Главния пояс с диаметър 210 km. Колко пъти по-малка е площта на Амфитрита от площта на Монголия (1,564 милиона квадратни километра)?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 14,
+     "problem": "The coordinates of the south celestial pole of Mars are: right ascension 09h 11m, declination –52° 53′. You are on Mars and the star ζ Cyg (right ascension 21h 13m, declination +30° 14′) is at the zenith for you. How many kilometres from the north pole of Mars are you? The radius of Mars is 3390 km.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Координатите на южния небесен полюс на Марс са: ректасцензия 09h 11m, деклинация –52° 53′. Намирате се на Марс и звездата ζ Cyg (ректасцензия 21h 13m, деклинация +30° 14′) е в зенит за Вас. На колко килoметра от северния полюс на Марс се намирате? Радиусът на Марс е 3390 km.",
      "orig_lang": "bg"
     }
    ]
@@ -1865,6 +3881,342 @@
      "problem": "**A walk to the red giants**\nScheat ($\\beta$ Peg) and Mirach ($\\beta$ And) are two bright stars, red giants. They are observed very well in the autumn sky and are at one and the same distance from the Sun, almost exactly 200 light years. Each of the two stars has a power of radiation (luminosity) about 1600 times larger than that of the Sun. Figure 4 gives a star chart with a coordinate grid, on which the positions of the two stars are marked.\n• A) How many degrees apart in the sky are Scheat and Mirach? Make the necessary measurements on the chart in order to answer. Use the distance between the parallels for converting centimetres into degrees. On the left and on the right side of the chart there is a scale of declinations.\nLet us walk in thought to Mirach. From the vicinity of Mirach the starry sky will look quite different to us.\n• B) If we are close to Mirach, how many degrees from Scheat in the starry sky will we see the Sun?\n• C) For an observer on the Earth, Mirach has a magnitude of 2.1. What will the magnitude of the Sun be, seen from Mirach? Answer with an accuracy of 0.5 magnitudes.\nHint: When one object has a magnitude one unit larger than the magnitude of another object, the brightness of the first object is about 2.5 times weaker than the brightness of the second. For example, a star of magnitude 4.7 is 2.5 times fainter than a star of magnitude 3.7.\n• D) Now we want to cover the distance from Mirach to Scheat. Our thought covers it at once. In approximately how many years does light cover it?\nOn the star chart you also see the galaxy M31 (Andromeda), which is much farther away, at 2.5 million light years from us. Let us move there in thought and turn our eyes to our galaxy, the Milky Way. With a large telescope we shall be able to see Mirach and Scheat as two faint little red stars, and the Sun as an even fainter little yellow star.\n• E) How many arcseconds apart will Mirach and the Sun be, if from the galaxy M31 we see the light emitted by them in our days? One arcsecond is 1/3600 of a degree (i.e. 1° = 3600″).\n[Figure 4. Star chart. Шеат – Scheat, Мирах – Mirach.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2025-3-q4-1.png",
      "paper_label": "National round – grades 7–8",
      "problem_orig": "Разходка до червените гиганти. Шеат ($\\beta$ Peg) и Мирах ($\\beta$ And) са две ярки звезди, червени гиганти. Те се наблюдават много добре на есенното небе и са на едно и също разстояние от Слънцето – почти точно 200 светлинни години. Всяка от двете звезди има мощност на излъчването (светимост) около 1600 пъти по-голяма от тази на Слънцето. На Фигура 4 е дадена звездна карта с координатна мрежа, на която са обозначени положенията на двете звезди.\n• А) На колко градуса по небето една от друга са Шеат и Мирах? Направете необходимите измервания по картата, за да отговорите. Използвайте разстоянието между паралелите за мащабиране на сантиметри в градуси. От лявата и дясната страна на картата има скала на деклинациите.\nНека да се разходим мислено до Мирах. От околностите на Мирах звездното небе ще изглежда за нас по доста различен начин.\n• Б) Ако сме близо до Мирах, на колко градуса по звездното небе ще виждаме Слънцето спрямо Шеат?\n• В) Мирах, за наблюдател от Земята, има звездна величина 2,1. Каква ще бъде звездната величина на Слънцето, гледано от Мирах? Отговорете с точност 0,5 звездни величини.\nУказание: Когато един обект има звездна величина с единица по-голяма от звездната величина на друг обект, то блясъкът на първия обект е около 2,5 пъти по-слаб от блясъка на втория. Например звезда със звездна величина 4,7 е 2,5 пъти по-слаба от звезда със звездна величина 3,7.\n• Г) Сега искаме да изминем разстоянието от Мирах до Шеат. Мисълта ни го изминава веднага. Приблизително за колко години го изминава светлината?\nНа звездната карта виждате и галактиката M31 (Андромеда), която е много по-далеч – на 2,5 милиона светлинни години от нас. Нека да се преместим мислено там и да обърнем поглед към нашата галактика – Млечния път. С голям телескоп ще можем да видим Мирах и Шеат като две слаби червени звездички и Слънцето като още по-слаба жълта звездичка.\n• Д) На колко дъгови секунди една от друга ще бъдат Мирах и Слънцето, ако от галактиката М31 виждаме светлината, излъчена от тях в наши дни? Една дъгова секунда е 1/3600 част от градуса (т.е. 1° = 3600″).\n[Фигура 4. Звездна карта.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2025-3-q4-1.png",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "If the redshift of a galaxy is known, we can determine with certainty\nA) the distance to it\nB) its age\nC) its mass\nD) its luminosity\nE) none of the above",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Ако е известно червеното отместване на галактика, със сигурност можем да определим\nA) разстоянието до нея\nB) нейната възраст\nC) нейната маса\nD) нейната светимост\nE) никое от изброените",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "In which row do all the listed objects have a positive galactic latitude?\nA) M1, M31, M51\nB) M2, M45, M82\nC) M3, M10, M66\nD) M4, M34, M42\nE) M5, M15, M76",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "На кой ред всички изброени обекти са с положителна галактична ширина?\nA) M1, M31, M51\nB) M2, M45, M82\nC) M3, M10, M66\nD) M4, M34, M42\nE) M5, M15, M76",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "In which row is there NOT a single satellite of a planet of the Solar System?\nA) Urania, Varuna, Pallas\nB) Quaoar, Oberon, Rhea\nC) Enceladus, Sedna, Lutetia\nD) Hyperion, Miranda, Makemake\nE) Calliope, Flora, Deimos",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "На кой ред НЯМА нито един спътник на планета в Слънчевата система?\nA) Урания, Варуна, Палада\nB) Кваоар, Оберон, Рея\nC) Енцелад, Седна, Лутеция\nD) Хиперион, Миранда, Макемаке\nE) Калиопа, Флора, Деймос",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "In which row is there NOT a single constellation part of which is visible from Bulgaria?\nA) Eridanus, Triangulum Australe, Grus\nB) Piscis Austrinus, Pavo, Corvus\nC) Fornax, Octans, Columba\nD) Hydra, Musca, Carina\nE) Vela, Ara, Mensa",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "На кой ред НЯМА нито едно съзвездие, част от което се вижда от България?\nA) Еридан, Южен триъгълник, Жерав\nB) Южна Риба, Паун, Гарван\nC) Пещ, Октант, Гълъб\nD) Водна змия, Муха, Кил\nE) Корабни платна, Жертвеник, Маса",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "For which of the listed variable stars can we obtain photometrically a light curve covering one whole period within the observing night of 22.12., from Dimitrovgrad?\nA) δ Sct\nB) ε Aur\nC) δ Cep\nD) η Aql\nE) W UMa",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "За коя от изброените променливи звезди можем фотометрично да получим крива на блясъка, покриваща цял един период в рамките на наблюдателната нощ на 22.12., от Димитровград?\nA) δ Sct\nB) ε Aur\nC) δ Cep\nD) η Aql\nE) W UMa",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "How many of the four stars enclosed in squares are closer to us than the star cluster nearest to us?\nA) 0\nB) 1\nC) 2\nD) 3\nE) 4\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2025-7-q6-1.png",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Колко от четирите оградени с квадрат звезди са по-близки до нас, отколкото най-близкият до нас звезден куп?\nA) 0\nB) 1\nC) 2\nD) 3\nE) 4\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2025-7-q6-1.png",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "problem": "The absorption lines of which of the listed chemical elements are strongest in the spectra of stars of spectral class O?\nA) Li\nB) He\nC) O\nD) H\nE) K",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Линиите на поглъщане на кой от изброените химични елементи са най-силни в спектрите на звездите от спектрален клас O?\nA) Li\nB) He\nC) O\nD) H\nE) K",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "problem": "For the objects of which row does the greatest part of their observed radiation lie in the range 0.1 – 10 nm, in comparison with the objects listed in the other rows?\nA) elliptical galaxies, hot interstellar dust\nB) star-forming regions, supernova remnants\nC) trans-Neptunian objects, brown dwarfs\nD) Cepheids, hot Jupiters\nE) cosmic microwave background, globular star clusters",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "При обектите от кой ред най-голяма част от наблюдаваното им лъчение е в диапазона 0,1 – 10 nm в сравнение с обектите, изброени в другите редове?\nA) елиптични галактики, горещ междузвезден прах\nB) области на звездообразуване, остатъци от свръхнови\nC) транснептунови обекти, кафяви джуджета\nD) цефеиди, горещи Юпитери\nE) космически микровълнов фон, кълбовидни звездни купове",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "problem": "You have a graph of the equation of time. How many seconds is the difference between the longest and the shortest solar day of the year?\n\n[Editorial note, not printed in this question: The labels of the graph read \"minutes\" (vertical axis) and \"day of the year\" (horizontal axis).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2025-7-q9-1.png",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Разполагате с графика на уравнението на времето. Колко секунди е разликата между най-дългото и най-краткото слънчево денонощие в годината?\n\n[Бележка на редакцията, няма я в условието: Надписи на графиката: „минути“ (вертикална ос) и „ден от годината“ (хоризонтална ос).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/bg-2025-7-q9-1.png",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "problem": "A planet revolves around a star of spectral class M2 of the Main Sequence in a circular orbit with a speed of 5.0 km/s. How many years is the orbital period of the planet?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Планета обикаля около звезда от спектрален клас M2 на Главната последователност по кръгова орбита, със скорост 5,0 km/s. Колко години е орбиталният период на планетата?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "problem": "An elliptical galaxy has angular dimensions 5.4′×3.9′ and a mean surface brightness of 23.0 mag/arcsec$^2$. How many times must we shorten the distance to it in order to observe it with an integrated apparent magnitude of 6.0 mag? Intergalactic absorption is to be neglected.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Елиптична галактика има ъглови размери 5,4′×3,9′ и средна повърхностна яркост 23,0 mag/arcsec$^2$. Колко пъти трябва да скъсим разстоянието до нея, за да я наблюдаваме с интегрална видима звездна величина 6,0 mag? Междугалактичното поглъщане да се пренебрегне.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "problem": "The redshift of a small galaxy without peculiar velocity is equal to its size in millions of light years. If you take a Hubble constant for which the angular size of the galaxy in arcseconds is equal to the Hubble time ($1/H_0$) in billions of years, what is the value of this Hubble constant, in (km/s)/Mpc, to an accuracy of 0.1%?\n1 pc = 3.26156 ly",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Червеното отместване на малка галактика без пекулярна скорост е равно на размера ѝ в милиони светлинни години. Ако приемете константа на Хъбъл, за която ъгловият размер на галактиката в дъгови секунди е равен на Хъбъловото време ($1/H_0$) в милиарди години, то каква е стойността на тази константа на Хъбъл, в (km/s)/Mpc, с точност 0,1%?\n1 pc = 3,26156 ly",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "problem": "An asteroid on a circular orbit around the Sun with a radius of 3.0 au and zero inclination to the ecliptic is in opposition. How many days later will the asteroid reach an elongation of 126°? The asteroid revolves around the Sun in the same direction as the Earth.",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Астероид на кръгова орбита около Слънцето с радиус 3,0 au и нулев наклон към еклиптиката е в опозиция. Колко дни по-късно астероидът ще достигне елонгация 126°? Астероидът обикаля около Слънцето в същата посока като Земята.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "problem": "An observer at a northern geographical latitude follows stars in the sky on a winter night and measures their altitudes. At moment 1 the observer sees star A directly above the north point and star B directly above the south point, at an altitude 6 times greater than that of star A. At moment 2, 11 h 58 min after moment 1, the observer sees the two stars at one and the same altitude. At moment 2 the observer sees star C, with declination 0°, directly below star A. What is the ratio ($h_A/h_C$) of the altitudes of the stars A and C at moment 2?",
+     "paper_label": "National round – grades 11–12, second-day test",
+     "problem_orig": "Наблюдател на северна географска ширина следи звезди по небето в зимна нощ и измерва височините им. В момент 1 той вижда звезда A право над точката север и звезда B право над точката юг, на 6 пъти по-голяма височина от звезда A. В момент 2, 11 h 58 min след момент 1, наблюдателят вижда двете звезди на една и съща височина. В момент 2 наблюдателят вижда звезда C с деклинация 0° право под звезда A. Какво е отношението ($h_A/h_C$) на височините на звездите A и C в момент 2?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 1,
+     "problem": "How many stars of the night sky have a mean apparent visual magnitude smaller than 1.0?\nA) 8\nB) 16\nC) 32\nD) 64\nE) 128",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Колко звезди на нощното небе имат средна видима визуална звездна величина, която е по-малка от 1,0?\nA) 8\nB) 16\nC) 32\nD) 64\nE) 128",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 2,
+     "problem": "In which city does the Sun set latest on 17 December, in local solar time?\nA) Seoul (South Korea)\nB) San Francisco (USA)\nC) Reykjavik (Iceland)\nD) Buenos Aires (Argentina)\nE) Mexico City (Mexico)",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "В кой град Слънцето залязва най-късно на 17 декември, по местно слънчево време?\nA) Сеул (Южна Корея)\nB) Сан Франциско (САЩ)\nC) Рейкявик (Исландия)\nD) Буенос Айрес (Аржентина)\nE) Мексико Сити (Мексико)",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 3,
+     "problem": "In which row are listed ONLY constellations that have a border with Orion?\nA) Monoceros, Auriga, Ursa Major, Leo\nB) Canis Minor, Gemini, Lepus, Auriga\nC) Gemini, Taurus, Eridanus, Lepus\nD) Taurus, Canis Minor, Monoceros, Perseus\nE) Taurus, Leo, Monoceros, Perseus",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "На кой ред са изброени САМО съзвездия, които имат граница с Орион?\nA) Еднорог, Колар, Голяма мечка, Лъв\nB) Малко куче, Близнаци, Заек, Колар\nC) Близнаци, Бик, Еридан, Заек\nD) Бик, Малко куче, Еднорог, Персей\nE) Бик, Лъв, Еднорог, Персей",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 4,
+     "problem": "Which stars of the spring sky form the asterism called the \"Diamond of Virgo\"?\nA) Spica, Arcturus, Denebola, Cor Caroli\nB) Regulus, Sirius, Pollux, Bellatrix\nC) Alkaid, Spica, Deneb, Enif\nD) Capella, Mirach, Mirfak, Aldebaran\nE) Canopus, Mirfak, Pollux, Alkaid",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кои звезди на пролетното небе образуват астеризма, наречен „Диаманта на Дева“?\nA) Спика, Арктур, Денебола, Кор Кароли\nB) Регул, Сириус, Полукс, Белатрикс\nC) Алкаид, Спика, Денеб, Ениф\nD) Капела, Мирах, Мирфак, Алдебаран\nE) Канопус, Мирфак, Полукс, Алкаид",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 5,
+     "problem": "At what height above the Earth's surface do auroras form?\nA) 4 – 10 km\nB) 20 – 60 km\nC) 100 – 500 km\nD) 1000 – 3000 km\nE) 4000 – 8000 km",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "На каква височина над земната повърхност се образуват полярните сияния?\nA) 4 – 10 km\nB) 20 – 60 km\nC) 100 – 500 km\nD) 1000 – 3000 km\nE) 4000 – 8000 km",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 6,
+     "problem": "In which row are only spiral galaxies listed?\nA) M31, M33, M66, M74\nB) M42, M51, M68, M81\nC) M4, M13, M71, M101\nD) M8, M12, M20, M82\nE) M1, M15, M65, M97",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "На кой ред има изброени само спирални галактики?\nA) M31, M33, M66, M74\nB) M42, M51, M68, M81\nC) M4, M13, M71, M101\nD) M8, M12, M20, M82\nE) M1, M15, M65, M97",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 7,
+     "problem": "Which of the listed objects have the shortest mean lifetime?\nA) Globular star clusters\nB) White dwarfs\nC) Spiral galaxies\nD) Neutron stars\nE) Planetary nebulae",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кои от изброените обекти имат най-кратко средно време на живот?\nA) Кълбовидни звездни купове\nB) Бели джуджета\nC) Спирални галактики\nD) Неутронни звезди\nE) Планетарни мъглявини",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 8,
+     "problem": "Which of the listed objects most probably does not have a spherical shape?\nA) a slowly rotating K star\nB) an Earth-like planet\nC) a white dwarf\nD) a component of an eclipsing binary system\nE) a magnetically active red dwarf",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Кой от изброените обекти с голяма вероятност няма сферична форма?\nA) бавновъртяща се K-звезда\nB) земеподобна планета\nC) бяло джудже\nD) компонента в затъмнително-двойна система\nE) магнитно активно червено джудже",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 9,
+     "problem": "Approximately how many square degrees across the sky is the angular area of the \"Square of Pegasus\", an asterism made up of the stars Scheat–Markab–Algenib–Sirrah?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Приблизително колко квадратни градуса по небето е ъгловата площ на „квадрата на Пегас“ – астеризъм, съставен от звездите Шеат-Маркаб-Алгениб-Сирах?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 10,
+     "problem": "Jupiter's satellites Io, Europa and Ganymede have orbital periods in the ratio 1:2:4. Seen from Ganymede, at most how many degrees from the centre of Jupiter can we see the centre of Io?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Спътниците на Юпитер Йо, Европа и Ганимед имат отношение на орбиталните периоди 1:2:4. Гледано от Ганимед, максимум на колко градуса от центъра на Юпитер можем да видим центъра на Йо?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 11,
+     "problem": "At the end of March 1993 the outburst of the supernova SN 1993J was observed in the nearby galaxy M81, at a distance of 11.8 million light years from us. According to observations on 1 June 2003 the angular diameter of the supernova remnant was 11.58 thousandths of an arcsecond. What is the mean speed of expansion of the shell in the time interval between these two dates, in km/s? The speed of light in vacuum is 300 000 km/s.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "В края на март 1993 г. е наблюдавано избухването на свръхновата SN 1993J в близката галактика M81, на разстояние 11,8 милиона светлинни години от нас. По наблюдения на 1 юни 2003 г. ъгловият диаметър на остатъка от свръхновата е 11,58 хилядни от дъговата секунда. Каква е средната скорост на разширение на обвивката във времевия интервал между тези две дати, в km/s? Скоростта на светлината във вакуум е 300 000 km/s.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 12,
+     "problem": "From a given place in the northern hemisphere we see a star at the zenith, and 36 hours later the altitude of the star is 36 degrees. How many degrees is the geographical latitude of the place?",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "От дадено място в северното полукълбо виждаме звезда в зенит, а 36 часа по-късно височината на звездата е 36 градуса. Колко градуса е географската ширина на мястото?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 13,
+     "problem": "A star with a photospheric temperature of 8100 K, seen from a planet on a circular orbit around it, looks exactly as bright as the Sun in the Earth's sky. How many times higher is the escape velocity from the surface of the star than the speed of the planet on its orbit? The radius of the Sun is 696 000 km. The photospheric temperature of the Sun is 5770 K.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Звезда с фотосферна температура 8100 K, гледана от планета на кръгова орбитa около нея, изглежда точно толкова ярка, колкото Слънцето на земното небе. Колко пъти скоростта на избягване от повърхността на звездата е по-висока от скоростта на планетата по орбитата ѝ? Радиусът на Слънцето е 696 000 km. Фотосферната температура на Слънцето е 5770 K.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 8,
+     "number": 14,
+     "problem": "How many days after the preceding New Year is a star with right ascension 6h 45m and declination 0° exactly at the east point of the horizon at 23:00 zone time for an observer on the central meridian of the time zone? Atmospheric refraction is to be neglected.\nHint: The central meridian of the zone with time UT+N is the meridian of geographical longitude N·15°, if positive longitudes are to the east and negative ones to the west. Summer time is not applied.",
+     "paper_label": "National round – grades 9–10, second-day test",
+     "problem_orig": "Колко дни след предходната Нова година звезда с ректасцензия 6h 45m и деклинация 0° е точно в точката изток на хоризонта в 23:00 поясно време за наблюдател в централния меридиан на часовия пояс? Атмосферната рефракция да се пренебрегне.\nУпътване: Централният меридиан на пояса с време UT+N е меридианът на географска дължина N·15°, ако положителните дължини са на изток, а отрицателните – на запад. Лятно часово време не се прилага.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 1,
+     "problem": "For which two planets is the ratio of their sizes closest to 1?\nA) Mercury and Mars\nB) Earth and Mars\nC) Jupiter and Saturn\nD) Saturn and Uranus\nE) Uranus and Neptune",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кои две планети имат отношение на размерите най-близко до 1?\nA) Меркурий и Марс\nB) Земята и Марс\nC) Юпитер и Сатурн\nD) Сатурн и Уран\nE) Уран и Нептун",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 2,
+     "problem": "Which of the listed objects has the lowest mean density?\nA) The spiral galaxy M33\nB) Saturn\nC) The Sun\nD) The white dwarf Procyon B\nE) The globular star cluster M15",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените обекти има най-ниска средна плътност?\nA) Спиралната галактика M33\nB) Сатурн\nC) Слънцето\nD) Бялото джудже Procyon B\nE) Кълбовидният звезден куп M15",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 3,
+     "problem": "Which of the listed objects is NOT a dwarf planet?\nA) Pallas\nB) Pluto\nC) Ceres\nD) Haumea\nE) Makemake",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кой от изброените обекти НЕ е планета-джудже?\nA) Палада\nB) Плутон\nC) Церера\nD) Хаумея\nE) Макемаке",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 4,
+     "problem": "If on 25 May the Moon is in the first quarter phase, in which constellation is it?\nA) Libra\nB) Leo\nC) Aquarius\nD) Capricornus\nE) Sagittarius",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Ако на 25 май Луната е във фаза първа четвърт, то в кое съзвездие се намира тя?\nA) Везни\nB) Лъв\nC) Водолей\nD) Козирог\nE) Стрелец",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 5,
+     "problem": "In which row are NOT all the animals part of the name of a constellation?\nA) Dog, Bull, Raven\nB) Bear, Wolf, Hare\nC) Swan, Phoenix, Eagle\nD) Mouse, Ram, Bat\nE) Lizard, Whale, Fishes",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "На кой ред НЕ всички животни са част от име на съзвездие?\nA) Куче, Бик, Гарван\nB) Мечка, Вълк, Заек\nC) Лебед, Феникс, Орел\nD) Мишка, Овен, Прилеп\nE) Гущер, Кит, Риби",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 6,
+     "problem": "Why, during a solar eclipse, does the Moon first cover the western part of the visible disc of the Sun?\nA) Because the Moon moves to the east relative to the stars.\nB) Because the Moon moves to the west relative to the horizon.\nC) Because the Moon moves with a lower speed on its orbit around the Earth than the Earth around the Sun, and the Sun moves to the west relative to the horizon.\nD) Because the orbital period of the Moon is shorter than the period of the Earth around the Sun, and both revolve counterclockwise as seen from the north pole.\nE) Because the Moon is lighter and moves faster than the Sun in the galaxy, and both move to the east relative to the stars.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Защо при слънчево затъмнение Луната покрива първо западната част от видимия диск на Слънцето?\nA) Защото Луната се движи на изток спрямо звездите.\nB) Защото Луната се движи на запад спрямо хоризонта.\nC) Защото Луната се движи с по-ниска скорост по орбитата си около Земята, отколкото Земята около Слънцето, а Слънцето се движи на запад спрямо хоризонта.\nD) Защото орбиталният период на Луната е по-кратък от периода на Земята около Слънцето, а и двете обикалят обратно на часовниковата стрелка, гледано откъм северния полюс.\nE) Защото Луната е по-лека и се движи по-бързо от Слънцето в галактиката, а и двете се движат на изток спрямо звездите.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 7,
+     "problem": "In which answer are the two stars brighter than all the stars in the other answers?\nA) Proxima, Regulus\nB) Antares, Deneb\nC) Arcturus, Capella\nD) Altair, Spica\nE) Betelgeuse, Polaris",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "В кой отговор двете звезди са по-ярки от всички звезди в останалите отговори?\nA) Проксима, Регул\nB) Антарес, Денеб\nC) Арктур, Капела\nD) Алтаир, Спика\nE) Бетелгейзе, Полярната звезда",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 8,
+     "problem": "Which of the following moves visibly across the sky with the greatest angular velocity against the background of the distant galaxies:\nA) comets\nB) meteors\nC) supernovae\nD) hypervelocity stars\nE) stars of the \"blue straggler\" type",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Кое от изброените се движи видимо по небето с най-голяма ъглова скорост, на фона на далечните галактики:\nA) кометите\nB) метеорите\nC) свръхновите\nD) хиперскоростните звезди\nE) звездите от тип „сини бегълци“",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 9,
+     "problem": "How many hours is the smallest possible difference in clock time between two cities situated at a distance of 4000 km from each other?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Колко часа е най-малката възможна часова разлика между два града, разположени на разстояние 4000 km един от друг?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 10,
+     "problem": "If we shrink the Solar System so much that the Earth's orbit (radius 1 au) fits into a grape, then the orbit of the Sun around the centre of the Galaxy will shrink to the size of Uranus (diameter 50 700 km). If you know that Alpha Centauri is in reality 274 000 au from us, and the centre of the Galaxy is 6160 times farther, how many millimetres is the diameter of the grape?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Ако смалим Слънчевата система дотолкова, че орбитата на Земята (радиус 1 au) да влезе в парченце грозде, то орбитата на Слънцето около центъра на Галактиката ще се смали до размера на Уран (диаметър 50 700 km). Ако знаете, че Алфа от Кентавър в действителност е на 274 000 au от нас, а центърът на Галактиката е 6160 пъти по-далече, то колко милиметра е диаметърът на парченцето грозде?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 11,
+     "problem": "A trans-Neptunian object revolves around the Sun in a circular orbit with a radius of 333 au. In how many years will it shift by 33 degrees relative to the stars in the Earth's sky?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Транснептунов обект обикаля около Слънцето по кръгова орбита с радиус 333 au. За колко години ще се измести спрямо звездите по земното небе с 33 градуса?",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 12,
+     "problem": "The distance Sun–Ceres is 2.8 au. How many times can the Earth's diameter be fitted into the space between us and Ceres when Ceres is brightest in the Earth's sky? Assume that the orbit of Ceres is circular and lies in the plane of the Earth's orbit.",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Разстоянието Слънце-Церера е 2,8 au. Колко пъти може да се нанесе земният диаметър в пространството от нас до Церера, когато Церера е най-ярка на земното небе. Приемете, че орбитата на Церера е кръгова и е в равнината на земната орбита.",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 13,
+     "problem": "The period of the axial rotation of Jupiter is 9.925 hours. At the end of September, for an observer at geographical longitude 0°, Jupiter is in opposition, and at exactly 4:30 UT we observe an equatorial vortex appearing on the side of Jupiter's disc visible from the Earth. At what time UT will be the next moment when we shall be able to see this equatorial vortex at the centre of the visible disc of Jupiter in the night sky? Give the answer in hours after the preceding midnight, with a decimal fraction (e.g. 6.75 instead of 6:45 UT)!",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "Периодът на околоосно въртене на Юпитер е 9,925 часа. В края на септември, за наблюдател на географска дължина 0°, Юпитер е в опозиция и точно в 4:30 UT наблюдаваме как екваториален вихър се появява на видимата от Земята страна на диска на Юпитер. В колко часа по UT ще бъде следващият момент, в който ще можем да видим този екваториален вихър в центъра на видимия диск на Юпитер, на нощното небе? Посочете отговора в часове след предходната полунощ, с десетична дробна част (напр. 6,75 вместо 6:45 UT)!",
+     "orig_lang": "bg"
+    },
+    {
+     "day": 9,
+     "number": 14,
+     "problem": "NGC 2336 is a spiral galaxy in the constellation Camelopardalis, at a distance of 90 million light years from us. Another galaxy, 90 degrees across the sky from NGC 2336, is at this moment being reached by the faint light emitted when the asteroid that killed the dinosaurs struck the Earth 65 million years ago. Observers in this other galaxy also observe NGC 2336. By how many million years farther back in time do they see NGC 2336 than we see it?",
+     "paper_label": "National round – grades 7–8, second-day test",
+     "problem_orig": "NGC 2336 е спирална галактика в съзвездието Жираф, на разстояние 90 милиона светлинни години от нас. До друга галактика, на 90 градуса по небето от NGC 2336, в момента достига слабата светлина, излъчена при удара на Земята с астероида, убил динозаврите, преди 65 милиона години. Наблюдателите в тази друга галактика наблюдават и NGC 2336. Колко милиона години по-назад във времето виждат NGC 2336, отколкото ние я виждаме?",
      "orig_lang": "bg"
     }
    ]
