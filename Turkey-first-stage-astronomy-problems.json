@@ -1,0 +1,1030 @@
+{
+ "competition": "TÜBİTAK Science Olympiads — Astronomy and Astrophysics, first stage (Turkey)",
+ "years": [
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "A bullet of mass $m$ with a horizontal velocity $v_0$ pierces a block of mass $9m$ at rest on a horizontal surface with friction, passes through it and continues on its way with velocity $v_0/4$.\n\nGiven that the block at rest stops a time $t$ after it starts to move when the bullet passes through it, what is the coefficient of kinetic friction between the surface and the block?\nA) $\\dfrac{v_0}{24gt}$\nB) $\\dfrac{v_0}{12gt}$\nC) $\\dfrac{v_0}{4gt}$\nD) $\\dfrac{2v_0}{3gt}$\nE) $\\dfrac{3v_0}{4gt}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-1-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Yatay yönde $v_{0}$ hızına sahip $m$ kütleli bir mermi, sürtünmeli yatay bir yüzeyde durgun halde bulunan $9m$ kütleli bir bloğu delip geçtikten sonra $v_{0}/4$ hızıyla yoluna devam etmektedir.\n\nDurgun blok merminin delip geçmesiyle birlikte harekete başladıktan $t$ süresi kadar sonra durduğuna göre yüzeyle blok arasındaki kinetik sürtünme katsayısı nedir?\nA) $\\dfrac{v_0}{24gt}$\nB) $\\dfrac{v_0}{12gt}$\nC) $\\dfrac{v_0}{4gt}$\nD) $\\dfrac{2v_0}{3gt}$\nE) $\\dfrac{3v_0}{4gt}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-1-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Studies have shown that the distances from the star of the inner and outer boundaries of the habitable zone for an Earth-like planet can be calculated in astronomical units (AU) as follows ($L_\\odot$: luminosity of the Sun, $M_\\odot$: absolute magnitude of the Sun):\n$$r_\\text{inner} = \\sqrt{\\frac{L/L_\\odot}{1.1}} \\qquad r_\\text{outer} = \\sqrt{\\frac{L/L_\\odot}{0.53}}$$\nIf the absolute magnitude ($M$) of a star is known, its luminosity can be found as follows using the values of the Sun:\n$$M_\\star - M_\\odot = 2.5\\log(L/L_\\odot)$$\nWhen the apparent magnitude ($m$) of the star and its distance ($d$) in parsecs are known, the absolute magnitude of the star can be determined with the help of the following relation:\n$$m_\\star - M_\\star = 5\\log(d) - 5$$\nAmong the exoplanets discovered, one of the systems most similar to the Earth and, for the star it orbits, to the Sun is the Kepler-62 system. The apparent magnitude of Kepler-62 is about 14 and its distance from us is 300 parsecs.\n\nWhat is approximately the width of the habitable zone of the Kepler-62 system ($r_\\text{outer} - r_\\text{inner}$) in AU?\n(1 AU $= 150 \\times 10^{6}$ km; $M_\\odot \\sim 5$ mag; $\\log_{10}(3) \\sim 0.5$; $\\log_{10}(0.25) \\sim -0.6$)\nA) $\\sqrt{1.1} - \\sqrt{0.53}$\nB) $\\sqrt{7.5} - \\sqrt{1.85}$\nC) $\\sqrt{0.5} - \\sqrt{0.23}$\nD) $\\sqrt{0.65} - \\sqrt{0.15}$\nE) $\\sqrt{5.3} - \\sqrt{3.4}$\n\n[Editorial note, not printed in this question: The organisers cancelled this question, because the second equation is printed with \"2.5\" instead of \"−2.5\".]",
+     "paper_label": "First stage",
+     "problem_orig": "Yapılan çalışmalar, Yer benzeri bir gezegen için yaşanabilir bölgenin iç ve dış sınırlarının yıldızdan uzaklığının Astronomik Birim (AB) olarak aşağıdaki şekilde hesaplanabileceğini göstermiştir ($L_{\\odot}$: Güneşin ışınımgücü, $M_{\\odot}$: Güneşin mutlak parlaklığı):\n$$r_\\text{iç} = \\sqrt{\\frac{L/L_\\odot}{1,1}} \\qquad r_\\text{dış} = \\sqrt{\\frac{L/L_\\odot}{0,53}}$$\nBir yıldızın mutlak parlaklığının ($M$) bilinmesi halinde, Güneş’e ait değerler kullanılarak ışınımgücü aşağıdaki gibi bulunabilir:\n$$M_\\star - M_\\odot = 2,5\\log(L/L_\\odot)$$\nYıldızın görünen parlaklığı ($m$) ve parsek cinsinden uzaklığı ($d$) bilindiğinde aşağıdaki bağıntı yardımıyla yıldızın mutlak parlaklığı belirlenebilir:\n$$m_\\star - M_\\star = 5\\log(d) - 5$$\nKeşfedilen ötegezegenler içerisinde Yer’e ve çevresinde dolandığı yıldızı da Güneş’e en çok benzeyen sistemlerden biri Kepler-62 sistemidir. Kepler-62’nin görünen parlaklığı yaklaşık 14 kadir ve bize uzaklığı 300 parsektir.\n\nKepler-62 sisteminin yaşanabilir bölgesinin genişliği ($r_\\text{dış} - r_\\text{iç}$) AB biriminde yaklaşık ne kadardır?\n(1 AB $= 150 \\times 10^{6}$ km; $M_\\odot \\sim 5$ kadir; $\\log_{10}(3) \\sim 0{,}5$; $\\log_{10}(0{,}25) \\sim -0{,}6$)\nA) $\\sqrt{1{,}1} - \\sqrt{0{,}53}$\nB) $\\sqrt{7{,}5} - \\sqrt{1{,}85}$\nC) $\\sqrt{0{,}5} - \\sqrt{0{,}23}$\nD) $\\sqrt{0{,}65} - \\sqrt{0{,}15}$\nE) $\\sqrt{5{,}3} - \\sqrt{3{,}4}$\n\n[Editör notu, soruda basılı değildir: Bu soru, ikinci denklemde “−2,5” yerine “2,5” yazıldığı için düzenleyenler tarafından iptal edilmiştir.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "In a gas consisting of identical hydrogen-like atoms, some atoms are in the lowest (ground) energy level $A$ and some atoms are in a particular upper (excited) energy level $B$. There are no atoms in any other energy level. The atoms of the gas make transitions to higher energy levels by absorbing monochromatic light consisting of photons of energy $E$. Afterwards it is observed that the atoms emit photons of only 6 different energies. Some of the emitted photons have energy $E$, some have a higher energy, and some have an energy lower than $E$.\n\nIn which option are the principal quantum numbers of the initially excited level B and of the subsequently excited state given correctly?\nA) 3 and 5\nB) 3 and 4\nC) 2 and 3\nD) 2 and 5\nE) 2 and 4\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-3-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Özdeş hidrojen-benzeri atomlardan oluşan bir gazın bazı atomları en düşük (taban) enerji seviyesi $A$’da ve bazı atomları ise belirli bir üst (uyarılmış) enerji seviyesi $B$’dedir. Başka herhangi bir enerji seviyesinde atom yoktur. Gazın atomları, $E$ enerjili fotonlardan oluşan monokromatik ışığı soğurarak daha yüksek enerji seviyelerine geçiş yapıyorlar. Daha sonra ise atomların sadece 6 farklı enerjiye sahip fotonlar yaydığı gözlemlenmektedir. Yayılan fotonların bazılarının enerjisi $E$, bazılarının enerjisi daha fazla, bazılarınınki ise $E$’den azdır.\n\nBaşlangıçta uyarılmış B seviyesinin ve sonrasında uyarılmış durumun temel kuantum sayıları hangi seçenekte doğru verilmiştir?\nA) 3 ve 5\nB) 3 ve 4\nC) 2 ve 3\nD) 2 ve 5\nE) 2 ve 4\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-3-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Two identical stars of mass $M$ are in orbit around their common centre of mass. Each orbit has radius $R$, and each star is located on the opposite side of the circular orbit from the other. This system is called a \"binary star\".\n\nGiven that the magnitude of the gravitational force is $F_G = G\\dfrac{m_1 m_2}{r^{2}}$, find the orbital period of each star in terms of $G$, $M$, $R$.\nA) $4\\pi^{2}\\sqrt{\\dfrac{R^{2}}{GM}}$\nB) $4\\pi\\sqrt{\\dfrac{R^{3}}{GM}}$\nC) $2\\pi\\sqrt{\\dfrac{R^{3}}{GM}}$\nD) $\\pi^{2}\\sqrt{\\dfrac{R^{2}}{GM}}$\nE) $2\\pi\\sqrt{\\dfrac{R^{2}}{GM}}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-4-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Kütleleri $M$ olan iki özdeş yıldız ortak kütle merkezi çevresinde yörüngededir. Her bir yörünge $R$ yarıçaplıdır ve her bir yıldız dairesel yörüngede diğerinin karşı tarafında yer alır. Bu sisteme “ikili yıldız” denir.\n\nKütleçekimsel kuvvetin büyüklüğü $F_G = G\\dfrac{m_1 m_2}{r^{2}}$ olarak gösterildiğine göre her bir yıldızın yörünge periyodunu $G$, $M$, $R$ cinsinden bulunuz.\nA) $4\\pi^{2}\\sqrt{\\dfrac{R^{2}}{GM}}$\nB) $4\\pi\\sqrt{\\dfrac{R^{3}}{GM}}$\nC) $2\\pi\\sqrt{\\dfrac{R^{3}}{GM}}$\nD) $\\pi^{2}\\sqrt{\\dfrac{R^{2}}{GM}}$\nE) $2\\pi\\sqrt{\\dfrac{R^{2}}{GM}}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-4-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The redshift parameter, which expresses the distance of the galaxy NGC7750, has been measured as $z = 0.009$. Let us suppose that the universe is expanding according to Hubble's law and that the classical Doppler effect is a reasonable approximation.\n\nIn this case calculate approximately the distance of the galaxy in megaparsecs (Mpc).\n\nHubble constant: $H_0 = 70$ km/s/Mpc, 1 Mpc $= 10^{6}$ parsecs, speed of light: $c = 3 \\times 10^{8}$ m/s.\nA) 4\nB) 154\nC) 39\nD) 16\nE) 19",
+     "paper_label": "First stage",
+     "problem_orig": "NGC7750 gökadasının uzaklığını ifade eden kırmızıya kayma parametresi $z = 0{,}009$ olarak ölçülmüştür. Evrenin Hubble Kanunu’na göre genişleme geçirdiğini ve klasik Doppler etkisinin makul bir yaklaşım olduğunu düşünelim.\n\nBu durumda gökadasının uzaklığını megaparsek (Mpc) cinsinden yaklaşık olarak hesaplayınız.\n\nHubble Sabiti: $H_{0} = 70$ km/s/Mpc, 1 Mpc$= 10^{6}$ parsek, Işık hızı: $c = 3 \\times 10^{8}$ m/s.\nA) 4\nB) 154\nC) 39\nD) 16\nE) 19",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A partition divides a thermally insulated box into two compartments, each of volume $V$. Initially one compartment contains $n$ moles of a non-ideal gas at temperature $T_1$, and the other compartment is empty. We break the partition and the gas expands and fills both compartments. Let the temperature of the gas in the final state be denoted by $T_2$.\n\nIf we consider that the force between the molecules of non-ideal gases is an attractive force, which of the following can we say is correct?\nA) $T_2 - T_1 < -\\dfrac{T_2}{2}$\nB) $T_2 - T_1 > 0$\nC) $T_2 - T_1 = 0$\nD) $T_2 - T_1 < -\\dfrac{T_1}{2}$\nE) $T_2 - T_1 < 0$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-6-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Bir ayraç, ısıl olarak yalıtılmış bir kutuyu, her biri $V$ hacimli iki bölmeye ayırmaktadır. Başlangıçta bir bölme $T_{1}$ sıcaklığında, $n$ mol ideal olmayan gaz içermektedir ve diğer bölme boştur. Bölmeyi kırıyoruz ve gaz genişleyerek her iki bölmeyi de dolduruyor. Son durumda gazın sıcaklığı $T_{2}$ ile gösterilsin.\n\nİdeal olmayan gazların molekülleri arasındaki kuvvetin çekici bir kuvvet olduğunu düşünürsek aşağıdakilerden hangisinin doğru olduğunu söyleyebiliriz?\nA) $T_2 - T_1 < -\\dfrac{T_2}{2}$\nB) $T_2 - T_1 > 0$\nC) $T_2 - T_1 = 0$\nD) $T_2 - T_1 < -\\dfrac{T_1}{2}$\nE) $T_2 - T_1 < 0$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-6-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Given that the momentum of a photon of wavelength $\\lambda$ is equal to half the momentum of an electron, which of the following is the speed of the electron in terms of $\\lambda$, $h$ (Planck constant) and $m_e$ (mass of the electron)?\nA) $\\dfrac{h}{2\\lambda m_e}$\nB) $\\dfrac{4h}{\\lambda m_e}$\nC) $\\dfrac{h}{\\lambda m_e}$\nD) $\\dfrac{2h}{\\lambda m_e}$\nE) $\\dfrac{h}{4\\lambda m_e}$",
+     "paper_label": "First stage",
+     "problem_orig": "Dalga boyu $\\lambda$ olan bir fotonun momentumu, bir elektronun momentumunun yarısına eşit olduğuna göre elektronun hızı $\\lambda$, $h$ (Planck sabiti) ve $m_{e}$ (elektronun kütlesi) cinsinden aşağıdakilerden hangisidir?\nA) $\\dfrac{h}{2\\lambda m_e}$\nB) $\\dfrac{4h}{\\lambda m_e}$\nC) $\\dfrac{h}{\\lambda m_e}$\nD) $\\dfrac{2h}{\\lambda m_e}$\nE) $\\dfrac{h}{4\\lambda m_e}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "The orbital period of an object of mass $m$ moving in a circular orbit of radius $r$ under the effect of a centripetal force of magnitude $F$ is given to be $T$.\n\nIf the radius of the orbit and the mass of the object are doubled without changing the magnitude of the centripetal force, what is the period in the new situation?\nA) $2T$\nB) $\\dfrac{T}{2}$\nC) $\\sqrt{2}\\,T$\nD) $\\dfrac{\\sqrt{2}\\,T}{2}$\nE) $T$",
+     "paper_label": "First stage",
+     "problem_orig": "$F$ büyüklüğüne sahip bir merkezcil kuvvetin etkisiyle $r$ yarıçaplı dairesel bir yörüngede hareket eden $m$ kütleli bir cismin yörünge periyodunun $T$ olduğu verilmiştir.\n\nEğer merkezcil kuvvetin büyüklüğü değişmeden yörüngenin yarıçapı ve cismin kütlesi iki katına çıkarsa yeni durumda periyot ne olur?\nA) $2T$\nB) $\\dfrac{T}{2}$\nC) $\\sqrt{2}\\,T$\nD) $\\dfrac{\\sqrt{2}\\,T}{2}$\nE) $T$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "The focal ratio of a telescope is calculated as the ratio of the focal length of the telescope's mirror to the diameter of the telescope.\n\nA person who has a telescope with a mirror diameter of 25 cm and a focal ratio of 10 uses an eyepiece of focal length 25 mm to view the planet Jupiter. How many times larger does this person see the planet Jupiter?\nA) 10\nB) 50\nC) 100\nD) 200\nE) 250",
+     "paper_label": "First stage",
+     "problem_orig": "Bir teleskobun odak oranı teleskobun aynasının odak uzunluğunun teleskobun çapına oranı olarak hesaplanır.\n\nJüpiter gezegenini görmek için 25 cm’lik ayna çaplı ve odak oranı 10 olan bir teleskoba sahip bir kişi 25 mm’lik odak uzunluğundaki göz merceği ile Jüpiter gezegenini kaç kat büyük görür?\nA) 10\nB) 50\nC) 100\nD) 200\nE) 250",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "A reflecting telescope built as in the figure has a spherical mirror with a radius of curvature of 96 cm and an eyepiece with a focal length ($f_2$) of 1.20 cm.\n\nIf the object is at infinity and the magnitude of the angular magnification (M) is 36, find the distance of the final image from the eyepiece in cm.\n\n($|\\mathrm{M}| = \\theta'/\\theta$, $\\theta$: angular size, and the image formed by the eyepiece is not at infinity.)\nA) 1.33\nB) 12.3\nC) 49.3\nD) 2.53\nE) 0.13\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-10-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Şekildeki gibi oluşturulan bir aynalı teleskopta, eğri yarıçapı 96 cm’lik bir küresel ayna ve odak uzaklığı ($f_{2}$) 1,20 cm’lik bir göz merceği vardır.\n\nCisim sonsuzda oluşuyor ve açısal büyütmenin (M) büyüklüğü 36 ise oluşan son görüntünün göz merceğinden olan uzaklığını cm cinsinden bulunuz.\n\n($|\\mathrm{M}| = \\theta'/\\theta$, $\\theta$: açısal büyüklüktür ve göz merceğinin oluşturduğu görüntü sonsuzda değildir.)\nA) 1,33\nB) 12,3\nC) 49,3\nD) 2,53\nE) 0,13\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-10-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "A 10.0 kg microwave oven is pushed 8.00 m up the surface of a ramp inclined at $36.9^\\circ$ above the horizontal, by a constant force of 110 N parallel to the surface. The coefficient of kinetic friction between the oven and the surface of the ramp is 0.250.\n\nCalculate the change in the kinetic energy of the oven in J.\n\n($g = 10\\ \\mathrm{m/s^{2}}$; $\\sin(36.9^\\circ) = 0.6$; $\\cos(36.9^\\circ) = 0.8$).\nA) 240\nB) 480\nC) 720\nD) 160\nE) 400\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-11-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "10,0 kg’lık bir mikrodalga fırın yataydan yukarı doğru $36{,}9^{\\circ}$ eğimli bir rampanın yüzeyinde 8,00 m boyunca 110 N’luk yüzeye paralel sabit bir kuvvetle yukarı doğru itilir. Fırın ile rampa yüzeyi arasındaki kinetik sürtünme katsayısı 0,250’dir.\n\nFırının kinetik enerjisindeki değişimi J cinsinden hesaplayınız.\n\n($g = 10$ m/s$^{2}$; $\\sin(36{,}9^\\circ) = 0{,}6$; $\\cos(36{,}9^\\circ) = 0{,}8$).\nA) 240\nB) 480\nC) 720\nD) 160\nE) 400\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-11-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "By which of the following is the angle $\\phi$ that determines the direction of the vector $\\vec{R}$ in the figure given?\nA) $\\arctan\\left(\\dfrac{R_x}{R_y}\\right)$\nB) $\\arctan\\left(\\dfrac{R_y}{R_x}\\right)$\nC) $\\arctan\\left|\\dfrac{R_x}{R_y}\\right|$\nD) $\\arctan\\left(\\dfrac{R_y^{2}}{R_x^{2}}\\right)$\nE) $\\arcsin\\left(\\dfrac{R_y}{R_x}\\right)$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-12-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Şekildeki $\\vec{R}$ vektörünün yönünü belirleyen $\\phi$ açısı aşağıdakilerden hangisi ile verilir?\nA) $\\arctan\\left(\\dfrac{R_x}{R_y}\\right)$\nB) $\\arctan\\left(\\dfrac{R_y}{R_x}\\right)$\nC) $\\arctan\\left|\\dfrac{R_x}{R_y}\\right|$\nD) $\\arctan\\left(\\dfrac{R_y^{2}}{R_x^{2}}\\right)$\nE) $\\arcsin\\left(\\dfrac{R_y}{R_x}\\right)$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-12-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "Newton's law of gravitation gives the force ($F$) between two masses ($M$ and $m$) a distance $r$ apart, with the help of the universal gravitational constant (G), as follows:\n$$F = \\mathrm{G}\\frac{mM}{r^{2}}$$\nAccordingly, what must be the unit of this universal constant in the SI system of units?\nA) $\\dfrac{\\mathrm{kg \\cdot m^{2}}}{\\mathrm{s^{2}}}$\nB) $\\dfrac{\\mathrm{kg \\cdot s^{2}}}{\\mathrm{m^{2}}}$\nC) $\\dfrac{\\mathrm{kg \\cdot m}}{\\mathrm{s^{2}}}$\nD) $\\dfrac{\\mathrm{m}}{\\mathrm{kg \\cdot s^{2}}}$\nE) $\\dfrac{\\mathrm{m^{3}}}{\\mathrm{kg \\cdot s^{2}}}$",
+     "paper_label": "First stage",
+     "problem_orig": "Newton’un kütleçekim yasası birbirinden $r$ uzaklıkta iki kütle ($M$ ve $m$) arasındaki kuvveti ($F$), evrensel kütleçekim sabiti (G) yardımıyla aşağıdaki şekilde verir:\n$$F = \\mathrm{G}\\frac{mM}{r^{2}}$$\nBuna göre, bu evrensel sabitin SI birim sisteminde birimi ne olmalıdır?\nA) $\\dfrac{\\mathrm{kg \\cdot m^{2}}}{\\mathrm{s^{2}}}$\nB) $\\dfrac{\\mathrm{kg \\cdot s^{2}}}{\\mathrm{m^{2}}}$\nC) $\\dfrac{\\mathrm{kg \\cdot m}}{\\mathrm{s^{2}}}$\nD) $\\dfrac{\\mathrm{m}}{\\mathrm{kg \\cdot s^{2}}}$\nE) $\\dfrac{\\mathrm{m^{3}}}{\\mathrm{kg \\cdot s^{2}}}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "Two satellites of a planet move in circular orbits with radii $r_1$ and $r_2 = 3r_1$.\n\nAccordingly, what is the ratio $v_1/v_2$ of the magnitudes of the orbital velocities of the satellites?\nA) $1/3$\nB) $1/\\sqrt{3}$\nC) 1\nD) $\\sqrt{3}$\nE) 3",
+     "paper_label": "First stage",
+     "problem_orig": "Bir gezegenin iki uydusu, yarıçapları $r_{1}$ ve $r_{2} = 3r_{1}$ olan dairesel yörüngelerde dönüyor.\n\nBuna göre uyduların yörünge hızlarının büyüklüklerinin birbirine oranı $v_{1}/v_{2}$ nedir?\nA) $1/3$\nB) $1/\\sqrt{3}$\nC) 1\nD) $\\sqrt{3}$\nE) 3",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "The point at which a celestial body with an elliptical orbit is closest to the Sun is called perihelion, and the point at which it is farthest is called aphelion. The eccentricity ($\\epsilon$) of an ellipse is the ratio of the distance between its foci to the length of its major axis. In general, for an ellipse, $0 \\le \\epsilon < 1$.\nA comet can have a highly elliptical orbit (with an eccentricity close to 1). The ratio of the aphelion distance ($r_\\mathrm{a}$) to the perihelion distance ($r_\\mathrm{p}$) is found from the following expression:\n$$\\frac{r_\\mathrm{a}}{r_\\mathrm{p}} = \\frac{1 + \\epsilon}{1 - \\epsilon}$$\nIf the speed of a comet at perihelion ($v_\\mathrm{p}$) is 39 times its speed at aphelion ($v_\\mathrm{a}$), which of the following is the eccentricity of its orbit?\nA) 0.90\nB) 0.95\nC) 0.85\nD) 0.99\nE) 0.8",
+     "paper_label": "First stage",
+     "problem_orig": "Eliptik yörüngeye sahip bir gökcisminin Güneş’e en yakın olduğu noktaya günberi en uzak olduğu noktaya ise günötesi adı verilir. Bir elipsin dış merkezliği ($\\epsilon$) odak noktaları arasındaki uzaklığın asal eksenin uzunluğuna oranıdır. Genel olarak bir elips için $0 \\le \\epsilon < 1$ olur.\nBir kuyrukluyıldız oldukça eliptik (1’e yakın dış merkezlikli) bir yörüngeye sahip olabilir. Günötesi uzaklığın ($r_{a}$) günberi uzaklığına ($r_{p}$) oranı aşağıdaki ifade ile bulunur:\n$$\\frac{r_\\mathrm{a}}{r_\\mathrm{p}} = \\frac{1 + \\epsilon}{1 - \\epsilon}$$\nBir kuyrukluyıldızın günberi noktasındaki hızı ($v_{p}$) günötesindeki hızının ($v_{a}$) 39 katı ise yörüngesinin dış merkezliği aşağıdakilerden hangisidir?\nA) 0,90\nB) 0,95\nC) 0,85\nD) 0,99\nE) 0,8",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "A satellite with sub-metre resolution can distinguish objects smaller than 1 metre from a certain altitude. To be able to do this, a telescope is used on the satellite.\n\nAt least how many metres must the mirror diameter of a telescope be, which will be placed in an orbit 500 km above the Earth's surface and will be able to make sub-metre images with light of wavelength 700 nanometres, in order to distinguish an object 0.6 m long on the Earth's surface?\n\n(resolving power of a telescope: $\\theta = 1.22\\dfrac{\\lambda}{D}$; $D$: diameter of the telescope, $\\lambda$: wavelength)\nA) 1\nB) 0.1\nC) 10\nD) 0.7\nE) 0.3",
+     "paper_label": "First stage",
+     "problem_orig": "Metre altı çözünürlüğe sahip bir uydu belirli bir yükseklikten 1 metrenin altındaki cisimleri ayırt edebilmektedir. Bunu yapabilmek için uydu üzerinde bir teleskop kullanılır.\n\nYeryüzeyinden 500 km yükseklikte yörüngeye yerleştirilecek ve 700 nanometre dalgaboyunda ışık ile metre altı görüntüleme yapabilecek bir teleskopun ayna çapı, yeryüzünde bulunan 0,6 m uzunluğundaki bir cismi ayırt edebilmek için en az kaç metre olmalıdır?\n\n(teleskop ayırma gücü: $\\theta = 1{,}22\\dfrac{\\lambda}{D}$; $D$: teleskop çapı, $\\lambda$: dalgaboyu)\nA) 1\nB) 0,1\nC) 10\nD) 0,7\nE) 0,3",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "If the average density of planet \"A\" is 5 times the average density of planet \"B\", what is the ratio of the minimum period with which planet A can rotate without breaking up to that of planet B? (Assume that the planets are spherical in every case.)\nA) 5\nB) $\\sqrt{5}$\nC) $1/5$\nD) $1/\\sqrt{5}$\nE) $1/\\sqrt[3]{5}$",
+     "paper_label": "First stage",
+     "problem_orig": "“A” gezegeninin ortalama yoğunluğu, “B” gezegeninin ortalama yoğunluğunun 5 katı ise A gezegeninin parçalanmadan dönebileceği minimum periyodun B gezegenininkine oranı nedir? (Gezegenlerin her durumda küresel olduğunu varsayınız)\nA) 5\nB) $\\sqrt{5}$\nC) $1/5$\nD) $1/\\sqrt{5}$\nE) $1/\\sqrt[3]{5}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "A bucket of mass $M$ is slowly pulled up by hand from a well of depth $h$ with a rope of mass $m$.\n\nGiven that the mass of the rope is uniformly distributed, how much work is done until the bucket is brought up to the top of the well?\nA) $(M + m)\\,gh$\nB) $\\left(M + \\dfrac{m}{2}\\right)gh$\nC) $\\left(M + \\dfrac{m}{6}\\right)gh$\nD) $\\left(\\dfrac{M + m}{2}\\right)gh$\nE) $\\left(\\dfrac{M}{2} + \\dfrac{m}{6}\\right)gh$",
+     "paper_label": "First stage",
+     "problem_orig": "Derinliği $h$ olan bir kuyudan $M$ kütlesindeki bir kova kütlesi $m$ olan bir ip ile elle yukarı yavaşça çekilmektedir.\n\nİpin kütlesi düzgün dağıldığına göre kova kuyunun üstüne çıkarılana dek ne kadar iş yapılır?\nA) $(M + m)\\,gh$\nB) $\\left(M + \\dfrac{m}{2}\\right)gh$\nC) $\\left(M + \\dfrac{m}{6}\\right)gh$\nD) $\\left(\\dfrac{M + m}{2}\\right)gh$\nE) $\\left(\\dfrac{M}{2} + \\dfrac{m}{6}\\right)gh$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "An object is released from rest at a point very far from the Earth and accelerates towards the Earth. While falling, the object passes a satellite that is at a distance of 3 Earth radii from the Earth's surface.\n\nHow many times its speed at the moment of passing the satellite is its speed when it reaches the Earth's surface?\nA) 1\nB) $\\sqrt{2}$\nC) 2\nD) 3\nE) 4",
+     "paper_label": "First stage",
+     "problem_orig": "Yer’den çok uzaktaki bir noktadan bir cisim serbest bırakılıyor ve Yer’e doğru ivmeleniyor. Cisim düşerken yeryüzüne Yer’in yarıçapının 3 katı mesafedeki bir uydunun yanından geçiyor.\n\nYeryüzüne vardığı zamanki hızı uydunun yanından geçtiği andaki hızın kaç katıdır?\nA) 1\nB) $\\sqrt{2}$\nC) 2\nD) 3\nE) 4",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The microwave background radiation is black-body radiation corresponding to a temperature of 2.725 K that comes from every direction of the universe. The photons of this radiation are photons that began their free journey as a result of protons capturing free electrons in the recombination phase of the universe and that have not interacted with anything until today.\n\nGiven that in the recombination phase the universe was 380,000 years old and at a temperature of 3000 K, by approximately what factor has our universe, which is 13.8 billion years old today, expanded in length scale since the recombination phase?\nA) 1,100\nB) 36,316\nC) 550\nD) 2,200\nE) There is not enough information to answer.",
+     "paper_label": "First stage",
+     "problem_orig": "Mikrodalga ardalan ışınımı evrenin her yönünden gelen 2,725 K sıcaklığına karşılık gelen bir kara cisim ışınımıdır. Bu ışınıma ait fotonlar, evrenin yeniden birleşme evresinde protonların serbest elektronları yakalamasının sonucunda serbest yolculuğa başlamış ve bugüne kadar hiçbir şeyle etkileşmemiş fotonlardır.\n\nYeniden birleşme evresinde evren 380.000 yıl yaşında ve 3000 K sıcaklıkta olduğuna göre bugün 13,8 milyar yıl yaşında olan evrenimiz yeniden birleşme evresinden bu yana uzunluk ölçeğinde yaklaşık olarak kaç kat genişlemiştir?\nA) 1.100\nB) 36.316\nC) 550\nD) 2.200\nE) Yanıtlamak için yeterli bilgi yok.",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "The path followed by a particle in two dimensions is described, in metres, by the following two functions ($t$ is given in seconds):\n$$x = \\left(\\frac{3}{2}t^{3} - 5t^{2}\\right), \\quad y = \\left(3t^{2} + \\frac{3}{2}t\\right)$$\nAccordingly, what is the magnitude of the average velocity of the particle between the moments $t = 0$ s and $t = 2$ s, in m/s?\nA) $-12.0$\nB) 1.5\nC) 7.0\nD) 8.5\nE) 23.0",
+     "paper_label": "First stage",
+     "problem_orig": "Bir parçacığın iki boyutta izlediği yol metre cinsinden aşağıdaki iki fonksiyon ile betimleniyor ($t$ saniye cinsinden verilmiştir):\n$$x = \\left(\\frac{3}{2}t^{3} - 5t^{2}\\right), \\quad y = \\left(3t^{2} + \\frac{3}{2}t\\right)$$\nBuna göre parçacığın $t = 0$ s ve $t = 2$ s anları arasındaki ortalama hızının büyüklüğü m/s cinsinden nedir?\nA) $-12{,}0$\nB) 1,5\nC) 7,0\nD) 8,5\nE) 23,0",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "For the system shown in the figure, which consists of three masses attached to the ceiling and three springs of negligible mass, what is the ratio ($x_3/x_1$) of the extension of the third spring to the extension of the first spring when the system is in equilibrium in the vertical direction?\nA) $\\dfrac{1}{2}$\nB) $\\dfrac{1}{3}$\nC) $\\dfrac{1}{4}$\nD) $\\dfrac{1}{5}$\nE) $\\dfrac{1}{6}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-22-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Tavana tutturulan üç kütle ve kütlesi ihmal edilebilecek üç yaydan oluşan şekilde görülen sistem düşey doğrultuda denge halindeyken üçüncü yayın uzama miktarının birinci yayın uzama miktarına oranı ($x_{3}/x_{1}$) ne olur?\nA) $\\dfrac{1}{2}$\nB) $\\dfrac{1}{3}$\nC) $\\dfrac{1}{4}$\nD) $\\dfrac{1}{5}$\nE) $\\dfrac{1}{6}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-22-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "The surface temperature of star \"A\" is $T_A = 5000$ K and the temperature of star \"B\" is $T_B = 10{,}000$ K. Star B has 100 times the radiative power of star A.\n\nAssuming that both stars radiate as black bodies, what is the ratio of their radii ($R_B/R_A$)?\nA) 5\nB) 20\nC) 50\nD) $\\sqrt{10}/2$\nE) 2.5",
+     "paper_label": "First stage",
+     "problem_orig": "“A” yıldızının yüzey sıcaklığı $T_{A} = 5000$ K ve “B” yıldızının sıcaklığı ise $T_{B} = 10.000$ K’dir. B yıldızı A yıldızının 100 katı ışıma gücüne sahiptir.\n\nHer iki yıldızın da kara cisim ışıması yaptığı varsayılırsa yarıçapları oranı ($R_{B}/R_{A}$) nedir?\nA) 5\nB) 20\nC) 50\nD) $\\sqrt{10}/2$\nE) 2,5",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "The moment of inertia of a winch is $I = 10.0\\ \\mathrm{kg\\,m^{2}}$. The masses $M_1 = 4.00$ kg and $M_2 = 4.00$ kg are attached to ropes wound around different parts of the winch. The radii of the parts around which the ropes are wound are $R_1 = 40.0$ cm and $R_2 = 25.0$ cm.\n\nFind the magnitude of the tension force in the rope attached to the mass $M_2$, in N. ($g = 10\\ \\mathrm{m/s^{2}}$)\nA) 20.5\nB) 38.4\nC) 1.02\nD) 41.6\nE) 19.5\n\n[Editorial note, not printed in this question: The organisers cancelled this question, because the mass $M_2$ is printed as \"4.00\" kg instead of \"2.00\" kg.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-24-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Bir vincin eylemsizlik momenti $I = 10{,}0$ kg m$^{2}$’dir. $M_{1} = 4{,}00$ kg ve $M_{2} = 4{,}00$ kg kütleleri vincin farklı kısımlarına dolanmış olan iplere bağlıdır. İplerin dolandığı kısımların yarıçapları $R_{1} = 40{,}0$ cm ve $R_{2} = 25{,}0$ cm’dir.\n\n$M_{2}$ kütlesine bağlı ipteki gerilim kuvvetinin büyüklüğünü N cinsinden bulunuz. ($g = 10$ m/s$^{2}$)\nA) 20,5\nB) 38,4\nC) 1,02\nD) 41,6\nE) 19,5\n\n[Editör notu, soruda basılı değildir: Bu soru, $M_2$ kütlesi “2,00” kg yerine “4,00” kg yazıldığı için düzenleyenler tarafından iptal edilmiştir.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-24-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "One of the phases that Sun-like stars go through at the end of their lives is the planetary nebula phase. In this process the star throws a significant part of its atmospheric layers into space. This layer expands as a spherical shell surrounding the star. Because of the projection effect the expanding shell looks like a circle around the star.\n\nThe images here, taken with the Hubble Space Telescope at various times (the one on the left later, the one on the right earlier), show the shell expanding around the star in a similar event (© Space Telescope Science Institute).\n\nThe angular radius ($\\alpha$) of the expanding shell in degrees can be written in terms of the physical radius ($R$) of the shell and the distance ($d$) of the star: $\\alpha/2 \\simeq R/d$\n\nThe resolving power ($\\theta$) of a telescope in radians depends on the wavelength ($\\lambda$) of the light observed and on the mirror diameter ($D$) of the telescope: $\\theta \\simeq \\lambda/D$\n\nIn an event of this kind the shell thrown off by the star has been found to expand at a speed of $1.125 \\times 10^{8}$ km/s. In such an event at a distance of 1,500 parsecs from us, how many days must pass after the ejection of the shell for the expanding shell to be distinguishable from the star at the centre in an observation made with the 4 m diameter telescope of the Eastern Anatolia Observatory in the near infrared, in the H band (2 microns)? (Neglect the effects of the Earth's atmosphere.)\n\n(1 micron $= 10^{-6}$ m, 1 parsec $\\simeq 3 \\times 10^{13}$ km, 1 day = 86,400 s)\nA) 100\nB) 365\nC) 488\nD) 724\nE) 1,122\n\n[Editorial note, not printed in this question: The organisers cancelled this question, because the unit of the expansion speed of the shell is printed as \"km/s\" instead of \"km/day\".]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-25-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş benzeri yıldızların ömürleri sonunda geçirdikleri aşamalardan biri de gezegenimsi bulutsu aşamasıdır. Bu süreçte yıldız, atmosfer tabakalarının önemli bir kısmını uzaya fırlatır. Bu tabaka, yıldızı saran küresel bir kabuk olarak genişler. Projeksiyon etkisi nedeniyle genişleyen kabuk yıldızın etrafında bir daire görünümündedir.\n\nYanda benzer bir olayda, yıldızın çevresinde genişleyen kabuğun çeşitli zamanlarda (soldaki daha geç, sağdaki daha erken) Hubble Uzay Teleskobu ile alınmış görüntüleri verilmektedir (© Space Telescope Science Institue).\n\nGenişleyen kabuğun derece cinsinden açısal yarıçapı ($\\alpha$), kabuğun fiziksel yarıçapı ($R$) ve yıldızın uzaklığı ($d$) cinsinden yazılabilir: $\\alpha/2 \\simeq R/d$\n\nBir teleskobun radyan cinsinden ayırma gücü ($\\theta$) gözlem yapılan ışığın dalgaboyuna ($\\lambda$) ve teleskobun ayna çapına ($D$) bağlıdır: $\\theta \\simeq \\lambda/D$\n\nBu tür bir olayda yıldızın fırlattığı kabuğun $1{,}125 \\times 10^{8}$ km/s hızla genişlediği tespit edilmiştir. Bize 1.500 parsek uzaklıktaki böyle bir olayda, genişleyen kabuğun, Doğu Anadolu Gözlemevinin 4 m’lik çaplı teleskobuyla yakın kırmızıöte bölgede, H bandında (2 mikron) yapılan bir gözlemde merkezdeki yıldızdan ayırt edilebilmesi için kabuğun fırlatılması üzerinden kaç gün geçmesi gerekir? (Yer atmosferinin etkilerini ihmal ediniz)\n\n(1 mikron$= 10^{-6}$ m, 1 parsek$\\simeq 3 \\times 10^{13}$ km, 1 gün= 86.400 s)\nA) 100\nB) 365\nC) 488\nD) 724\nE) 1.122\n\n[Editör notu, soruda basılı değildir: Bu soru, kabuğun genişleme hızının birimi “km/gün” yerine “km/s” yazıldığı için düzenleyenler tarafından iptal edilmiştir.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2022-25-1.png",
+     "orig_lang": "tr"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Two galaxies 110 000 light years apart are approaching each other at a speed of 500 km/s.\n\nIf the two galaxies continue to approach at the same speed, after approximately how many million years do they collide? (For scaling, you may take 1 km/s $\\simeq$ 1 pc/million years.)\nA) 3\nB) 19\nC) 50\nD) 68\nE) 100",
+     "paper_label": "First stage",
+     "problem_orig": "Aralarında 110 000 ışık yılı uzaklık bulunan iki galaksi birbirlerine 500 km/s hızla yaklaşmaktadırlar.\n\nİki galaksi aynı hızla yaklaşmaya devam ederse yaklaşık kaç milyon yıl sonra çarpışırlar? (Ölçeklendirmek için 1 km/s $\\simeq$ 1 pc/milyon yıl olarak alabilirsiniz.)\nA) 3\nB) 19\nC) 50\nD) 68\nE) 100",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "In order to broadcast continuously in the region that includes Türkiye, the communications satellite Türksat 6A is in a geostationary orbit at an altitude of about 35 000 km.\n\nIf the mass of the Earth were 8 times its present mass without any change in the Earth's radius, what would be the altitude of the orbit of Türksat 6A in km?\nA) 43 750 km\nB) 70 000 km\nC) 86 000 km\nD) 110 000 km\nE) 280 000 km\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $R_\\oplus \\simeq 6.4 \\times 10^{6}$ m.]",
+     "paper_label": "First stage",
+     "problem_orig": "Türksat 6A iletişim uydusu Türkiye’yi kapsayan bölgede sürekli yayın yapabilmek için yaklaşık 35 000 km yükseklikteki Yer-sabit yörüngede bulunmaktadır.\n\nYer’in yarıçapı değişmeden, kütlesi bugünkü kütlesinin 8 katı olsaydı Türksat 6A’nın yörüngesinin yüksekliği kaç km olurdu?\nA) 43 750 km\nB) 70 000 km\nC) 86 000 km\nD) 110 000 km\nE) 280 000 km\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $R_\\oplus \\simeq 6{,}4 \\times 10^{6}$ m.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "To find out how far they are from the Earth's surface, an astronaut measures the period of oscillation of a simple pendulum of length $\\ell = 40$ cm.\n\nWhen the astronaut measures the period of the pendulum as 3 s, what is approximately the astronaut's distance from the Earth's surface in terms of the Earth's radius?\n\n(Take the gravitational acceleration at the Earth's surface to be $10\\ \\mathrm{m/s^{2}}$ and $\\pi = 3$.)\nA) $2/5$\nB) $\\sqrt{3} - 1$\nC) $3/2$\nD) $\\sqrt{5} - 1$\nE) 4",
+     "paper_label": "First stage",
+     "problem_orig": "Bir astronot yer yüzeyinden ne kadar uzakta olduğunu anlamak için $\\ell = 40$ cm uzunluğundaki basit bir sarkaçın salınım periyodunu ölçmektedir.\n\nSarkaçın periyodunu 3 s olarak ölçtüğünde astronotun yer yüzeyinden uzaklığı Yer’in yarıçapı cinsinden yaklaşık nedir?\n\n(Yer yüzeyindeki çekim ivmesini 10 m/s$^{2}$, $\\pi = 3$ alınız.)\nA) $2/5$\nB) $\\sqrt{3} - 1$\nC) $3/2$\nD) $\\sqrt{5} - 1$\nE) 4",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Let us assume that the universe is expanding according to Hubble's law.\n\nConsidering the classical Doppler effect to be a reasonable approximation, calculate the redshift parameter $z$ of a cluster of galaxies at a distance of 170 megaparsecs (1 Mpc = $10^{6}$ parsecs).\nA) 0.01\nB) 0.04\nC) 0.06\nD) 0.08\nE) 0.09\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $H_0 = 70\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$; $c = 3 \\times 10^{8}$ m/s.]",
+     "paper_label": "First stage",
+     "problem_orig": "Hubble Kanununa göre evrenin genişlediğini varsayalım.\n\nKlasik Doppler etkisinin makul bir yaklaşım olduğunu düşünerek 170 megaparsek (1 Mpc = $10^{6}$ parsek) uzaklıktaki bir galaksi kümesinin kırmızıya kayma parametresi $z$’yi hesaplayınız.\nA) 0,01\nB) 0,04\nC) 0,06\nD) 0,08\nE) 0,09\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $H_0 = 70\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$; $c = 3 \\times 10^{8}$ m/s.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The internal pressure of a car tyre with a volume of $0.016\\ \\mathrm{m^{3}}$ is measured as 250 kPa at an ambient temperature of $27^\\circ$C. Let us suppose that the car goes to a place where the ambient temperature is $47^\\circ$C.\n\nHow many grams of air must be let out so that the internal pressure of the tyre can again be 250 kPa in this warmer environment?\n\n(Take the gas constant of air per unit mass to be $R_\\text{air} = 287$ J/kg K and the atmospheric pressure to be 100 kPa in both environments.)\nA) 0.8\nB) 1\nC) 1.6\nD) 2.4\nE) 4.8",
+     "paper_label": "First stage",
+     "problem_orig": "Hacmi 0,016 m$^{3}$ olan bir otomobil lastiğinin $27^{\\circ}$C ortam sıcaklığındaki iç basıncı 250 kPa olarak ölçülmektedir. Araç ile ortam sıcaklığının $47^{\\circ}$C olduğu bir yere gidildiğini düşünelim.\n\nLastiğin iç basıncının bu daha sıcak ortamda yine 250 kPa seviyesinde olabilmesi için kaç gram hava dışarı salınmalıdır?\n\n(Havanın birim kütle için gaz sabitini $R_\\text{hava} = 287$ J/kg K ve her iki ortamda atmosfer basıncını 100 kPa alınız.)\nA) 0,8\nB) 1\nC) 1,6\nD) 2,4\nE) 4,8",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A helium–neon laser operating in continuous mode with a power of 5 mW emits monochromatic (single-coloured) light at a wavelength of 633 nm.\n\nApproximately how many photons does this laser emit per second?\nA) $4.8 \\times 10^{16}$\nB) $1.6 \\times 10^{16}$\nC) $1.2 \\times 10^{13}$\nD) $5.4 \\times 10^{15}$\nE) $2.4 \\times 10^{18}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $h = 6.6 \\times 10^{-34}$ J/Hz $= 4.1 \\times 10^{-15}$ eV/Hz; $c = 3 \\times 10^{8}$ m/s.]",
+     "paper_label": "First stage",
+     "problem_orig": "Sürekli modda 5 mW gücünde çalışan bir helyum-neon lazeri 633 nm dalgaboyunda monokromatik (tek renkli) ışık yaymaktadır.\n\nBu lazer saniyede yaklaşık kaç foton yaymaktadır?\nA) $4{,}8 \\times 10^{16}$\nB) $1{,}6 \\times 10^{16}$\nC) $1{,}2 \\times 10^{13}$\nD) $5{,}4 \\times 10^{15}$\nE) $2{,}4 \\times 10^{18}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $h = 6{,}6 \\times 10^{-34}$ J/Hz $= 4{,}1 \\times 10^{-15}$ eV/Hz; $c = 3 \\times 10^{8}$ m/s.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "In the 19th century W. Herschel, in brightness measurements made using a telescope, found that a star of magnitude 1 sends 100 times more light than a star of magnitude 6. Pogson showed that each magnitude is about 2.5 times brighter than the one that follows it. Therefore a star of magnitude 1 is 100 times brighter than a star of magnitude 6.\n\nWithout any optical instrument, the human eye can see stars brighter than magnitude 6. If the aperture of our eye is taken to be 7 mm, what must be the diameter in cm of the telescope needed to see a star of magnitude 16?\n\n(Light-gathering power: $\\pi\\left(\\dfrac{D}{2}\\right)^{2}$; $D$: aperture diameter)\nA) 10\nB) 40\nC) 50\nD) 70\nE) 80",
+     "paper_label": "First stage",
+     "problem_orig": "19. yüzyılda W. Herschel, teleskop kullanarak yaptığı parlaklık ölçümlerinde 1. kadirden bir yıldızın 6. kadirden bir yıldıza göre 100 kat daha fazla ışık gönderdiğini bulmuştur. Pogson ise her bir kadirin kendinden sonra gelenden yaklaşık 2,5 kat kadar daha parlak olduğunu göstermiştir. Dolayısıyla 1. kadirden bir yıldız 6. kadirden bir yıldızdan 100 kat daha parlaktır.\n\nHerhangi bir optik alet olmadan, insan gözü 6. kadirden daha parlak yıldızları görebilmektedir. Gözümüzün açıklığı 7 mm olarak alınırsa 16. kadirden bir yıldızı görebilmek için gereken teleskobun çapı kaç cm olmalıdır?\n\n(Işık toplama gücü: $\\pi\\left(\\dfrac{D}{2}\\right)^{2}$; $D$: açıklık çapı)\nA) 10\nB) 40\nC) 50\nD) 70\nE) 80",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "A spring with spring constant $k$ is attached to a block of mass $m$ on an inclined plane with friction that makes an angle $\\theta$ with the horizontal. The coefficient of static friction between the block and the surface of the inclined plane is $\\mu_s$, and the extension of the spring compared with the state in which no force is applied to it is $d$.\n\nIf the block does not move on the plane, in which range can the mass of the block be?\nA) between $\\dfrac{kd}{g(\\sin\\theta + \\mu_s\\cos\\theta)}$ and $\\dfrac{kd}{g(\\sin\\theta - \\mu_s\\cos\\theta)}$\nB) between $\\dfrac{kd}{g(\\cos\\theta + \\mu_s\\sin\\theta)}$ and $\\dfrac{kd}{g(\\cos\\theta - \\mu_s\\sin\\theta)}$\nC) between $\\dfrac{kd}{g(1 + \\mu_s\\cos\\theta)}$ and $\\dfrac{kd}{g(1 - \\mu_s\\cos\\theta)}$\nD) between $\\dfrac{kd}{g(1 + \\mu_s\\sin\\theta)}$ and $\\dfrac{kd}{g(1 - \\mu_s\\sin\\theta)}$\nE) between $\\dfrac{kd}{g(\\mu_s\\cos\\theta + 1)}$ and $\\dfrac{kd}{g\\mu_s\\cos\\theta}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-8-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Yay sabiti $k$ olan bir yay yatayla $\\theta$ açısı yapan sürtünmeli bir eğik düzlem üzerindeki $m$ kütleli bir bloğa bağlıdır. Blokla eğik düzlem yüzeyi arasındaki statik sürtünme katsayısı $\\mu_{s}$ ve yayın üzerine hiç kuvvet uygulanmayan duruma göre uzama miktarı $d$’dir.\n\nBlok düzlem üzerinde hareket etmiyorsa bloğun kütlesi hangi aralıkta olabilir?\nA) $\\dfrac{kd}{g(\\sin\\theta + \\mu_s\\cos\\theta)}$ ile $\\dfrac{kd}{g(\\sin\\theta - \\mu_s\\cos\\theta)}$ arasında\nB) $\\dfrac{kd}{g(\\cos\\theta + \\mu_s\\sin\\theta)}$ ile $\\dfrac{kd}{g(\\cos\\theta - \\mu_s\\sin\\theta)}$ arasında\nC) $\\dfrac{kd}{g(1 + \\mu_s\\cos\\theta)}$ ile $\\dfrac{kd}{g(1 - \\mu_s\\cos\\theta)}$ arasında\nD) $\\dfrac{kd}{g(1 + \\mu_s\\sin\\theta)}$ ile $\\dfrac{kd}{g(1 - \\mu_s\\sin\\theta)}$ arasında\nE) $\\dfrac{kd}{g(\\mu_s\\cos\\theta + 1)}$ ile $\\dfrac{kd}{g\\mu_s\\cos\\theta}$ arasında\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-8-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Consider a system of masses $m_1 = m$, $m_2 = 3m$ a distance $d$ apart.\n\nWhat is the magnitude of the acceleration gained by a test mass at the centre of mass of the system because of gravity?\nA) 0\nB) $\\dfrac{8\\,Gm}{d^{2}}$\nC) $\\dfrac{32\\,Gm}{3\\,d^{2}}$\nD) $\\dfrac{36\\,Gm}{5\\,d^{2}}$\nE) $\\dfrac{416\\,Gm}{9\\,d^{2}}$",
+     "paper_label": "First stage",
+     "problem_orig": "Birbirinden $d$ uzaklıkta $m_{1} = m$, $m_{2} = 3m$ kütlelerinden bir sistem olduğunu düşünün.\n\nSistemin kütle merkezindeki bir test kütlesinin kütle çekim dolayısıyla kazandığı ivmenin büyüklüğü nedir?\nA) 0\nB) $\\dfrac{8\\,Gm}{d^{2}}$\nC) $\\dfrac{32\\,Gm}{3\\,d^{2}}$\nD) $\\dfrac{36\\,Gm}{5\\,d^{2}}$\nE) $\\dfrac{416\\,Gm}{9\\,d^{2}}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Mercury vapour kept at low pressure has been bombarded with electrons having an energy of 7 eV. The figure for the observed energy levels is given.\n\nWith what energy (in eV) do the electrons leave the vapour?\nA) 4.68; 6.67\nB) 2.14; 0.33\nC) 2.14; 0.33; 1.84\nD) 2.14; 1.16; 0.33\nE) 4.68; 6.67; 1.46\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-10-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Alçak basınçta tutulan cıva buharı 7 eV enerjiye sahip elektronlar ile bombardıman edilmiştir. Gözlenen enerji seviyelerine ilişkin yandaki şekil verilmiştir.\n\nElektronlar buharı hangi enerjiyle (eV biriminde) terk eder?\nA) 4,68; 6,67\nB) 2,14; 0,33\nC) 2,14; 0,33; 1,84\nD) 2,14; 1,16; 0,33\nE) 4,68; 6,67; 1,46\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-10-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "It is known that there is a linear relation between the distances of galaxies and clusters of galaxies and the redshift of the light observed from them. This relation, known as Hubble's law, is given as\n$$v = H \\times D$$\nHere $v$ denotes the observed recession velocity of the galaxy (km/s) and $D$ the distance of the galaxy (Mpc).\n\nIf we accept that the Hubble constant has not changed since the beginning of the universe and that its value is 50 km/s/Mpc, approximately what is the age that we find from the given data?\nA) 2 billion years\nB) 4 billion seconds\nC) 15 billion years\nD) 17 billion seconds\nE) 20 billion years",
+     "paper_label": "First stage",
+     "problem_orig": "Galaksiler ve galaksi kümelerinin uzaklıkları ile onlardan gözlenen ışığın kırmızıya kayması arasında doğrusal bir ilişki olduğu bilinmektedir. Hubble Kanunu olarak bilinen bu ilişki\n$$v = H \\times D$$\nşeklinde verilir. Burada, $v$ galaksinin gözlenen uzaklaşma hızını (km/s), $D$ galaksinin uzaklığını (Mpc) belirtir.\n\nHubble sabitinin evrenin başlangıcından beri değişmediğini ve değerinin 50 km/s/Mpc olduğunu kabul edersek verilenlerden itibaren bulduğumuz yaş yaklaşık ne olur?\nA) 2 milyar yıl\nB) 4 milyar saniye\nC) 15 milyar yıl\nD) 17 milyar saniye\nE) 20 milyar yıl",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "The focal ratio of a telescope is given as the ratio of the focal length of the telescope's mirror to the diameter of the telescope's mirror, and is shown in the form 'f/focal ratio'. The magnifying power of a telescope is defined as the ratio of the focal length of the telescope to the focal length of the eyepiece used on the telescope.\n\nWith a reflecting telescope of focal ratio f/8, a magnification of 800 times can be obtained by using a 32 mm eyepiece.\n\nIf the Moon is observed at a wavelength of 500 nm using this telescope, approximately how many metres is the diameter of the smallest crater that can be seen on the Moon's surface?\n(Assume that the crater is circular and take the Earth–Moon distance to be 400 000 km.)\nA) 10.2\nB) 47.5\nC) 60.3\nD) 76.3\nE) 80.3",
+     "paper_label": "First stage",
+     "problem_orig": "Bir teleskobun odak oranı, teleskobun aynasının odak uzunluğunun teleskobun ayna çapına oranı olarak verilir ve ‘f/odak oranı’ şeklinde gösterilir. Aynı zamanda bir teleskobun büyütme gücü, teleskobun odak uzunluğunun teleskopta kullanılan göz merceğinin odak uzunluğuna oranı olarak tanımlanır.\n\nf/8 odak oranlı bir aynalı teleskopta 32 mm’lik bir göz merceği kullanılarak 800 kat büyütme elde edilebilmektedir.\n\nBu teleskop kullanılarak 500 nm dalgaboyunda Ay gözlemi yapılırsa Ay yüzeyinde görülebilecek en küçük kraterin çapı yaklaşık kaç metre olur?\n(Krateri dairesel kabul edip Dünya – Ay uzaklığını 400 000 km olarak alınız.)\nA) 10,2\nB) 47,5\nC) 60,3\nD) 76,3\nE) 80,3",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "The time-dependent acceleration of an object of mass $m = 2$ kg moving on the $x$-axis is expressed as $a(t) = 4t + 2$ ($a$: $\\mathrm{m/s^{2}}$, $t$: seconds). The velocity of the object at the moment $t = 0$ is known to be $+2$ m/s.\n\nHow much work is done on the object in the interval from $t = 0$ to $t = 2$ s?\nA) 180 J\nB) 196 J\nC) 200 J\nD) 396 J\nE) 400 J",
+     "paper_label": "First stage",
+     "problem_orig": "$x$-ekseni üzerinde hareket eden $m = 2$ kg kütleli bir cismin zamana bağlı değişen ivmesi $a(t) = 4t + 2$ olarak ifade edilmektedir ($a$: m/s$^{2}$, $t$: saniye). Cismin $t = 0$ anındaki hızı +2 m/s olarak bilinmektedir.\n\nCismin üzerine $t = 0$ ile $t = 2$ s aralığında yapılan iş ne kadardır?\nA) 180 J\nB) 196 J\nC) 200 J\nD) 396 J\nE) 400 J",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "A skier begins to slide down on a very large frictionless snowball with a very small initial speed. At some point the skier loses contact with the snowball and begins to fly parallel to the tangent.\n\nAt this moment when contact is lost, what is the value of $\\cos\\alpha$ for the angle made with the vertical by the radius line from the skier to the centre of the snowball?\nA) $2/3$\nB) $1/2$\nC) $1/\\sqrt{2}$\nD) $\\sqrt{3}/2$\nE) $1/\\sqrt{3}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-14-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Bir kayakçı çok büyük ve sürtünmesiz bir kartopunun üzerinde çok küçük bir ilk süratle aşağı doğru kaymaya başlıyor. Kayakçı bir noktada kartopu ile temasını kesip teğete paralel olarak uçmaya başlar.\n\nTemasın kesildiği bu anda kayakçıdan kartopunun merkezine olan yarıçap çizgisinin düşeyle yaptığı açı için $\\cos \\alpha$ değeri kaç olur?\nA) $2/3$\nB) $1/2$\nC) $1/\\sqrt{2}$\nD) $\\sqrt{3}/2$\nE) $1/\\sqrt{3}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-14-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "Two stars, each of mass $m$, revolve around a third star of mass $M = 4m$ at a distance $r$ from it, in such a way that the angle between them is always $180^\\circ$.\n\nWhich of the following gives the period of the stars of mass $m$?\nA) $\\dfrac{2\\pi r^{3/2}}{\\sqrt{13\\,Gm}}$\nB) $\\dfrac{4\\pi r^{3/2}}{\\sqrt{13\\,Gm}}$\nC) $\\dfrac{3\\pi r^{3/2}}{\\sqrt{15\\,Gm}}$\nD) $\\dfrac{2\\pi r^{3/2}}{\\sqrt{15\\,Gm}}$\nE) $\\dfrac{4\\pi r^{3/2}}{\\sqrt{17\\,Gm}}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-15-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Her biri $m$ kütleli iki yıldız, kütlesi $M = 4m$ olan üçüncü bir yıldız etrafında $r$ uzaklığında, aralarındaki açı daima $180^{\\circ}$ olacak biçimde dönmektedir.\n\nAşağıdakilerden hangisi $m$ kütleli yıldızların periyodunu verir?\nA) $\\dfrac{2\\pi r^{3/2}}{\\sqrt{13\\,Gm}}$\nB) $\\dfrac{4\\pi r^{3/2}}{\\sqrt{13\\,Gm}}$\nC) $\\dfrac{3\\pi r^{3/2}}{\\sqrt{15\\,Gm}}$\nD) $\\dfrac{2\\pi r^{3/2}}{\\sqrt{15\\,Gm}}$\nE) $\\dfrac{4\\pi r^{3/2}}{\\sqrt{17\\,Gm}}$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-15-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "A point object, initially at rest, begins to rotate in a circular orbit under the effect of a constant torque acting on it. After the object has completed its first two turns, the torque acting on the object is doubled in such a way that it continues to produce a turning effect in the same direction.\n\nIf the object completed its first full turn in a time $T$, in how much time does it complete its third full turn?\nA) $\\dfrac{T}{8 + 4\\sqrt{2}}$\nB) $\\dfrac{T}{\\sqrt{3} + \\sqrt{2}}$\nC) $\\dfrac{T}{2\\sqrt{3} - 1}$\nD) $\\dfrac{T}{2 + \\sqrt{2}}$\nE) $\\dfrac{T}{3}$",
+     "paper_label": "First stage",
+     "problem_orig": "Noktasal bir cisim, ilk başta durgun haldeyken üzerine etkiyen sabit bir torkun etkisiyle dairesel bir yörüngede dönmeye başlar. Cisim ilk iki turunu tamamladıktan sonra cisme etkiyen tork, aynı doğrultuda dönme etkisi oluşturmaya devam edecek şekilde iki katına çıkar.\n\nCisim ilk tam turunu $T$ zamanında tamamladıysa üçüncü tam turunu ne kadar sürede tamamlar?\nA) $\\dfrac{T}{8 + 4\\sqrt{2}}$\nB) $\\dfrac{T}{\\sqrt{3} + \\sqrt{2}}$\nC) $\\dfrac{T}{2\\sqrt{3} - 1}$\nD) $\\dfrac{T}{2 + \\sqrt{2}}$\nE) $\\dfrac{T}{3}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "In 1995, for the first time, an exoplanet was found outside our Solar System, around the star 51 Pegasi. The exoplanet was measured to go around the star about once every 4 days in an almost circular orbit. The star 51 Pegasi has a mass very close to that of the Sun, and the speed of the star about the centre of mass of the system is $v_\\text{star} = 60$ m/s.\n\nGiven that the distance of the planet from the star has been found to be 0.05 AU, calculate the mass of the planet in Jupiter masses.\nA) 0.4\nB) 9.3\nC) 7.5\nD) 0.7\nE) 1.5\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $M_\\odot = 2.0 \\times 10^{30}$ kg; $M_\\mathrm{Jupiter} \\simeq 2.0 \\times 10^{27}$ kg; $G = 6.7 \\times 10^{-11}\\ \\mathrm{m^{3}\\,kg^{-1}\\,s^{-2}}$; 1 AU $\\simeq 1.5 \\times 10^{11}$ m.]",
+     "paper_label": "First stage",
+     "problem_orig": "1995’de ilk kez Güneş Sistemimizin dışında, 51 Pegasi yıldızının etrafında bir ötegezegen bulundu. Ötegezegenin yıldızın etrafında neredeyse dairesel bir yörüngede yaklaşık her 4 günde bir tur attığı ölçüldü. 51 Pegasi yıldızının Güneş’e çok yakın bir kütlesi vardır ve yıldızın sistemin kütle merkezi etrafındaki hızı $v_\\text{yıldız} = 60$ m/s’dir.\n\nGezegenin yıldıza olan uzaklığı da 0,05 AB olarak bulunduğuna göre gezegenin kütlesini Jüpiter kütlesi cinsinden hesaplayınız.\nA) 0,4\nB) 9,3\nC) 7,5\nD) 0,7\nE) 1,5\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $M_\\odot = 2{,}0 \\times 10^{30}$ kg; $M_\\mathrm{Jupiter} \\simeq 2{,}0 \\times 10^{27}$ kg; $G = 6{,}7 \\times 10^{-11}\\ \\mathrm{m^{3}\\,kg^{-1}\\,s^{-2}}$; 1 AB $\\simeq 1{,}5 \\times 10^{11}$ m.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "The total amount of energy that a star emits into space from its entire surface in one second is called its luminosity. The apparent magnitude of a star at a distance of 1.5 parsecs is 13.15.\n\nHow many times the luminosity of the Sun is the total radiation emitted by this star?\nA) $1 \\times 10^{-8}$\nB) $2 \\times 10^{-8}$\nC) $1 \\times 10^{-5}$\nD) $2 \\times 10^{-5}$\nE) $4 \\times 10^{-4}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: absolute magnitude of the Sun: $+4.8$.]",
+     "paper_label": "First stage",
+     "problem_orig": "Bir yıldızın bir saniyede tüm yüzeyinden uzaya yaydığı toplam enerji miktarına ışınım gücü denir. 1,5 parsek uzaklıktaki bir yıldızın görünür parlaklığı 13,15 kadirdir.\n\nBu yıldızın yaydığı toplam ışınım Güneş’in ışınım gücünün kaç katıdır?\nA) $1 \\times 10^{-8}$\nB) $2 \\times 10^{-8}$\nC) $1 \\times 10^{-5}$\nD) $2 \\times 10^{-5}$\nE) $4 \\times 10^{-4}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: Güneş’in mutlak parlaklığı: $+4{,}8$.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "The vectors $\\vec{A} = (3, 0)$ and $\\vec{B} = (1, 2)$ are given in the plane.\n\nIf the vector $\\vec{C}$ is obtained by turning the vector $\\vec{A}$ through 180 degrees, which of the following is correct?\nA) $\\vec{A}\\cdot\\vec{B} = \\vec{B}\\cdot\\vec{C}$\nB) $\\vec{A}\\times\\vec{B} = \\vec{B}\\times\\vec{C}$\nC) $\\vec{A} + \\vec{B} = \\vec{B} + \\vec{C}$\nD) $\\vec{A} - \\vec{B} = \\vec{B} - \\vec{C}$\nE) $\\vec{B} = \\dfrac{1}{2}(\\vec{A} + \\vec{C})$",
+     "paper_label": "First stage",
+     "problem_orig": "Düzlemde $\\vec{A} = (3, 0)$ ve $\\vec{B} = (1, 2)$ vektörleri veriliyor.\n\n$\\vec{C}$ vektörü $\\vec{A}$ vektörünün 180 derece çevrilmesi ile elde ediliyorsa aşağıdakilerden hangisi doğrudur?\nA) $\\vec{A}\\cdot\\vec{B} = \\vec{B}\\cdot\\vec{C}$\nB) $\\vec{A}\\times\\vec{B} = \\vec{B}\\times\\vec{C}$\nC) $\\vec{A} + \\vec{B} = \\vec{B} + \\vec{C}$\nD) $\\vec{A} - \\vec{B} = \\vec{B} - \\vec{C}$\nE) $\\vec{B} = \\dfrac{1}{2}(\\vec{A} + \\vec{C})$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The linear speed, due to rotation, of an object on the equator of a planet that rotates on its own axis in 0.50 days is 2.0 m/s.\n\nWhat is approximately the surface area of this spherical planet in $\\mathrm{m^{2}}$? ($\\pi \\simeq 3$)\nA) $1.9 \\times 10^{9}$\nB) $2.5 \\times 10^{9}$\nC) $3.6 \\times 10^{11}$\nD) $7.2 \\times 10^{11}$\nE) $5.1 \\times 10^{14}$",
+     "paper_label": "First stage",
+     "problem_orig": "Kendi çevresinde 0,50 günde dönen bir gezegenin ekvatorundaki bir cismin, bu dönmeden kaynaklanan doğrusal hızı 2,0 m/s’dir.\n\nKüre şeklindeki bu gezegenin yüzey alanı m$^{2}$ cinsinden yaklaşık ne kadardır? ($\\pi \\simeq 3$)\nA) $1.9 \\times 10^{9}$\nB) $2.5 \\times 10^{9}$\nC) $3.6 \\times 10^{11}$\nD) $7.2 \\times 10^{11}$\nE) $5.1 \\times 10^{14}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Halley's comet, whose orbital eccentricity is $e \\simeq 1$, made its previous close approach to the Sun in 1986. The comet is expected to make its next close approach in 2062.\n\nIn approximately how much time do photons leaving Halley at the position in its orbit where it is farthest from the Sun reach the Sun?\n\n(You may use the tables at the end of the booklet in the calculations.)\nA) 8 minutes\nB) 16 minutes\nC) 1.5 hours\nD) 3 hours\nE) 5 hours\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $c = 3 \\times 10^{8}$ m/s; 1 AU $\\simeq 1.5 \\times 10^{11}$ m.]\n\n[Editorial note, not printed in this question: The tables at the end of the booklet are ordinary tables of sines, cosines, decimal logarithms, squares and cubes.]",
+     "paper_label": "First stage",
+     "problem_orig": "Yörünge dışmerkezliği $e \\simeq 1$ olan Halley kuyrukluyıldızı Güneş’e bir önceki yakın geçişini 1986 yılında yapmıştı. Kuyrukluyıldızın bir sonraki yakın geçişini 2062 yılında yapması beklenmektedir.\n\nYörüngesinde Güneş’e en uzak olduğu konumda Halley’den çıkan fotonlar yaklaşık ne kadar sürede Güneş’e ulaşır?\n\n(İşlemlerde kitapçığın sonundaki tablolardan yararlanabilirsiniz.)\nA) 8 dakika\nB) 16 dakika\nC) 1,5 saat\nD) 3 saat\nE) 5 saat\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $c = 3 \\times 10^{8}$ m/s; 1 AB $\\simeq 1{,}5 \\times 10^{11}$ m.]\n\n[Editör notu, soruda basılı değildir: Kitapçığın sonundaki tablolar sinüs, kosinüs, logaritma, kare ve küp değer tablolarıdır.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "Pulsating variable stars are a type of star whose brightness changes (increases and decreases) as a result of changes in their radii and surface temperatures. During the brightness change the brightness of the star reaches a maximum by increasing relatively quickly, then returns to its former state by decreasing slowly. This cycle is repeated regularly. The following relation has been found between the period (P), in days, of the change in the brightness of these stars and the absolute magnitude (M) of the star: $M \\simeq -3 \\times \\log(P) - 1.2$\n\nAccordingly, find **approximately** how many times that of the Sun is the luminosity of a pulsating star whose brightness variation with time (light curve) is given.\nA) $10^{1.5}$\nB) $10^{2.2}$\nC) $10^{2.5}$\nD) $10^{3.3}$\nE) $10^{4.0}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: absolute magnitude of the Sun: $+4.8$.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-22-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Zonklayan değişen yıldızlar yarıçapları ve yüzey sıcaklıklarında meydana gelen değişimlerin bir sonucu olarak parlaklıkları değişen (artıp azalan) bir yıldız türüdür. Parlaklık değişimi süresince yıldızın parlaklığı görece hızla artarak maksimuma ulaşır, sonra yavaşça azalarak eski haline döner. Bu döngü düzenli biçimde tekrarlanır. Bu yıldızların parlaklıklarında meydana gelen değişimin gün cinsinden periyodu (P) ile yıldızın mutlak parlaklığı (M) arasında şöyle bir bağıntı bulunmuştur: $M \\simeq -3 \\times \\log(P) - 1{,}2$\n\nBuna göre, yanda zamana karşı parlaklık değişimi (ışık eğrisi) verilen bir zonklayan yıldızın ışınımgücünün Güneş’in **yaklaşık** kaç katı olduğunu bulunuz.\nA) $10^{1{,}5}$\nB) $10^{2{,}2}$\nC) $10^{2{,}5}$\nD) $10^{3{,}3}$\nE) $10^{4{,}0}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: Güneş’in mutlak parlaklığı: $+4{,}8$.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-22-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "An object moving in one dimension in the $+x$ direction at a speed of 2.0 m/s is first subjected to an acceleration of $0.20\\ \\mathrm{m/s^{2}}$ in its direction of motion for 3.0 seconds, and then to an acceleration of $0.10\\ \\mathrm{m/s^{2}}$ in the opposite direction for 6.0 seconds.\n\nAt the end of these 9 seconds in total, how many metres is the object from its initial position?\nA) 19.8\nB) 20.7\nC) 21.6\nD) 24.3\nE) 27.0",
+     "paper_label": "First stage",
+     "problem_orig": "Tek boyutta $+x$ yönünde 2,0 m/s hızla ilerleyen bir cisim önce 3,0 saniye boyunca ilerlediği yönde 0,20 m/s$^{2}$’lik bir ivmeye, daha sonra 6,0 saniye boyunca karşıt yönde 0,10 m/s$^{2}$’lik bir ivmeye maruz kalıyor.\n\nBu toplam 9 saniye sonunda cisim ilk konumuna göre kaç metre uzaktadır?\nA) 19,8\nB) 20,7\nC) 21,6\nD) 24,3\nE) 27,0",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "A square metal plate is fixed to a shaft perpendicular to the plate that passes through the point $O$ at its centre. The sides of the plate are $4\\sqrt{2}$ m long. The plate and the forces shown in the figure are in the plane of the page.\n\nIf the magnitudes of the forces are $F_1 = 10.0$ N, $F_2 = 20.0$ N and $F_3 = 8.0$ N, calculate the magnitude of the net torque due to these three forces shown in the figure, in 'N m'.\nA) 32\nB) 28\nC) 56\nD) 60\nE) 82\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-24-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Metal, kare bir levha merkezindeki $O$ noktasından geçen, levhaya dik bir mile tutturulmuştur. Levhanın kenarları $4\\sqrt{2}$ m uzunluğundadır. Yandaki şekilde gösterilen levha ve kuvvetler sayfa düzlemindedir.\n\nKuvvetlerin büyüklükleri $F_{1} = 10{,}0$ N, $F_{2} = 20{,}0$ N ve $F_{3} = 8{,}0$ N ise şekilde gösterilen bu üç kuvvetten kaynaklanan net torkun büyüklüğünü ‘N m’ biriminden hesaplayınız.\nA) 32\nB) 28\nC) 56\nD) 60\nE) 82\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2023-24-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "The momentum of an electron is equal to the momentum of a photon with an energy of 2.5 eV.\n\nAccordingly, calculate approximately the speed of the electron in 'm/s'.\nA) 1020\nB) 1090\nC) 1265\nD) 1480\nE) 1615",
+     "paper_label": "First stage",
+     "problem_orig": "Bir elektronun momentumu, enerjisi 2,5 eV olan bir fotonun momentumuna eşittir.\n\nBuna göre elektronun hızını ‘m/s’ biriminden yaklaşık hesaplayın.\nA) 1020\nB) 1090\nC) 1265\nD) 1480\nE) 1615",
+     "orig_lang": "tr"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Three thin lenses, each with a focal length of 40 cm, are aligned on a common axis. These lenses are separated from one another by 50 cm.\n\nWhere is the image of a small object on the axis, 80 cm to the left of the first lens, formed?\nA) 80 cm to the right of the first lens\nB) 17 cm to the right of the second lens\nC) 33 cm to the left of the third lens\nD) 9 cm to the left of the object\nE) 80 cm to the left of the second lens",
+     "paper_label": "First stage",
+     "problem_orig": "Her birinin odak uzaklığı 40 cm olan üç ince mercek ortak bir eksen üzerinde hizalanmıştır. Bu mercekler birbilerinden 50 cm ile ayrılmıştır.\n\nİlk merceğin 80 cm solunda, eksen üzerindeki küçük bir nesnenin görüntüsü nerede oluşur?\nA) birinci merceğin 80 cm sağında\nB) ikinci merceğin 17 cm sağında\nC) üçüncü merceğin 33 cm solunda\nD) nesnenin 9 cm solunda\nE) ikinci merceğin 80 cm solunda",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Consider an object of mass $m$ revolving around a star of mass $M$ in a circular orbit of radius $R$ with period $T$. Let the mass of this object be much smaller than that of the star.\n\nIf the same object revolved around a star of mass $2M$, again in a circular orbit, with period $2T$, how far from this star would it have to be?\nA) $2R$\nB) $R$\nC) $\\dfrac{1}{2}R$\nD) $2\\sqrt[3]{2}\\,R$\nE) $\\sqrt[3]{4}\\,R$",
+     "paper_label": "First stage",
+     "problem_orig": "$M$ kütleli bir yıldızın etrafında $R$ yarıçapla dairesel bir yörüngede $T$ periyoduyla dönen $m$ kütleli bir cisim düşünelim. Bu cismin kütlesi yıldızdan çok küçük olsun.\n\nAynı cisim $2M$ kütleli bir yıldız etrafında yine dairesel bir yörüngede $2T$ periyoduyla dairesel bir yörüngede dönseydi bu yıldıza ne kadar uzakta olması gerekirdi?\nA) $2R$\nB) $R$\nC) $\\dfrac{1}{2}R$\nD) $2\\sqrt[3]{2}\\,R$\nE) $\\sqrt[3]{4}\\,R$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "An object of mass $m$ is released from the top of the frictionless inclined plane shown in the figure. The dimensions of the object are much smaller than its height above the ground.\n\nWhen the coordinate system given in the figure is used, which pair of graphs below best describes the motion of the object from the moment it is released until it falls to the ground?\nA) – E): see the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-3-2.png",
+     "paper_label": "First stage",
+     "problem_orig": "Kütlesi $m$ olan bir cisim, şekilde görülen sürtünmesiz eğik düzlemin en üst noktasından bırakılıyor. Cismin boyutları cismin yerden yüksekliğinden çok küçüktür.\n\nŞekilde verilen kordinat sistemi kullanıldığında cismin bırakıldığı andan yere düşene kadarki hareketini aşağıdaki hangi grafik çifti en iyi betimler?\nA) – E): şekle bakınız.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-3-2.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Between the absolute magnitudes of pulsating variable stars of the Cepheid type and their pulsation periods in days there is the relation\n$$M \\simeq -3 \\times \\log(P) - 1.2$$\nWhat is approximately the apparent magnitude of a classical Cepheid variable with a period of 5.4 days in the galaxy NGC 4414, whose distance is about 19 Mpc?\nA) 11\nB) 19\nC) 23\nD) 28\nE) 33",
+     "paper_label": "First stage",
+     "problem_orig": "Sefeid türü zonklayan değişen yıldızların mutlak parlaklıkları ile gün cinsinden zonklama periyotları arasında\n$$M \\simeq -3 \\times \\log(P) - 1,2$$\nilişkisi vardır.\n\nUzaklığı yaklaşık 19 Mpc olan NGC 4414 galaksisinde dönemi 5,4 gün olan bir klasik Sefeid değişeninin görünen parlaklığı yaklaşık olarak kaç kadirdir?\nA) 11\nB) 19\nC) 23\nD) 28\nE) 33",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "A skier of mass 60 kg starts to slide from rest at the very top of a sloping ski run 50 m high. The work done by the friction force during the descent is $-10$ kJ. After the descent the skier continues to slide horizontally and crosses an area covered with soft snow, where the coefficient of friction is 0.5.\n\nIf the gravitational acceleration is $10\\ \\mathrm{m\\,s^{-2}}$, the length of this area is 100 m and the average air resistance acting on the skier during this time is 132.5 N, calculate the speed of the skier in m/s after crossing this area.\nA) 10\nB) 12\nC) 15\nD) 24\nE) 30",
+     "paper_label": "First stage",
+     "problem_orig": "60 kg kütleli bir kayakçı 50 m yükseklikteli eğimli bir kayak pistinin en üst noktasında hareketsiz durumdayken kaymaya başlıyor. İniş sırasında sürtünme kuvvetinin yaptığı iş -10 kJ’dur. İniş sonrasında kayakçı yatay olarak kaymaya devam eder ve sürtünme katsayısının 0,5 olduğu yumuşak karla kaplı bir alandan geçer.\n\nYer çekimi ivmesi 10 m s$^{-2}$, bu alanın uzunluğu 100 m ve bu sırada kayakçının üzerine uygulanan ortalama hava direnci 132,5 N ise kayakçının bu alanı geçtiğindeki süratini m/s cinsinden hesaplayınız.\nA) 10\nB) 12\nC) 15\nD) 24\nE) 30",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A cylindrical vessel with base area $A$ and height $h$ contains an ideal gas at temperature $T$ and pressure $P$.\n\nA piston of mass $m$, which exactly covers the surface area of the vessel, is placed at the top of the vessel, and at constant temperature the piston comes to equilibrium on the gas.\n\nIn this case, by how much does the volume of the gas decrease?\nA) $Ah\\left[\\dfrac{mg - AP}{mg}\\right]$\nB) $Ah\\left[\\dfrac{AP - mg}{mg}\\right]$\nC) $Ah\\left[\\dfrac{mg}{AP - mg}\\right]$\nD) $Ah\\left[\\dfrac{mg}{AP + mg}\\right]$\nE) $Ah\\left[\\dfrac{mg - AP}{AP + mg}\\right]$",
+     "paper_label": "First stage",
+     "problem_orig": "Taban alanı $A$, yüksekliği $h$ olan silindirik bir kap $T$ sıcaklığında ve $P$ basıncında ideal gaz bulundurmaktadır.\n\nKabın yüzey alanını bire bir kaplayan $m$ kütleli bir piston kabın üst tarafına bırakılıyor ve sabit sıcaklıkta piston gaz üzerinde dengeye geliyor.\n\nBu durumda gazın hacmi ne kadar azalır?\nA) $Ah\\left[\\dfrac{mg - AP}{mg}\\right]$\nB) $Ah\\left[\\dfrac{AP - mg}{mg}\\right]$\nC) $Ah\\left[\\dfrac{mg}{AP - mg}\\right]$\nD) $Ah\\left[\\dfrac{mg}{AP + mg}\\right]$\nE) $Ah\\left[\\dfrac{mg - AP}{AP + mg}\\right]$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "In the Bohr model of the atom, when we use the limit $n \\to \\infty$ for large values of the principal quantum number $n$ of the hydrogen atom, which of the following does the difference between neighbouring energy levels ($E_n - E_{n-1}$) approach?\nA) 27.20 eV\nB) $\\dfrac{27.20\\ \\mathrm{eV}}{n}$\nC) $\\dfrac{27.20\\ \\mathrm{eV}}{n^{2}}$\nD) $\\dfrac{27.20\\ \\mathrm{eV}}{n^{3}}$\nE) $\\dfrac{27.20\\ \\mathrm{eV}}{n^{4}}$",
+     "paper_label": "First stage",
+     "problem_orig": "Bohr atom modelinde Hidrojen atomunun baş kuantum sayısı $n$’nin büyük değerleri için $n \\to \\infty$ yakınsamasını kullandığımızda komşu enerji seviyeleri arasındaki fark ($E_{n} - E_{n-1}$) aşağıdakilerden hangisine yaklaşır?\nA) 27,20 eV\nB) $\\dfrac{27{,}20\\ \\mathrm{eV}}{n}$\nC) $\\dfrac{27{,}20\\ \\mathrm{eV}}{n^{2}}$\nD) $\\dfrac{27{,}20\\ \\mathrm{eV}}{n^{3}}$\nE) $\\dfrac{27{,}20\\ \\mathrm{eV}}{n^{4}}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Consider a satellite of mass $m$ in a circular orbit between the Earth ($m_\\mathrm{Y}$) and the Sun ($m_\\mathrm{G}$), on the line joining the Earth to the centre of the Sun, at a distance $x$ from the Earth. Ignoring the existence of the Moon, let us assume that the mass of the satellite is much smaller than the masses of the Sun and the Earth and that the Earth moves in a circular orbit of radius $R_\\mathrm{Y}$.\n\nWhich of the following is the equation that gives the $x$ required for this satellite to be always on the line joining the Earth and the Sun?\nA) $(R_\\mathrm{Y} - x)\\dfrac{m_\\mathrm{G}}{R_\\mathrm{Y}^{3}} = \\dfrac{m_\\mathrm{G}}{(R_\\mathrm{Y} - x)^{2}} - \\dfrac{m_\\mathrm{Y}}{x^{2}}$\nB) $\\dfrac{m_\\mathrm{G}}{R_\\mathrm{Y}^{2}} = \\dfrac{m_\\mathrm{G}}{(R_\\mathrm{Y} - x)^{2}} - \\dfrac{m_\\mathrm{Y}}{x^{2}}$\nC) $\\dfrac{m_\\mathrm{G}}{(R_\\mathrm{Y} - x)^{2}} = \\dfrac{m_\\mathrm{Y}}{x^{2}}$\nD) $\\dfrac{1}{R_\\mathrm{Y}^{2}} = \\dfrac{1}{(R_\\mathrm{Y} - x)^{2}} + \\dfrac{1}{x^{2}}$\nE) $\\dfrac{m_\\mathrm{G}m_\\mathrm{Y}}{R_\\mathrm{Y}^{2}} = \\dfrac{mm_\\mathrm{Y}}{x^{2}}$",
+     "paper_label": "First stage",
+     "problem_orig": "Yer ($m_{Y}$) ile Güneş ($m_{G}$) arasında, Yer’i Güneş’in merkezine bağlayan çizgi üzerinde, Yer’den $x$ uzaklığında, çembersel yörüngede $m$ kütleli bir uydu düşünelim. Ay’ın olmadığını düşünüp uydunun kütlesinin Güneş’in ve Yer’in kütlelerinden çok küçük olduğunu ve Yer’in $R_{Y}$ yarıçaplı çembersel bir yörüngede dolandığını kabul edelim.\n\nBu uydunun sürekli Yer ile Güneş’i bağlayan çizgi üzerinde olabilmesi için gereken $x$’i veren denklem aşağıdakilerden hangisidir?\nA) $(R_\\mathrm{Y} - x)\\dfrac{m_\\mathrm{G}}{R_\\mathrm{Y}^{3}} = \\dfrac{m_\\mathrm{G}}{(R_\\mathrm{Y} - x)^{2}} - \\dfrac{m_\\mathrm{Y}}{x^{2}}$\nB) $\\dfrac{m_\\mathrm{G}}{R_\\mathrm{Y}^{2}} = \\dfrac{m_\\mathrm{G}}{(R_\\mathrm{Y} - x)^{2}} - \\dfrac{m_\\mathrm{Y}}{x^{2}}$\nC) $\\dfrac{m_\\mathrm{G}}{(R_\\mathrm{Y} - x)^{2}} = \\dfrac{m_\\mathrm{Y}}{x^{2}}$\nD) $\\dfrac{1}{R_\\mathrm{Y}^{2}} = \\dfrac{1}{(R_\\mathrm{Y} - x)^{2}} + \\dfrac{1}{x^{2}}$\nE) $\\dfrac{m_\\mathrm{G}m_\\mathrm{Y}}{R_\\mathrm{Y}^{2}} = \\dfrac{mm_\\mathrm{Y}}{x^{2}}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "The value of the Hubble parameter at the present day (or at a certain time $t$) is called the Hubble constant, and its present-day value is $H_0 = 70\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$. The inverse of this constant is called the Hubble time ($t_\\mathrm{H}$) and approximately represents the age of the universe.\n\nIt is known that there are 31557600 seconds in 1 year. If the age of the universe were 10 billion years, what approximately would be the value of the Hubble constant at the present day?\nA) 25\nB) 50\nC) 70\nD) 100\nE) 500\n\n[Editorial note, not printed in this question: from the data sheet of the paper: 1 pc = 206265 AU $\\simeq 3.09 \\times 10^{16}$ m.]",
+     "paper_label": "First stage",
+     "problem_orig": "Hubble parametresinin günümüzdeki (veya belli bir $t$ zamanındaki) değerine Hubble Sabiti denir ve günümüzdeki değeri $H_{0} = 70$ km s$^{-1}$ Mpc$^{-1}$’dir. Bu sabitin tersi Hubble zamanı ($t_{H}$) olarak adlandırılır ve yaklaşık olarak evrenin yaşını temsil eder.\n\n1 yılda 31557600 saniye olduğu bilinmektedir. Evrenin yaşı 10 milyar yıl olsaydı günümüzde Hubble Sabitinin değeri yaklaşık ne olurdu?\nA) 25\nB) 50\nC) 70\nD) 100\nE) 500\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: 1 pc = 206265 AB $\\simeq 3{,}09 \\times 10^{16}$ m.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "The hydrogen atom consists of a proton and an electron. In the Bohr model of the atom this electron moves in an orbit of radius $r_n$ and its angular momentum is expressed as $L = n\\dfrac{h}{2\\pi}$. Here $n$ is defined as the principal quantum number and $h$ as the Planck constant.\n\nWhich of the following is the relation between the electrostatic potential energy ($U_n$) and the kinetic energy ($K_n$) at each energy level of this system?\nA) $U_n = K_n$\nB) $U_n = -K_n$\nC) $U_n = -2K_n$\nD) $U_n = 2K_n$\nE) $U_n = -K_n/2$",
+     "paper_label": "First stage",
+     "problem_orig": "Hidrojen atomu bir proton ve bir elektrondan oluşur. Bohr atom modelinde bu elektron $r_{n}$ yarıçaplı bir yörüngede dolanmakta ve açısal momentumu da $L = n\\dfrac{h}{2\\pi}$ olarak ifade edilmektedir. Burada $n$ baş kuantum sayısı ve $h$ Planck sabiti olarak tanımlanır.\n\nBu sistemin her bir enerji seviyesindeki elektrostatik potansiyel enerji ($U_{n}$) ve kinetik enerji ($K_{n}$) arasındaki ilişki aşağıdakilerden hangisidir?\nA) $U_n = K_n$\nB) $U_n = -K_n$\nC) $U_n = -2K_n$\nD) $U_n = 2K_n$\nE) $U_n = -K_n/2$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Between the maximum rotation speeds ($\\mathrm{km\\,s^{-1}}$) of spiral galaxies and their absolute magnitudes there is a relation known as the Tully–Fisher relation (TFR):\n$$M_\\mathrm{gal} = -10.2 \\times \\log(V_\\mathrm{max}) + 2.71$$\nThe rotation speed of the Milky Way at the distance of the Sun is about $220\\ \\mathrm{km\\,s^{-1}}$. Taking this value for the maximum rotation speed of our Galaxy and assuming that all the brightness of the Milky Way comes from Sun-like stars, find how many stars there are in our Galaxy.\nA) $10^{10.4}$\nB) $10^{11}$\nC) $5 \\times 10^{11}$\nD) $10^{12}$\nE) $3.5 \\times 10^{12}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: absolute magnitude of the Sun: $+4.83$.]",
+     "paper_label": "First stage",
+     "problem_orig": "Spiral galaksilerin maksimum dönme hızları (km s$^{-1}$) ile mutlak parlaklıkları arasında Tully-Fisher ilişkisi (TFR) olarak bilinen bir bağıntı vardır:\n$$M_\\mathrm{gal} = -10,2 \\times \\log(V_\\mathrm{max}) + 2,71$$\nSamanyolu’nun dönme hızı Güneş’in bulunduğu uzaklıkta yaklaşık 220 km s$^{-1}$’dir. Galaksimizin maksimum dönme hızı için bu değeri alıp Samanyolu’nun tüm parlaklığının Güneş türü yıldızlardan kaynaklandığını kabul edip Galaksimizde kaç yıldız olduğunu bulunuz.\nA) $10^{10.4}$\nB) $10^{11}$\nC) $5 \\times 10^{11}$\nD) $10^{12}$\nE) $3.5 \\times 10^{12}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: Güneş’in mutlak parlaklığı: $+4{,}83$.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "A firefighter of 80 kg, initially at rest, comes down by sliding a distance $d = 2.5$ m along a pole. The firefighter reaches the ground with a speed equal to the speed of an object falling freely from a height $h = 1.0$ m ($h < d$) above the ground.\n\nNeglecting air resistance and taking the gravitational acceleration to be $10\\ \\mathrm{m\\,s^{-2}}$, calculate the average friction force exerted by the firefighter on the pole in N.\nA) 320\nB) 480\nC) 920\nD) 1200\nE) 2000",
+     "paper_label": "First stage",
+     "problem_orig": "80 kg bir itfaiyeci başlangıçta hareketsiz durumdayken bir direk üzerinde $d = 2{,}5$ m kadar kayarak aşağıya iniyor. Yerden $h = 1{,}0$ m ($h < d$) yüksekten serbest düşen bir cismin süratine eşit süratle yere varıyor.\n\nHava direncini ihmal edip Yer çekimi ivmesini 10 m s$^{-2}$ alarak itfaiyecinin direğe uyguladığı ortalama sürtünme kuvvetini N cinsinden hesaplayınız.\nA) 320\nB) 480\nC) 920\nD) 1200\nE) 2000",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "The distance from the Earth, when it is closest to the Earth, of an asteroid moving in a circular orbit in the main asteroid belt between Mars and Jupiter has been measured as 3 astronomical units (AU).\n\nAssuming that the Earth's orbit is circular and that the asteroid's mass is much smaller than the Sun's, calculate the orbital period of this asteroid in Earth years.\nA) 2 years\nB) 4 years\nC) 6 years\nD) 8 years\nE) 9 years",
+     "paper_label": "First stage",
+     "problem_orig": "Mars ile Jüpiter arasındaki ana asteroid kuşağında çembersel bir yörüngede dolanan bir asteroidin Yer’e en yakın olduğundaki uzaklığı 3 Astronomi Birimi (AB) olarak ölçülmüştür.\n\nYer’in yörüngesini çembersel, asteroid kütlesini Güneş’ten çok küçük kabul edersek bu asteroidin yörünge dönemini Yer yılı cinsinden hesaplayınız.\nA) 2 yıl\nB) 4 yıl\nC) 6 yıl\nD) 8 yıl\nE) 9 yıl",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "A star of temperature $T$ and radius $R$ radiates as a black body.\n\nIf the temperature and the radius of this star were doubled, by how many times would the energy it emits per unit time increase?\nA) 128\nB) 64\nC) 16\nD) 8\nE) 4",
+     "paper_label": "First stage",
+     "problem_orig": "Sıcaklığı $T$, yarıçapı $R$ olan bir yıldız karacisim ışıması yapmaktadır.\n\nBu yıldızın sıcaklığı ve yarıçapı iki katı olsaydı birim zamanda yaydığı enerji kaç kat artardı?\nA) 128\nB) 64\nC) 16\nD) 8\nE) 4",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "The refractive index of the prism in the figure is 1.2 and the angles A are $25^\\circ$. Two light rays ($m$, $n$) are parallel when they enter the prism.\n\nIf the refractive index of air is 1.0, what is the angle in degrees between them after they leave the surface?\nA) 5\nB) 10\nC) 15\nD) 30\nE) 45\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-15-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Şekildeki prizmanın kırılma indisi 1,2 ve A açıları $25^\\circ$’dir. İki ışık ışını ($m$, $n$) prizmaya girerken paraleldir.\n\nHavanın kırılma indisi 1,0 ise yüzeyden çıktıktan sonra aralarındaki açı kaç derece olur?\nA) 5\nB) 10\nC) 15\nD) 30\nE) 45\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-15-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "Consider two stars of masses $m_1$ and $m_2$ revolving around each other in a circular orbit. Let the distance between the centres of these stars have been measured as $R$ and their period of revolution around each other as $T$.\n\nWhat is the sum of the masses of these two stars?\nA) $\\left(\\dfrac{2\\pi}{T}\\right)^{2} GR^{3}$\nB) $\\dfrac{R^{3}}{GT^{2}}$\nC) $\\left(\\dfrac{2\\pi}{T}\\right)^{2}\\dfrac{R^{3}}{G}$\nD) $\\dfrac{2R^{3}}{GT^{2}}$\nE) $2\\left(\\dfrac{2\\pi}{T}\\right)^{2}\\dfrac{R^{3}}{G}$",
+     "paper_label": "First stage",
+     "problem_orig": "Birbiri etrafında çembersel bir yörüngede dönen $m_{1}$ ve $m_{2}$ kütleli iki yıldız düşünelim. Bu yıldızların merkezleri arasındaki mesafe $R$ ve birbirleri etrafında dönme periyotları da $T$ olarak ölçülmüş olsun.\n\nBu iki yıldızın kütleleri toplamı nedir?\nA) $\\left(\\dfrac{2\\pi}{T}\\right)^{2} GR^{3}$\nB) $\\dfrac{R^{3}}{GT^{2}}$\nC) $\\left(\\dfrac{2\\pi}{T}\\right)^{2}\\dfrac{R^{3}}{G}$\nD) $\\dfrac{2R^{3}}{GT^{2}}$\nE) $2\\left(\\dfrac{2\\pi}{T}\\right)^{2}\\dfrac{R^{3}}{G}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "The focal ratio of a telescope is given as the ratio of the focal length ($f$) of the telescope's mirror to the diameter ($D$) of the telescope's mirror ($f/\\#$). The magnifying power of a telescope is defined as the ratio of the focal length ($f$) of the telescope to the focal length ($f_\\text{eye}$) of the eyepiece used on the telescope.\n\nWhen a 25 mm eyepiece is fitted to a reflecting telescope with a focal ratio of f/10, it can magnify 600 times. If the Moon were observed at a wavelength of 500 nm using this telescope, and if the Earth–Moon distance is taken to be 384000 km, calculate approximately the diameter of the smallest crater that can be seen on the Moon's surface.\nA) 78\nB) 90\nC) 119\nD) 156\nE) 168\n\n[Editorial note, not printed in this question: The unit of the choices (metres) is not printed.]",
+     "paper_label": "First stage",
+     "problem_orig": "Bir teleskobun odak oranı teleskobun aynasının odak uzunluğunun ($f$) teleskobun ayna çapına ($D$) oranı olarak verilir ($f/\\#$). Aynı zamanda bir teleskobun büyütme gücü teleskobun odak uzunluğunun ($f$) teleskopta kullanılan göz merceğinin odak uzunluğuna ($f_\\text{göz}$) oranı olarak tanımlanır.\n\nOdak oranı f/10 olan bir aynalı teleskopa 25 mm’lik bir göz merceği takıldığında 600 kat büyütebilmektedir. Bu teleskobu kullanarak 500 nm dalgaboyunda Ay gözlemi yapılsaydı ve Yer-Ay arası 384000 km olarak alınırsa Ay yüzeyinde görülebilecek en küçük kraterin çapını yaklaşık olarak hesaplayın?\nA) 78\nB) 90\nC) 119\nD) 156\nE) 168\n\n[Editör notu, soruda basılı değildir: Seçeneklerin birimi (metre) basılı değildir.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "On the basis of analyses of the light curves and radial velocity curves of eclipsing binary stars, the relation\n$$L \\propto M^{3.5}$$\nhas been found for main-sequence stars. On the other hand, the energy production ($E$) of a star is proportional to its mass ($M$).\n\nAssuming that the star effectively spends the energy it produces as luminosity and that the main-sequence lifetime of the Sun is 12 billion years, calculate the main-sequence lifetime of a star of mass $4\\,M_\\text{Sun}$.\nA) 300 million years\nB) 375 million years\nC) 1.5 billion years\nD) 3 billion years\nE) 3.75 billion years",
+     "paper_label": "First stage",
+     "problem_orig": "Örten çift yıldızların ışık ve dikine hız eğrilerinin analizlerinden hareketle anakol yıldızları için\n$$L \\propto M^{3,5}$$\nilişkisi bulunmuştur. Diğer taraftan bir yıldızın enerji üretimi ($E$) onun kütlesiyle ($M$) orantılıdır.\n\nYıldızın ürettiği enerjiyi efektif bir biçimde ışınım gücü olarak harcadığını ve Güneş’in anakol ömrünün 12 milyar yıl olduğunu kabul ederek $4 M_\\text{Güneş}$ kütleli bir yıldızın anakol ömrünü hesaplayınız.\nA) 300 milyon yıl\nB) 375 milyon yıl\nC) 1,5 milyar yıl\nD) 3 milyar yıl\nE) 3,75 milyar yıl",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "You have a plan to build your own telescope. With this telescope you want to be able to observe the \"Great Red Spot\" on Jupiter, and structures larger than it, at a wavelength of 600 nm. The average Earth–Jupiter distance is given as $968 \\times 10^{6}$ km and the approximate diameter of the Great Red Spot as 16500 km.\n\nIf you attach a CCD with a pixel size of $15 \\times 15\\ \\mu\\mathrm{m}$ behind your telescope, which has a focal ratio of $f/8$, what is the pixel scale of the CCD in arcseconds?\nA) $7.2''$\nB) $7.7''$\nC) $8.2''$\nD) $8.5''$\nE) $8.7''$",
+     "paper_label": "First stage",
+     "problem_orig": "Kendi teleskobunuzu yapma planınız var. Bu teleskop ile Jüpiterdeki “Büyük Kırmızı Leke” ve ondan daha büyük yapıları 600 nm dalgaboyunda gözleyebilmek istiyorsunuz. Yer–Jüpiter arasındaki ortalama uzaklık $968 \\times 10^{6}$ km ve Büyük Kırmızı Lekenin yaklaşık çapı 16500 km olarak verilmektedir.\n\nOdak oranı $f/8$ olan teleskobunuzun arkasına piksel boyutları $15 \\times 15\\ \\mu\\mathrm{m}$ olan bir CCD takarsanız CCD’nin piksel ölçeği yay saniyesi cinsinden ne olur?\nA) $7{,}2''$\nB) $7{,}7''$\nC) $8{,}2''$\nD) $8{,}5''$\nE) $8{,}7''$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "Let us suppose that, very far from other celestial bodies, we have a celestial body in the form of a homogeneous sphere of mass $M$ and radius $R$, and that the body does not rotate. Let us dig a straight tunnel from the surface of this celestial body to its centre. The tunnel is negligible compared with the celestial body in mass and volume.\n\nIf, ignoring the effects of all non-conservative forces such as air resistance, we released a dimensionless object of mass $m$, much smaller than the mass of the celestial body, at the entrance of this tunnel, what would be the ratio $\\left(\\dfrac{g_{R/2}}{g_R}\\right)$ of the accelerations of the object halfway along the path and at the moment of release?\nA) $1/4$\nB) $1/3$\nC) $1/2$\nD) $2/3$\nE) $1/\\sqrt{2}$",
+     "paper_label": "First stage",
+     "problem_orig": "Diğer gökcisimlerinden çok uzakta, $M$ kütleli ve $R$ yarıçaplı homojen küre şeklinde bir gökcismimiz olduğunu ve cismin dönmediğini varsayalım. Bu gökcisminin yüzeyinden merkezine doğrusal bir tünel açalım. Açılan tünel kütle ve hacim yönünden gökcismine göre önemsiz miktardadır.\n\nHava direnci gibi tüm korunumsuz kuvvetlerin oluşturdukları etkileri yok sayıp gökcisminin kütlesinden çok küçük $m$ kütleli, boyutsuz bir nesneyi bu tünelin girişinde serbest bıraksaydık nesnenin bırakıldığı andaki ile yolun yarısındaki ivmelerinin oranı $\\left(\\dfrac{g_{R/2}}{g_R}\\right)$ ne olurdu?\nA) $1/4$\nB) $1/3$\nC) $1/2$\nD) $2/3$\nE) $1/\\sqrt{2}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "When an astronaut of mass 80 kg fires one of the thrusters of the 120 kg \"manned manoeuvring unit\" used during a spacewalk, the astronaut feels an acceleration of $0.030\\ \\mathrm{m\\,s^{-2}}$.\n\nIf the relative velocity of the $\\mathrm{N_2}$ gas coming out is $600\\ \\mathrm{m\\,s^{-1}}$ with respect to the astronaut, calculate how many kg of gas the thruster uses in 5 seconds.\nA) 0.05\nB) 0.02\nC) 0.3\nD) 0.9\nE) 1.6",
+     "paper_label": "First stage",
+     "problem_orig": "Kütlesi 80 kg olan bir astronot uzay yürüyüşü sırasında kullandığı 120 kg’lık “insan yönlendirme aracı” iticilerinden birini ateşlediğinde 0,030 m s$^{-2}$ ivme hissediyor.\n\nÇıkan N$_{2}$ gazının astronota göre bağıl hızı 600 m s$^{-1}$ ise iticinin 5 saniyede kaç kg gaz kullandığını hesaplayınız.\nA) 0,05\nB) 0,02\nC) 0,3\nD) 0,9\nE) 1,6",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "An object of mass $m$ and velocity $3v\\,\\hat{\\jmath}$ collides with an object of mass $4m$ and velocity $v\\,\\hat{\\imath}$. Both objects move in the $x$-$y$ plane.\n\nIf the velocity of the object of mass $m$ after the collision is $v\\,\\hat{\\jmath}$, what is the velocity of the object of mass $4m$?\nA) $\\dfrac{3}{4}v\\,\\hat{\\imath}$\nB) $\\dfrac{1}{2}v\\,\\hat{\\jmath} + \\dfrac{3}{4}v\\,\\hat{\\imath}$\nC) $\\dfrac{1}{4}v\\,\\hat{\\jmath} + \\dfrac{3}{4}v\\,\\hat{\\imath}$\nD) $\\dfrac{1}{2}v\\,\\hat{\\jmath} + v\\,\\hat{\\imath}$\nE) $\\dfrac{1}{4}v\\,\\hat{\\jmath} + v\\,\\hat{\\imath}$",
+     "paper_label": "First stage",
+     "problem_orig": "Kütlesi $m$ ve hızı $3v\\,\\hat{\\jmath}$ olan bir cisim, kütlesi $4m$ ve hızı $v\\,\\hat{\\imath}$ olan bir cisimle çarpışıyor. Her iki cisim de $x$-$y$ düzleminde hareket etmektedir.\n\nÇarpışmadan sonra $m$ kütleli cismin hızı $v\\,\\hat{\\jmath}$ ise $4m$ kütleli cismin hızı ne olur?\nA) $\\dfrac{3}{4}v\\,\\hat{\\imath}$\nB) $\\dfrac{1}{2}v\\,\\hat{\\jmath} + \\dfrac{3}{4}v\\,\\hat{\\imath}$\nC) $\\dfrac{1}{4}v\\,\\hat{\\jmath} + \\dfrac{3}{4}v\\,\\hat{\\imath}$\nD) $\\dfrac{1}{2}v\\,\\hat{\\jmath} + v\\,\\hat{\\imath}$\nE) $\\dfrac{1}{4}v\\,\\hat{\\jmath} + v\\,\\hat{\\imath}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "An observer on the Earth receives, from the first of two stars of equal luminosity, a photon flux 4 times smaller than from the second.\n\nGiven that the parallax of the first star has been measured as 0.025 arcseconds, how many parsecs (pc) is the second star from the observer?\nA) 10 pc\nB) 20 pc\nC) 40 pc\nD) 120 pc\nE) 160 pc",
+     "paper_label": "First stage",
+     "problem_orig": "Yer’den gözlem yapan bir gözlemci ışınım gücü eşit iki yıldızın birincisinden, ikinciye göre 4 kat daha az foton akısı almaktadır.\n\nBirinci yıldızın paralaksı 0,025 yaysaniyesi olarak ölçüldüğüne göre ikinci yıldız gözlemciye kaç parsek (pc) uzaklıktadır?\nA) 10 pc\nB) 20 pc\nC) 40 pc\nD) 120 pc\nE) 160 pc",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "An object of mass $m$ is released from the top of the frictionless quarter-circle track shown in the figure and starts its motion in the vertical direction, without air friction. The dimensions of the object are much smaller than $h$ and $R$. After the end of this curved track the object moves freely and falls at a distance $\\ell$ from the wall.\n\nIf $R$ is doubled and $h$ is tripled, how far from the wall does the object fall?\nA) $2\\ell$\nB) $\\sqrt{6}\\,\\ell$\nC) $2.5\\ell$\nD) $3\\ell$\nE) $6\\ell$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-24-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Kütlesi $m$ olan bir cisim şekilde görülen sürtünmesiz çeyrek çember biçimindeki yolun en üst noktasından bırakılıyor ve hava sürtünmesi olmadan hareketine dikey yönde başlıyor. Cismin boyutları $h$ ve $R$’den çok küçüktür. Cisim, bu eğri yol bittikten sonra serbestçe hareket ediyor ve duvardan $\\ell$ kadar uzağa düşüyor.\n\n$R$ iki katına, $h$ üç katına çıkarsa cisim duvardan ne kadar uzağa düşer?\nA) $2\\ell$\nB) $\\sqrt{6}\\,\\ell$\nC) $2{,}5\\ell$\nD) $3\\ell$\nE) $6\\ell$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-24-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "A thin homogeneous rod of length $L$ and mass $m$ is hung at one end from a support about which it can turn freely. A force of magnitude $F$ is applied to the other end of the rod in the horizontal direction, and the rod stays in equilibrium when it makes an angle $\\theta$ with the vertical.\n\nIf the magnitude of the horizontal force applied to the rod is $2F$, what is the angle that the rod makes with the vertical in its new equilibrium position?\nA) $\\arctan(2\\tan\\theta)$\nB) $\\arctan(2\\sin\\theta)$\nC) $2\\theta$\nD) $\\operatorname{arccot}(2\\cot\\theta)$\nE) $\\operatorname{arccot}(2\\cos\\theta)$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-25-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "$L$ uzunluğunda $m$ kütleli homojen ince bir çubuk bir ucundan etrafında serbestçe dönebildiği bir askıya asılmıştır. Çubuğun diğer ucuna yatay doğrultuda $F$ büyüklüğünde bir kuvvet uygulanmakta ve çubuk düşeyle $\\theta$ açışı yaptığı durumda dengede kalmaktadır.\n\nÇubuğa uygulanan yatay kuvvetin büyüklüğü $2F$ olursa çubuğun yeni denge durumunda düşeyle yapacağı açı ne olur?\nA) $\\arctan(2\\tan\\theta)$\nB) $\\arctan(2\\sin\\theta)$\nC) $2\\theta$\nD) $\\operatorname{arccot}(2\\cot\\theta)$\nE) $\\operatorname{arccot}(2\\cos\\theta)$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2024-25-1.png",
+     "orig_lang": "tr"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Monochromatic light of wavelength $\\lambda = 300$ nm is shone on a metal surface with a work function of $\\phi = 2$ eV.\n\nWhich of the following is the maximum speed of the photoelectrons released from the metal, in m/s?\nA) $\\sqrt{1.51 \\times 10^{13}}$\nB) $\\sqrt{7.53 \\times 10^{11}}$\nC) $\\sqrt{3.76 \\times 10^{10}}$\nD) $\\sqrt{1.87 \\times 10^{10}}$\nE) $\\sqrt{1.87 \\times 10^{9}}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $h = 6.626 \\times 10^{-34}\\ \\mathrm{J\\,Hz^{-1}}$; $c = 3 \\times 10^{8}$ m/s; $m_e = 9.11 \\times 10^{-31}$ kg; 1 eV $= 1.6 \\times 10^{-19}$ J.]",
+     "paper_label": "First stage",
+     "problem_orig": "Dalga boyu $\\lambda = 300$ nm olan monokromatik ışık, iş fonksiyonu $\\phi = 2$ eV olan bir metal yüzeye düşürülmektedir.\n\nMetalden ayrışan fotoelektronların maksimum hızı m/s biriminde aşağıdakilerden hangisidir?\nA) $\\sqrt{1{,}51 \\times 10^{13}}$\nB) $\\sqrt{7{,}53 \\times 10^{11}}$\nC) $\\sqrt{3{,}76 \\times 10^{10}}$\nD) $\\sqrt{1{,}87 \\times 10^{10}}$\nE) $\\sqrt{1{,}87 \\times 10^{9}}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $h = 6{,}626 \\times 10^{-34}\\ \\mathrm{J\\,Hz^{-1}}$; $c = 3 \\times 10^{8}$ m/s; $m_e = 9{,}11 \\times 10^{-31}$ kg; 1 eV $= 1{,}6 \\times 10^{-19}$ J.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The linear speed of an asteroid in a parabolic orbit in the Solar System, when it is closest to the Sun (perihelion), is known to be $v$.\n\nFind, in terms of $v$, the linear speed ($v'$) of the asteroid when its distance from the Sun has become twice the perihelion distance.\nA) $\\dfrac{v}{2}$\nB) $\\dfrac{v}{4}$\nC) $\\sqrt{2}\\,v$\nD) $\\dfrac{v}{\\sqrt{2}}$\nE) $\\dfrac{2v}{\\sqrt{2}}$",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş Sisteminde parabolik yörüngedeki bir asteroidin Güneş’e en yakın olduğunda (Günberi) çizgisel sürati $v$ olarak bilinmektedir.\n\nAsteroidin Güneş’e uzaklığı, Günberi uzaklığının iki katına çıktığındaki çizgisel süratini ($v^{\\prime}$) $v$ cinsinden bulunuz.\nA) $\\dfrac{v}{2}$\nB) $\\dfrac{v}{4}$\nC) $\\sqrt{2}\\,v$\nD) $\\dfrac{v}{\\sqrt{2}}$\nE) $\\dfrac{2v}{\\sqrt{2}}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Put the four galaxies (G1, G2, G3, G4), whose spectra taken in the optical region are given in the figures, in order **from near to far**.\n※ The horizontal axis of the graphs gives the wavelength in angstroms and the vertical axis the flux in absolute units.\nA) G1 − G2 − G3 − G4\nB) G2 − G1 − G3 − G4\nC) G4 − G3 − G2 − G1\nD) G4 − G2 − G3 − G1\nE) G2 − G3 − G1 − G4\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-4.png",
+     "paper_label": "First stage",
+     "problem_orig": "Sonraki iki sayfada optik bölgede alınmış tayfları verilen dört galaksiyi (G1, G2, G3, G4) **yakından uzağa** doğru sıralayınız.\n※ Grafiklerin yatay ekseninde Angström cinsinden dalgaboyu, dikey ekseninde mutlak birimde akı verilmektedir.\nA) G1 − G2 − G3 − G4\nB) G2 − G1 − G3 − G4\nC) G4 − G3 − G2 − G1\nD) G4 − G2 − G3 − G1\nE) G2 − G3 − G1 − G4\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-3-4.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "One end of a thin, homogeneous rod of mass $M = 4$ kg and length $L = 50$ cm is attached at the point $O$ so that it can turn freely about an axis perpendicular to the plane of the page. A force $\\vec{F}$ is applied to the other end of the rod as shown in the figure. The rod turns in the direction shown by the arrow (anticlockwise) with increasing angular velocity. In the horizontal position of the rod shown in the figure its instantaneous angular acceleration is $\\alpha = 10\\ \\mathrm{rad/s^{2}}$.\n\nCalculate the magnitude of the force applied to the object in newtons.\n※ $g = 10\\ \\mathrm{m/s^{2}}$, $I_\\text{rod} = \\frac{1}{3}ML^{2}$\nA) $\\dfrac{80}{3}$\nB) $\\dfrac{160}{3}$\nC) 40\nD) 45\nE) 80\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-4-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "$M = 4$ kg kütleli $L = 50$ cm uzunluğunda ince ve homojen çubuğun bir ucu sayfa düzlemine dik doğrultudaki eksen etrafında serbest dönecek şekilde $O$ noktasına tutturulmuştur. Çubuğun diğer ucuna ise şekilde görüldüğü gibi $\\vec{F}$ kuvveti uygulanmaktadır. Çubuk okla gösterilen doğrultuda (saat yönünün tersine) açısal hızı artarak dönüyor. Çubuğun şekilde gösterilen yatay durumunda anlık açısal ivmesi ise $\\alpha = 10$ rad/s$^{2}$.\n\nCisme uygulanan kuvvetin büyüklüğünü Newton cinsinden hesaplayınız.\n※ $g = 10$ m/s$^{2}$, $I_\\text{çubuk} = \\frac{1}{3}ML^{2}$\nA) $\\dfrac{80}{3}$\nB) $\\dfrac{160}{3}$\nC) 40\nD) 45\nE) 80\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-4-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The energy production of stars is directly proportional to their masses ($E \\sim M$). The luminosity of a star is the name given to the total energy that it emits from its surface at all wavelengths per unit time ($L = E/t$). It has been found that the luminosity of main-sequence stars is proportional to the 3.5th power of their masses ($L \\sim M^{3.5}$).\n\nThe main-sequence lifetime of the Sun is known to be 12 billion years. Let us assume that a star whose mass is 4 times that of the Sun ($M = 4\\,\\mathrm{M}_\\odot$) effectively emits all the energy it produces from its surface into space.\n\nWhat is the main-sequence lifetime of this star in millions of years?\nA) 125\nB) 225\nC) 375\nD) 250\nE) 400",
+     "paper_label": "First stage",
+     "problem_orig": "Yıldızların enerji üretimi kütleleriyle doğru orantılıdır ($E \\sim M$). Bir yıldızın ışınım gücü ise birim zamanda yüzeyinden her dalgaboyunda yaydığı toplam enerjiye verilen isimdir ($L = E/t$). Anakol yıldızlarının ışınım gücünün kütlelerinin 3.5 kuvvetiyle orantılı olduğu anlaşılmıştır ($L \\sim M^{3.5}$).\n\nGüneş’in anakol ömrünün 12 milyar yıl olduğu bilinmektedir. Kütlesi Güneş’in 4 katı ($M = 4$ M$_{\\odot}$) bir yıldızın ürettiği tüm enerjiyi yüzeyinden etkin bir şekilde uzaya saldığını varsayalım.\n\nBu yıldızın anakol ömrü milyon yıl cinsinden kaçtır?\nA) 125\nB) 225\nC) 375\nD) 250\nE) 400",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "An object that can rotate freely about a fixed axis, and whose moment of inertia about this axis is $I$, is initially at rest. Then a constant torque $\\tau$ is applied to this object and it is set in motion.\n\nHow can the angular velocity ($\\omega$) of the object at the moment when it has completed 4 full turns be expressed?\nA) $4\\sqrt{\\dfrac{\\pi\\tau}{I}}$\nB) $2\\sqrt{\\dfrac{\\pi\\tau}{I}}$\nC) $2\\sqrt{\\dfrac{2\\pi\\tau}{I}}$\nD) $\\sqrt{\\dfrac{2\\pi\\tau}{I}}$\nE) $8\\sqrt{\\dfrac{2\\pi\\tau}{I}}$",
+     "paper_label": "First stage",
+     "problem_orig": "Sabit bir eksen etrafında serbestçe dönebilen ve bu eksene göre eylemsizlik momenti $I$ olan bir cisim ilk başta durgundur. Daha sonra bu cismin üzerine sabit $\\tau$ torku uygulanarak cisim harekete geçirilir.\n\nCisim 4 tam turunu tamamladığı anda cismin açışal hızı ($\\omega$) nasıl ifade edilebilir?\nA) $4\\sqrt{\\dfrac{\\pi\\tau}{I}}$\nB) $2\\sqrt{\\dfrac{\\pi\\tau}{I}}$\nC) $2\\sqrt{\\dfrac{2\\pi\\tau}{I}}$\nD) $\\sqrt{\\dfrac{2\\pi\\tau}{I}}$\nE) $8\\sqrt{\\dfrac{2\\pi\\tau}{I}}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "According to the Bohr model of the atom, the electron in the hydrogen atom is found only in orbits with certain radii. These radii are denoted by $r_n$, where $n$ is the principal quantum number. The distance between the $n$-th and $(n - 1)$-th orbits of the electron is defined as follows:\n$$\\Delta r = r_n - r_{n-1} \\qquad (1)$$\nFor large values of $n$ ($n \\gg 1$) let the approximate value of this difference be denoted by $\\Delta r_\\text{appr}$. The relative error of the approximate value is given as follows:\n$$\\frac{|\\Delta r_\\text{appr} - \\Delta r|}{\\Delta r} \\qquad (2)$$\nWhat is the smallest value that $n$ can take so that the relative error is less than 5%?\nA) 5\nB) 9\nC) 10\nD) 11\nE) 12",
+     "paper_label": "First stage",
+     "problem_orig": "Bohr atom modeline göre, Hidrojen atomundaki elektron yalnızca belirli yarıçaplara sahip yörüngelerde bulunur. Bu yarıçaplar $n$ baş kuantum sayısı olmak üzere $r_{n}$ ile gösterilir. Elektronun $n$-inci ve $(n - 1)$-inci yörüngeleri arasındaki mesafe şöyle tanımlanır:\n$$\\Delta r = r_n - r_{n-1} \\qquad (1)$$\nBüyük $n$ değerleri için ($n \\gg 1$) bu farkın yaklaşık değeri $\\Delta r_\\text{yak}$ ile gösterilsin. Yaklaşık değerin bağıl hatası ise şöyle verilir:\n$$\\frac{|\\Delta r_\\text{yak} - \\Delta r|}{\\Delta r} \\qquad (2)$$\nBağıl hata %5’ten küçük olacak şekilde $n$’nin alabileceği en küçük değer kaçtır?\nA) 5\nB) 9\nC) 10\nD) 11\nE) 12",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "A metal block of mass 1.0 kg is at a temperature of 900 K. This metal block is placed in a thermally insulated reservoir at a temperature of $27^\\circ$C, and finally the reservoir and the metal block reach thermal equilibrium.\n\nAt the end of this process, approximately what is the entropy change of the reservoir–block system in J/K?\n※ Specific heat of the metal: $c = 0.800\\ \\mathrm{J/g\\,^\\circ C}$; $\\ln(3) = 1.1$\nA) $-72$\nB) $-720$\nC) 0\nD) 720\nE) 72",
+     "paper_label": "First stage",
+     "problem_orig": "Kütlesi 1,0 kg olan metal blok 900 K sıcaklığındadır. Bu metal blok $27^{\\circ}$C sıcaklıktaki termal izolasyonlu bir depoya bırakılır ve sonunda depo ile metal blok termal dengeye ulaşır.\n\nBu süreç sonunda depo-blok sisteminin entropi değişimi J/K biriminde yaklaşık ne kadardır?\n※ Metalin özgül ısısı: $c = 0{,}800$ J/g$^{\\circ}$C; $\\ln(3) = 1{,}1$\nA) $-72$\nB) $-720$\nC) 0\nD) 720\nE) 72",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "A satellite is in orbit 500 km above the Earth's surface. The telescope on it is designed to observe at a wavelength of 600 nanometres and to be able to see objects 1.0 m in size on the ground. The focal ratio of this telescope is f/8.\n\nApproximately how many metres is the focal length of this telescope?\nA) 2.0\nB) 2.5\nC) 3.0\nD) 3.5\nE) 4.0",
+     "paper_label": "First stage",
+     "problem_orig": "Bir uydu, yeryüzünden 500 km yüksekte yörüngede bulunmaktadır. Üzerindeki teleskopla, 600 nanometre dalga boyunda gözlem yapacak ve yerdeki 1,0 m boyutundaki cisimleri görebilecek şekilde tasarlanmıştır. Bu teleskobun odak oranı ise f/8’dir.\n\nBu teleskobun odak uzunluğu yaklaşık kaç metredir?\nA) 2,0\nB) 2,5\nC) 3,0\nD) 3,5\nE) 4,0",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "According to classical physics, the electron in the hydrogen atom moves around the nucleus in a circular orbit of radius $r$. Because of its accelerated motion it continuously emits electromagnetic energy, and after a while it loses all its energy and falls into the nucleus. The energy emitted by the electron per unit time ($P$) and the classical electron radius ($r_e$) are given as follows:\n$$P = \\frac{e^{2}a^{2}}{6\\pi\\varepsilon_0 c^{3}} \\qquad r_e = \\frac{e^{2}}{4\\pi\\varepsilon_0 m_e c^{2}} \\qquad (1)$$\nHere $a$ is the centripetal acceleration of the electron. To which of the following is the fall time of the electron proportional, in terms of $r_e$?\nA) $\\dfrac{r^{3}}{cr_e^{2}}$\nB) $\\dfrac{r^{4}}{cr_e^{3}}$\nC) $\\dfrac{r^{2}}{c^{2}r_e^{2}}$\nD) $\\dfrac{r^{2}}{cr_e}$\nE) $\\dfrac{r_e^{2}}{cr}$",
+     "paper_label": "First stage",
+     "problem_orig": "Klasik fiziğe göre Hidrojen atomunda elektron, çekirdek etrafında yarıçapı $r$ olan dairesel bir yörüngede dolanır. İvmeli hareketinden dolayı da sürekli elektromanyetik enerji yayar ve bir süre sonra tüm enerjisini kaybederek çekirdeğe düşer. Elektronun birim zamanda yaydığı enerji ($P$) ve klasik elektron yarıçapı ($r_{e}$) şöyle verilir:\n$$P = \\frac{e^{2}a^{2}}{6\\pi\\varepsilon_0 c^{3}} \\qquad r_e = \\frac{e^{2}}{4\\pi\\varepsilon_0 m_e c^{2}} \\qquad (1)$$\nBurada, $a$ elektronun merkezcil ivmesidir. Elektronun düşme süresi $r_{e}$ cinsinden aşağıdakilerden hangisiyle orantılıdır?\nA) $\\dfrac{r^{3}}{cr_e^{2}}$\nB) $\\dfrac{r^{4}}{cr_e^{3}}$\nC) $\\dfrac{r^{2}}{c^{2}r_e^{2}}$\nD) $\\dfrac{r^{2}}{cr_e}$\nE) $\\dfrac{r_e^{2}}{cr}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "The mass of the Sun is about $3 \\times 10^{7}$ times the mass of the Moon, and its distance from the Earth is about 400 times that of the Moon.\n\nAccordingly, how many times the tidal force exerted on the Earth by the Sun is the tidal force exerted on the Earth by the Moon?\nA) 0.7\nB) 1.4\nC) 2.1\nD) 3.6\nE) 5.2",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş’in kütlesi Ay’ın kütlesinin yaklaşık $3 \\times 10^{7}$ katı, Yer’e uzaklığı ise Ay’ınkinin yaklaşık 400 katıdır.\n\nBuna göre Ay’ın Yer’e uyguladığı gelgit kuvveti Güneş’in Yer’e uyguladığının kaç katıdır?\nA) 0,7\nB) 1,4\nC) 2,1\nD) 3,6\nE) 5,2",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "The synodic period of an inner planet is defined as the time between two successive arrivals of the planet at the Earth–Inner Planet–Sun alignment. The orbital period is the name given to the time between two successive passages of the planet through any point on its orbit, independently of the position of the Earth.\n\nOn the basis of these definitions, and given that the orbital period of Mercury is 88 days and that of the Earth is 365.25 days, approximately what is the synodic period of Mercury in days?\nA) 71\nB) 88\nC) 116\nD) 142\nE) 332",
+     "paper_label": "First stage",
+     "problem_orig": "Bir iç gezegenin kavuşum dönemi onun Yer-İç Gezegen-Güneş dizilimine ardışık iki kez gelişi arasındaki süre olarak tanımlanır. Yörünge dönemi ise gezegenin Yer’in konumundan bağımsız olarak, yörüngesi üzerinde herhangi bir noktadan ardışık iki geçişi arasındaki süreye verilen isimdir.\n\nBu tanımlardan hareketle ve Merkür’ün yörünge dönemi 88 gün, Yer’inkini 365,25 gün olduğuna göre Merkür’ün kavuşum dönemi gün cinsinden yaklaşık kaç olur?\nA) 71\nB) 88\nC) 116\nD) 142\nE) 332",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "The distance of Mars from the Earth is $80 \\times 10^{6}$ km and its diameter is 6800 km. The focal length of the telescope used to observe Mars from the Earth is $f_\\text{telescope} = 10000$ mm, and the size of one pixel on the CCD attached to the telescope is $p = 15 \\times 10^{-3}$ mm. The area covered on the sky by each pixel of the CCD, in arcseconds, is called the \"pixel scale\":\n$$\\text{Pixel scale} = \\frac{206265 \\times p}{f_\\text{telescope}} \\qquad (1)$$\nApproximately how many pixels does the planet Mars cover on the CCD?\nA) 20\nB) 30\nC) 40\nD) 50\nE) 60",
+     "paper_label": "First stage",
+     "problem_orig": "Mars’ın Dünya’ya uzaklığı $80 \\times 10^{6}$ km ve çapı 6800 km’dir. Dünya’dan Mars’ı gözlemlemek için kullanılan teleskobun odak uzunluğu $f_\\text{teleskop} = 10000$ mm ve teleskoba takılan CCD üzerindeki bir piksel boyutu $p = 15 \\times 10^{-3}$ mm’dir. CCD üzerindeki her bir pikselin gökyüzünde yay saniyesi cinsinden kapladığı alana “Piksel Ölçeği” denir:\n$$\\text{Piksel Ölçeği} = \\frac{206265 \\times p}{f_\\text{teleskop}} \\qquad (1)$$\nMars gezegeni CCD üzerinde yaklaşık kaç piksel yer kaplar?\nA) 20\nB) 30\nC) 40\nD) 50\nE) 60",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "Ekin is running along a straight road at a speed of $v_E = 5$ m/s. At the moment when Ekin passes Deniz, Deniz starts to run with an acceleration of $a_D = 1.2\\ \\mathrm{m/s^{2}}$. Deniz keeps this acceleration until reaching a speed of $v_\\mathrm{D,max} = 6$ m/s, and after that continues to run at constant speed.\n\nHow many metres has Deniz run by the time of catching up with Ekin?\nA) 15\nB) 30\nC) 50\nD) 60\nE) 75",
+     "paper_label": "First stage",
+     "problem_orig": "Ekin $v_{E} = 5$ m/s hızla düz bir yolda koşuyor. Deniz’in yanından geçtiği anda Deniz $a_{D} = 1.2$ m/s$^{2}$ ivmeyle koşmaya başlıyor. Deniz ivmesini $v_{D,max} = 6$ m/s hıza ulaşana kadar koruyor ve bundan sonra sabit hızla koşmaya devam ediyor.\n\nDeniz, Ekin’e yetişene kadar kaç metre koşmuştur?\nA) 15\nB) 30\nC) 50\nD) 60\nE) 75",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "In which of the options below is the ideal position for observing a planet (such as Saturn) farther from the Sun than the Earth given correctly?\nA) At greatest eastern elongation\nB) At opposition\nC) At superior conjunction\nD) At the planet's passage through periapsis\nE) At the Earth's passage through apoapsis",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş’e Yer’den daha uzak (Satürn gibi) bir gezegenin gözlenebilmesi için en ideal konumu aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?\nA) En büyük doğu uzanımında\nB) Karşıkonumda\nC) Dış kavuşumda\nD) Gezegenin enberi geçişinde\nE) Yer’in enöte geçişinde",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "The surface temperature of star \"A\" is $T_A = 5000$ K and the temperature of star \"B\" is $T_B = 10000$ K.\n\nAssuming that both stars radiate as black bodies, what is the ratio ($p_A/p_B$) of the momentum of a photon at the wavelength at which star A radiates most strongly to the momentum of a photon at the wavelength at which star B radiates most strongly?\nA) 8\nB) 4\nC) 2\nD) 1\nE) 1/2",
+     "paper_label": "First stage",
+     "problem_orig": "“A” yıldızının yüzey sıcaklığı $T_{A} = 5000$ K ve “B” yıldızının sıcaklığı ise $T_{B} = 10000$ K’dir.\n\nHer iki yıldızın da kara cisim ışıması yaptığı varsayılırsa A yıldızının maksimum ışıma yaptığı dalgaboyundaki bir fotonun momentumunun B yıldızının maksimum ışıma yaptığı dalgaboyundaki fotonun momentumuna oranı ($p_{A}/p_{B}$) nedir?\nA) 8\nB) 4\nC) 2\nD) 1\nE) 1/2",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "There is a difference of 5 magnitudes between two stars whose brightness ratio is 100.\n\nWhat is the magnitude of the star Proxima, which is the star closest to us and is 100 times fainter than the faintest stars visible to the naked eye (magnitude 6)?\nA) 1\nB) 5\nC) 7\nD) 11\nE) 13",
+     "paper_label": "First stage",
+     "problem_orig": "Parlaklıkları oranı 100 olan iki yıldızın arasında 5 kadir fark vardır.\n\nBize en yakın ve çıplak gözle görülebilen (6 kadir) en sönük yıldızlardan 100 kat sönük bir yıldız olan Proxima yıldızı kaç kadirdir?\nA) 1\nB) 5\nC) 7\nD) 11\nE) 13",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "Let us assume that the luminosities of two stars (Y1 and Y2) are the same. Seen from the Earth, star Y1 appears 4 times fainter than star Y2.\n\nIf the distance of star Y1 from the Earth is 100 parsecs, how many parsecs is the distance of star Y2 from the Earth?\nA) 10\nB) 25\nC) 50\nD) 200\nE) 400",
+     "paper_label": "First stage",
+     "problem_orig": "İki yıldızın (Y1 ve Y2) ışınım güçlerinin aynı olduğunu varsayalım. Yer’den bakıldığında, Y1 yıldızı Y2 yıldızından 4 kat daha sönük görünmektedir.\n\nY1 yıldızının Yer’e uzaklığı 100 parsek ise Y2 yıldızının Yer’e uzaklığı kaç parsek olur?\nA) 10\nB) 25\nC) 50\nD) 200\nE) 400",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "At which position on their elliptical orbits do planets move with the greatest speed?\nA) At the periapsis of their orbits.\nB) At the apoapsis of their orbits.\nC) When they are exactly midway between the periapsis and the apoapsis of their orbits.\nD) When they are closer to the periapsis than to the apoapsis on their orbits.\nE) None of them, because planets move at constant speed.",
+     "paper_label": "First stage",
+     "problem_orig": "Gezegenler eliptik yörüngeleri üzerinde en büyük hızla hangi konumdayken hareket ederler?\nA) Yörüngelerinin enberi noktasında.\nB) Yörüngelerinin enöte noktasında.\nC) Yörünglerinin enberisiyle enötesinin tam ortasındayken.\nD) Yörüngeleri üzerinde enberiye enöteden daha yakın olduklarında.\nE) Hiçbiri çünkü gezegenler sabit hızla hareket ederler.",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "In an exoplanet system the wavelength of maximum energy distribution in the black-body spectrum of the star is $\\lambda_\\mathrm{max} = 580$ nm, and the distance of the system from us is 1.00 kpc.\n\nIf the apparent magnitude of the system is $m = 16.08$, approximately how many times the radius of the Sun is the radius of the star?\n※ For this question: $\\pi = 3$, $\\mathrm{L}_\\odot = 4 \\times 10^{26}$ W, $\\mathrm{R}_\\odot = 7 \\times 10^{8}$ m, $\\sigma = 6 \\times 10^{-8}\\ \\mathrm{W\\,m^{-2}\\,K^{-4}}$\nA) 1/3\nB) 5/7\nC) 5/4\nD) 5\nE) 6\n\n[Editorial note, not printed in this question: from the data sheet of the paper: absolute magnitude of the Sun: $+4.83$; $\\lambda_\\mathrm{max}T = 2.9 \\times 10^{-3}$ m K.]",
+     "paper_label": "First stage",
+     "problem_orig": "Bir ötegezegen sisteminde yıldızın kara cisim tayfındaki enerji dağılımının maksimum dalga boyu $\\lambda_\\text{max} = 580$ nm ve sistemin bizden uzaklığı 1,00 kpc’dir.\n\nSistemin görünür parlaklığı $m = 16.08$ kadir ise yıldızın yarıçapı Güneş’in yarıçapının yaklaşık kaç katıdır?\n※ Bu soru için: $\\pi = 3$, L$_{\\odot} = 4 \\times 10^{26}$ W, R$_{\\odot} = 7 \\times 10^{8}$ m, $\\sigma = 6 \\times 10^{-8}$ W m$^{-2}$ K$^{-4}$\nA) 1/3\nB) 5/7\nC) 5/4\nD) 5\nE) 6\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: Güneş’in mutlak parlaklığı: $+4{,}83$; $\\lambda_\\mathrm{max}T = 2{,}9 \\times 10^{-3}$ m K.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "The distance of Neptune's satellite Triton from Neptune is about 90% of the distance of the Moon from the Earth.\n\nGiven that Triton completes its orbit around Neptune in about 6 days, approximately how many times the mass of the Earth is the mass of Neptune?\n※ The sidereal period of revolution of the Moon is $p_\\text{Moon} \\approx 27$ days. The orbits may be taken as circular and the masses of the satellites neglected.\nA) 15\nB) 18\nC) 22\nD) 28\nE) 31",
+     "paper_label": "First stage",
+     "problem_orig": "Neptün’ün uydusu Triton’un Neptün’e olan uzaklığı, Ay’ın Yer’e olan uzaklığının yaklaşık %90’ı kadardır.\n\nTriton, Neptün çevresindeki yörüngesini yaklaşık 6 günde tamamladığına göre, Neptün’ün kütlesi Yer’in kütlesinin yaklaşık kaç katıdır?\n※ Ay’ın sideral dolanma periyodu $p_{Ay} \\approx 27$ gündür. Yörüngeler çembersel kabul edilip uydu kütleleri ihmal edilebilir.\nA) 15\nB) 18\nC) 22\nD) 28\nE) 31",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "The Local Group of galaxies consists of the galaxies Milky Way ($1.9 \\times 10^{12}\\ \\mathrm{M}_\\odot$), Andromeda ($1.2 \\times 10^{12}\\ \\mathrm{M}_\\odot$), M33 ($7 \\times 10^{10}\\ \\mathrm{M}_\\odot$), LMC ($2.3 \\times 10^{10}\\ \\mathrm{M}_\\odot$) and SMC ($7 \\times 10^{9}\\ \\mathrm{M}_\\odot$) and is about 2 Mpc in diameter. The approximate masses of the galaxies are given in brackets in solar masses. The expression for the critical mass density of the universe is given as follows:\n$$\\rho_c = \\frac{3H_0^{2}}{8\\pi G} \\qquad (1)$$\nAccordingly, approximately how many times the critical mass density of the universe is the density of the Local Group of galaxies?\n※ Constants that you should use for this question only: $\\pi = 3$, $G = 7 \\times 10^{-11}\\ \\mathrm{m^{3}\\,kg^{-1}\\,s^{-2}}$, 1 Mpc = $3 \\times 10^{22}$ m, 1 $\\mathrm{M}_\\odot = 2 \\times 10^{30}$ kg\nA) 1\nB) 2\nC) 6\nD) 9\nE) 11\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $H_0 = 70\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$.]",
+     "paper_label": "First stage",
+     "problem_orig": "Yerel Galaksi Grubu, Samanyolu ($1{,}9 \\times 10^{12}$ M$_{\\odot}$), Andromeda ($1{,}2 \\times 10^{12}$ M$_{\\odot}$), M33 ($7 \\times 10^{10}$ M$_{\\odot}$), LMC ($2{,}3\\times 10^{10}$ M$_{\\odot}$) ve SMC ($7\\times 10^{9}$ M$_{\\odot}$) galaksilerinden oluşmaktadır ve yaklaşık 2 Mpc çapındadır. Parantez içinde galaksilerin yaklaşık kütleleri Güneş kütlesi cinsinden verilmektedir. Evrenin kritik kütle yoğunluğu ifadesi ise şöyle verilmektedir:\n$$\\rho_c = \\frac{3H_0^{2}}{8\\pi G} \\qquad (1)$$\nBuna göre; Yerel Galaksi Grubunun yoğunluğu evrenin kritik kütle yoğunluğunun yaklaşık kaç katıdır?\n※ Yalnızca bu soru için kullanmanız gereken sabitler: $\\pi = 3$, $G = 7\\times 10^{-11}$ m$^{3}$ kg$^{-1}$ s$^{-2}$, $1$ Mpc = $3 \\times 10^{22}$ m, 1 M$_{\\odot} = 2 \\times 10^{30}$ kg\nA) 1\nB) 2\nC) 6\nD) 9\nE) 11\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $H_0 = 70\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "In the figure, the inclined plane on the left has a length of 3 m and a coefficient of static friction of $2\\mu$; the inclined plane on the right has a length of 4 m and a coefficient of static friction of $\\mu$; the length of the base is 5 m. Two blocks, both of mass $m$, are connected to each other by an inextensible weightless string over a frictionless and weightless pulley.\n\nWhat must $\\mu$ be at least for the system not to move?\nA) $\\dfrac{1}{4}$\nB) $\\dfrac{1}{3}$\nC) $\\dfrac{1}{2}$\nD) $\\dfrac{2}{3}$\nE) 1\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-23-1.png",
+     "paper_label": "First stage",
+     "problem_orig": "Yandaki şekilde soldaki eğik düzlemin uzunluğu 3 m, statik sürtünme katsayısı $2\\mu$; sağdaki eğik düzlemin uzunluğu 4 m, statik sürtünme katsayısı $\\mu$; taban uzunluğu ise 5 m’dir. Her ikisi de $m$ kütlesine sahip iki blok, esnemeyen ağırlıksız bir ip ile sürtünmesiz ve ağırlıksız bir makara üzerinden birbirlerine bağlanmıştır.\n\nSistemin hareket etmemesi için $\\mu$ en az kaç olmalıdır?\nA) $\\dfrac{1}{4}$\nB) $\\dfrac{1}{3}$\nC) $\\dfrac{1}{2}$\nD) $\\dfrac{2}{3}$\nE) 1\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/tr1-2025-23-1.png",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "The surface temperature of a star is 2 times that of the Sun and its radius is $\\frac{1}{3}$ of that of the Sun.\n\nIf this star were observed at a distance of 10 parsecs from the Earth, by how many magnitudes would its apparent brightness be brighter or fainter compared with the Sun?\nA) The star appears about 1.19 magnitudes fainter than the Sun.\nB) The star appears about 0.62 magnitudes brighter than the Sun.\nC) The star appears about 0.62 magnitudes fainter than the Sun.\nD) The star appears about 1.19 magnitudes brighter than the Sun.\nE) The star appears with the same brightness as the Sun.",
+     "paper_label": "First stage",
+     "problem_orig": "Bir yıldızın yüzey sıcaklığı Güneş’in 2 katı ve yarıçapı Güneş’in $\\frac{1}{3}$ kadardır.\n\nBu yıldız Yer’den 10 parsek uzaklıkta gözlemlenseydi Güneş’e göre görünür parlaklığı kaç kadir daha parlak veya sönük olurdu?\nA) Yıldız, Güneş’ten yaklaşık 1.19 kadir daha sönük gözükür.\nB) Yıldız, Güneş’ten yaklaşık 0.62 kadir daha parlak gözükür.\nC) Yıldız, Güneş’ten yaklaşık 0.62 kadir daha sönük gözükür.\nD) Yıldız, Güneş’ten yaklaşık 1.19 kadir daha parlak gözükür.\nE) Yıldız, Güneş ile aynı parlaklıkta gözükür.",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "An asteroid at a distance of 20 AU passed, during its orbital motion on the sky, exactly in front of a star with an apparent magnitude of $12^\\mathrm{m}$. As a result of the observations made, the relative diameter of the star at the distance of the asteroid was calculated to be 20 km.\n\nGiven that the absolute magnitude of the star is $14^\\mathrm{m}$, approximately what is the true radius of the star in units of the solar radius?\nA) 0.3\nB) 0.6\nC) 1.1\nD) 1.7\nE) 2\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $R_\\odot = 696\\,340$ km; 1 pc = 206265 AU $\\simeq 3.09 \\times 10^{16}$ m.]",
+     "paper_label": "First stage",
+     "problem_orig": "20 AB uzaklıkta bulunan bir asteroit, gökyüzündeki yörünge hareketi sırasında görünür parlaklığı $12^{m}$ olan bir yıldızın tam önünden geçmiştir. Yapılan gözlemler sonucunda asteroidin bulunduğu uzaklıkta yıldızın göreli çapı 20 km olarak hesaplanmıştır.\n\nYıldızın mutlak parlaklığı $14^{m}$ olduğuna göre yıldızın gerçek yarıçapı Güneş yarıçapı biriminden yaklaşık ne kadardır?\nA) 0.3\nB) 0.6\nC) 1.1\nD) 1.7\nE) 2\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $R_\\odot = 696\\,340$ km; 1 pc = 206265 AB $\\simeq 3{,}09 \\times 10^{16}$ m.]",
+     "orig_lang": "tr"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "A satellite moving around the Earth in a circular orbit, initially 3622 km above the Earth's surface, loses part of its orbital energy over time and continues its circular motion closer to the Earth, 2622 km above the Earth's surface.\n\nCalculate the energy needed to return the satellite to its old orbit, in terms of the satellite's gravitational potential energy in the initial state, $U_i$.\nA) $-\\dfrac{1}{36}$\nB) $-\\dfrac{1}{18}$\nC) $-\\dfrac{1}{9}$\nD) $-\\dfrac{19}{100}$\nE) $-\\dfrac{19}{50}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $R_\\oplus = 6378$ km.]",
+     "paper_label": "First stage",
+     "problem_orig": "Yer çevresinde dairesel bir yörüngede, Yer yüzeyinden başlangıçta 3622 km mesafede dönen bir uydu, zamanla yörünge enerjisinin bir kısmını kaybederek Yer’e daha yakın, Yer yüzeyinden 2622 km mesafede, dairesel dönüşünü sürdürüyor.\n\nUyduyu eski yörüngesine geri döndürebilmek için gerekli enerjiyi, uydunun ilk durumdaki kütleçekim potansiyel enerjisi, $U_{i}$, cinsinden hesaplayınız.\nA) $-\\dfrac{1}{36}$\nB) $-\\dfrac{1}{18}$\nC) $-\\dfrac{1}{9}$\nD) $-\\dfrac{19}{100}$\nE) $-\\dfrac{19}{50}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $R_\\oplus = 6378$ km.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The core temperature of the Sun is about $1.5 \\times 10^{7}$ K. Classically, this temperature is not enough to overcome the Coulomb barrier, as is required for the proton–proton (p–p) chain reactions to begin. However, thanks to quantum tunnelling and the Gamow factor, a small fraction of the protons can cross this barrier and undergo fusion.\n\n70% of the Sun's mass is hydrogen. However, only the core region, 10% of the mass, can effectively take part in fusion. For every 4 protons that combine, 1 helium nucleus is formed, and in this process about 26.7 MeV of energy is released.\n\nAccordingly, with its present hydrogen reserve, what is the approximate main-sequence lifetime of the Sun in years?\n※ $m_p = 1.67 \\times 10^{-27}$ kg\nA) $3.6 \\times 10^{9}$\nB) $5.2 \\times 10^{9}$\nC) $7.4 \\times 10^{9}$\nD) $9.6 \\times 10^{9}$\nE) $1.2 \\times 10^{10}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $M_\\odot = 1.989 \\times 10^{30}$ kg; $L_\\odot = 3.827 \\times 10^{26}$ W; 1 eV $= 1.6 \\times 10^{-19}$ J.]",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş’in çekirdek sıcaklığı yaklaşık $1{,}5 \\times 10^{7}$ K’dir. Bu sıcaklık, proton-proton (p–p) zincir reaksiyonlarının başlaması için gerekli Coulomb bariyerini klasik olarak aşmaya yetmez. Ancak kuantum tünelleme ve Gamow faktörü sayesinde protonların küçük bir kısmı bu bariyeri aşarak füzyon yapabilir.\n\nGüneş kütlesinin %70’i hidrojendir. Ancak kütlenin %10’luk çekirdek bölgesi etkin olarak füzyona katılabilir. Her 4 protonun birleşmesiyle 1 helyum çekirdeği oluşur ve bu süreçte yaklaşık 26.7 MeV enerji açığa çıkar.\n\nBuna göre Güneş’in mevcut hidrojen rezerviyle yaklaşık ana kol ömrü kaç yıldır?\n※ $m_{p} = 1{,}67 \\times 10^{-27}$ kg\nA) $3{,}6 \\times 10^{9}$\nB) $5{,}2 \\times 10^{9}$\nC) $7{,}4 \\times 10^{9}$\nD) $9{,}6 \\times 10^{9}$\nE) $1{,}2 \\times 10^{10}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $M_\\odot = 1{,}989 \\times 10^{30}$ kg; $L_\\odot = 3{,}827 \\times 10^{26}$ W; 1 eV $= 1{,}6 \\times 10^{-19}$ J.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Let the energy of a photon be $E_\\gamma$ and its wavelength $\\lambda$. Let us assume that the de Broglie wavelengths of an electron ($m_e$) and of a proton ($m_p$) are equal to the wavelength of the photon, and that their kinetic energies are $K_e$ and $K_p$ respectively.\n\nDerive the ratio $\\dfrac{K_e - K_p}{E_\\gamma}$.\nA) $\\dfrac{h}{2\\lambda c}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$\nB) $\\dfrac{h}{2\\lambda c}\\left(\\dfrac{1}{m_p} - \\dfrac{1}{m_e}\\right)$\nC) $\\dfrac{hc}{2\\lambda}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$\nD) $\\dfrac{h}{2\\lambda^{2} c}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$\nE) $\\dfrac{h}{\\lambda^{2} c}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$",
+     "paper_label": "First stage",
+     "problem_orig": "Bir fotonun enerjisi $E_{\\gamma}$, dalgaboyu $\\lambda$ olsun. Bir elektronun ($m_{e}$) ve bir protonun ($m_{p}$) de Broglie dalgaboylarının fotonun dalgaboyuyla aynı olduğunu varsayalım ve kinetik enerjilerinin de sırasıyla $K_{e}$ ve $K_{p}$ olduğunu kabul edelim.\n\n$\\dfrac{K_e - K_p}{E_\\gamma}$ oranını çıkarınız.\nA) $\\dfrac{h}{2\\lambda c}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$\nB) $\\dfrac{h}{2\\lambda c}\\left(\\dfrac{1}{m_p} - \\dfrac{1}{m_e}\\right)$\nC) $\\dfrac{hc}{2\\lambda}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$\nD) $\\dfrac{h}{2\\lambda^{2} c}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$\nE) $\\dfrac{h}{\\lambda^{2} c}\\left(\\dfrac{1}{m_e} - \\dfrac{1}{m_p}\\right)$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "In an expanding universe the matter and radiation densities are proportional to the scale factor as $\\rho_m \\propto a^{-3}$ and $\\rho_r \\propto a^{-4}$ respectively. In addition, the densities at any epoch can be found from the following relations:\n$$\\rho_\\mathrm{m}(z) = \\rho_\\mathrm{m,0}\\, a^{-3} \\qquad (1)$$\n$$\\rho_\\mathrm{r}(z) = \\rho_\\mathrm{r,0}\\, a^{-4} \\qquad (2)$$\nHere the index \"0\" denotes the present-day values, at $z = 0$. The critical mass density is defined as $\\rho_\\mathrm{cr}$, the density parameter is expressed as $\\Omega = \\rho/\\rho_\\mathrm{cr}$, and its present-day values for matter and radiation are known to be $\\Omega_\\mathrm{m,0} = 0.3$ and $\\Omega_\\mathrm{r,0} = 10^{-4}$ respectively.\n\nFind the approximate value of (z) of the epoch at which the matter and radiation densities in the universe are equal.\nA) 0.32\nB) 3\nC) 20\nD) 1100\nE) 3000",
+     "paper_label": "First stage",
+     "problem_orig": "Genişleyen bir evrende madde ve radyasyon yoğunlukları sırasıyla $\\rho_{m} \\propto a^{-3}$ ve $\\rho_{r} \\propto a^{-4}$ olacak şekilde ölçek çarpanıyla orantılıdır. Ayrıca, herhangi bir epoktaki yoğunluklar şu bağıntılarla bulunabilir:\n$$\\rho_\\mathrm{m}(z) = \\rho_\\mathrm{m,0}\\, a^{-3} \\qquad (1)$$\n$$\\rho_\\mathrm{r}(z) = \\rho_\\mathrm{r,0}\\, a^{-4} \\qquad (2)$$\nBurada “0” indisi, $z = 0$ daki günümüz değerlerini ifade etmektedir. Kritik kütle yoğunluğu, $\\rho_{cr}$ olarak tanımlanırken, yoğunluk parametresi de $\\Omega = \\rho/\\rho_{cr}$ olarak ifade edilir ve madde ve radyasyon için günümüzdeki değerleri ise sırasıyla $\\Omega_{m,0} = 0.3$ ve $\\Omega_{r,0} = 10^{-4}$ olarak bilinmektedir.\n\nEvrende madde ve radyasyon yoğunluklarının birbirlerine eşit olduğu epoğun (z) değerini yaklaşık bulun.\nA) 0,32\nB) 3\nC) 20\nD) 1100\nE) 3000",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "For an astrophysical system held together by its own gravity, with an ideal-gas structure and in hydrostatic equilibrium, the relation between the internal kinetic energy ($K$), the gravitational potential energy ($U$) and the total energy ($E$) is given, according to the virial theorem, by the following equations:\n$$2K + U = 0 \\qquad (1)$$\n$$E = K + U \\qquad (2)$$\nA star in whose centre the nuclear fusion reactions have completely stopped is observed to continue to emit radiation from its surface into outer space.\n\nAs the process continues, how do the total energy ($E$), the central temperature ($T$) and the radius ($R$) of the star change?\nA) $E$ decreases; $T$ decreases; $R$ increases.\nB) $E$ decreases; $T$ increases; $R$ decreases.\nC) $E$ increases; $T$ increases; $R$ decreases.\nD) $E$ decreases; $T$ increases; $R$ increases.\nE) $E$ increases; $T$ decreases; $R$ increases.",
+     "paper_label": "First stage",
+     "problem_orig": "Kendi kütleçekimiyle bir arada tutulan, ideal gaz yapısında ve hidrostatik dengede olan bir astrofiziksel sistemin iç kinetik enerjisi ($K$), kütleçekimsel potansiyel enerjisi ($U$) ve toplam enerjisi ($E$) arasındaki ilişki, Virial Teoremi uyarınca aşağıdaki denklemlerle verilmektedir:\n$$2K + U = 0 \\qquad (1)$$\n$$E = K + U \\qquad (2)$$\nMerkezindeki nükleer füzyon tepkimeleri tamamen durmuş olan bir yıldızın, yüzeyinden dış uzaya radyasyon (ışınım) yaymaya devam ettiği gözlemleniyor.\n\nSürecin devamında yıldızın toplam enerjisi ($E$), merkez sıcaklığı ($T$) ve yarıçapı ($R$) nasıl değişir?\nA) $E$ azalır; $T$ azalır; $R$ artar.\nB) $E$ azalır; $T$ artar; $R$ azalır.\nC) $E$ artar; $T$ artar; $R$ azalır.\nD) $E$ azalır; $T$ artar; $R$ artar.\nE) $E$ artar; $T$ azalır; $R$ artar.",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A rod of length $L$ and mass $M$ is placed on the $x$-axis so that its ends are at the points $x = 0$ and $x = L$. The density of the rod is given by the formula $\\rho = \\rho_0 + \\alpha x$ and the value $\\rho(0) = 1/2\\,\\rho(L)$.\n\nA mass $M$ is hung on this rod at the point $x = 0$. At which point must the rod be held for it to stay in equilibrium?\nA) $\\dfrac{1}{6}L$\nB) $\\dfrac{5}{18}L$\nC) $\\dfrac{7}{18}L$\nD) $\\dfrac{1}{2}L$\nE) $\\dfrac{7}{9}L$",
+     "paper_label": "First stage",
+     "problem_orig": "$L$ uzunluğunda ve $M$ kütlesinde bir çubuk $x$-ekseni üzerinde, uçları $x = 0$ ve $x = L$ noktalarında olacak şekilde yerleştirilmiştir. Çubuğun yoğunluğu $\\rho = \\rho_{0} + \\alpha x$ formülü ve $\\rho (0) = 1/2 \\rho (L)$ değeriyle verilmektedir.\n\nBu çubuğa $x = 0$ noktasında bir $M$ kütlesi asılıyor. Çubuk hangi noktadan tutulursa dengede kalır?\nA) $\\dfrac{1}{6}L$\nB) $\\dfrac{5}{18}L$\nC) $\\dfrac{7}{18}L$\nD) $\\dfrac{1}{2}L$\nE) $\\dfrac{7}{9}L$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "An asteroid whose orbit around the Sun has an eccentricity (flattening) of 0.25 approaches the Sun to a distance of 3 astronomical units at the closest.\n\nCalculate the orbital period of this asteroid in years.\nA) 2 years\nB) 3 years\nC) 4 years\nD) 8 years\nE) 9 years",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş etrafındaki yörüngesinin dışmerkezliği (basıklığı) 0,25 olan bir asteroid, Güneş’e en fazla 3 Astronomi Birimi kadar yaklaşıyor.\n\nBu asteroidin yörünge dönemini yıl cinsinden hesaplayınız.\nA) 2 yıl\nB) 3 yıl\nC) 4 yıl\nD) 8 yıl\nE) 9 yıl",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "When a spacecraft sent to learn more about the Sun makes its closest pass by the Sun, its perihelion distance will be $r = 10R_\\odot$. The spacecraft will be faced with extreme brightness and temperatures. Calculate approximately the apparent brightness of the Sun, in magnitudes, from the spacecraft's closest position to the Sun.\n(The apparent magnitude of the Sun from the Earth is $m \\approx -27$.)\nA) $-15$\nB) $-20$\nC) $-27$\nD) $-34$\nE) $-40$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $R_\\odot = 696\\,340$ km; 1 AU $\\simeq 1.5 \\times 10^{11}$ m.]",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş hakkında daha çok bilgi edinmek için gönderilen bir uzay aracı, Güneş’e en yakın geçişini yapacağı zaman günberi uzaklığı $r = 10R_{\\odot}$ kadar olacaktır. Uzay aracı aşırı parlaklık ve sıcaklıklarla karşı karşıya kalacaktır. Uzay aracının Güneş’e en yakın konumundan Güneş’in görünür parlaklığını kadir cinsinden yaklaşık hesaplayınız.\n(Güneş’in Yer’den görünür parlaklığı $m \\approx -27$ kadirdir.)\nA) $-15$\nB) $-20$\nC) $-27$\nD) $-34$\nE) $-40$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $R_\\odot = 696\\,340$ km; 1 AB $\\simeq 1{,}5 \\times 10^{11}$ m.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Find approximately how many stars a galaxy with absolute magnitude $M_\\mathrm{gal} = -25.17$ contains.\n※ It may be assumed that the radiation of the galaxy comes from K-type stars with $L_K = 0.3\\,\\mathrm{L}_\\odot$.\nA) $10^{11}$\nB) $3 \\times 10^{11}$\nC) $5 \\times 10^{11}$\nD) $2 \\times 10^{12}$\nE) $3 \\times 10^{12}$\n\n[Editorial note, not printed in this question: from the data sheet of the paper: absolute magnitude of the Sun: $+4.83$.]",
+     "paper_label": "First stage",
+     "problem_orig": "Mutlak parlaklığı $M_\\text{gal} = -25{,}17$ kadir olan bir galaksinin yaklaşık kaç yıldız içerdiğini bulun.\n※ Galaksinin ışınımının $L_{K} = 0{,}3$ L$_{\\odot}$ olan K-türü yıldızlardan kaynaklandığı varsayılabilir.\nA) $10^{11}$\nB) $3 \\times 10^{11}$\nC) $5 \\times 10^{11}$\nD) $2 \\times 10^{12}$\nE) $3 \\times 10^{12}$\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: Güneş’in mutlak parlaklığı: $+4{,}83$.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "The light intensity (power incident per unit area) of a bright star visible to the eye, reaching the Earth's surface at a wavelength of 662.6 nm, has been measured as $I = 4 \\times 10^{-9}\\ \\mathrm{W\\,m^{-2}}$.\n\nIf we take the diameter of the eye's aperture to be 5 mm, calculate approximately the number of photons reaching the eye in 1 second.\n※ In this question use $\\pi = 3$.\nA) $3.0 \\times 10^{4}$ photons/s\nB) $2.5 \\times 10^{5}$ photons/s\nC) $6.6 \\times 10^{5}$ photons/s\nD) $1.0 \\times 10^{6}$ photons/s\nE) $2.3 \\times 10^{7}$ photons/s\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $h = 6.626 \\times 10^{-34}\\ \\mathrm{J\\,Hz^{-1}}$; $c = 3 \\times 10^{8}$ m/s.]",
+     "paper_label": "First stage",
+     "problem_orig": "Gözle görülebilen parlak bir yıldızın 662,6 nm dalgaboyunda Yer yüzeyine ulaşan ışık yoğunluğu (birim alan başına düşen güç) $I = 4 \\times 10^{-9}$ W m$^{-2}$ olarak ölçülmüştür.\n\nGöz açıklığı çapını 5 mm alırsak göze 1 saniyede gelen foton sayısını yaklaşık olarak hesaplayınız.\n※ Bu soruda $\\pi = 3$ olarak kullanınız.\nA) $3{,}0 \\times 10^{4}$ foton/s\nB) $2{,}5 \\times 10^{5}$ foton/s\nC) $6{,}6 \\times 10^{5}$ foton/s\nD) $1{,}0 \\times 10^{6}$ foton/s\nE) $2{,}3 \\times 10^{7}$ foton/s\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $h = 6{,}626 \\times 10^{-34}\\ \\mathrm{J\\,Hz^{-1}}$; $c = 3 \\times 10^{8}$ m/s.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "A basketball of radius $R$ and mass $M$ is spun with angular velocity $\\omega$ about an axis parallel to the ground and released onto the ground so that its initial velocity is zero. This ball moves forward sliding for a while, and after some time begins to roll without slipping.\n\nWhat is the work done by the friction force in the time that passes until this ball begins to roll without slipping?\n※ You may denote the coefficient of static friction between the ball and the ground by $\\mu_s$ and the coefficient of kinetic friction by $\\mu_k$. Use $I = \\frac{2}{3}MR^{2}$ for the moment of inertia of the ball.\nA) $-\\dfrac{3}{14}MR^{2}\\omega^{2}$\nB) $-\\dfrac{11}{70}MR^{2}\\omega^{2}$\nC) $-\\dfrac{11}{75}MR^{2}\\omega^{2}$\nD) $+\\dfrac{5}{14}MR^{2}\\omega^{2}$\nE) $-\\dfrac{1}{7}MR^{2}\\omega^{2}$",
+     "paper_label": "First stage",
+     "problem_orig": "$R$ yarıçaplı, $M$ kütleli bir basketbol topu, yere paralel bir eksen etrafında $\\omega$ açısal hızıyla döndürülüp yere ilk hızı sıfır olacak şekilde bırakılmaktadır. Bu top bir süre kayarak ileri doğru hareket edip, bir süre sonra kaymadan yuvarlanmaya başlamaktadır.\n\nBu topun kaymadan yuvarlanmaya başlayana kadar geçen sürede sürtünme kuvvetinin yaptığı iş nedir?\n※ Top ile yer arasındaki statik sürtünme katsayısını $\\mu_{s}$, kinetik sürtünme katsayısını ise $\\mu_{k}$ ile gösterebilirsiniz. Topun eylemsizlik momentini $I = \\frac{2}{3}MR^{2}$ olarak kullanın.\nA) $-\\dfrac{3}{14}MR^{2}\\omega^{2}$\nB) $-\\dfrac{11}{70}MR^{2}\\omega^{2}$\nC) $-\\dfrac{11}{75}MR^{2}\\omega^{2}$\nD) $+\\dfrac{5}{14}MR^{2}\\omega^{2}$\nE) $-\\dfrac{1}{7}MR^{2}\\omega^{2}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "A water drop of mass $m$, which forms by condensation at a height $h$ above the ground and begins to fall, has a final speed $v$ when it reaches the ground. Another water drop of mass $4m$ begins its motion by condensing at the same height and has a final speed $2v$ when it reaches the ground. The ratio of the changes in the mechanical energies of the large ($b$) and small ($k$) water drops during their motion towards the ground is given as $\\dfrac{\\Delta E_\\mathrm{b}}{\\Delta E_\\mathrm{k}} = 3.98$.\n\nHow is $v$ expressed?\n※ Assume that the water drops interact only with the air, and not with each other or with particles in the air such as dust. Assume also that the change in their masses during their motion, for reasons such as evaporation, is negligible.\nA) $\\sqrt{\\dfrac{149}{373}gh}$\nB) $\\sqrt{\\dfrac{2}{601}gh}$\nC) $\\sqrt{\\dfrac{2}{999}gh}$\nD) $\\sqrt{\\dfrac{3}{902}gh}$\nE) $\\sqrt{\\dfrac{199}{746}gh}$",
+     "paper_label": "First stage",
+     "problem_orig": "Yerden $h$ yüksekliğinde yoğuşarak oluşan ve düşmeye başlayan $m$ kütleli bir su damlası yere ulaştığında $v$ son süratine sahip olmuştur. $4m$ kütleli başka bir su damlasıysa aynı yükseklikte yoğuşarak hareketine başlayıp yere ulaştığında $2v$ son süratindedir. Büyük ($b$) ve küçük ($k$) su damlalarının yere doğru hareketleri süresince mekanik enerjilerindeki değişim oranı $\\dfrac{\\Delta E_\\mathrm{b}}{\\Delta E_\\mathrm{k}} = 3{,}98$ olarak verilmektedir.\n\n$v$ nasıl ifade edilir?\n※ Su damlalarının sadece havayla etkileştiklerini, buna karşın birbirleriyle ve havadaki toz gibi partiküllerle etkileşmediklerini kabul ediniz. Ayrıca hareketleri süresince buharlaşma gibi nedenlerle kütlelerindeki değişimin önemsiz olduğunu kabul ediniz.\nA) $\\sqrt{\\dfrac{149}{373}gh}$\nB) $\\sqrt{\\dfrac{2}{601}gh}$\nC) $\\sqrt{\\dfrac{2}{999}gh}$\nD) $\\sqrt{\\dfrac{3}{902}gh}$\nE) $\\sqrt{\\dfrac{199}{746}gh}$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "The absolute magnitude of a star at a distance of 50 parsecs is 6. The star is completely occulted by an asteroid along the line of sight of an observer on the Earth. The resolving power of the telescope used by the observer is not sufficient to distinguish the star and the asteroid during the observation. The observer noticed that the total flux measured before the occultation decreased 4 times at the moment of total occultation.\n\nCalculate approximately the apparent magnitude of the asteroid.\nA) 10.7\nB) 11.0\nC) 11.4\nD) 12.1\nE) 12.4",
+     "paper_label": "First stage",
+     "problem_orig": "50 parsek uzaklıktaki bir yıldızın mutlak parlaklığı 6 kadirdir. Yıldız, Yer’den gözlem yapan bir gözlemcinin bakış doğrultusunda bir asteroit tarafından tamamen örtülmektedir. Gözlemcinin kullandığı teleskobun ayırma gücü, yıldız ve asteroidi gözlem süresince ayırt etmeye yeterli değildir. Gözlemci, örtülme öncesinde ölçtüğü toplam akının tam örtülme anında 4 kat azaldığını fark etmiştir.\n\nAsteroidin görünür parlaklığının yaklaşık kaç kadir olduğunu hesaplayınız.\nA) 10.7\nB) 11.0\nC) 11.4\nD) 12.1\nE) 12.4",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "It is known that the speed of the Sun's revolution about the centre of our galaxy, in the disc of the Milky Way, is about $200\\ \\mathrm{km\\,s^{-1}}$.\n\nGiven that it completes this revolution in about $8 \\times 10^{15}$ seconds, at least how many solar masses must the mass of our galaxy be?\n※ You may assume that the Sun moves in uniform circular motion about the galactic centre and that the mass of the galaxy is distributed with spherical symmetry.\n※ In this question: $\\pi = 3$, $G = 7 \\times 10^{-11}\\ \\mathrm{m^{3}\\,kg^{-1}\\,s^{-2}}$, $1\\ \\mathrm{M}_\\odot = 2 \\times 10^{30}$ kg\nA) $1 \\times 10^{10}\\ \\mathrm{M}_\\odot$\nB) $5 \\times 10^{10}\\ \\mathrm{M}_\\odot$\nC) $7.5 \\times 10^{10}\\ \\mathrm{M}_\\odot$\nD) $1.5 \\times 10^{11}\\ \\mathrm{M}_\\odot$\nE) $5 \\times 10^{11}\\ \\mathrm{M}_\\odot$",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş’in galaksimiz Samanyolu diski üzerinde, galaksi merkezi etrafındaki dönüş hızının yaklaşık 200 km s$^{-1}$ olduğu bilinmektedir.\n\nBu dönüşü yaklaşık $8 \\times 10^{15}$ saniyede tamamladığına göre, galaksimizin kütlesi en az kaç Güneş kütlesi olmalıdır?\n※ Güneş’in galaksi merkezi etrafında düzgün dairesel hareket yaptığını ve galaksinin kütlesinin küresel simetrik olarak dağıldığını varsayabilirsiniz.\n※ Bu soruda: $\\pi = 3$, $G = 7 \\times 10^{-11}$ m$^{3}$ kg$^{-1}$ s$^{-2}$, $1$ M$_{\\odot} = 2 \\times 10^{30}$ kg\nA) $1 \\times 10^{10}\\ \\mathrm{M}_\\odot$\nB) $5 \\times 10^{10}\\ \\mathrm{M}_\\odot$\nC) $7{,}5 \\times 10^{10}\\ \\mathrm{M}_\\odot$\nD) $1{,}5 \\times 10^{11}\\ \\mathrm{M}_\\odot$\nE) $5 \\times 10^{11}\\ \\mathrm{M}_\\odot$",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "When a spacecraft sent to learn more about the Sun makes its closest pass by the Sun, its perihelion distance will be $r = 10R_\\odot$. The spacecraft will be faced with extreme brightness and temperatures. Calculate approximately, in kelvins, the temperature that the spacecraft's heat shield must be able to withstand. (Assume that the spacecraft's heat shield absorbs all the incoming radiation, that it radiates heat like a perfect black body, and that, in order to protect the instruments, only one side of the spacecraft faces the Sun, so that the radiating (surface) area is twice the absorbing (cross-section) area.)\nA) 600\nB) 1500\nC) 2400\nD) 3200\nE) 5000\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $T_\\odot = 5800$ K.]",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş hakkında daha çok bilgi edinmek için gönderilen bir uzay aracı, Güneş’e en yakın geçişini yapacağı zaman günberi uzaklığı $r = 10R_{\\odot}$ kadar olacaktır. Uzay aracı aşırı parlaklık ve sıcaklıklarla karşı karşıya kalacaktır. Uzay aracının ısı kalkanının dayanabilmesi gereken sıcaklığı Kelvin cinsinden yaklaşık hesaplayınız. (Uzay aracının ısı kalkanının gelen tüm radyasyonu soğurduğunu, mükemmel bir kara cisim gibi ısı yaydığını ve cihazları korumak amacıyla uzay aracının yalnızca bir tarafının Güneş’e baktığını, böylece radyasyon yayan (yüzey) alanının soğurma yapan (kesit) alanının iki katı olduğunu varsayınız.)\nA) 600\nB) 1500\nC) 2400\nD) 3200\nE) 5000\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $T_\\odot = 5800$ K.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "An object of mass $m_1 = 2.00$ kg starts from rest at the point $x_1 > 0$ on the $x$-axis and begins to move by ejecting 0.20 kg of mass per second in the $+x$ direction at a speed of $2.00\\ \\mathrm{m\\,s^{-1}}$. At the same moment another object of mass $m_2$ starts from rest at the point $y_1 > 0$ on the $y$-axis and begins to move by ejecting 0.10 kg of mass per second in the $+y$ direction at a speed of $3.00\\ \\mathrm{m\\,s^{-1}}$. These objects collide and stick together 2.00 seconds after they start to move.\n\nIf the speed of the combined mass immediately after the collision is $0.25\\ \\mathrm{m\\,s^{-1}}$, calculate the value of $m_2$ in kg.\nA) 2.6\nB) 2.8\nC) 3.8\nD) 4.0\nE) 4.6",
+     "paper_label": "First stage",
+     "problem_orig": "$m_{1} = 2{,}00$ kg kütleli bir nesne $x$-ekseni üzerinde $x_{1} > 0$ noktasından hareketsiz olarak başlayıp, saniyede 0,20 kg kütleyi $+x$ yönünde 2,00 m s$^{-1}$ hızla fırlatarak ilerlemeye başlıyor. Aynı anda, $m_{2}$ kütleli diğer bir nesne $y$-ekseni üzerinde $y_{1} > 0$ noktasında hareketsiz olarak başlayıp, saniyede 0,10 kg kütleyi $+y$ yönünde 3,00 m s$^{-1}$ hızla fırlatarak ilerlemeye başlıyor. Bu nesneler harekete başladıktan 2,00 saniye sonra çarpışarak birleşiyorlar.\n\nBirleşmiş kütlenin, çarpışmanın hemen ardından sahip olduğu hız 0,25 m s$^{-1}$ ise $m_{2}$ nin değerini kg cinsinden hesaplayınız?\nA) 2,6\nB) 2,8\nC) 3,8\nD) 4,0\nE) 4,6",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "The smallest distance to which a satellite orbiting a planet can approach its planet without being disrupted by tidal forces is defined as the Roche limit. For a solid–fluid satellite the Roche limit is approximately defined as follows:\n$$R_\\mathrm{roche} = R_\\mathrm{satellite}\\sqrt[3]{\\frac{8 \\times M_\\mathrm{planet}}{m_\\mathrm{satellite}}} \\qquad (1)$$\nPhobos, a satellite of Mars, orbits at a distance of about $2.74\\,R_\\mathrm{mars}$ from the centre of Mars, and it is known that Phobos approaches Mars by about 2 metres every 100 years.\n\nAfter approximately how many years is Phobos expected to break up and form a ring around Mars?\n※ $R_\\mathrm{mars} = 3400$ km; $\\rho_\\mathrm{mars} \\sim 2\\,\\rho_\\mathrm{phobos}$\nA) 2 million years\nB) 4 million years\nC) 20 million years\nD) 40 million years\nE) 200 million years",
+     "paper_label": "First stage",
+     "problem_orig": "Bir gezegen etrafında dolanan bir uydunun, gelgit kuvvetleri nedeniyle dağılmadan gezegenine yaklaşabileceği en küçük uzaklık Roche limiti olarak tanımlanır. Katı-akışkan bir uydu için Roche limiti yaklaşık olarak şöyle tanımlanır:\n$$R_\\mathrm{roche} = R_\\mathrm{uydu}\\sqrt[3]{\\frac{8 \\times M_\\mathrm{gezegen}}{m_\\mathrm{uydu}}} \\qquad (1)$$\nMars’ın uydusu Phobos, Mars merkezinden yaklaşık $2{,}74 R_\\text{mars}$ uzaklıkta dolanmaktadır ve Phobos’un Mars’a her 100 yılda yaklaşık 2 metre yaklaştığı bilinmektedir.\n\nPhobos’un yaklaşık kaç yıl sonra dağılması ve Mars etrafında halka oluşturması beklenir?\n※ $R_\\text{mars} = 3400$ km; $\\rho_\\text{mars} \\sim 2 \\rho_\\text{phobos}$\nA) 2 milyon yıl\nB) 4 milyon yıl\nC) 20 milyon yıl\nD) 40 milyon yıl\nE) 200 milyon yıl",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "The energy of the photon emitted in an emission observed in the visible region from an atom X has been measured as 2.845 eV. This energy is very close to the energy of a photon emitted in a transition of the Balmer series of hydrogen.\n\nWhat, approximately, must be the minimum wavelength resolution of the spectrograph to be used in order to separate these emission lines of the X and H atoms, whose energies are very close to each other?\nA) 180\nB) 240\nC) 300\nD) 360\nE) 480\n\n[Editorial note, not printed in this question: from the data sheet of the paper: $h = 6.626 \\times 10^{-34}\\ \\mathrm{J\\,Hz^{-1}}$; $c = 3 \\times 10^{8}$ m/s; 1 eV $= 1.6 \\times 10^{-19}$ J; Balmer lines: $\\mathrm{H\\alpha} = 656.3$ nm, $\\mathrm{H\\beta} = 486.1$ nm, $\\mathrm{H\\gamma} = 434.0$ nm.]",
+     "paper_label": "First stage",
+     "problem_orig": "X atomundan görünür bölgede gözlenen emisyon ile yayılan fotonun enerjisi 2,845 eV ölçülmüştür. Bu enerji, hidrojenin Balmer serisinden bir geçişle yayılan foton enerjisine çok yakındır.\n\nX ve H atomunun birbirine çok yakın enerjilerdeki bu emisyon çizgilerini ayırabilmek için kullanılacak tayfçekerin minimum dalga boyu çözünürlüğü yaklaşık ne olmalıdır?\nA) 180\nB) 240\nC) 300\nD) 360\nE) 480\n\n[Editör notu, soruda basılı değildir: sınavın veri sayfasından: $h = 6{,}626 \\times 10^{-34}\\ \\mathrm{J\\,Hz^{-1}}$; $c = 3 \\times 10^{8}$ m/s; 1 eV $= 1{,}6 \\times 10^{-19}$ J; Balmer çizgileri: $\\mathrm{H\\alpha} = 656{,}3$ nm, $\\mathrm{H\\beta} = 486{,}1$ nm, $\\mathrm{H\\gamma} = 434{,}0$ nm.]",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "Present-day telescopes can detect galaxies with a redshift of $z = 14$.\n\nFor such a galaxy, in which region of the electromagnetic spectrum is the Lyman-alpha line (1216 Å) observed?\nA) X-ray\nB) Ultraviolet\nC) Visual\nD) Infrared\nE) Radio",
+     "paper_label": "First stage",
+     "problem_orig": "Günümüz teleskopları, kırmızıya kayması $z = 14$ olan galaksileri tespit edebilmektedir.\n\nBöyle bir galaksi için Lyman-alfa çizgisi (1216 Å) elektromanyetik tayfın hangi bölgesinde gözlenir?\nA) X-ışın\nB) Morötesi\nC) Görsel\nD) Kırmızıöte\nE) Radyo",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The time between two successive passages of the Sun across an observer's meridian is called a solar day, and the time between two successive passages of a star across an observer's meridian is called a sidereal day. Venus completes its revolution around the Sun in about 225 Earth days (on average $1.6^\\circ\\ \\mathrm{day^{-1}}$). It completes one full rotation about its own axis in 243 Earth days (on average $1.48^\\circ\\ \\mathrm{day^{-1}}$). Venus rotates about its own axis in the direction opposite to its orbital motion (retrograde).\n\nWith the concepts of day and year in the statements below meaning the day and the year on Venus, which of the following is correct for the concepts of time on Venus?\nA) A solar day is longer than a year.\nB) A sidereal day is shorter than a year.\nC) The solar day is longer than a year but shorter than the sidereal day.\nD) The sidereal day and the solar day are equal and shorter than a year.\nE) A solar day is shorter than the sidereal day.",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş’in bir gözlemcinin meridyeninden ardı ardına iki geçişi arasındaki süreye Güneş Günü, bir yıldızın gözlemcinin meridyeninden ardı ardına iki geçişi arasındaki süreye ise Yıldız Günü denir. Venüs, Güneş etrafındaki dolanımını yaklaşık 225 Dünya gününde tamamlar (ortalama $1{,}6^{\\circ}$ gün$^{-1}$). Kendi ekseni etrafındaki bir tam dönüşünü ise 243 Dünya gününde tamamlar (ortalama $1{,}48^{\\circ}$ gün$^{-1}$). Venüs, kendi ekseni etrafında, yörünge hareketine zıt yönde (retrograd) döner.\n\nAşağıdaki ifadelerde kullanılan gün ve yıl kavramları Venüs’teki gün ve yıl olmak üzere, Venüs üzerindeki zaman kavramları için aşağıdakilerden hangisi doğrudur?\nA) Bir güneş günü, bir yıldan daha uzundur.\nB) Bir yıldız günü, bir yıldan daha kısadır.\nC) Güneş günü, bir yıldan uzundur ancak yıldız gününden kısadır.\nD) Yıldız günü ve güneş günü eşittir ve bir yıldan kısadır.\nE) Bir güneş günü, yıldız gününden daha kısadır.",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Two different telescopes are used to observe sunspots. First telescope: mirror diameter $D_1 = 150$ mm, focal ratio $f/8$. Second telescope: mirror diameter $D_2 = 200$ mm, focal ratio $f/12$. An eyepiece with a focal length of 10 mm is fitted to both telescopes.\n\nCalculate approximately how many times more magnification the second telescope provides compared with the first.\nA) 1.5\nB) 1.6\nC) 2.0\nD) 3.0\nE) 4.5",
+     "paper_label": "First stage",
+     "problem_orig": "Güneş lekelerini gözlemek için iki farklı teleskop kullanılmaktadır. Birinci teleskop: ayna çapı $D_{1} = 150$ mm, odak oranı $f/8$. İkinci teleskop: ayna çapı $D_{2} = 200$ mm, odak oranı $f/12$. Her iki teleskopa odak uzunluğu 10 mm olan göz merceği takılmıştır.\n\nİkinci teleskobun birinci teleskoba göre kaç kat daha fazla büyütme sağladığını yaklaşık olarak hesaplayınız.\nA) 1,5\nB) 1,6\nC) 2,0\nD) 3,0\nE) 4,5",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "The luminosities of the stars A and B are equal. Observed from the Earth, the parallax of star A has been measured as $0.2''$, and star B has been found to appear 16 times fainter than star A.\n\nCalculate the distance of star B in parsecs.\nA) 5 pc\nB) 20 pc\nC) 50 pc\nD) 10 pc\nE) 200 pc",
+     "paper_label": "First stage",
+     "problem_orig": "A ve B yıldızlarının ışınım güçleri birbirine eşittir. Yer’den gözlendiğinde A yıldızının paralaksı $0{,}2^{\\prime \\prime}$ olarak ölçülmüş ve B yıldızının A yıldızına göre 16 kat daha sönük göründüğü tespit edilmiştir.\n\nB yıldızının uzaklığını parsek cinsinden hesaplayınız.\nA) 5 pc\nB) 20 pc\nC) 50 pc\nD) 10 pc\nE) 200 pc",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "The Orion spacecraft sent with Artemis II approached the surface of the Moon to a distance of 6545 km. Let us assume that the telescope integrated into Orion (focal ratio $f/4$, focal length $f = 800$ mm) and its camera system take images in the visual region ($\\lambda = 500$ nm), and that the CCD in the camera has a size of $4096 \\times 4096$ pixels (the size of one pixel is $p = 0.01$ mm). The area covered on the sky by each pixel of the CCD, in arcseconds, is calculated as $206265 \\times p/f$.\n\nApproximately what percentage of the Moon's diameter can this CCD cover?\n※ Take the diameter of the Moon to be 3474 km.\nA) 4.5\nB) 7.8\nC) 8.9\nD) 9.7\nE) 30.0",
+     "paper_label": "First stage",
+     "problem_orig": "Artemis II ile birlikte gönderilen Orion uzay aracı, Ay yüzeyine 6545 km mesafeye kadar yaklaşmıştır. Orion’a entegre edilen teleskop (odak oranı $f/4$, odak uzunluğu $f = 800$ mm) ve kamera sisteminin görsel bölgede ($\\lambda = 500$ nm) görüntü aldığını, kameradaki CCD’nin $4096\\times 4096$ piksel boyutunda (bir piksel boyu $p = 0{,}01$ mm) olduğunu varsayalım. CCD’nin her pikselinin gökyüzünde yay saniyesi cinsinden kapladığı alan $206265 \\times p/ f$ olarak hesaplanmaktadır.\n\nBu CCD Ay çapının yaklaşık yüzde kaçını kapsayabilir?\n※ Ay’ın çapını 3474 km alınız.\nA) 4.5\nB) 7.8\nC) 8.9\nD) 9.7\nE) 30.0",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "Opposition is a special orbital position of an outer planet in the Solar System. At this time the \"outer planet – Earth – Sun\" are lined up along a straight line.\n\nWhen an outer planet such as Jupiter is at opposition, at about what time does it reach the meridian (the greatest altitude above the horizon) of an observer on the Earth?\n※ The times are \"local time\".\nA) 06:00\nB) 12:00\nC) 18:00\nD) 00:00\nE) 06:00 (the next day)",
+     "paper_label": "First stage",
+     "problem_orig": "Karşıkonum Güneş Sistemindeki bir dış gezegenin özel bir yörünge konumudur. Bu sırada “dış gezegen – Yer – Güneş” bir doğru üzerine dizilirler.\n\nJüpiter gibi bir dış gezegen karşıkonumdayken, Yer’deki bir gözlemcinin meridyenine (en büyük ufuk yüksekliğine) yaklaşık hangi saatte ulaşır?\n※ Zaman değerleri “Yerel Saattir”.\nA) 06:00\nB) 12:00\nC) 18:00\nD) 00:00\nE) 06:00 (sonraki gün)",
+     "orig_lang": "tr"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "The Orion spacecraft sent with Artemis II approached the surface of the Moon to a distance of 6545 km. Let us assume that the telescope integrated into Orion (focal ratio $f/4$, focal length $f = 800$ mm) and its camera system take images in the visual region ($\\lambda = 500$ nm).\n\nCalculate approximately, in metres, the diameter of the smallest crater that the telescope can resolve from Orion's point of closest approach to the Moon.\nA) 5\nB) 10\nC) 20\nD) 100\nE) 200",
+     "paper_label": "First stage",
+     "problem_orig": "Artemis II ile birlikte gönderilen Orion uzay aracı, Ay yüzeyine 6545 km mesafeye kadar yaklaşmıştır. Orion’a entegre edilen teleskop (odak oranı $f/4$, odak uzunluğu $f = 800$ mm) ve kamera sisteminin görsel bölgede ($\\lambda = 500$ nm) görüntü aldığını varsayalım.\n\nOrion’un Ay’a en yakın geçiş noktasından teleskobun ayırt edilebileceği en küçük kraterin çapını metre cinsinden yaklaşık olarak hesaplayınız.\nA) 5\nB) 10\nC) 20\nD) 100\nE) 200",
+     "orig_lang": "tr"
+    }
+   ]
+  }
+ ]
+}
