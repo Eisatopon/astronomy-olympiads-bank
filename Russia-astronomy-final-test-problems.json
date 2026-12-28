@@ -1,0 +1,539 @@
+{
+ "competition": "All-Russian Astronomy Olympiad — final stage, test round, grades 9–11",
+ "years": [
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**An all-Russian occultation.** The full Moon occults the star μ Geminorum. The phenomenon is visible practically throughout the whole territory of Russia. The figure shows the apparent paths of the star behind the Moon in Moscow (A, geographical coordinates 56°N, 38°E), Saint Petersburg (B, 60°N, 30°E), Yekaterinburg (C, 57°N, 61°E), Chelyabinsk (D, 55°N, 61°E) and Novosibirsk (E, 55°N, 83°E). The paths are marked with the numbers 1–5, and the moments of the disappearance of the star and of its emergence from behind the disc of the Moon in these cities are given in Universal Time. The vertical arrow shows the direction to the North Celestial Pole. Put the letters A–E opposite the corresponding numbers on the answer sheet.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-1-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Всероссийское покрытие.** Полная Луна покрывает звезду μ Близнецов. Явление видно практически на всей территории России. На рисунке показаны видимые пути звезды за Луной в Москве (A, географические координаты 56°N, 38°E), Санкт-Петербурге (B, 60°N, 30°E), Екатеринбурге (C, 57°N, 61°E), Челябинске (D, 55°N, 61°E) и Новосибирске (E, 55°N, 83°E). Пути помечены цифрами 1-5, указаны моменты покрытия и выхода звезды из-за диска Луны в этих городах по Всемирному времени. Вертикальная стрелка показывает направление на Северный полюс мира. Расставьте буквы A-E напротив соответствующих цифр в листе ответов.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**A summer night.** Before you is a map of the positions of celestial objects on a July night. Stars and planets are shown as black circles with sizes determined by their magnitudes (scale in the lower left corner of the figure), globular clusters as circles with a cross. Arrange the objects A, B, C, D and E in order of increasing distance from the Earth at the moment of observation.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-2-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Летняя ночь.** Перед Вами карта расположения небесных объектов в июльскую ночь. Звезды и планеты показаны черными кружками с размерами, определяемыми их звездными величинами (шкала в нижнем левом углу рисунка), шаровые звездные скопления – кружками с крестом. Расположите объекты A, B, C, D и E в порядке увеличения расстояния от Земли в момент наблюдений.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Polar climate.** Arrange the listed bodies in order of increasing ratio of the mean temperatures at the pole (PL) and at the equator (EQ), $K = T_\\mathrm{PL}/T_\\mathrm{EQ}$, from the minimum to the maximum. The temperatures are determined at the surface of planets and satellites (neglect the relief) and in the photosphere (at the visible surface) of stars.\nA – the Sun, B – the Moon, C – the Earth, D – Titan, E – Regulus (rotation period 16 hours).",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Полярный климат.** Расположите перечисленные тела в порядке возрастания отношения средних температур на полюсе (PL) и экваторе (EQ), $K = T_\\mathrm{PL}/T_\\mathrm{EQ}$, от минимального к максимальному. Температуры определяются на поверхности планет и спутников (рельефом пренебречь) и в фотосфере (на видимой поверхности) звезд.\nA – Солнце, B – Луна, С – Земля, D – Титан, E – Регул (период вращения – 16 часов).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**A swift fly-round.** Arrange the celestial bodies by the value of the minimum duration of a flight round them in a stable circular orbit with the engines switched off, from the shortest to the longest:\nA – Mercury, B – the Earth, C – Callisto, D – Titan, E – the black hole at the centre of the galaxy M87.\nTake the mass of the black hole to be $10^9$ solar masses. Motion in a stable orbit around a black hole is possible at a distance of not less than three gravitational radii of the central body.\nComment for grade 9 only: a black hole is an object that has contracted to its event horizon, at which the formal value of the escape velocity in the representation of classical physics equals the speed of light. The radius of the horizon is called the gravitational radius of the body.",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Стремительный облет.** Расположите небесные тела по величине минимальной длительности облета по устойчивой круговой орбите без включенных двигателей, от самого короткого до самого длительного облета:\nA – Меркурий, B – Земля, C – Каллисто, D – Титан, E – черная дыра в центре галактики M87.\nМассу черной дыры считать равной $10^9$ масс Солнца. Движение по устойчивой орбите вокруг черной дыры возможно на расстоянии, не меньшем трех гравитационных радиусов центрального тела.\nКомментарий только для 9 класса: черной дырой считается объект, сжавшийся до своего горизонта событий, формальное значение второй космической скорости на котором в представлении классической физики сравнивается со скоростью света. Радиус горизонта называется гравитационным радиусом тела.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Pentalemma.** Before you is the shape of the analemma (the line described by the Sun on the celestial sphere during a tropical year at a fixed mean solar time) on the Earth (A), Mars (B), Jupiter (C), Saturn (D) and Uranus (E). The angular scale of the drawings differs. The analemmas are constructed for the moment of mean solar noon in a cylindrical projection; the plane of the drawing contains the celestial meridian (see the scheme). Put the letters A–E in correspondence with the numbers 1–5 on the answer sheet.\n\n[Figure labels in Russian: Северный полюс мира – North Celestial Pole; Южный полюс мира – South Celestial Pole.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-5-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Пенталемма.** Перед Вами - вид аналеммы (линии, описываемой Солнцем на небесной сфере в течение тропического года при фиксированном среднем солнечном времени) на Земле (A), Марсе (B), Юпитере (C), Сатурне (D) и Уране (E). Угловой масштаб рисунков различается. Аналеммы построены для момента среднего солнечного полудня в цилиндрической проекции, плоскость рисунка содержит небесный меридиан (см. схему). Расставьте буквы A-E в соответствии цифрам 1-5 на листе ответов.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**The habitable zone.** The graph shows five possible dependences of the typical distance of the \"habitable zone\" around a star of a fixed spectral class on the radius of this star, expressed in solar radii. Characterise each of them:\n- The dependence cannot take place (letter A on the answer sheet);\n- The dependence corresponds to a star of spectral class G2 (letter B on the answer sheet);\n- The dependence corresponds to a star of spectral class M0 (letter C on the answer sheet);\n- The dependence does not correspond to stars of classes G2 and M0, but may correspond to stars of other spectral classes (letter D on the answer sheet).\nTake the properties of the potential habitable planet to be completely identical to those of the Earth, the medium between the star and the planet to be absolutely transparent, and the orbit of the planet to be circular. Assume also that the possibility of life is determined only by the temperature on the planet and does not depend on the spectral composition of the radiation of the star.\n\n[Figure labels are in Russian: the horizontal axis is the radius of the star in solar radii, the vertical axis the radius of the habitable zone in au.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-6-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Зона обитания.** На графике представлены пять возможных зависимостей типичного расстояния \"зоны обитания\" в окрестностях звезды фиксированного спектрального класса от радиуса этой звезды, выраженного в радиусах Солнца. Охарактеризуйте каждую из них:\n- Зависимость не может иметь место (буква A на листе ответов).\n- Зависимость соответствует звезде спектрального класса G2 (буква B на листе ответов);\n- Зависимость соответствует звезде спектрального класса M0 (буква C на листе ответов);\n- Зависимость не соответствует звездам классов G2 и M0, но может соответствовать звездам других спектральных классов (буква D на листе ответов).\nСчитать свойства потенциальной обитаемой планеты полностью идентичными Земле, среда между звездой и планетой абсолютно прозрачна, орбита планеты круговая. Считать также, что возможность жизни определяется только температурой на планете и не зависит от спектрального состава излучения звезды.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-1-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**At maximum brightness.** Before you are data on five bright stars of the Earth's night sky, arranged in order of decreasing apparent brightness: name, heliocentric proper motion $\\mu$ and radial velocity $v_R$, distance $r$ and apparent magnitude $m$. Arrange these stars also in order of decreasing maximum apparent brightness in the Earth's sky in the past or the future, from the brightest to the faintest, putting the letters A–E in the required order in the table on the answer sheet. Take the stars to be spherical and single, their luminosity to be constant in time, and their trajectories relative to the Sun to be straight lines. Neglect interstellar absorption of light.\n$$\\begin{array}{|c|l|c|c|c|c|}\\hline & \\text{Name} & \\mu,\\ ''/\\text{yr} & v_R,\\ \\text{km/s} & r,\\ \\text{pc} & m \\\\ \\hline \\text{A} & \\text{Sirius} & 1.339 & -5.5 & 2.64 & -1.46 \\\\ \\hline \\text{B} & \\text{Canopus} & 0.031 & +21.0 & 96.0 & -0.72 \\\\ \\hline \\text{C} & \\text{Arcturus} & 2.278 & -5.2 & 11.24 & -0.05 \\\\ \\hline \\text{D} & \\text{Vega} & 0.350 & -20.6 & 7.67 & 0.03 \\\\ \\hline \\text{E} & \\text{Capella} & 0.434 & +30.2 & 12.90 & 0.08 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**В максимуме яркости.** Перед вами данные о пяти ярких звездах ночного неба Земли, расположенные в порядке убывания видимой яркости: название, гелиоцентрическое собственное движение $\\mu$ и лучевая скорость $v_R$, расстояние $r$ и видимая звездная величина $m$. Расставьте эти звезды также в порядке убывания максимальной видимой яркости в небе Земли в прошлом или будущем, от самой яркой к самой слабой, поставив буквы A-E в нужном порядке в таблице на листе ответов. Считать звезды сферическими и одиночными, их светимость – постоянной во времени, траектории относительно Солнца – прямыми линиями. Межзвездным поглощением света пренебречь.\n$$\\begin{array}{|c|l|c|c|c|c|}\\hline & \\text{Название} & \\mu,\\ ''/\\text{год} & v_R,\\ \\text{км/с} & r,\\ \\text{пк} & m \\\\ \\hline \\text{A} & \\text{Сириус} & 1.339 & -5.5 & 2.64 & -1.46 \\\\ \\hline \\text{B} & \\text{Канопус} & 0.031 & +21.0 & 96.0 & -0.72 \\\\ \\hline \\text{C} & \\text{Арктур} & 2.278 & -5.2 & 11.24 & -0.05 \\\\ \\hline \\text{D} & \\text{Вега} & 0.350 & -20.6 & 7.67 & 0.03 \\\\ \\hline \\text{E} & \\text{Капелла} & 0.434 & +30.2 & 12.90 & 0.08 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "**Knowledge of the world.** Arrange the astronomical discoveries A–E in chronological order, from the earliest to the latest:\nA – The first determination of the annual parallax of distant stars\nB – The establishment of the nature of quasars\nC – The discovery of the aberration of light\nD – The establishment of the period–luminosity relation for variable stars – Cepheids, the first determination of the numerical parameters of this relation\nE – The discovery of Hubble's law",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Познание мира.** Расположите астрономические открытия A-E в хронологическом порядке, от самого раннего к самому позднему:\nA – Первое определение годичного параллакса у далеких звезд\nB – Установление природы квазаров\nC – Открытие аберрации света\nD – Установление зависимости \"период-светимость\" для переменных звезд – цефеид, первое определение численных параметров этой зависимости\nE – Открытие закона Хаббла",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "**The habitable zone.** The graph shows five possible dependences of the typical distance of the \"habitable zone\" around a star with a fixed effective temperature on the radius of this star, expressed in solar radii. Characterise each of them:\n- The dependence cannot take place (letter A on the answer sheet);\n- The dependence corresponds to a star of solar type (letter B on the answer sheet);\n- The dependence corresponds to a star with a temperature of 3500 K (letter C on the answer sheet);\n- The dependence does not correspond to stars of the two types mentioned above, but may correspond to stars with other temperatures (letter D on the answer sheet).\nTake the properties of the potential habitable planet to be completely identical to those of the Earth, the medium between the star and the planet to be absolutely transparent, and the orbit of the planet to be circular. Assume also that the possibility of life is determined only by the temperature on the planet and does not depend on the spectral composition of the radiation of the star.\n\n[Figure labels are in Russian: the horizontal axis is the radius of the star in solar radii, the vertical axis the radius of the habitable zone in au.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-3-1-1.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Зона обитания.** На графике представлены пять возможных зависимостей типичного расстояния \"зоны обитания\" в окрестностях звезды с фиксированной эффективной температурой от радиуса этой звезды, выраженного в радиусах Солнца. Охарактеризуйте каждую из них:\n- Зависимость не может иметь место (буква A на листе ответов).\n- Зависимость соответствует звезде солнечного типа (буква B на листе ответов);\n- Зависимость соответствует звезде с температурой 3500 K (буква C на листе ответов);\n- Зависимость не соответствует звездам указанных выше двух типов, но может соответствовать звездам с другими температурами (буква D на листе ответов).\nСчитать свойства потенциальной обитаемой планеты полностью идентичными Земле, среда между звездой и планетой абсолютно прозрачна, орбита планеты круговая. Считать также, что возможность жизни определяется только температурой на планете и не зависит от спектрального состава излучения звезды.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2021-3-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "**Knowledge of the world.** Arrange the astronomical discoveries A–E in chronological order, from the earliest to the latest:\nA – The first measurement of the speed of light\nB – The determination of the luminosity of the brightest stars of the night sky\nC – The discovery of the brightest satellites of Jupiter\nD – The discovery of the aberration of light\nE – The first determination of the annual parallax of distant stars",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Познание мира.** Расположите астрономические открытия A-E в хронологическом порядке, от самого раннего к самому позднему:\nA – Первое измерение скорости света\nB – Определение светимости ярчайших звезд ночного неба\nC – Открытие ярчайших спутников Юпитера\nD – Открытие аберрации света\nE – Первое определение годичного параллакса у далеких звезд",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**The distant future.** Four bright stars are marked on a map of a region of the starry sky with a coordinate grid for the current epoch. Arrange these four stars in order of increasing declination (from the southernmost to the northernmost) in 6444 years. Neglect the proper motion of the stars; take the position of the pole of the ecliptic and the angle of inclination of the ecliptic to the equator to be constant. The length of the sidereal year on the Earth is 365.25636 days.\n\n[Figure labels in Russian: Эклиптика – ecliptic; ч – hours.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-1-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Далекое будущее.** На карте участка звездного неба с координатной сеткой на текущую эпоху отмечены четыре яркие звезды. Расставьте эти четыре звезды в порядке возрастания склонения (от самой южной до самой северной) через 6444 года. Собственным движением звезд пренебречь, положение полюса эклиптики и угла наклона эклиптики к экватору считать постоянными. Длительность звездного года на Земле равна 365.25636 суткам.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**The minutes of sunrise.** At a certain point on the Earth's equator the duration of sunrise is measured (from the first to the last contact of the solar disc with the horizon). Arrange four dates of the year in order of increasing duration (from the shortest to the longest sunrise): A – 20 March; B – 21 June; C – 22 September; D – 21 December. Do not take into account the effects of relief and atmospheric refraction.",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Минуты восхода.** В некотором пункте на экваторе Земли измеряется длительность восхода Солнца (от первого до последнего касания диска Солнца с горизонтом). Расставьте четыре даты года в порядке увеличения этой длительности (от самого короткого до самого долгого восхода): A – 20 марта; B – 21 июня; С – 22 сентября; D – 21 декабря. Эффекты рельефа и атмосферной рефракции не учитывать.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**The Galilean satellites.** Before you is a photograph of Jupiter and its four Galilean satellites, taken from the Earth with an exposure of 4 hours; the telescope kept the position of Jupiter in the frame during the whole exposure. At the time of the photograph Jupiter was at the perihelion of its orbit, at western quadrature and on the ecliptic in the Earth's sky. The image is upright; the direction to the north pole of the ecliptic corresponds to the upward direction in the photograph. Arrange the satellites A, B, C, D in order of increasing distance from Jupiter (i.e. from Io to Callisto). Assume that the satellites move in circular orbits in the plane of Jupiter's equator.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-3-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Галилеевы спутники.** Перед Вами фото Юпитера и его четырех галилеевых спутников, сделанное с Земли с экспозицией 4 часа, телескоп удерживал положение Юпитера в кадре в течение всей экспозиции. Во время фото Юпитер находился в перигелии своей орбиты, в западной квадратуре и на эклиптике в небе Земли. Изображение прямое, направление на северный полюс эклиптики соответствует направлению вверх на фото. Расставьте спутники A, B, C, D в порядке возрастания расстояния от Юпитера (т.е. от Ио до Каллисто). Считайте, что спутники движутся по круговым орбитам в плоскости экватора Юпитера.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**On one meridian.** Before you are four images of fragments of the starry sky with the line of the horizon indicated. It is known that all four images correspond to different points on one and the same meridian of the Earth and fit into a three-hour interval of time. Arrange the images in chronological order, from the earliest to the latest. Do not take atmospheric refraction into account.\n\n[Figure labels in Russian: Горизонт – horizon.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-4-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**На одном меридиане.** Перед Вами четыре изображения фрагментов звездного неба с указанной линией горизонта. Известно, что все четыре изображения соответствуют разным пунктам на одном и том же меридиане Земли и умещаются в трехчасовой интервал времени. Расставьте изображения в хронологическом порядке, от самого раннего до самого позднего. Атмосферную рефракцию не учитывать.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Flying in the distance.** Before you is a map of a region of the sky with the tracks of four small bodies of the Solar System during three years. The symbols correspond to the positions of the bodies at intervals of a quarter of a year; the symbols at the beginning and the end of the tracks are enlarged. The scale of the map is shown in the lower right corner; the insets show the tracks of the bodies A and D magnified twice. It is known that the orbits of all four bodies are elliptical, and that in the middle of the given three-year period all of them were at opposition to the Sun and at the perihelion or aphelion points of their orbits. The bodies move in their orbits in the same direction as the Earth. Taking the Earth's orbit to be circular, arrange the bodies A, B, C and D in order of increasing orbital periods, from the shortest to the longest.\n\n[Figure labels in Russian: Северный полюс эклиптики – north pole of the ecliptic; Эклиптика – ecliptic.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-5-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Летящие вдали.** Перед Вами карта участка неба с треками четырех малых тел Солнечной системы в течение трех лет. Символы соответствуют положениям тел с интервалом в четверть года, символы в начале и конце треков увеличены в размерах. Масштаб карты показан в правом нижнем углу, на врезках показаны треки тел A и D с увеличением в два раза. Известно, что орбиты всех четырех тел эллиптические, в середине данного трехлетнего периода все они оказались в противостоянии с Солнцем и в точках перигелия либо афелия своих орбит. Тела движутся по орбитам в том же направлении, что и Земля. Считая орбиту Земли круговой, расставьте тела A, B, C и D в порядке возрастания их орбитальных периодов, от самого короткого до самого длительного.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**A spot and a planet.** Before you are the light curves of some stars: with a spot on the equator (A); with a spot at high latitudes (B); with a planet passing across the centre of the visible disc of the star (C); with a planet passing along a short chord (D). Put the letters A, B, C and D opposite the numbers 1, 2, 3 and 4; it is known that each letter occurs once in the answer.\nThe abscissa is the orbital phase ($t/T$, where $t$ is the time and $T$ the period of rotation of the star with the spot or of the planet); the vertical scale of the four graphs (magnitudes) may differ. The spot has a circular shape with a constant radius; the stars and the planets are spherical. The orbits of the planets are circular. The spot moves only together with the rotating star, without shifting over its surface and without changing its size. The radius of the planet and of the spot is several times smaller than the radius of the star. In all cases the observer is in the plane of the star's equator. Do not take the limb darkening of the stars into account.\n\n[Figure labels are in Russian: the vertical axes are the magnitude, the horizontal axes the orbital phase.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-6-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Пятно и планета.** Перед Вами кривые блеска некоторых звезд: с пятном на экваторе (A); с пятном в высоких широтах (B); с планетой, проходящей по центру видимого диска звезды (C); с планетой, проходящей по короткой хорде (D). Расставьте буквы A, B, C и D напротив цифр 1, 2, 3 и 4; известно, что каждая буква встречается в ответе один раз.\nПо оси абсцисс отложена орбитальная фаза ($t/T$, где $t$ – время, $T$ – период вращения звезды с пятном или планеты), вертикальный масштаб четырех графиков (звездные величины) может различаться. Пятно имеет круглую форму с постоянным радиусом, звезды и планеты – сферические. Орбиты планет – круговые. Пятно движется только вместе с вращающейся звездой, не перемещаясь по ее поверхности и не меняя размер. Радиус планеты и пятна в несколько раз меньше радиуса звезды. Во всех случаях наблюдатель находится в плоскости экватора звезды. Потемнение звезд к краю не учитывать.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2022-1-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**Stars of different colours.** The table gives data on four stars of our Galaxy: their spectral class and colour index $B-V$. Arrange these stars in order of increasing distance, from the nearest to the farthest. Take the distribution of dust in the Galaxy and its optical properties to be uniform, and the chemical composition of the four stars to be solar.\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Star} & \\text{A} & \\text{B} & \\text{C} & \\text{D} \\\\ \\hline \\text{Spectral class} & \\text{A0} & \\text{A0} & \\text{B5} & \\text{G2} \\\\ \\hline B-V & 0.0 & +1.0 & +1.2 & +1.4 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Разноцветные звезды.** В таблице приведены данные о четырех звездах нашей Галактики: их спектральный класс и показатель цвета $B-V$. Расставьте эти звезды в порядке увеличения расстояния, от самой близкой до самой далекой. Считать распределение пыли в Галактике и ее оптические свойства однородными, химический состав четырех звезд – солнечным.\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Звезда} & \\text{A} & \\text{B} & \\text{C} & \\text{D} \\\\ \\hline \\text{Спектральный класс} & \\text{A0} & \\text{A0} & \\text{B5} & \\text{G2} \\\\ \\hline B-V & 0.0 & +1.0 & +1.2 & +1.4 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "**The end of the millennium.** The last decades of the 20th century were marked by the discovery of new types of astronomical objects or of objects with physical properties that were new at that moment, among them:\nA: Albion (15760) – the first (after Pluto) trans-Neptunian object discovered;\nB: 51 Pegasi b – the first exoplanet. It was discovered from the changes of the radial velocity of the Sun-like star 51 Pegasi with an amplitude of about 50 m/s. The mass of the planet turned out to be about 0.5 of the mass of Jupiter; take the angle between the plane of the orbit and the line of sight to be small;\nC: PSR B1913+16 – a pulsar that is a member of a binary system with another neutron star. Both stars have masses of about 1.4 solar masses and are on average 2.5 solar radii apart. In this pulsar a change of the period connected with the emission of gravitational waves was noticed for the first time;\nD: The star S2, on average $0.125''$ from the source Sagittarius A* – the black hole at the centre of the Galaxy (mass 4 million solar masses).\nArrange these four objects in order of increasing number of their revolutions in their orbits that have been observed since the moment of discovery, from the minimum (the fewest revolutions) to the maximum (the most revolutions).",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Конец тысячелетия.** Последние десятилетия XX века ознаменовались открытием новых типов астрономических объектов или объектов с новыми на тот момент физическими свойствами, среди которых:\nA: Альбион (15760) – первый (после Плутона) открытый транснептуновый объект;\nB: 51 Пегаса B – первая экзопланета. Она была открыта по изменениям лучевой скорости солнцеподобной звезды 51 Пегаса с амплитудой около 50 м/с. Масса планеты оказалась равной около 0.5 массы Юпитера, угол между плоскостью орбиты и лучом зрения считать малым;\nС: PSR B1913+16 – пульсар, входящий в двойную систему с другой нейтронной звездой. Обе звезды имеют массы около 1.4 массы Солнца и удалены друг от друга в среднем на 2.5 радиуса Солнца. У этого пульсара было впервые замечено изменение периода, связанное с излучением гравитационных волн;\nD: Звезда S2 в среднем в 0.125″ от источника Стрелец А* – черной дыры в центре Галактики (масса 4 млн масс Солнца).\nРасставьте эти четыре объекта в порядке возрастания числа их оборотов по своим орбитам, которые наблюдались с момента открытия, от минимального (меньше всего оборотов) к максимальному (больше всего оборотов).",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "**Four refractors.** The table gives the characteristics of the refracting telescopes A, B, C, D. Arrange them in order of **improving** resolving power in visual observations (from the worst to the best). Take the resolving power of the naked eye to be $2'$; do not take into account the aberrations of the telescopes and atmospheric interference.\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Telescope} & \\text{A} & \\text{B} & \\text{C} & \\text{D} \\\\ \\hline \\text{Focal ratio of the objective} & 1:10 & 1:10 & 1:5 & 1:5 \\\\ \\hline \\text{Focal length of the objective, cm} & 50 & 100 & 100 & 120 \\\\ \\hline \\text{Focal length of the eyepiece, cm} & 0.5 & 0.4 & 0.5 & 2.0 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grade 10)",
+     "problem_orig": "**Четыре рефрактора.** В таблице приведены характеристики телескопов-рефракторов A, B, C, D. Расположите их в порядке улучшения разрешающей способности при визуальных наблюдениях (от наихудшей к наилучшей). Считать разрешающую способность невооруженного глаза равной 2′, аберрации телескопов и атмосферные помехи не учитывать.\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Телескоп} & \\text{A} & \\text{B} & \\text{C} & \\text{D} \\\\ \\hline \\text{Относительное отверстие объектива} & 1:10 & 1:10 & 1:5 & 1:5 \\\\ \\hline \\text{Фокусное расстояние объектива, см} & 50 & 100 & 100 & 120 \\\\ \\hline \\text{Фокусное расстояние окуляра, см} & 0.5 & 0.4 & 0.5 & 2.0 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**A diversity of scales.** Before you are five photographs (on photographic paper). Four of them (B–E) were taken from the Earth. Photograph A – the \"Hubble Ultra-Deep Field\" – was obtained from a near-Earth orbit, and all the objects in it are distant galaxies. Arrange the five photographs in order of increasing angular size in the sky corresponding to the horizontal side of the photograph.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-1-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Масштабное многообразие.** Перед Вами пять фотографий (фотобумага). Четыре из них (B-E) сделаны с Земли. Фото A – «ультра-глубокое поле телескопа Хаббла» – получено с околоземной орбиты, и все объекты на нем – далекие галактики. Расположите пять фотографий в порядке возрастания углового размера на небе, соответствующего горизонтальной стороне фотографии.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Azimuthal loops.** The figure shows graphs of the azimuth of Vega (declination $+39^\\circ$), in degrees, against its hour angle (in hours) at different latitudes. In all cases the azimuth is counted from the south point towards the west. Arrange the curves in order of increasing latitude of the place (from the southernmost to the northernmost).\n\n[Figure labels are in Russian: the vertical axis is the azimuth in degrees, the horizontal axis the hour angle in hours.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-2-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Азимутальные петли.** На рисунке представлены графики зависимости азимута Веги (склонение +39°) в градусах от ее часового угла (в часах) на разных широтах. Во всех случаях азимут отсчитывается от точки юга к западу. Расположите кривые в порядке возрастания широты пункта (от самой южной до самой северной).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**The year of five eclipses.** In one calendar year (from 1 January to 31 December, new style) five solar eclipses took place on the Earth. Before you are maps of their visibility. Arrange the eclipses chronologically from the beginning to the end of the year – from the first to the last.\nNote: a single line on the boundary of the region of visibility of an eclipse is the line on which the phase is zero, the discs of the Sun and the Moon touching each other. A triple line on the boundary marks the points where the beginning/middle/end of the eclipse is observed on the horizon. If the eclipse is central (total or annular), the band of visibility of the total or annular phase is given (a double line, corresponding to the boundaries of the band).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-3-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Год пяти затмений.** В одном календарном году (с 1 января по 31 декабря по новому стилю) на Земле произошло пять солнечных затмений. Перед Вами карты их видимости (следующая страница). Расставьте затмения в хронологии от начала до конца года – от первого до последнего.\nПримечание: одинарная линия на границе области видимости затмения – линия, на которой фаза равна нулю, диски Солнца и Луны касаются друг друга. Тройная линия на границе – точки, где начало/середина/конец затмения наблюдаются на горизонте. Если затмение центральное (полное или кольцеобразное) – приведена полоса видимости полной или кольцеобразной фазы (двойная линия, в соответствии с границами полосы).\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Flying past in front of the Sun.** Five small bodies of the Solar System A, B, C, D, E flew between the Sun and the Earth. At that time all of them were moving in the Earth's sky exactly perpendicularly to the ecliptic with an angular velocity of $3.5^\\circ$ per day. The distance from the Sun to these bodies at the moment of inferior conjunction was 0.1 au (A), 0.3 au (B), 0.5 au (C), 0.7 au (D), 0.9 au (E). Arrange all the small bodies in order of increasing eccentricity of their orbits. It is known that at that moment all of them were at the perihelion or aphelion points of their orbits. Take the Earth's orbit to be circular.",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Пролетая перед Солнцем.** Пять малых тел Солнечной системы A, B, C, D, E пролетели между Солнцем и Землей. В это время все они двигались на небе Земли точно перпендикулярно эклиптике с угловой скоростью 3.5° в сутки. Расстояние от Солнца до этих тел в момент нижнего соединения составляло 0.1 а.е. (A), 0.3 а.е. (B), 0.5 а.е. (C), 0.7 а.е. (D), 0.9 а.е. (E). Расставьте все малые тела в порядке возрастания эксцентриситета орбит. Известно, что они все в этот момент находились на них в точках перигелия или афелия. Орбиту Земли считать круговой.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**The triple transit of TRAPPIST.** The figure shows the light curve of the star of spectral class M8V TRAPPIST-1 during the passage of three planets across its disc on 11 December 2015. For definiteness let us denote the planets in the order of the end of their transit (the transit of planet A ended first, that of planet C last). It is known that the orbits of the planets are circular and lie on the line of sight, and that two of the three planets have the same size.\n1) Put the three planets in the first three cells of the answer sheet in order of increasing radii of their orbits – from the smallest to the largest.\n2) Put in the fourth cell the letter corresponding to the planet whose size differs from the other two;\n3) Put in the fifth cell the symbol \"A\" if the planets are similar in size to the largest giant planets of the Solar System. Otherwise put the symbol \"B\" there.\n\n[Figure labels are in Russian: the vertical axis is the relative flux, the horizontal axis the time.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-5-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Тройной транзит TRAPPIST.** На рисунке представлена кривая блеска звезды спектрального класса M8V TRAPPIST-1 при прохождении по её диску трёх планет 11 декабря 2015 года. Для определённости обозначим планеты в порядке окончания их транзита (транзит планеты A закончился первым, планеты C – последним). Известно, что орбиты планет круговые и лежат на луче зрения, а две из трех планет имеют одинаковый размер.\n1) Расставьте в первых трех клетках на листе ответов три планеты в порядке возрастания их радиусов орбит – от меньшего к большему.\n2) Поставьте в четвертую клетку букву, соответствующую планете, чей размер отличается от двух других;\n3) Поставьте в пятую клетку символ «А», если планеты схожи по своим размерам с крупнейшими планетами-гигантами Солнечной системы. В противном случае поставьте туда символ «B».\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Five shades of variability.** Before you are the light curves of five variable stars. Match them with the five types of variables A–E and put the corresponding letters on the answer sheet. It is known that each type of variability is represented once.\nA: A pulsating variable of the horizontal branch, with a mass of not more than one solar mass. The period of pulsation is from several hours to several days.\nB: The two components form a contact binary; matter may flow from one component to the other. The observer's line of sight lies in the plane of the relative orbit of the stars. The temperatures of the components are practically the same; a common envelope may be present.\nC: A pulsating variable (Cepheid) of the first type of stellar population.\nD: The two components are almost spherically symmetric and separated from each other. The temperatures of the stars differ noticeably. The observer's line of sight lies in the plane of the relative orbit of the stars.\nE: The components of the binary system are a red giant and a massive white dwarf. The variability of the star is caused by accretion of matter onto the white dwarf with subsequent explosion-like processes.\n\n[Figure labels are in Russian: 1 – normalised flux against phase (period 2.801268 days); 2 – change of magnitude against time in hours; 3 – apparent magnitude against phase; 4 – normalised flux against phase (period 13.38381 hours); 5 – apparent magnitude against year.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-6-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Пять оттенков переменности.** Перед Вами кривые блеска пяти переменных звезд (следующая страница). Соотнесите их с пятью типами переменных A-E и поставьте соответствующие буквы на листе ответов. Известно, что каждый тип переменности представлен один раз.\nA: Пульсирующая переменная горизонтальной ветви, масса – не более массы Солнца. Период пульсации – от нескольких часов до нескольких суток.\nB: Два компонента образуют контактную двойную, возможно перетекание вещества с одного компонента на другой. Луч зрения наблюдателя лежит в плоскости относительной орбиты звезд. Температуры компонентов практически одинаковы, возможно наличие общей оболочки.\nC: Пульсирующая переменная (цефеида) первого типа звездного населения.\nD: Два компонента почти сферически-симметричны и отделены друг от друга. Температуры звезд заметно различаются. Луч зрения наблюдателя лежит в плоскости относительной орбиты звёзд.\nE: Компонентами двойной системы являются красный гигант и массивный белый карлик. Переменность звезды вызвана аккрецией вещества на белый карлик с последующими взрывоподобными процессами.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-1-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**Stellar neighbours.** The table gives data on stars located in the Galaxy not far from the Sun: their bolometric magnitude as observed from the Earth and their effective temperature. Arrange these stars in order of increasing distance from the Sun – from the nearest to the farthest. In solving, assume that for these stars and the Sun the luminosity is proportional to the fourth power of the mass, and the radius to the first power of the mass.\n$$\\begin{array}{|c|l|c|c|}\\hline & \\text{Star} & m_b & T,\\ \\text{K} \\\\ \\hline \\text{A} & \\text{Altair} & 0.8 & 8000 \\\\ \\hline \\text{B} & \\tau\\text{ Ceti} & 3.3 & 5350 \\\\ \\hline \\text{C} & \\varepsilon\\text{ Eridani} & 3.4 & 5100 \\\\ \\hline \\text{D} & \\text{51 Pegasi} & 5.3 & 5800 \\\\ \\hline \\text{E} & \\text{Barnard's Star} & 6.3 & 3130 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Звездные соседи.** В таблице приведены данные о звездах, расположенных в Галактике недалеко от Солнца: их болометрическая звездная величина при наблюдении с Земли и эффективная температура. Расположите эти звезды в порядке возрастания расстояния от Солнца – от самой близкой до самой далекой. При решении считать, что для этих звезд и Солнца светимость пропорциональна массе в четвертой степени, а радиус – массе в первой степени.\n$$\\begin{array}{|c|l|c|c|}\\hline & \\text{Звезда} & m_b & T,\\ \\text{K} \\\\ \\hline \\text{A} & \\text{Альтаир} & 0.8 & 8000 \\\\ \\hline \\text{B} & \\tau\\text{ Кита} & 3.3 & 5350 \\\\ \\hline \\text{C} & \\varepsilon\\text{ Эридана} & 3.4 & 5100 \\\\ \\hline \\text{D} & \\text{51 Пегаса} & 5.3 & 5800 \\\\ \\hline \\text{E} & \\text{Звезда Барнарда} & 6.3 & 3130 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "**From small to large.** Before you are photographs of five bodies of the Solar System (on photographic paper). Arrange them by size – from the smallest to the largest.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-3-1-1.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**От малого к большому.** Перед Вами фото пяти тел Солнечной системы (фотобумага). Расположите их по размерам – от самого маленького до самого большого.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2023-3-1-1.png",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Six in one.** A rare event has happened on the Earth – six major planets (Mercury, Venus, Mars, Jupiter, Saturn and Uranus) have found themselves in one constellation, Taurus. Two star maps show the positions of these six planets with an interval of 4 days (large black circles). Arrange the planets A, B, C, D, E and F in order of their spatial distance from the Sun (from Mercury to Uranus). Assume that the event takes place in the 21st century.\n\n[Figure labels are in Russian: the horizontal axis is the right ascension, the vertical axis the declination.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-1-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Шесть в одном.** На Земле случилось редкое событие – шесть больших планет (Меркурий, Венера, Марс, Юпитер, Сатурн и Уран) оказались в одном созвездии Тельца. На двух звездных картах показано положение этих шести планет с интервалом в 4 дня (большие черные кружки). Расставьте планеты A, B, C, D, E и F в порядке их пространственного удаления от Солнца (от Меркурия к Урану). Считать, что событие происходит в XXI веке.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Following the Sun.** At six points on the Earth horizontal sundials with vertical gnomons of the same height have been set up. Before you is a picture of the lines that the end of the shadow of the gnomon described during some one day on the horizontal plane (view from above); the direction of motion of the end of the shadow is indicated. It is known that the dates corresponding to the drawings do not coincide, but are in the interval from 1 January to 20 June of one calendar year. The scale of all the drawings is the same, and the position of the gnomon is marked with a dot. The orientation of the drawings with respect to the sides of the horizon differs and is unknown. A part of the line may not fit into the dial. Arrange the drawings A, B, C, D, E and F in chronological order of the dates corresponding to them.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-2-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Следящие за Солнцем.** В шести пунктах на Земле установили горизонтальные солнечные часы с вертикальным гномоном одинаковой высоты. Перед Вами – изображение линий, которые описал конец тени гномона в течение какого-то одного дня, на горизонтальной плоскости (вид сверху), указано направление движения конца тени. Известно, что даты, соответствующие рисункам, не совпадают, но находятся в интервале от 1 января до 20 июня одного календарного года. Масштаб всех рисунков одинаков, положение гномона отмечено точкой. Ориентация рисунков относительно сторон горизонта различается и неизвестна. Часть линии может не вмещаться в циферблат. Расположите рисунки A, B, C, D, E и F в хронологическом порядке соответствующих им дат.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**A telescope for any taste.** You are offered the optical schemes of six telescopes on the same scale. The schemes show the lines of propagation of light from an infinitely distant source located on the optical axis of the telescope; the direction to the source is to the left in the figures. In the focal planes of the telescopes (shown by thick dashes) images of an extended celestial object are formed. Arrange the telescopes in order of increasing size of this image – from the smallest to the largest (see the scheme at the bottom of the figure). Neglect the aberrations of the optics.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-3-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Телескоп на любой вкус.** Вам предложены оптические схемы шести телескопов в одинаковом масштабе (следующая страница). На схемах показаны линии распространения света от бесконечно удаленного источника, находящегося на оптической оси телескопа, направление на источник – влево на рисунках. В фокальных плоскостях телескопов (показаны жирными черточками) строятся изображения протяженного небесного объекта. Расставьте телескопы в порядке увеличения размера этого изображения – от самого малого к самому большому (см. схему внизу рисунка). Аберрациями оптики пренебречь.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Six Moons around the Sun.** Six drawings show the relative positions of the discs of the Sun and the Moon near the horizon during some solar eclipses (in case D the eclipse is total; the position of the Sun is shown by a dashed line). Arrange these cases in order of increasing greatest altitude above the horizon at which at this moment at least some solar eclipse can be observed somewhere on the Earth (irrespective of the phase, from the minimum to the maximum altitude). Take the Earth's orbit to be circular and do not take refraction into account.\n\n[Figure labels in Russian: Горизонт – horizon.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-4-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Шесть Лун вокруг Солнца.** На шести рисунках представлено взаимное расположение дисков Солнца и Луны около горизонта во время некоторых солнечных затмений (в случае D затмение полное, положение Солнца показано пунктиром). Расставьте эти случаи в порядке возрастания наибольшей высоты над горизонтом, на которой в этот момент где-либо на Земле может наблюдаться хотя бы какое-нибудь солнечное затмение (вне зависимости от фазы, от минимальной до максимальной высоты). Орбиту Земли считать круговой, рефракцию не учитывать.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Time scales.** Before you are graphs of the change with time of certain physical parameters of some celestial objects well known to you. The time scales of the graphs differ. Arrange the intervals of time A, B, C, D, E and F by duration in increasing order, from the shortest to the longest.\n\n[Figure labels are in Russian: A–D – apparent magnitude; E – equation of time in minutes; F – Wolf numbers.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-5-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Масштабы времен.** Перед Вами – графики изменения со временем определенных физических параметров некоторых известных Вам небесных объектов. Масштабы графиков по времени различаются. Расставьте интервалы времени A, B, C, D, E и F по длительности в порядке возрастания, от самого короткого до самого длинного.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**A multi-eclipsing system.** An eclipsing system consists of three stars of equal mass. They move in one plane so that their centres always form an equilateral triangle. Before you is the light curve of this system; the abscissa is the orbital phase $F$ (the time divided by the orbital period). It is known that at the phase $F = 0$ the positions of the centres of the stars and the directions of their velocities correspond to the drawing below. This drawing also shows the projection of the direction to the observer onto the plane of the orbits of the stars. Put the stars A, B and C in order of increasing radii (from the smallest to the largest) in cells 1–3 and in order of increasing effective temperatures (from the coolest to the hottest) in cells 4–6 on the answer sheet. Take the stars to be spherical; neglect the limb darkening of their discs and the effects of the reflection of light.\n\n[Figure labels in Russian: К наблюдателю (проекция на плоскость рисунка) – to the observer (projection onto the plane of the drawing); the vertical axis is the change of magnitude, the horizontal axis the orbital phase.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-6-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Мультизатменная система.** Затменная система состоит из трех звезд одинаковой массы. Они движутся в одной плоскости так, что их центры всегда образуют равносторонний треугольник. Перед Вами – кривая блеска этой системы, по оси абсцисс отложена орбитальная фаза $F$ (время, деленное на орбитальный период). Известно, что при фазе $F = 0$ положения центров звезд и направления их скоростей соответствуют рисунку ниже. На этом рисунке также показана проекция направления к наблюдателю на плоскость орбит звезд. Расставьте звезды A, B и C в порядке возрастания их радиусов (от самой маленькой до самой большой) в клетках 1-3 и в порядке возрастания эффективных температур (от самой холодной до самой горячей) в клетках 4-6 на листе ответов. Считать звезды сферическими, потемнением их дисков к краю и эффектами отражения света пренебречь.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**We shall meet…** Before you is a map of the south polar region of the sky, on which the equatorial coordinate grid for the epoch 2000 is plotted. Six of the brightest stars of the southern sky, invisible at present from the territory of Russia, are marked on the map: Canopus (α Carinae, A), Achernar (α Eridani, B), Acrux (α Crucis, C), Mimosa (β Crucis, D), Hadar (β Centauri, E) and Rigil Kentaurus (Toliman, α Centauri, F). Arrange these stars by the time of their nearest future appearance above the horizon in the southern regions of Russia (latitude $+45^\\circ$), from the earliest to the latest. If among these stars there are some that will not appear at this latitude at all, put them at the end in arbitrary order. Neglect the proper motion of the stars and atmospheric refraction, and take the angle of inclination of the Earth's equator to the ecliptic to be constant.\n\n[Figure labels in Russian: ч – hours of right ascension.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-7-1.png",
+     "paper_label": "Final – test round (grades 10–11)",
+     "problem_orig": "**Мы встретимся…** Перед Вами карта южной полярной области неба, на которой нанесена экваториальная координатная сетка на эпоху 2000 года. На карте отмечены шесть ярчайших звезд южного неба, невидимые в настоящее время на территории России: Канопус (α Киля, A), Ахернар (α Эридана, B), Акрукс (α Южного Креста, C), Мимоза (β Южного Креста, D), Хадар (β Центавра, E) и Ригель Кентаврус (Толиман, α Центавра, F). Расположите эти звезды по времени ближайшего будущего появления над горизонтом в южных районах России (широта +45°), от самого раннего до самого позднего. Если среди этих звезд есть такие, которые вообще не появятся на этой широте, поставьте их в конце в произвольном порядке. Собственным движением звезд и атмосферной рефракцией пренебречь, угол наклона экватора Земли к эклиптике считать постоянным.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-1-7-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "**Wonders on the bends.** An interstellar asteroid flies past a single main-sequence star. You are given six versions of the orbit of the asteroid in the gravitational field of this star. The influence of the star's atmosphere, radiation pressure, the deformation of the bodies and other effects are not taken into account. The plane of the orbit coincides with the plane of the drawing. Write \"A\" in the corresponding cell if such an orbit is possible, and \"B\" if it is impossible.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-1-1.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Чудеса на виражах.** Межзвездный астероид пролетает мимо одиночной звезды главной последовательности. Вам предоставлено шесть вариантов орбит астероида в гравитационном поле этой звезды. Влияние атмосферы звезды, давления излучения, деформация тел и прочие эффекты не учитываются. Плоскость орбиты совпадает с плоскостью рисунка. Запишите в соответствующей клетке «A», если такая орбита возможна, и «B» — если невозможна.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "**Ever higher.** Arrange the objects or points on the celestial sphere in order of increasing declination:\nA. The Sun today (1 April)\nB. The centre of the Galaxy\nC. The vernal equinox point\nD. Mars today (phase 0.956, morning visibility)\nE. The radiant of the Geminid meteor shower\nF. The star nearest to the Solar System",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Всё выше и выше.** Расставьте объекты или точки на небесной сфере в порядке возрастания склонения:\nA. Солнце сегодня (1 апреля)\nB. Центр Галактики\nC. Точка весеннего равноденствия\nD. Марс сегодня (фаза 0.956, утренняя видимость)\nE. Радиант метеорного потока Геминиды\nF. Ближайшая к Солнечной системе звезда",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "**The history of space flight.** Arrange the spacecraft in the order of their launch from the Earth.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-3-1.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**История космонавтики.** Расположите космические аппараты в порядке их запуска с Земли.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "**Stationary satellites.** Around many bodies of the Solar System stationary satellites can move, like the geostationary satellites of the Earth. Arrange the planets in order of increasing horizontal parallax of their stationary satellites. Neglect the oblateness of the planets.\nA. The Earth\nB. Mars\nC. Jupiter\nD. Saturn\nE. Uranus",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Стационарные спутники.** Вокруг многих тел солнечной системы могут двигаться стационарные спутники, подобно геостационарным спутникам Земли. Расставьте планеты в порядке возрастания горизонтального параллакса их стационарных спутников. Сжатием планет пренебречь.\nA. Земля\nB. Марс\nC. Юпитер\nD. Сатурн\nE. Уран",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 5,
+     "problem": "**An old atlas.** The figures show two sheets of the star atlas of Alexander Jamieson, published in 1822, 100 years before the International Astronomical Union approved the modern division of the celestial sphere into constellations. In this atlas one can find both modern constellations and ones now abolished. Some constellations that have remained in the sky are named here somewhat differently from what we are used to. Below is a translation of all the constellations present. Choose from the list only the abolished constellations, i.e. those that cannot now be found at the corresponding places in the sky.\nA – Aries (the Ram)\nB – Andromeda\nC – Caput Medusae (the Head of Medusa)\nD – Cetus (the Whale)\nE – Cassiopeia\nF – Cela Sculptoria (the Engraver's Tools)\nG – Columba Noachi (Noah's Dove)\nH – Fluvius Eridanus (the River Eridanus)\nI – Fornax Chemica (the Chemical Furnace)\nK – Gloria Frederichi (Frederick's Glory)\nL – Lepus (the Hare)\nM – Musca (the Fly)\nN – Orion\nO – Perseus\nP – Psalterium Georgii (George's Lute)\nR – Sceptrum Brandenburgicum (the Sceptre of Brandenburg)\nS – Triangula (the Triangles)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-5-2.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Старый атлас.** На рисунках показаны два листа из звездного атласа Александра Джеймисона, изданного в 1822 году, за 100 лет до того, как Международный астрономический союз утвердил современное разделение небесной сферы на созвездия. В этом атласе можно найти как современные, так и отмененные ныне созвездия. Некоторые созвездия, сохранившиеся на небе, здесь названы несколько иначе, чем мы привыкли. Ниже приведен русский перевод всех присутствующих созвездий. Выберите из списка только отмененные созвездия, т. е. те, которые сейчас нельзя найти на соответствующих местах на небе.\nA – Aries (Овен)\nB – Andromeda (Андромеда)\nC – Caput Medusae (Голова Медузы)\nD – Cetus (Кит)\nE – Cassiopeia (Кассиопея)\nF – Cela Sculptoria (Инструменты Гравера)\nG – Columba Noachi (Голубь Ноя)\nH – Fluvius Eridanus (Река Эридан)\nI – Fornax Chemica (Химическая Печь)\nK – Gloria Frederichi (Слава Фридриха)\nL – Lepus (Заяц)\nM – Musca (Муха)\nN – Orion (Орион)\nO – Perseus (Персей)\nP – Psalterium Georgii (Лютня Георга)\nR – Sceptrum Brandenburgicum (Бранденбургский скипетр)\nS – Triangula (Треугольники)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-5-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 6,
+     "problem": "**From large to small.** Arrange the objects in order of decreasing apparent angular size for an observer on the Earth. If several objects are present in an image, consider only the largest one.\n\n[Figure labels in Russian: C – image of ζ And in the Aitoff projection, with the temperature scale in K, a permanent polar spot (постоянное полярное пятно) and temporary spots (временные пятна).]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-6-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-6-2.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**От большого к малому.** Расположите объекты в порядке убывания видимых угловых размеров для наблюдателя на Земле. Если на изображении присутствует несколько объектов, рассматривайте только наиболее крупный.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-6-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-6-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 7,
+     "problem": "**On the importance of the observing log.** Two amateur astronomers were observing one and the same object with telescopes with objectives of the same diameter but different focal lengths ($q_1 = 550$ mm, $q_2 = 1000$ mm). They had one set of eyepieces for the two of them, with focal lengths $p_1 = 7$ mm, $p_2 = 12$ mm, $p_3 = 19$ mm and $p_4 = 25$ mm. The field of view of all the eyepieces is the same. You are given four negative images that the astronomers could have seen in their telescopes. Match each image with an objective–eyepiece pair.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-7-1.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**О важности журнала наблюдений.** Два астронома-любителя вели наблюдение одного и того же объекта с помощью телескопов с объективами одного диаметра, но разными фокусными расстояниями ($q_1 = 550$ мм, $q_2 = 1000$ мм). У них был один набор окуляров на двоих с фокусными расстояниями $p_1 = 7$ мм, $p_2 = 12$ мм, $p_3 = 19$ мм и $p_4 = 25$ мм. Поле зрения всех окуляров одинаковое. Вам даны четыре негативных изображения, которые астрономы могли увидеть в свои телескопы. Соотнесите каждое изображение с парой объектив–окуляр.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2024-3-7-1.png",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Spinners.** You are given the parallactic ellipses of stars for an observer on Saturn. The upward direction coincides with the direction to the north pole of the ecliptic. All the trajectories are given on one scale. The arrow indicates the direction of the observed motion of the star. Assume that the orbit of Saturn is circular and lies in the plane of the ecliptic.\nArrange the stars in order of increasing ecliptic latitude $\\beta$, from the smallest value to the largest.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-1-1.png",
+     "paper_label": "Final – test round (grades 9–11)",
+     "problem_orig": "**Спинеры.** Вам предоставлены параллактические эллипсы звезд для наблюдателя на Сатурне. Направление наверх совпадает с направлением на северный полюс эклиптики. Все траектории даны в одном масштабе. Стрелочкой указано направление наблюдаемого движения звезды. Считайте, что орбита Сатурна круговая и лежит в плоскости эклиптики.\nРасставьте звезды по мере увеличения эклиптической широты $\\beta$. От наименьшего значения до наибольшего.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**A galactic merry-go-round.** The figure shows the theoretical rotation curve of a disc galaxy: the dependence of the circular velocity in the plane of the galactic disc on the distance from its centre. The dots mark the positions of several test stars. Assuming the motion of the objects of the galactic disc to be ordered, arrange the pairs of stars in order of increasing synodic period.\nA: $\\alpha$ and $\\beta$\nB: $\\beta$ and $\\gamma$\nC: $\\alpha$ and $\\gamma$\nD: $\\beta$ and $\\delta$\nE: $\\gamma$ and $\\delta$\n\n[Figure labels are in Russian: the vertical axis is the circular velocity in km/s, the horizontal axis the distance in kpc.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-2-1.png",
+     "paper_label": "Final – test round (grades 9–11)",
+     "problem_orig": "**Галактическая карусель.** На рисунке показана теоретическая кривая вращения дисковой галактики: зависимость круговой скорости в плоскости диска галактики от расстояния до ее центра. Точки отмечают положение нескольких пробных звезд. Предполагая движение объектов диска галактики упорядоченным, расположите пары звезд в порядке возрастания синодического периода.\nA: $\\alpha$ и $\\beta$\nB: $\\beta$ и $\\gamma$\nC: $\\alpha$ и $\\gamma$\nD: $\\beta$ и $\\delta$\nE: $\\gamma$ и $\\delta$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Maps of the starry sky.** You are given maps of the starry sky in the equatorial coordinate system. At the centre of each map is the point with the coordinates ($\\alpha = 12^h$, $\\delta = 0^\\circ$). Various astrophysical objects are marked on each of the maps. Match the maps and these objects:\n1. Globular clusters of the Milky Way\n2. Young massive OB stars\n3. Supernovae\n4. White dwarfs\n5. Small bodies of the Solar System\n6. Exoplanets\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-3-1.png",
+     "paper_label": "Final – test round (grades 9–11)",
+     "problem_orig": "**Карты звездного неба.** Вам предоставлены карты звездного неба в экваториальной системе координат. В центре каждой карты находится точка с координатами ($\\alpha = 12^h$, $\\delta = 0^\\circ$). На каждой из карт отмечены различные астрофизические объекты. Сопоставьте карты и эти объекты:\n1. Шаровые скопления Млечного пути\n2. Молодые массивные ОВ звезды\n3. Сверхновые\n4. Белые карлики\n5. Малые тела Солнечной Системы\n6. Экзопланеты\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**A kaleidoscope.** Before you are images of 5 elements of the surface or the atmospheres of planets of the Solar System. Arrange the photographs in order of increasing mean orbital velocity of the planets on which the photographed objects are located.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-4-1.png",
+     "paper_label": "Final – test round (grades 9–11)",
+     "problem_orig": "**Калейдоскоп.** Перед вами изображения 5 элементов поверхности или атмосфер планет Солнечной системы. Расставьте фотографии по мере увеличения средней орбитальной скорости планет, на которых находятся сфотографированные объекты.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Such different periods.** You are given schemes or graphs characterising various astronomical or astrophysical phenomena. Arrange them in order of increasing periods of the events.\nA. The change of the synodic period of the Moon with time (in hours). The mean value is $29^d 12^h 44^m$\nB. The change of the coordinates of Vega\nC. The latitude dependence of certain objects\nD. The change of the coordinates of the celestial pole\nE. The paths of two solar eclipses on the surface of the Earth\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-5-1.png",
+     "paper_label": "Final – test round (grades 9–11)",
+     "problem_orig": "**Такие разные периоды.** Вам представлены схемы или графики, характеризующие различные астрономические или астрофизические явления. Расставьте их в порядке возрастания периодов событий.\nA. Изменение синодического периода Луны с течением времени (в часах). Среднее значение $29^d 12^h 44^m$\nB. Изменение координат Веги\nC. Широтная зависимость неких объектов\nD. Изменение координат полюса мира\nE. Траектории двух солнечных затмений на поверхности Земли\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Trajectories.** The figure shows (in canonical form) five possible trajectories of motion of a certain cosmic body M in the neighbourhood of the Sun. Match each trajectory with a specific cosmic object from the list below.\nA. Venus\nB. Comet C/2024 G3\nC. Eris\nD. Scholz's Star\nE. Comet 2I/Borisov\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-6-1.png",
+     "paper_label": "Final – test round (grades 9–11)",
+     "problem_orig": "**Траектории.** На рисунке представлены (в каноническом виде) пять возможных траекторий движения некоторого космического тела M в окрестности Солнца. Сопоставьте каждую траекторию конкретному космическому объекту, из списка ниже.\nA. Венера\nB. Комета C/2024 G3\nC. Эрида\nD. Звезда Шольца\nE. Комета 2I/Borisov\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2025-1-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**FAST.** The FAST telescope, located at latitude 26° N, can observe at zenith distances of up to 40°. Choose from the list the objects that it can observe.\nA. The centre of the Galaxy\nB. The supernova remnant 1987A in the Large Magellanic Cloud\nC. The Andromeda Nebula\nD. The Crab Nebula\nE. The pulsar $B0531+21$\nF. Jupiter\nG. The star-forming region in Orion\nH. The Gum Nebula in Vela\nI. The globular cluster 47 Tucanae\nJ. The Pole Star\nK. The Circinus Galaxy\nIf there are fewer correct answers than fields, put the letter X in the empty fields.",
+     "paper_label": "Final – test round (grades 9–11)",
+     "problem_orig": "**FAST.** Телескоп FAST, расположенный на широте 26° с. ш., может наблюдать на зенитных расстояниях до 40°. Выберите их списка объекты, которые он может наблюдать.\nA. Центр Галактики\nB. Остаток сверхновой 1987А в Большом Магеллановом Облаке\nC. Туманность Андромеды\nD. Крабовидную Туманность\nE. Пульсар $B0531+21$\nF. Юпитер\nG. Область звездообразования в Орионе\nH. Туманность Гама в Парусах\nI. Шаровое скопление 47 Тукана\nJ. Полярную звезду\nK. Галактику в Циркуле\nЕсли правильных ответов меньше, чем полей, то в пустые поля поставьте букву X.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Up and down.** Before you are graphs of the change of the declination of the Sun and the planets during 2025. Determine which of the labelled graphs corresponds to which of the objects listed below.\nOrder of the answers:\n1. The Sun\n2. Mercury\n3. Venus\n4. Mars\n5. Saturn\n6. Uranus\n\n[Figure labels are in Russian: the horizontal axis gives the months from January to December.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-1-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Вверх и вниз.** Перед вами графики изменения склонения Солнца и планет в течение 2025 года. Определите, какому из подписанных графиков соответствует какой из перечисленных ниже объектов.\nПорядок ответов:\n1. Солнце\n2. Меркурий\n3. Венера\n4. Марс\n5. Сатурн\n6. Уран\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**An eccentric problem.** The table gives the specific (per unit mass) energy and angular momentum for several small bodies of the Solar System. Arrange the bodies in order of increasing eccentricity of their trajectories.\n$$\\begin{array}{|c|c|c|}\\hline \\text{Designation} & E,\\ \\text{au}^2/\\text{yr}^2 & L,\\ \\text{au}^2/\\text{yr} \\\\ \\hline \\text{A} & -4.93 & 7.54 \\\\ \\hline \\text{B} & -6.58 & 10.38 \\\\ \\hline \\text{C} & -7.89 & 8.16 \\\\ \\hline \\text{D} & 5.63 & 13.16 \\\\ \\hline \\text{E} & 13.16 & 18.49 \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Эксцентричная задача.** В таблице представлены удельные (в расчете на единицу массы) энергия и момент импульса для нескольких малых тел Солнечной системы. Упорядочите тела по увеличению эксцентриситета их траектории.\n$$\\begin{array}{|c|c|c|}\\hline \\text{Обозначение} & E,\\ \\text{а. е.}^2/\\text{год}^2 & L,\\ \\text{а. е.}^2/\\text{год} \\\\ \\hline \\text{A} & -4.93 & 7.54 \\\\ \\hline \\text{B} & -6.58 & 10.38 \\\\ \\hline \\text{C} & -7.89 & 8.16 \\\\ \\hline \\text{D} & 5.63 & 13.16 \\\\ \\hline \\text{E} & 13.16 & 18.49 \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Colour differentiation.** You are given several stars. Arrange them in order of increasing characteristic temperature of the photosphere.\n$$\\begin{array}{|c|l|}\\hline \\text{Index} & \\text{Object} \\\\ \\hline \\text{A} & \\text{Herschel's Garnet Star} \\\\ \\hline \\text{B} & \\text{Proxima Centauri} \\\\ \\hline \\text{C} & \\text{A Wolf–Rayet star} \\\\ \\hline \\text{D} & \\text{Sirius A} \\\\ \\hline \\text{E} & \\text{Sirius B} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Цветовая дифференциация.** Вам даны несколько звезд. Расставьте их в порядке увеличения характерной температуры фотосферы.\n$$\\begin{array}{|c|l|}\\hline \\text{Индекс} & \\text{Объект} \\\\ \\hline \\text{A} & \\text{Гранатовая звезда Гершеля} \\\\ \\hline \\text{B} & \\text{Проксима Центавра} \\\\ \\hline \\text{C} & \\text{Звезда Вольфа-Райе} \\\\ \\hline \\text{D} & \\text{Сириус A} \\\\ \\hline \\text{E} & \\text{Сириус B} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**The energy of stars.** You are given a list of various mechanisms of energy release that are the main sources of energy for different objects. Match the mechanisms of energy release and the objects.\n$$\\begin{array}{|c|l|}\\hline \\text{Index} & \\text{Source of energy} \\\\ \\hline \\text{A} & \\text{Radioactive decay} \\\\ \\hline \\text{B} & \\text{Thermonuclear synthesis of helium} \\\\ \\hline \\text{C} & \\text{Energy of rotation} \\\\ \\hline \\text{D} & \\text{Gravitational energy of contraction} \\\\ \\hline \\text{E} & \\text{Thermal energy} \\\\ \\hline \\end{array}$$\nOrder of the answers:\n1. Protostars\n2. The envelopes of type Ia supernovae\n3. White dwarfs\n4. Radio pulsars\n5. Stars at the Main Sequence stage",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Энергия звезд.** Вам дан список различных механизмов энерговыделения, которые для разных объектов являются основными источниками энергии. Сопоставьте механизмы энерговыделения и объекты.\n$$\\begin{array}{|c|l|}\\hline \\text{Индекс} & \\text{Источник энергии} \\\\ \\hline \\text{A} & \\text{Радиоактивный распад} \\\\ \\hline \\text{B} & \\text{Термоядерный синтез гелия} \\\\ \\hline \\text{C} & \\text{Энергия вращения} \\\\ \\hline \\text{D} & \\text{Гравитационная энергия сжатия} \\\\ \\hline \\text{E} & \\text{Тепловая энергия} \\\\ \\hline \\end{array}$$\nПорядок ответов:\n1. Протозвезды\n2. Оболочки сверхновых типа Ia\n3. Белые карлики\n4. Радиопульсары\n5. Звезды на стадии Главной последовательности",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Dawn is near.** You are given 4 astronomical graphs with lost units of measurement on the axes. Restore them, bearing in mind that the units cannot be repeated.\nOrder of the answers:\n1. Wavelength, Å\n2. Time, days\n3. Logarithm of the effective temperature\n4. Distance, kpc\n5. Absolute magnitude\n6. Velocity, km/s\n7. Logarithm of the luminosity in solar luminosities\n8. Relative flux\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-5-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Скоро рассвет.** Вам даны (на следующей странице) 4 астрономических графика с потерянными единицами измерения по осям. Восстановите их, учитывая что единицы не могут повторяться.\nПорядок ответов:\n1. Длина волны, Å\n2. Время, сутки\n3. Логарифм эффективной температуры\n4. Расстояние, кпк\n5. Абсолютная звездная величина\n6. Скорость, км/с\n7. Логарифм светимости в светимостях Солнца\n8. Относительный поток\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Astronomical milestones.** You are given various relations whose discovery led to a breakthrough in the development of astronomy. Arrange the discoveries corresponding to the graphs in chronological order, from the earliest to the latest.\n\n[Figure labels are in Russian: A – intensity against wavelength in cm; B – velocity in km/s against distance in parsecs; E – amplitude ($10^{-21}$) against time in seconds.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-6-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Астрономические вехи.** Вам даны различные зависимости, обнаружение которых привело к прорыву в развитии астрономии. Расставьте соответствующие графикам открытия в хронологическом порядке, от самых ранних до самых поздних.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-6-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**The circle of the Sun.** An absent-minded scientist downloaded from the archive of a space solar observatory pairs \"image of the Sun in the far ultraviolet + magnetogram\", made on 5 different days. Without thinking long, the scientist named the files with the ultraviolet images with the letters A–E and the magnetograms with the numbers 1–5, and of course they got mixed up. Give the designations of the ultraviolet images corresponding to the order of the magnetograms 1, 2, 3, 4, 5.\nIn the magnetograms black and white denote regions of different polarity, and in the ultraviolet pictures more intense radiation looks brighter.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-7-1.png",
+     "paper_label": "Final – test round (grade 11)",
+     "problem_orig": "**Солнечный круг.** Рассеянный ученый скачал из архива космической солнечной обсерватории пары «изображение Солнца в дальнем ультрафиолете + магнитограмма», сделанные в 5 разных дней. Не долго думая, файлы с ультрафиолетовыми изображениями он назвал буквами A–E, а магнитограммы — цифрами 1–5, и конечно же они перепутались. Укажите обозначения ультрафиолетовых изображений, соответствующих порядку магнитограмм 1, 2, 3, 4, 5.\nНа магнитограммах черным и белым обозначены области разной полярности, а на ультрафиолетовых снимках более интенсивное излучение выглядит более светлым.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-1-7-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "**A planetogram.** You are given a diagram with the moments of time of the upper culminations of the Sun and the major planets as observed from the surface of the Earth on each day during a year. Determine which objects are encoded under the different letters. Arrange these objects in order of increasing first cosmic velocity from their surface.\n\n[Figure labels are in Russian: upper culmination of the luminaries in 2026: the months from January to December run downwards, the hours of the day from 0 to 24 to the right.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-2-1-1.png",
+     "paper_label": "Final – test round (grade 10)",
+     "problem_orig": "**Планетограмма.** Вам предоставлена диаграмма с моментами времени верхних кульминаций Солнца и больших планет при наблюдении с поверхности Земли в течении каждого дня на протяжении года. Определите, какие объекты зашифрованы под различными буквами. Расставьте эти объекты в порядке увеличения первой космической скорости с их поверхности.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-2-1-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "**An equatorial pavement.** Arrange the objects in order of increasing maximum altitude of their upper culmination for an observer on the equator.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-2-2-1.png",
+     "paper_label": "Final – test round (grade 10)",
+     "problem_orig": "**Экваториальная тротуарка.** Расположить объекты по мере увеличения максимальной высоты их верхней кульминации для наблюдателя на экваторе\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-2-2-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "**The energy of stars.** You are given a list of various mechanisms of energy release for stars and for objects connected with stellar evolution. Determine the objects for which the corresponding mechanism is the main source of energy release. Arrange the sources of energy release in order of increasing characteristic size of the objects corresponding to them.\n$$\\begin{array}{|c|l|}\\hline \\text{Index} & \\text{Source of energy} \\\\ \\hline \\text{A} & \\text{Radioactive decay} \\\\ \\hline \\text{B} & \\text{Thermonuclear synthesis of helium in the core of the object} \\\\ \\hline \\text{C} & \\text{Energy of rotation} \\\\ \\hline \\text{D} & \\text{Gravitational energy of contraction} \\\\ \\hline \\text{E} & \\text{Thermal energy} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grade 10)",
+     "problem_orig": "**Энергия звезд.** Вам дан список различных механизмов энерговыделения для звезд и объектов, связанных со звездной эволюцией. Определите объекты, для которых, соответствующий механизм является основным источником энерговыдения. Расставьте источники энерговыдения в порядке увеличения характерных размеров, соотвествующих им объектов.\n$$\\begin{array}{|c|l|}\\hline \\text{Индекс} & \\text{Источник энергии} \\\\ \\hline \\text{A} & \\text{Радиоактивный распад} \\\\ \\hline \\text{B} & \\text{Термоядерный синтез гелия в ядре объекта} \\\\ \\hline \\text{C} & \\text{Энергия вращения} \\\\ \\hline \\text{D} & \\text{Гравитационная энергия сжатия} \\\\ \\hline \\text{E} & \\text{Тепловая энергия} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "**Historical astrophysics.** For each pair of historical discoveries or events mark the one that came earlier.\nNo. 1. What was established earlier? A. The Milky Way rotates; B. The expansion of the Universe\nNo. 2. What was measured earlier? A. The speed of light; B. The distance to the nearest star (other than the Sun)\nNo. 3. What was carried out earlier? A. Spectral analysis of a star (other than the Sun); B. A photograph of a star (other than the Sun)\nNo. 4. What was discovered earlier? A. The first satellites of Jupiter; B. The rings of Saturn\nNo. 5. What was detected earlier? A. X-rays; B. Cosmic X-ray sources\nNo. 6. What was measured earlier? A. The mass of a star (other than the Sun); B. The radius of a star (other than the Sun)\nNo. 7. What was measured earlier? A. The distance to the Andromeda Nebula (M31); B. The velocity of its approach to us\nNo. 8. What happened earlier? A. The detection of radio emission from space; B. Radar ranging of the Moon",
+     "paper_label": "Final – test round (grade 10)",
+     "problem_orig": "**Историческая астрофизика.** Для каждой пары исторических открытий или событий отметьте то, которое наступило раньше.\n№1. Что было установлено раньше? A. Млечный путь вращается; B. Расширение Вселенной\n№2. Что было измерено раньше? A. Скорость света; B. Расстояние до ближайшей звезды (не Солнца)\n№3. Что было выполнено раньше? A. Спектральный анализ звезды (не Солнца); B. Фотография звезды (не Солнца)\n№4. Что было открыто раньше? A. Первые спутники Юпитера; B. Кольца Сатурна\n№5. Что было обнаружено раньше? A. Рентгеновское излучение; B. Космические рентгеновские источники\n№6. Что было измерено раньше? A. Масса звезды (не Солнца); B. Радиус звезды (не Солнца)\n№7. Что было измерено раньше? A. Расстояние до Туманности Андромеды (М31); B. Скорость её приближения к нам\n№8. Что произошло раньше? A. Обнаружение радиоизлучения из космоса; B. Радиолокация Луны",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "**Temperatures.** Arrange the astronomical objects or their components in order of increasing characteristic temperature.\n$$\\begin{array}{|c|l|}\\hline \\text{Index} & \\text{Object} \\\\ \\hline \\text{A} & \\text{The photosphere of the Sun} \\\\ \\hline \\text{B} & \\text{The chromosphere of the Sun} \\\\ \\hline \\text{C} & \\text{The corona of the Sun} \\\\ \\hline \\text{D} & \\text{The core of the Sun} \\\\ \\hline \\text{E} & \\text{The surface of the Earth} \\\\ \\hline \\end{array}$$",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Температуры.** Расставьте астрономические объекты или их составляющие в порядке увеличения их характерной температуры.\n$$\\begin{array}{|c|l|}\\hline \\text{Индекс} & \\text{Объект} \\\\ \\hline \\text{A} & \\text{Фотосфера Солнца} \\\\ \\hline \\text{B} & \\text{Хромосфера Солнца} \\\\ \\hline \\text{C} & \\text{Корона Солнца} \\\\ \\hline \\text{D} & \\text{Ядро Солнца} \\\\ \\hline \\text{E} & \\text{Поверхность Земли} \\\\ \\hline \\end{array}$$",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "**Believe it or not.** For each pair of historical discoveries or events mark the one that came earlier.\nNo. 1. What was measured earlier? A. The speed of light; B. The distance to the nearest stars\nNo. 2. What was discovered earlier? A. The first satellites of Saturn; B. The first satellites of Jupiter\nNo. 3. What was detected earlier? A. X-rays; B. Cosmic X-ray sources\nNo. 4. What was discovered earlier? A. Pulsars; B. Exoplanets\nNo. 5. What happened earlier? A. Radar ranging of the Moon; B. The detection of radio emission from space\nNo. 6. What happened earlier? A. The invention of the telescope; B. The discovery of the law of universal gravitation\nNo. 7. What was discovered earlier? A. The planet Neptune; B. The Crab Nebula",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Верю — не верю.** Для каждой пары исторических открытий или событий отметьте то, которое наступило раньше.\n№1. Что было измерено раньше? A. Скорость света; B. Расстояние до ближайших звезд\n№2. Что было открыто раньше? A. Первые спутники Сатурна; B. Первые спутники Юпитера\n№3. Что было обнаружено раньше? A. Рентгеновское излучение; B. Космические рентгеновские источники\n№4. Что было открыто раньше? A. Пульсары; B. Экзопланеты\n№5. Что произошло раньше? A. Радиолокация Луны; B. Обнаружение радиоизлучения из космоса\n№6. Что произошло раньше? A. Изобретение телескопа; B. Открытие закона всемирного тяготения\n№7. Что было открыто раньше? A. Планета Нептун; B. Крабовидная туманность",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "**Periodicity.** The position on the celestial sphere of Barnard's Star, located near the celestial equator, changes with time. This happens as a result of various physical and astronomical phenomena. If these effects are separated and their influence on the position of the star with respect to a certain object or to great circles of the celestial sphere (a reference) is measured separately, one can notice that they lead to different periodic displacements of the star. Arrange the effects listed below in order of increasing period.\nA. periodically, by at most $1''$\nB. periodically, by $50\\ \\mu\\mathrm{as} = 5 \\cdot 10^{-5}{}''$\nC. periodically, by at most $41''$\nD. periodically, by at most approximately $2800'$\nE. periodically, by at most approximately $35''$\nF. periodically, by at most $2100''$\nNotes: 1) When the displacement of the star is measured, the reference is chosen each time in such a way that the phenomenon under study, which leads to a change of the position of the star, has practically zero effect for the reference.\n2) If periods coincide, the phenomena corresponding to them may be listed in any order.",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Периодичность.** Положение на небесной сфере звезды Барнарда, расположенной вблизи небесного экватора, изменяется со временем. Это происходит вследствие различных физических и астрономических явлений. Если разделить эти эффекты и по отдельности измерить их влияние на положение звезды относительно некоторого объекта или больших кругов небесной сферы (эталона), то можно заметить, что они приводят к разным периодическим смещениям звезды. Расположите перечисленные ниже эффекты по возрастанию периода.\nA. периодически, максимум на $1''$\nB. периодически, на $50\\ \\mu\\mathrm{as} = 5 \\cdot 10^{-5}{}''$\nC. периодически, максимум на $41''$\nD. периодически, максимум примерно на $2800'$\nE. периодически, максимум примерно $35''$\nF. периодически, максимум на $2100''$\nПримечания: 1) При измерении смещения звезды эталон каждый раз выбирается таким образом, что исследуемое явление, приводящее к изменению положения звезды, для эталона имеет практически нулевой эффект.\n2) При совпадении периодов соответствующие им явления можно перечислять в любом порядке.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "**Fellows.** You are given images of individual constellations from old atlases. Choose among them all the images that belong to the constellation Orion.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-3-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-3-4-2.png",
+     "paper_label": "Final – test round (grade 9)",
+     "problem_orig": "**Мужики.** Вам даны изображения отдельных созвездий из старинных атласов. Выберите среди них все изображения, относящиеся к созвездию Орион.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-3-4-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rutest-2026-3-4-2.png",
+     "orig_lang": "ru"
+    }
+   ]
+  }
+ ]
+}
