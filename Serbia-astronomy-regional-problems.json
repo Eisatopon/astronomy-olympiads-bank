@@ -1,0 +1,1008 @@
+{
+ "competition": "Serbia — Regional (District) and Municipal Rounds of the Astronomy Competition for Secondary Schools",
+ "years": [
+  {
+   "year": 2012,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "What kind of gas emits an emission spectrum? In which celestial bodies do we expect emission lines to appear?",
+     "paper_label": "Regional round",
+     "problem_orig": "Какав гас емитује емисиони спектар? Код којих небеских тела очекујемо појаву емисионих линија?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Binary stars that are very close to each other begin, after some time, to rotate synchronously, i.e. they always have the same side turned towards each other. Why?",
+     "paper_label": "Regional round",
+     "problem_orig": "Двојне звезде веома блиске међусобно после извесног времена почињу да ротирају синхроно, односно увек су окренуте једна другој истом страном. Због чега?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The sky is blue because particles in the Earth's atmosphere scatter blue light more than red light. Why then are clouds white?",
+     "paper_label": "Regional round",
+     "problem_orig": "Небо је плаво зато што честице у Земљиној атмосфери више расејавају плаву него црвену светлост. Зашто су онда облаци бели?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Estimate how many stars we would see in the night sky if the pupils of our eyes had twice the diameter. Assume that an average person can see $3000$ stars (from one place).",
+     "paper_label": "Regional round",
+     "problem_orig": "Процени колико звезда бисмо видели на ноћном небу када би нам зенице имале два пута већи пречник. Претпостави да просечан човек може да види $3000$ звезда (са једног места).",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Two spherical stars orbit each other. The temperatures of their photospheres are $6000$ K and $9000$ K, and their radii are $1\\,R_\\odot$ and $1.5\\,R_\\odot$, respectively. If the inclination of the orbital plane to the plane of the sky is $90^\\circ$, estimate the depths of the primary and the secondary minimum (the depth is the difference between the apparent magnitudes of the minimum and of the system as a whole). If the orbital period of the system is $18^\\mathrm{h}$, estimate the distance between the stars. The mass–luminosity relation is $L \\propto \\mathfrak{M}^4$.",
+     "paper_label": "Regional round",
+     "problem_orig": "Две звезде сферног облика обилазе једна око друге. Температуре њихових фотосфера су $6000$ K и $9000$ K, а њихови полупречници су $1\\,R_\\odot$ и $1{,}5\\,R_\\odot$, респективно. Ако је инклинација равни орбите у односу на раван неба $90^\\circ$, процени дубине примарног и секундарног минимума (дубина је разлика привидних величина минимума и система као целине). Ако је период обиласка у систему $18^\\mathrm{h}$, процени растојање између звезда. За везу масе и луминозности важи $L \\propto \\mathfrak{M}^4$.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "What angular precision must the GAIA mission have in order to determine, by the method of trigonometric (annual) parallax, the distances to all the stars in our Galaxy? The radius of our Galaxy is $15$ kpc, and the Sun is at a distance of $8$ kpc from its centre. Compare this with the resolving power of the KECK telescope, whose diameter is $9.8$ m, when it observes at a wavelength of $500$ nm.",
+     "paper_label": "Regional round",
+     "problem_orig": "Колику угаону прецизност мора да има мисија GAIA да би могла методом тригонометријске (годишње) паралаксе да одреди растојања до свих звезда у нашој Галаксији? Полупречник наше Галаксије једнак је $15$ kpc, Сунце се налази на растојању од $8$ kpc од њеног центра. Упореди ово са раздвојном моћи телескопа KECK чији је пречник $9{,}8$ m и којим се посматра на таласној дужини од $500$ nm.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "On an Earth-like planet orbiting another star, three secondary-school pupils eat $1485$ pancakes during the long breaks of one half-year (school term). If the metabolism of these pupils is similar to that of pupils on Earth, and if during the long breaks they eat nothing but pancakes, estimate the spectral class of the star around which the planet orbits. The star belongs to the main sequence.",
+     "paper_label": "Regional round",
+     "problem_orig": "На земљоликој планети која обилази око друге звезде три средњошколца за једно полугодиште на великим одморима поједу $1485$ палачинки. Уколико је метаболизам ових средњошколаца сличан онима са Земље и ако на великим одморима једу искључиво палачинке, процени спектралну класу звезде око које планета обилази. Звезда припада главом низу.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which star has the greater luminosity, a red giant or a white dwarf?",
+     "paper_label": "Regional round",
+     "problem_orig": "Која звезда има већу луминозност црвени џин или бели патуљак?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Why do the seasons change?",
+     "paper_label": "Regional round",
+     "problem_orig": "Због чега долази до смене годишњих доба?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "A celestial body orbits a much more massive body and rotates about its own axis, where:\na) tidal friction is not negligible;\nb) the law of conservation of angular momentum holds.\nWhich angular momentum is conserved?",
+     "paper_label": "Regional round",
+     "problem_orig": "Небеско тело обилази око много масивнијег тела и обрће се око своје осе, при чему:\nа) плимско трење није занемарљиво;\nб) важи закон одржања момента количине кретања (момента импулса).\nКоји момент количине кретања се одржава?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "On today's date (the date of the competition) a star rose at $2$ hours and $48$ minutes mean solar time. When (hour and minute) will it rise on the day of the summer solstice?\n\n[Editorial note, not printed in this question: The competition took place on 11 May 2013.]",
+     "paper_label": "Regional round",
+     "problem_orig": "На данашњи дан (датум такмичења) звезда је изашла у $2$ часа и $48$ минута по средњем Сунчевом времену. Када (час и минут) ће она изаћи на дан дугодневице?\n\n[Напомена редакције, не стоји у задатку: Такмичење је одржано 11. маја 2013.]",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "If we know that the inclination of the Moon's path to the ecliptic is $i = 5^\\circ 9'$, what is the greatest height above the horizon of Belgrade that the Moon can reach? In which season could this phenomenon best be observed?",
+     "paper_label": "Regional round",
+     "problem_orig": "Ако знамо да је нагиб Месечеве путање у односу на еклиптику $i = 5^\\circ 9'$, колико Месец може највише да се попне изнад хоризонта Београда? У које годишње доба би ова појава могла најбоље да се посматра?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A binary star is given whose brighter component has apparent magnitude $6.0$. The apparent magnitude of the whole system was measured twice; once the result was $5.0$ and the other time $5.3$. It was later established that one of these two measurements contained a blunder (gross error) and must therefore be rejected. Which measurement is it?",
+     "paper_label": "Regional round",
+     "problem_orig": "Дата је двојна звезда чија сјајнија компонента има привидну величину $6{,}0$. Привидна величина за цео систем је измерена два пута; једном је добијено $5{,}0$, а други пут $5{,}3$. Накнадно је установљено да је била омашка (груба грешка) код једног од ова два мерења и да га зато треба одбацити. Које мерење је у питању?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Suppose that the star Altair ($\\alpha$ Aquilae) moves uniformly in a straight line with respect to the Sun. How many times, and when, will its apparent magnitude differ from the present one by $1$? The radial velocity of Altair is $v_\\mathrm{rad} = -26.1$ km s$^{-1}$; the components of its proper motion are $\\mu_\\alpha \\cos\\delta = 0.03575^\\mathrm{s}$ per year in right ascension and $\\mu_\\delta = 0.3853''$ per year in declination, and its present distance is $5.13$ pc.",
+     "paper_label": "Regional round",
+     "problem_orig": "Претпоставимо да се звезда Алтаир ($\\alpha$ Aquilae) у односу на Сунце креће равномерно праволинијски. Колико пута и када ће се догодити да се његова привидна величина од садашње разликује за $1$? Радијална брзина Алтаира је $v_\\mathrm{rad} = -26{,}1$ km s$^{-1}$; компоненте сопственог кретања су по ректасцензији $\\mu_\\alpha \\cos\\delta = 0{,}03575^\\mathrm{s}$ годишње, по деклинацији $\\mu_\\delta = 0{,}3853''$ годишње, а садашње растојање му је $5{,}13$ pc.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Why does the upper culmination of the Sun in Belgrade not take place today exactly at $12$ o'clock by the time currently in use?",
+     "paper_label": "Regional round",
+     "problem_orig": "Зашто се данас горња кулминација Сунца у Београду не догађа тачно у $12$ часова по актуелном времену?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Before its eclipse the Moon is reddish. Why?",
+     "paper_label": "Regional round",
+     "problem_orig": "Пред своје помрачење Месец је црвенкаст. Зашто?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The expansion of the Universe is well known. Because of it a red shift appears in the spectra of galaxies. Are there also galaxies in which we find a blue shift? What is the cause?",
+     "paper_label": "Regional round",
+     "problem_orig": "Ширење Васионе је добро познато. Услед тога се у спектрима галаксија јавља црвени помак. Да ли постоје и галаксије код којих срећемо и плави помак? Шта је узрок?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Determine the altitude of the Sun at upper and lower culmination on 21 June for a place A on the Earth's surface. It is located at a distance of $1000$ km from the North Pole. Determine the same for the star Sirius ($\\delta = -16^\\circ 43'$). Suppose that a curious observer wants to observe the Sun at upper culmination at place A and also later, at other places, for some time. The observer has a vehicle that reaches a speed of $150$ km h$^{-1}$. Can the observer fulfil this wish? Take the Earth's surface to be spherical.",
+     "paper_label": "Regional round",
+     "problem_orig": "Одреди висину Сунца у горњој и доњој кулминацији 21. јуна за место A на Земљиној површи. Оно се налази на растојању од $1000$ km од северног пола. Исто ово одреди и за звезду Сиријус ($\\delta = -16^\\circ 43'$). Претпоставља се да знатижељни посматрач хоће да посматра Сунце у горњој кулминацији у месту A, а такође и касније у другим местима током неког времена. Посматрач на располагању има возило које развија брзину од $150$ km h$^{-1}$. Да ли посматрач може да оствари своју жељу? Земљину површ сматрај сферном.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The apparent magnitude $m_v$ of the brightest star in an open star cluster is $3.39$, the apparent diameter of the cluster is $d = 17'$, and the root-mean-square velocity in projection on the line of sight is $\\langle v_\\mathrm{rad} \\rangle = 1$ km s$^{-1}$. Knowing that for a star of the kind of the brightest one in the cluster the expected absolute magnitude is $M_v = -5.5$, and that the average distance between two neighbouring stars is $0.3$ pc, determine the mean mass of one star. Assume that the cluster consists exclusively of single stars and that its shape is spherical; interstellar extinction is neglected.",
+     "paper_label": "Regional round",
+     "problem_orig": "Привидна величина $m_v$ најсјајније звезде у једном развејаном звезданом јату једнака је $3{,}39$, привидни пречник јата је $d = 17'$, а средњоквадратска брзина у пројекцији на визуру $\\langle v_\\mathrm{rad} \\rangle = 1$ km s$^{-1}$. Знајући да се за врсту звезде, као што је најсјајнија у јату, очекује апсолутна величина $M_v = -5{,}5$ и да је просечно растојање између две суседне звезде једнако $0{,}3$ pc одреди средњу масу једне звезде. Сматрај да се јато састоји искључиво од појединачних звезда и да је његов облик лоптаст; међузвездана екстинкција се занемарује.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "The annual parallax of a triple system, but as seen from Mars (period of revolution around the Sun $686.98$ days), is $0.457''$. All three stars have the same radius, twice that of the Sun. The spectral class of two of the stars is A, and of the third G. Determine the apparent (bolometric) magnitude of this system as a whole. For class A stars the effective temperature lies in the range ($7500$–$10\\,000$) K.",
+     "paper_label": "Regional round",
+     "problem_orig": "Годишња паралакса једног тројног система, али гледано са Марса (период обиласка око Сунца $686{,}98$ дана), износи $0{,}457''$. Све три звезде имају исти полупречник, два пута већи од Сунчевог. Спектрална класа двеју звезда је A, а треће G. Одреди привидну (болометријску величину) за овај систем као целину. За звезде класе A ефективна температура се налази у распону ($7500$–$10.000$) K.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Assuming that the solar wind consists of protons which leave the Sun's surface with a speed $v_0 = 700$ km s$^{-1}$, estimate the force exerted by the solar wind on the Earth. Every second $4 \\times 10^{35}$ particles of the solar wind leave the Sun's surface.",
+     "paper_label": "Regional round",
+     "problem_orig": "Под претпоставком да Сунчев ветар чине протони који одлазе са Сунчеве површи брзином $v_0 = 700$ km s$^{-1}$ процени силу дејства Сунчевог ветра на Земљу. Сунчеву површ сваке секунде напусти $4 \\times 10^{35}$ честица Сунчевог ветра.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Find the odd one out: Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Explain your choice.",
+     "paper_label": "Regional round",
+     "problem_orig": "Избаци уљеза: Венера, Земља, Марс, Јупитер, Сатурн, Уран, Нептун. Објасни свој избор.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "At which geographical latitudes can a stick driven vertically into the ground cast no shadow at true noon?",
+     "paper_label": "Regional round",
+     "problem_orig": "На којим географским ширинама штап пободен вертикално у Земљу може да не баца сенку у право подне?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "What are pulsars?",
+     "paper_label": "Regional round",
+     "problem_orig": "Шта су пулсари?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "What is the greatest height above the horizon that the Sun reaches at true noon in your place, and what is the smallest? When does this happen? And near the equator?",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико се Сунце у твом месту највише подигне над хоризонтом у право подне, а колико најмање? Када се то дешава? А у близини екватора?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "How much time has passed from the conjunction to the opposition of a planet if its apparent magnitude has decreased by $0.85$? Which planet is it? The eccentricity and the inclination of the planet's orbit are neglected, and so is the eccentricity of the Earth's orbit.",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико је времена прошло од конјункције до опозиције планете, ако се њена привидна величина смањила за $0{,}85$? Која је то планета? Ексцентричност и нагиб орбите планете се занемарују, такође и ексцентричност Земљине орбите.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "The distance to a binary star is $10$ pc. The apparent length of the semi-major axis of the relative orbit (the orbit of one component around the other) is $\\alpha = 2''$; the orbital period is $70$ years. What are the individual masses of the components if it is known that at every moment the more massive component is twice as close to the centre of mass as the less massive one?",
+     "paper_label": "Regional round",
+     "problem_orig": "Растојање до једне двојне звезде износи $10$ pc. Привидна дужина велике полуосе за релативну орбиту (орбита једне компоненте око друге) је $\\alpha = 2''$; период обиласка износи $70$ година. Колике су појединачне масе компонената ако се зна да је масивнија компонента у сваком тренутку два пута ближа центру маса од мање масивне?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Spectrographic observations show that, in the spectrum of a quasar, measurement of the hydrogen line H$\\beta$, whose wavelength is $486.1$ nm, gives $542.1$ nm. The photographic apparent magnitude of this quasar has also been measured, $m_\\mathrm{ph} = 15.5$, while the corresponding absolute magnitude of the Sun is $M_{\\mathrm{ph}\\odot} = 5.36$. The angular diameter of the quasar is $\\delta = 0.03''$. Determine the radial velocity, the distance, the linear diameter and the spectral (photographic) luminosity of the quasar. To estimate the distance $r$ to the quasar use the simplest cosmological model (closed oscillating Universe), according to which $r = (c/H_0)[z/(1+z)]$, where $c$ is the speed of light, $H_0$ the Hubble constant and $z$ the red shift ($z = \\Delta\\lambda/\\lambda$).",
+     "paper_label": "Regional round",
+     "problem_orig": "Спектрографска посматрања показују да се мерењем у спектру једног квазара за линију водоника H$\\beta$, чија је таласна дужина $486{,}1$ nm, добија $542{,}1$ nm. Измерена је и фотографска привидна величина тог квазара, $m_\\mathrm{ph} = 15{,}5$, док је за Сунце одговарајућа апсолутна величина $M_{\\mathrm{ph}\\odot} = 5{,}36$. Угаони пречник квазара је $\\delta = 0{,}03''$. Одреди радијалну брзину, удаљеност, линеарни пречник и спектралну (фотографску) луминозност квазара. За процену растојања до квазара $r$ примени најједноставнији космолошки модел (затворена осцилујућа Васиона) према коме је $r = (c/H_0)[z/(1+z)]$, где је $c$ брзина светлости, $H_0$ Хаблова константа и $z$ црвени помак ($z = \\Delta\\lambda/\\lambda$).",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Arrange the moons by size, from the smallest to the largest: Ganymede, Europa, the Moon, Titan, Phobos.",
+     "paper_label": "Regional round",
+     "problem_orig": "Поређај месеце по величини, од најмањег до највећег: Ганимед, Европа, Месец, Титан, Фобос.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "How many stars in the whole sky have a negative apparent magnitude in the visible part of the spectrum (filter V), not counting the Sun: $0$, $2$, $4$, $5$ or $9$? Can you name them?",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико има звезда на целом небу које у видљивом делу спектра (филтер V) имају негативну привидну величину, не рачунајући Сунце, $0$, $2$, $4$, $5$ или $9$? Можеш ли да их наведеш?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "What is the final phase of the Sun's evolution? What will the Sun's radius be then (order of magnitude only)?",
+     "paper_label": "Regional round",
+     "problem_orig": "Која је коначна фаза Сунчеве еволуције? Колики ће тада бити Сунчев полупречник (само ред величине)?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "A train moves eastward with a speed $v' = 60$ km h$^{-1}$ along the sixtieth parallel in the northern hemisphere. How long will the daytime (the time the Sun is above the horizon) of 21 March last for a passenger on this train? Atmospheric refraction is neglected.",
+     "paper_label": "Regional round",
+     "problem_orig": "Воз се креће ка истоку брзином од $v' = 60$ km h$^{-1}$ дуж шездесетог упоредника на северној хемисфери. Колико ће за путника у овом возу трајати обданица 21. марта? Атмосферска рефракција се занемарује.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "What is the speed of an artificial Earth satellite that moves around the Earth in a circular orbit at a height of $0.5\\,R_\\oplus$ above its surface ($R_\\oplus$ is the radius of the Earth)? In what time does this satellite go around the Earth? Take the Earth to be a sphere.",
+     "paper_label": "Regional round",
+     "problem_orig": "Колика је брзина вештачког Земљиног сателита који се око ње креће по кружној орбити на висини од $0{,}5\\,R_\\oplus$ од њене површи ($R_\\oplus$ - полупречник Земље)? За које време овај сателит обиђе око Земље? Сматрај Земљу сфером.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "The angular diameter of a globular cluster at a distance of $3$ kpc from us is $\\delta = 25'$, and its apparent magnitude is $m_v = 4.5$. Taking the cluster to consist of stars similar to the Sun, uniformly distributed inside it, determine the number density of stars (the number of stars per unit volume) in the cluster. Take the cluster to be spherical and neglect interstellar extinction.",
+     "paper_label": "Regional round",
+     "problem_orig": "Угаони пречник збијеног звезданог јата удаљеног од нас $3$ kpc је $\\delta = 25'$, а његова привидна величина $m_v = 4{,}5$. Сматрајући да се јато састоји од звезда сличних Сунцу равномерно распоређених унутар јата одреди запреминску концентрацију звезда (број звезда у јединици запремине) у јату. Сматрај да је јато сферног облика и занемари међузвездану екстинкцију.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Determine the galactic parallax of a quasar at red shift $z = 1$. The galactic parallax is the angle subtended, as seen from the quasar, by the radius $R_\\odot$ of the Sun's path around the centre of the Milky Way. Take $R_\\odot = 8$ kpc and determine the distance of the quasar from Hubble's law.",
+     "paper_label": "Regional round",
+     "problem_orig": "Одреди галактичку паралаксу квазара на црвеном помаку $z = 1$. Галактичка паралакса је угао под којим се са квазара види полупречник Сунчеве путање $R_\\odot$ око средишта Млечног пута. Сматрај да је $R_\\odot = 8$ kpc и да се растојање квазара одређује из Хабловог закона.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "When does the next millennium begin?",
+     "paper_label": "Regional round",
+     "problem_orig": "Када почиње следећи миленијум?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "How does the polar light (aurora) arise, and how the zodiacal light?",
+     "paper_label": "Regional round",
+     "problem_orig": "Како настаје поларна, а како зодијачка светлост?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "How many times during a year is the Moon at the zenith for an observer on the equator?",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико се пута током године Месец нађе у зениту за посматрача на екватору?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "At what geographical latitude does the southern boundary run of the region in which, on at least one night of the year, nautical twilight (the centre of the solar disc does not sink more than $12^\\circ$ below the horizon) is not interrupted?",
+     "paper_label": "Regional round",
+     "problem_orig": "На којој географској ширини се простире јужна граница области на којој се макар једну ноћ током године наутички сумрак (средиште Сунчевог диска се не спушта испод хоризонта ниже од $12^\\circ$) не прекида?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "By how much do the apparent magnitudes of the Sun in winter and in summer differ, if it is known that the eccentricity of the Earth's orbit is $e = 0.017$?",
+     "paper_label": "Regional round",
+     "problem_orig": "За колико се разликују привидне звездане величине Сунца зими и лети, ако се зна да је ексцентричност Земљине орбите $e = 0{,}017$?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "In the plane of symmetry of the stellar disc of a galaxy there is a layer, thin in comparison with the thickness of the disc, of absorbing material (interstellar dust). Light that passes through it reaches the observer weakened three times. How much brighter would this galaxy be if there were no dust layer? Express the result as a difference of magnitudes.",
+     "paper_label": "Regional round",
+     "problem_orig": "У равни симетрије звезданог диска галаксије простире се танак слој (у поређењу са дебљином диска) апсорпционог материајла (међузвездана прашина). Светлост која пролази кроз њега стиже до посматрача ослабљена три пута. Колико би ова галаксија била сјајнија да нема слоја прашине? Резултат изрази преко разлике звезданих величина.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "In a binary system consisting of Sun-like stars the H$\\alpha$ spectral lines ($656.3$ nm) periodically split, and their lines move apart by $0.13$ nm. Find the linear distance ($D$) between the stars if the line of sight lies in the plane of their circular orbit.",
+     "paper_label": "Regional round",
+     "problem_orig": "У двојном систему који се састоји од звезда налик Сунцу спектралне линије H$\\alpha$ ($656{,}3$ nm) се периодично раздвајају и њихове линије се разилазе за $0{,}13$ nm. Нађи линеарно растојање ($D$) између звезда ако визура лежи у равни њихове кружне орбите.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "How much time does a sunbeam need to reach the Earth, and how much does it need to get from the centre of the Sun to the Sun's surface?",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико је времена потребно Сунчевом зраку да стигне до Земље, а колико му је потребно да из Сунчевог средишта стигне до Сунчеве површи?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "How many times during a year is the Sun at the zenith anywhere on Earth?",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико се пута током године Сунце било где на Земљи нађе у зениту?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "How many mean solar days can there be in one calendar month of a lunar calendar?",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико средњих Сунчевих дана може да буде у једном календарском месецу код лунарног каллендара?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Can the lower culmination of the Sun be observed in daytime, and from which geographical latitudes? Derive the relation for the limiting geographical latitude.",
+     "paper_label": "Regional round",
+     "problem_orig": "Може ли дању да се посматра доња кулминација Сунца и са којих географских ширина? Изведи релацију за граничну географску ширину.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "An observer is at geographical latitude $\\varphi = 45^\\circ$. The observer follows an artificial Earth satellite at upper culmination and finds that the altitude of the satellite ranges from $h_\\mathrm{min} = 20^\\circ 8'$ to $h_\\mathrm{max} = 34^\\circ 20'$. The orbit of the satellite lies in the plane of the Earth's equator. What is the orbital period of the satellite? The Earth is spherical.",
+     "paper_label": "Regional round",
+     "problem_orig": "Посматрач се налази на географској ширини $\\varphi = 45^\\circ$. Он прати вештачки Земљин сателит у горњој кулминацији и налази да се висина сателита креће од $h_\\mathrm{min} = 20^\\circ 8'$ до $h_\\mathrm{max} = 34^\\circ 20'$. Орбита сателита се налази у равни Земљиног екватора. Колики је период обиласка сателита? Земља има лоптаст облик.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Since the Sun is on the main sequence, the energy it radiates into the surrounding space comes from thermonuclear reactions. The first reactions take place in the central part of the Sun (the core), where protons (${}_{1}\\mathrm{H}^{1}$, $m_p = 1.67 \\times 10^{-27}$ kg) are turned into $\\alpha$ particles (${}_{2}\\mathrm{He}^{4}$, $m_\\alpha = 6.64 \\times 10^{-27}$ kg). The Sun is expected to stay on the main sequence for about $\\tau = 1 \\times 10^{10}$ years. Estimate the total number of protons in the Sun's core at the initial moment and the total mass of this part of the Sun, if the proportion of protons by mass was about $70\\%$. What fraction of the total mass of the Sun is the mass of the core?",
+     "paper_label": "Regional round",
+     "problem_orig": "Пошто се налази на главном низу, енергија коју Сунце зрачи у околни простор потиче од термонуклеарних реакција. Прве реакције се догађају у средишњем делу Сунца (недра; core, енг.) где се протони (${}_{1}\\mathrm{H}^{1}$, $m_p = 1{,}67 \\times 10^{-27}$ kg) претварају у $\\alpha$-честице (${}_{2}\\mathrm{He}^{4}$, $m_\\alpha = 6{,}64 \\times 10^{-27}$ kg). За Сунце се очекује да на главном низу борави око $\\tau = 1 \\times 10^{10}$ година. Процени укупан број протона у недрима Сунца у почетном тренутку и укупну масу овог дела Сунца ако је удео протона по маси био око $70\\%$. Колики је удео масе недара у укупној маси Сунца?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Active galactic nuclei, known for their large radiation energies, are believed to contain very massive black holes. One of the methods for determining the mass of such a black hole is reverberation mapping. The input data for this method are the size of the region of continuum emission and the width of a line in the spectrum. The size is determined from the so-called time delay. Let an active nucleus be given for which the time delay is $\\tau = 6$ days, while the line width is $\\Delta\\lambda = 50$ Å (at the wavelength $\\lambda = 5000$ Å). Estimate the mass of the central black hole relative to the mass of the Sun.",
+     "paper_label": "Regional round",
+     "problem_orig": "Сматра се да активна језгра галаксија, позната по својим великим енергијама зрачења, садрже веома масивне црне рупе. Један од метода за одређивање масе такве црне рупе је и метод мапирања реверберације (reverberation mapping, енгл.). Улазни подаци за овај метод су димензије области континуалне емисије и ширина линије у спектру. Димензије се одређују из тзв. времена кашњења (time delay, енгл.). Нека је дато активно језгро за које време кашњења износи $\\tau = 6$ дана, док је ширина линије $\\Delta\\lambda = 50$ Å (при таласној дужини $\\lambda = 5000$ Å). Процени масу средишње црне рупе у односу на масу Сунца.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Match each star with the constellation in which it lies.\nA) Antares, B) Betelgeuse, C) Deneb, D) Capella, E) Castor, F) Kochab;\n1) Gemini, 2) Auriga, 3) Cygnus, 4) Ursa Minor, 5) Cassiopeia, 6) Scorpius.",
+     "paper_label": "Regional round",
+     "problem_orig": "Спој звезду и сазвежђе у коме се налази.\nА) Антарес, Б) Бетелгејз, В) Денеб, Г) Капела, Д) Кастор, Ђ) Кохаб;\n1) Близанци, 2) Кочијаш, 3) Лабуд, 4) Мали медвед, 5) Касиопеја, 6) Шкорпион.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Arrange by distance from the Sun and write what objects they mostly consist of: A) the Kuiper belt; B) the Oort cloud; C) the asteroid belt.",
+     "paper_label": "Regional round",
+     "problem_orig": "Поређај по удаљености од Сунца и напиши од којих објеката се претежно састоје. А) Кајперов појас; Б) Ортов облак; В) Астероидни појас.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "From the given list choose the phases of the evolution of a star with a mass equal to one solar mass and arrange them in the correct order. 1) Supernova, 2) Planetary nebula, 3) Protostar, 4) Red giant, 5) Main sequence, 6) White dwarf, 7) Neutron star, 8) Black hole.",
+     "paper_label": "Regional round",
+     "problem_orig": "Из датог списка одабери и поређај у правилном редоследу фазе еволуције звезде масе једнаке једној Сунчевој маси. 1) Супернова, 2) Планетна маглина, 3) Протозвезда, 4) Црвени џин, 5) Главни низ, 6) Бели патуљак, 7) Неутронска звезда, 8) Црна рупа.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "On today's date (the date of the competition) a star rose at $5$ hours and $36$ minutes mean solar time. When (hour and minute) will it rise on the day of the summer solstice?\n\n[Editorial note, not printed in this question: The competition took place on 30 March 2019.]",
+     "paper_label": "Regional round",
+     "problem_orig": "На данашњи дан (датум такмичења) звезда је изашла у $5$ часова и $36$ минута по средњем Сунчевом времену. Када (час и минут) ће она изаћи на дан дугодневице?\n\n[Напомена редакције, не стоји у задатку: Такмичење је одржано 30. марта 2019.]",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "What is the greatest height above the horizon that the Moon can reach in your place? In which season could this phenomenon be observed? (A sketch is obligatory.)",
+     "paper_label": "Regional round",
+     "problem_orig": "Колико Месец може највише да се попне изнад хоризонта у твом месту? У које доба године би ова појава могла да се посматра? (Скица обавезна).",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A spacecraft is launched from the Earth towards the Moon with an initial speed (the speed at the Earth's surface) $v_0$. At the moment when it reaches the geocentric distance $\\Re_l$ it is between the Earth and the Moon, on the line through their centres, and its geocentric speed is zero. The spacecraft must arrive at the surface of the Moon. Determine the smallest possible values of $\\Re_l$ and $v_0$. Take the Earth and the Moon to be perfect spheres, neglect the influence of the Earth's atmosphere, and also assume that up to the geocentric distance $\\Re_l$ the action of the Moon's gravity on the spacecraft is negligible, while at larger geocentric distances only the action of the Moon is taken into account. The eccentricity of the Moon's orbit is also neglected.",
+     "paper_label": "Regional round",
+     "problem_orig": "Летелица је избачена са Земље у правцу Месеца почетном брзином (брзина на Земљиној површи) $v_0$. У тренутку када достигне геоцентрично растојање $\\Re_l$ налази се између Земље и Месеца на правој која пролази кроз њихове центре, а њена геоцентрична брзина једнака је нули. Летелица треба да доспе на Месечеву површ. Одреди најмање могуће вредности за $\\Re_l$ и $v_0$. Сматрај да су Земља и Месец савршене лопте, занемари утицај Земљине атмосфере и још да је све до геоцентричног растојања $\\Re_l$ деловање Месечеве гравитације на летелицу занемарљиво, а на већим геоцентричним растојањима узми у обзир само Месечево дејство. Ексцентричност Месечеве орбите се такође занемарује.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "An astronomer has a refracting telescope whose objective has the diameter $D = 100$ mm. How large is the light energy collected by this objective in comparison with the naked eye? Determine the largest absolute magnitude of a star at the distance $r = 100$ pc that can be seen with this telescope at the magnification $\\Gamma = 10$. Assume that at this distance interstellar extinction is negligible, and also neglect extinction in the Earth's atmosphere. The diameter of the pupil of the eye is $\\delta = 6$ mm, and the limiting apparent magnitude for observation with the naked eye is $m_e = 6$.",
+     "paper_label": "Regional round",
+     "problem_orig": "Астроном располаже дурбином чији је пречник објектива $D = 100$ mm. Колика је светлосна енергија сакупљена овим објективом у поређењу са голим оком? Одреди највећу апсолутну величину за звезду на растојању $r = 100$ pc која се може видети помоћу овог дурбина при увеличању $\\Gamma = 10$. Сматрај да је на оволиком растојању међузвездана екстинкција занемарљива, а такође занемари екстинкцију у Земљиној атмосфери. Пречник зенице ока је $\\delta = 6$ mm, гранична привидна величина при посматрању голим оком $m_e = 6$.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "When will Halley's comet return?",
+     "paper_label": "Regional round",
+     "problem_orig": "Када ће се вратити Халејева комета?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Olbers' paradox is the name given to the fact that: A) the universe is homogeneous and isotropic; B) the Sun is at the periphery of the Milky Way; C) the night sky is dark; D) our Galaxy has a finite age.",
+     "paper_label": "Regional round",
+     "problem_orig": "Олберсовим парадоксом назива се чињеница да је: А) свемир хомоген и изотропан; Б) Сунце на периферији Млечног пута; В) ноћно небо тамно; Г) наша Галаксија коначне старости.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "From the given list choose the layers of the Sun and arrange them in the correct order, starting from the centre. 1) Photosphere, 2) Convective zone, 3) Chromosphere, 4) Corona, 5) Radiative zone.",
+     "paper_label": "Regional round",
+     "problem_orig": "Из датог списка одабери и поређај у правилном редоследу слојеве Сунца полазећи од центра. 1) Фотосфера, 2) Конвективна зона, 3) Хромосфера, 4) Корона, 5) Радијативна зона.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "In Belgrade ($\\lambda = 20^\\circ 30'$, $\\varphi = 44^\\circ 48'$) on 21 March (equation of time $\\eta = -7^\\mathrm{m}$) it is $15^\\mathrm{h}\\,00^\\mathrm{m}$ by official time. For Buenos Aires ($\\lambda = -58^\\circ 23'$, $\\varphi = -34^\\circ 36'$) draw the horizon with the cardinal points indicated; mark approximately the place of sunrise and the intersection of the horizon with the vertical circle on which the Sun is located in Buenos Aires at the moment given for Belgrade. Compare the noon altitudes of the Sun on the given date in Belgrade and in Buenos Aires.",
+     "paper_label": "Regional round",
+     "problem_orig": "У Београду ($\\lambda = 20^\\circ 30'$, $\\varphi = 44^\\circ 48'$) 21. марта (временско изједначење $\\eta = -7^\\mathrm{m}$) по званичном времену је $15^\\mathrm{h}\\,00^\\mathrm{m}$. Нацртај за Буенос Аирес ($\\lambda = -58^\\circ 23'$, $\\varphi = -34^\\circ 36'$) хоризонт са указаним странама света; назначи приближно место излаза Сунца и пресек хоризонта и вертикала на коме се налази Сунце у Буенос Аиресу у тренутку датом за Београд. Упореди дневне висине Сунца за дати датум у Београду и Буенос Аиресу.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Let the stars that belong to the disc of the Milky Way move in circles in the plane of the Milky Way in the same direction. Two stars are given which at the initial moment are at the smallest possible mutual distance; the orbital radius of one is $r_1 = 6$ kpc and of the other $r_2 = 8$ kpc, and they move with the same speed, $v_c = 220$ km s$^{-1}$. After how much time will they again be at the same mutual distance? How much time does light need to cross that distance? What is the influence of the motion of the stars on the time obtained?",
+     "paper_label": "Regional round",
+     "problem_orig": "Нека се звезде које припадају диску Млечног пута крећу по кружницама у равни Млечног пута у истом смеру. Дате су две звезде које се у почетном тренутку налазе на најмањем могућем међусобном растојању, полупречник орбите једне је $r_1 = 6$ kpc, друге $r_2 = 8$ kpc, а крећу се истом брзином, $v_c = 220$ km s$^{-1}$. После колико времена ће се поново наћи на истом међусобном растојању? Колико времена је потребно светлости да пређе то растојање? Какав је утицај кретања звезда на добијени резултат о времену?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A stellar system is given that consists of three stars of the main sequence of the Hertzsprung–Russell diagram. Their masses are $\\mathfrak{M}_1 = 1\\,\\mathfrak{M}_\\odot$, $\\mathfrak{M}_2 = 0.7\\,\\mathfrak{M}_\\odot$ and $\\mathfrak{M}_3 = 0.5\\,\\mathfrak{M}_\\odot$. For the main sequence the following relation holds between the mass and the bolometric absolute magnitude $M_\\mathrm{bol}$:\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|}\\hline \\mathfrak{M}\\,[\\mathfrak{M}_\\odot] & 1.6 & 1.4 & 1.05 & 0.92 & 0.79 & 0.67 & 0.51 & 0.4 \\\\ \\hline M_\\mathrm{bol} & 2.6 & 3.4 & 4.2 & 4.9 & 5.6 & 6.7 & 7.4 & 8.0 \\\\ \\hline \\end{array}$$\nDetermine the ratio $\\mathfrak{M}/L$, where $\\mathfrak{M}$ is the total mass and $L$ the total luminosity of this system, in solar units.",
+     "paper_label": "Regional round",
+     "problem_orig": "Дат је звездани систем који чине три звезде главног низа Херцшпрунг-Раселовог дијаграма. Њихове масe су: $\\mathfrak{M}_1 = 1\\,\\mathfrak{M}_\\odot$, $\\mathfrak{M}_2 = 0{,}7\\,\\mathfrak{M}_\\odot$ и $\\mathfrak{M}_3 = 0{,}5\\,\\mathfrak{M}_\\odot$. За главни низ важи следећа релација између масе и болометријске апсолутне величине $M_\\mathrm{bol}$:\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|}\\hline \\mathfrak{M}\\,[\\mathfrak{M}_\\odot] & 1{,}6 & 1{,}4 & 1{,}05 & 0{,}92 & 0{,}79 & 0{,}67 & 0{,}51 & 0{,}4 \\\\ \\hline M_\\mathrm{bol} & 2{,}6 & 3{,}4 & 4{,}2 & 4{,}9 & 5{,}6 & 6{,}7 & 7{,}4 & 8{,}0 \\\\ \\hline \\end{array}$$\nОдреди однос $\\mathfrak{M}/L$, где је $\\mathfrak{M}$ укупна маса, а $L$ укупна луминозност овог система, у јединицама за Сунце.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "It was once believed that the energy of stars comes from their contraction under their own gravity, during which the spherical symmetry and the total mass of the star are preserved. Assuming that the Sun really obtained its energy in this way, determine its possible age. Useful information: the potential energy of gravitation of a star is given approximately by the expression $W_p = -G\\mathfrak{M}^2/R$, where $G$ is the universal gravitational constant, $\\mathfrak{M}$ the mass of the star and $R$ its radius.",
+     "paper_label": "Regional round",
+     "problem_orig": "Некада се сматрало да енергија звезда потиче од њиховог сажимања услед сопствене гравитације. Том приликом одржавају се сферна симетрија и укупна маса звезде. Под претпоставком да је Сунце заиста дошло до енергије на овај начин, одреди његову могућу старост. Корисна информација: потенцијална енергија гравитације једне звезде дата је приближно изразом $W_p = -G\\mathfrak{M}^2/R$, где је $G$ универзална константа гравитације, $\\mathfrak{M}$ маса звезде и $R$ њен полупречник.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "In star catalogues and databases an epoch is stated for the celestial equatorial coordinates of the objects. Why do the coordinates differ at different epochs?\nA) Because of precession and aberration;\nB) Because of precession and proper motion;\nC) Because of refraction and nutation.",
+     "paper_label": "Regional round",
+     "problem_orig": "У звезданим каталозима и базама података се наводи епоха за њихове небеске екваторске координате. Због чега се координате разликују у различитим епохама?\nА) Због прецесије и аберације;\nБ) Због прецесије и сопственог кретања;\nВ) Због рефракције и нутације.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Experience in the case of the Earth shows that its periods of revolution around the Sun, the anomalistic one (by distance) and the sidereal one (by direction), differ. What is the cause of this phenomenon?",
+     "paper_label": "Regional round",
+     "problem_orig": "Искуство у случају Земље показује да се њени периоди обиласка око Сунца, аномалистички (по растојању) и сидерички (по правцу), разликују. Шта је узрок овој појави?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "List the types (according to origin) of emission nebulae.",
+     "paper_label": "Regional round",
+     "problem_orig": "Наброј врсте (према пореклу) емисионих маглина.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "What are the basic elements (plane, direction, sense) of the following coordinate systems?\nA) horizontal;\nB) celestial equatorial;\nC) local equatorial;\nD) galactic;\nE) ecliptic.",
+     "paper_label": "Regional round",
+     "problem_orig": "Који су основни елементи (раван, правац, смер)\nА) хоризонтског;\nБ) небеског екваторског;\nВ) месног екваторског;\nГ) галактичког и\nД) еклиптичког координатног система?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "An amateur astronomer in Belgrade ($\\lambda = 20^\\circ 30'$, $\\varphi = 44^\\circ 48'$) wants to observe the star Betelgeuse ($\\alpha = 5^\\mathrm{h}\\,55^\\mathrm{m}\\,10^\\mathrm{s}$, $\\delta = 7^\\circ 24' 15''$) at upper culmination precisely on the weekend of 20/21 March 2021. On the same day at true noon, measuring the length of the shadow of a vertical stick (gnomon), the astronomer obtained the value $199$ cm. Determine the altitude of the star at upper culmination. Can the astronomer carry out the observation of the star under the given conditions? What is the height of the gnomon?",
+     "paper_label": "Regional round",
+     "problem_orig": "Астроном аматер у Београду ($\\lambda = 20^\\circ 30'$, $\\varphi = 44^\\circ 48'$) хоће баш за викенд 20/21. март 2021. године да посматра звезду Бетелгез ($\\alpha = 5^\\mathrm{h}\\,55^\\mathrm{m}\\,10^\\mathrm{s}$, $\\delta = 7^\\circ 24' 15''$) у горњој кулминацији. Истог дана у право подне измеривши дужину сенке свог вертикалног штапа (гномона) добио је вредност од $199$ cm. Одреди висину звезде у горњој кулминацији. Да ли астроном може да обави посматрање поменуте звезде под датим условима? Колика је висина гномона?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "As a result of an expedition from the Earth, an artificial satellite has been launched from the surface of Mars and circles this planet at a height $h = 200$ km above its surface, which is taken to be spherical. One revolution of the satellite lasts $P_S = 1^\\mathrm{h}\\,49^\\mathrm{m}$. It is known that for Mars's natural satellite Deimos the mean areocentric distance (from the centre of Mars) is $23\\,460$ km and the orbital period is $P_D = 30^\\mathrm{h}\\,21^\\mathrm{m}$. Determine the radius of Mars and the speed corresponding to the first cosmic velocity.",
+     "paper_label": "Regional round",
+     "problem_orig": "Као резултат експедиције са Земље, са Марсове површи избачен је вештачки сателит који око ове планете кружи на висини $h = 200$ km изнад њене површи, која се сматра сферном. Један обилазак сателита траје $P_S = 1^\\mathrm{h}\\,49^\\mathrm{m}$. Познато је да је за Марсов природни сателит Деимос средње ареоцентрично (од средишта Марса) растојање једнако $23.460$ km, а период обиласка $P_D = 30^\\mathrm{h}\\,21^\\mathrm{m}$. Одреди полупречник Марса и брзину која одговара првој космичкој брзини.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "White dwarfs are stars in the final phase of evolution. It is believed that the Sun, too, will one day become a white dwarf. Let the following values be characteristic of a typical white dwarf: absolute magnitude $M_V = 12.7$, wavelength of the maximum of the radiation $\\lambda_\\mathrm{max} = 290$ nm and bolometric correction $BC = -0.03$. In addition, it is known that for a line at the wavelength $\\lambda_0 = 560$ nm the measured value is $\\lambda_\\mathrm{ms} = 560.138$ nm. Taking this change to be due to the gravitational red shift, determine the mass of the white dwarf. For this red shift the following formula applies\n$$z_\\mathrm{grav} = \\frac{1}{2}\\,\\frac{u_e^2(R)}{c^2},$$\nwhere $u_e(R)$ is the critical velocity at the surface of the white dwarf (analogous to the second cosmic velocity on the Earth), and $c$ is the speed of light.",
+     "paper_label": "Regional round",
+     "problem_orig": "Бели патуљци су звезде у завршној фази еволуције. Сматра се да ће и Сунце једног дана постати бели патуљак. Нека су за типичног белог патуљка карактеристичне следеће вредности: апсолутна звездана величина $M_V = 12{,}7$, таласна дужина максимума зрачења $\\lambda_\\mathrm{max} = 290$ nm и болометријска поправка $BC = -0{,}03$. Осим тога, познато је да је за линију на таласној дужини $\\lambda_0 = 560$ nm измерено $\\lambda_\\mathrm{ms} = 560{,}138$ nm. Сматрајући да ова промена потиче од гравитацијског црвеног помака одреди масу белог патуљка. За овај црвени помак примењује се следећа формула\n$$z_\\mathrm{grav} = \\frac{1}{2}\\,\\frac{u_e^2(R)}{c^2},$$\nгде је $u_e(R)$ критична брзина на површи белог патуљка (аналогна II космичкој брзини на Земљи), а $c$ брзина светлости.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "The planet Venus is known for having a very dense atmosphere; the pressure at the surface is $p = 9.3 \\times 10^6$ Pa. The total mass of the atmosphere is $\\mathfrak{M}_A = 4.8 \\times 10^{20}$ kg, and its thickness $d = 250$ km. Take the surface of Venus to be a sphere at a distance of $6050$ km from the centre. It is also assumed that the atmosphere consists only of carbon dioxide (CO$_2$; ${}_{6}\\mathrm{C}^{12}$, ${}_{8}\\mathrm{O}^{16}$); the atomic mass unit is $1\\ \\mathrm{amu} = 1.66 \\times 10^{-27}$ kg. What is the temperature of the atmosphere at the surface? Estimate the particle concentration there as $17$ times the average.",
+     "paper_label": "Regional round",
+     "problem_orig": "Планета Венера је позната по томе што има веома густу атмосферу, притисак при површи је $p = 9{,}3 \\times 10^6$ Pa. Укупна маса атмосфере је $\\mathfrak{M}_A = 4{,}8 \\times 10^{20}$ kg, а њена дебљина $d = 250$ km. Сматрај да је површ Венере сфера, на растојању од $6050$ km од средишта. Такође се усваја да се атмосфера састоји само од угљен-диоксида (CO$_2$; ${}_{6}\\mathrm{C}^{12}$, ${}_{8}\\mathrm{O}^{16}$) – атомска јединица масе $1\\ \\mathrm{amu} = 1{,}66 \\times 10^{-27}$ kg. Колика је температура атмосфере при површи? Концентрацију честица процени на $17$ пута већу од просечне.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Apart from differing in the variability of their coordinates (e.g. celestial equatorial ones), stars and planets in the sky can also be distinguished by the way they shine. Name the phenomenon and describe its cause very briefly.",
+     "paper_label": "Regional round",
+     "problem_orig": "Осим што се разликују по променљивости својих координата (на пр. небеских екваторских) звезде и планете на небу можемо разликовати и према њиховом светљењу. Наведи појаву и врло кратко опиши њен узрок.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "If the mass of the body around which a satellite orbits changes instantaneously, then from state 1 (before the change of mass) to state 2 (after the change) there is carried over:\na) the energy and the angular momentum of the satellite;\nb) only the energy;\nc) only the angular momentum;\nd) neither the one nor the other.\nCircle only one answer.",
+     "paper_label": "Regional round",
+     "problem_orig": "У случају да се маса тела око кога сателит обилази тренутно промени, из стања 1 (пре промене масе) у стање 2 (после промене) преноси се:\nа) енергија и момент количине кретања (импулса) сателита;\nб) само енергија;\nв) само момент количине кретања;\nг) ниједно ни друго.\nЗаокружи само један одговор.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Find the odd one out: Neptune, Uranus, Venus, Earth, Mars. Give reasons for your answer.",
+     "paper_label": "Regional round",
+     "problem_orig": "Избаци уљеза: Нептун, Уран, Венера, Земља, Марс. Образложи свој одговор.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Sirius, whose declination is $\\delta = -16^\\circ 42' 58''$, is the brightest star in the Earth's sky. When it is at upper culmination in Belgrade ($\\lambda = 20^\\circ 30'$, positive longitude means east), it is setting at place X. It is known that the upper culmination of Sirius at place X takes place in the southern celestial hemisphere at the altitude $h_X = 40^\\circ$. Determine the geographical coordinates of place X.",
+     "paper_label": "Regional round",
+     "problem_orig": "Сиријус, чија је деклинација $\\delta = -16^\\circ 42' 58''$, је најсјајнија звезда на земаљском небу. Када се он у Београду ($\\lambda = 20^\\circ 30'$, позитивна дужина значи исток) налази у горњој кулминацији, у месту X залази. Познато је да се горња кулминација Сиријуса у месту X догађа на јужној небеској хемисфери на висини $h_X = 40^\\circ$. Одреди географске координате места X.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "It is expected that one day humankind will put a spacecraft into orbit around a satellite of one of the giant planets of the Solar System. Derive a formula for the critical distance (the radius of the Hill sphere $r_H$) of the spacecraft from the satellite, knowing that, on the assumption that the satellite moves around the planet in a circle, three times the square of its angular velocity must equal the square of the angular velocity of revolution around the satellite, also in a circle. If the planet is Jupiter ($\\mathfrak{M}_J = 317.4\\,\\mathfrak{M}_\\oplus$, where $\\oplus$ is the symbol for the Earth) and the satellite is Europa ($\\mathfrak{M}_E = 0.65\\,\\mathfrak{M}_M$, where $\\mathfrak{M}_M$ is the mass of the Moon), whose orbital radius is $\\Re = 670\\,900$ km, what is the radius of the Hill sphere? Is it possible for a spacecraft to orbit Europa safely, given its radius of $1560$ km and its negligible atmosphere? Answer YES or NO and give a short explanation.",
+     "paper_label": "Regional round",
+     "problem_orig": "Очекује се да ће једног дана човечанство да постави летелицу у орбиту око сателита неке од џиновских планета Сунчевог система. Изведи образац за критично растојање (полупречник Хилове сфере $r_H$) летелице од сателита, знајући да под претпоставком да сателит обилази око планете по кружници троструки квадрат његове угаоне брзине треба да буде једнак квадрату угаоне брзине за обилажење око сателита, такође по кружници. У случају да је планета Јупитер ($\\mathfrak{M}_J = 317{,}4\\,\\mathfrak{M}_\\oplus$, $\\oplus$ - знак за Земљу), а сателит Европа ($\\mathfrak{M}_E = 0{,}65\\,\\mathfrak{M}_M$, $\\mathfrak{M}_M$ - маса Месеца) чији је полупречник орбите $\\Re = 670.900$ km, колики је полупречник Хилове сфере? Да ли је могуће безбедно обилажење летелице око Европе, с обзиром на њен полупречник од $1560$ km и занемарљиву атмосферу? Одговори са ДА или НЕ и дај кратко образложење.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A binary star consists of two white dwarfs. Their bolometric apparent magnitudes differ by $\\Delta m_\\mathrm{bol} = 0.2$. The effective temperatures of the components are $10\\,700$ K and $9800$ K. The inclination of the plane and the eccentricity of the orbit are negligible, and the period is $P = 50$ years. What is the greatest distance to this system at which the two stars are seen $\\alpha = 0.5''$ apart? For white dwarfs the following holds: the mass does not exceed the Chandrasekhar limit, $\\mathfrak{M}_\\mathrm{ch} = 1.44\\,\\mathfrak{M}_\\odot$, and the relation between radius and mass is $R^{-1} \\propto \\mathfrak{M}^{1/3}$.",
+     "paper_label": "Regional round",
+     "problem_orig": "Двојна звезда се састоји од два бела патуљка. Њихове болометријске привидне величине се разликују за $\\Delta m_\\mathrm{bol} = 0{,}2$. Ефективне температуре компонената су $10.700$ K и $9800$ K. Нагиб равни и ексцентричност орбите су занемарљиви, а период је $P = 50$ година. Колико је највеће растојање до овог система за које се две звезде виде размакнуте за $\\alpha = 0{,}5''$? За беле патуљке важи: маса не прелази Чандрасекхарову границу, $\\mathfrak{M}_\\mathrm{ch} = 1{,}44\\,\\mathfrak{M}_\\odot$, и релација између полупречника и масе - $R^{-1} \\propto \\mathfrak{M}^{1/3}$.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "At the centre of a quasar there is a black hole whose mass is a billion times that of the Sun. Estimate the lifetime of the quasar if the store of its radiation energy amounts to $1\\%$ of the absolute value of the potential (gravitational) energy of the black hole. The bolometric absolute magnitudes of the Sun and of the quasar are $4.75$ and $-27.44$, respectively.",
+     "paper_label": "Regional round",
+     "problem_orig": "У средишту једног квазара налази се црна рупа чија је маса милијарду пута већа од Сунчеве. Процени век трајања квазара, ако залиха његове енергије зрачења износи $1\\%$ апсолутне вредности потенцијалне (гравитацијске) енергије црне рупе. Болометријске апсолутне величине Сунца и квазара су $4{,}75$ и $-27{,}44$, респективно.",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The Julian, the Gregorian and the Neo-Julian calendar, whose centenary is marked this year, are solar calendars. On which kind of year are they based?",
+     "paper_label": "Regional round",
+     "problem_orig": "Јулијански, грегоријански и неојулијански календар, чија се стогодишњица обележава ове године, су соларни календари. На којој врсти године су засновани?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The Frenchman Charles Messier, the \"comet hunter\", is very well known for his catalogue. The objects of the catalogue carry the letter M in front of their number. Find the odd one out: M3, M13, M15, M31, M92.",
+     "paper_label": "Regional round",
+     "problem_orig": "Француз Шарл Месије, \"ловац на комете\", је веома познат по свом каталогу. Објекти каталога носе испред свог броја ознаку М. Пронађи \"уљеза\": М3, М13, М15, М31, М92.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "At the end of the 20th century a new concept was introduced – dark energy. What was the reason?",
+     "paper_label": "Regional round",
+     "problem_orig": "Крајем XX века уведен је нов појам – тамна енергија. Шта је био разлог?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "An observer at geographical latitude $\\varphi_1 = 45^\\circ$ sees a celestial body at upper culmination at the altitude $h = 59^\\circ 59' 58''$. At the same geographical longitude, at latitude $\\varphi_2 = 15^\\circ$, this celestial body is at the zenith at upper culmination. How far is it from the centre of the Earth? Express the result in astronomical units (au). Is this body, with respect to the Earth, an outer one (greater mean distance from the Sun) or an inner one? A figure is obligatory.",
+     "paper_label": "Regional round",
+     "problem_orig": "Посматрач на географској ширини $\\varphi_1 = 45^\\circ$ види небеско тело у горњој кулминацији на висини $h = 59^\\circ 59' 58''$. На истој географској дужини, на ширини $\\varphi_2 = 15^\\circ$, ово небеско тело је за време горње кулминације у зениту. Колико је оно удаљено од средишта Земље? Резултат изрази у астрономским јединицама (ај). Да ли је ово у односу на Земљу спољашње (веће средње растојање од Сунца) или унутрашње небеско тело? Слика је обавезна.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "It is believed that Triton, the largest satellite of the planet Neptune, was once a dwarf planet, before Neptune \"captured\" it. Suppose that at the moment when the capture began (it ended when Triton entered a stable orbit around Neptune) the forces acting on Triton from the Sun and from Neptune were of equal magnitude, and that Triton was moving as fast as possible with respect to the Sun. How long did its revolution around the Sun last under these conditions? Assume that Neptune moves around the Sun in a circle at a distance of $30$ au, and that its mass is $17$ times the mass of the Earth.",
+     "paper_label": "Regional round",
+     "problem_orig": "Сматра се да је Тритон, највећи сателит планете Нептун, некада био патуљаста планета, пре него што га је Нептун \"заробио\". Нека су у тренутку када је захват почео (завршио се када је Тритон ушао у стабилну орбиту око Нептуна) силе које дејствују на Тритон од Сунца и Нептуна биле једнаке интензивности, а Тритон се кретао најбрже могуће у односу на Сунце. Колико је под овим условима трајало његово обилажење око Сунца? Сматрај да се Нептун креће око Сунца по кружници на растојању од $30$ ај, а његова маса је $17$ пута већа од масе Земље.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "The luminosity classes on the Hertzsprung–Russell diagram are sequences like the main sequence, which is itself a luminosity class (V). Luminosity class I is formed by the supergiants. For them, in the range of effective temperatures from $3700$ K to $12\\,000$ K, $L \\approx \\mathrm{const}$ ($L$ denotes the luminosity). Let a supergiant be given whose effective temperature is in the middle of this range, and whose bolometric correction is $BC = -0.21$ ($M_{\\mathrm{bol}\\odot} = 4.75$). The apparent magnitude of the supergiant is $m_v = 1.80$, and the corresponding interstellar extinction is $A_v = 0.56$. The accuracy of an interferometric measurement is $0.2 \\cdot 10^{-3}{}''$. Is the value of the apparent diameter of this supergiant reliable? The radius of the supergiant that has the highest effective temperature in this range is $45$ times the solar radius.",
+     "paper_label": "Regional round",
+     "problem_orig": "Класе луминозности на Херцшпрунг-Раселовом дијаграму су низови попут главног низа који је и сам класа луминозности (V). Класу луминозности I образују суперџинови. За њих у распону ефективне температуре од $3.700$ K до $12.000$ K важи $L \\approx \\mathrm{const}$ ($L$ је ознака за луминозност). Нека је дат суперџин чија је ефективна температура на средини овог распона, а болометријска поправка $BC = -0{,}21$ ($M_{\\mathrm{bol}\\odot} = 4{,}75$). Привидна величина суперџина је $m_v = 1{,}80$, одговарајућа међузвездана екстинкција $A_v = 0{,}56$. Тачност интерферометријског мерења једнака је $0{,}2 \\cdot 10^{-3}{}''$. Да ли је вредност привидног пречника овог суперџина поуздана? Полупречник суперџина који има највећу ефективну температуру у овом распону је $45$ пута већи од Сунчевог.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "For very distant galaxies there is a problem with the photometric determination of distance. Because of the red shift, measurements made on the Earth refer to wavelengths that are noticeably larger than those at the source, i.e. in the galaxy itself. That is why a correction known as the $K$ correction is applied to the measured apparent magnitude. It is a function of the red shift. A galaxy is given for which the expected absolute magnitude is $M_v = -19.5$ (visual, $\\lambda_v$ nm), its radial velocity is $v_\\mathrm{rad} = 198\\,230$ km s$^{-1}$, and a measurement of the apparent magnitude in the J filter ($\\lambda_J = 1220$ nm) gives $m_J = 25.1$. Assuming that the spectrum of this galaxy is similar to the spectrum of the Sun, for which $M_J = 6.82$, estimate the correction $K$ and on the basis of that estimate determine the distance to the galaxy (do not use Hubble's law). How long has the light been travelling from it to us?\n\n[Editorial note, not printed in this question: The value of the visual wavelength is missing in the published file, \"λ\" with the index v followed directly by \"nm\". The table of constants of the competition gave the visual absolute magnitude of the Sun as 4.82.]",
+     "paper_label": "Regional round",
+     "problem_orig": "Код веома далеких галаксија постоји проблем код фотометријског одређивања растојања. Мерења обављена на Земљи односе се, због црвеног помака, на таласне дужине које су осетно веће од оних на извору, тј. на самој галаксији. Зато се на измерену привидну величину примењује поправка позната као $K$ поправка. Она је функција црвеног помака. Дата је галаксија за коју се очекује апсолутна величина $M_v = -19{,}5$ (визуална, $\\lambda_v$ nm), њена радијална брзина је $v_\\mathrm{rad} = 198\\,230$ km s$^{-1}$, а мерење привидне величине за филтер J ($\\lambda_J = 1220$ nm) даје $m_J = 25{,}1$. Под претпоставком да је спектар ове галаксије сличан спектру Сунца за кога важи $M_J = 6{,}82$ процени поправку $K$ и на основу те процене одреди растојање до галаксије (не користи Хаблов закон). Колико времена је светлост путовала од ње до нас?\n\n[Напомена редакције, не стоји у задатку: У објављеном тексту недостаје вредност визуалне таласне дужине, \"λ\" са индексом v па одмах \"nm\". Списак константи такмичења даје визуалну апсолутну величину Сунца 4,82.]",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The star Regulus ($\\alpha$ Leonis) is at upper culmination at $20^\\mathrm{h}\\,50^\\mathrm{min}\\,14^\\mathrm{s}$ (20 April 2024). At what time will its upper culmination take place $8$ days later?",
+     "paper_label": "Regional round",
+     "problem_orig": "Звезда Регулус ($\\alpha$ Leonis) је у горњој кулминацији у $20^\\mathrm{h}\\,50^\\mathrm{min}\\,14^\\mathrm{s}$ (20. априла 2024. године). У које ће време да се догоди њена горња кулминација кроз $8$ дана?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "One of the differences between supernovae of type Ia and type II is the appearance of their spectra, specifically in one line. Which line is it? In which type of supernova does it appear? What type of line is it (emission or absorption)?",
+     "paper_label": "Regional round",
+     "problem_orig": "Једна од разлика између супернових типа Ia и II јесте изглед њихових спектара, и то специфично у једној линији. Која је линија у питању? У ком типу супернових се појављује? Који тип линије је у питању (емисиона или апсорпциона)?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The apparent magnitude of a star is $m_v = 12.2$ mag, its parallax is $\\pi = 0.001$ arcsec, and its effective temperature is $T_\\mathrm{eff} = 4000$ K. Its bolometric correction is $BC = -0.6$ mag.\n(a) Find the bolometric luminosity of the star in units of the solar luminosity. (15 points)\n(b) Does the star belong to the class of red giants, blue giants or red dwarfs? State the reasons. (5 points)",
+     "paper_label": "Regional round",
+     "problem_orig": "Привидна магнитуда звезде је $m_v = 12{,}2$ mag, паралакса је $\\pi = 0{,}001$ arcsec, а ефективна температура $T_\\mathrm{eff} = 4000$ K. Њена болометријска корекција је $BC = -0{,}6$ mag.\n(а) Наћи болометријску луминозност звезде у јединицама соларне луминозности. (15 поена)\n(б) Да ли звезда припада класи црвених џинова, плавих џинова или црвених патуљака? Навести разлоге. (5 поена)",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "The star $\\beta$ of the constellation Dorado ($\\beta$ Doradus) is a cepheid with a pulsation period of $9.84$ days. We shall assume that the star is brightest when it has the radius $R_1$ and faintest when it has the radius $R_2$. Assume also that the star is perfectly spherical and that it radiates as an absolutely black body throughout the cycle. The bolometric apparent magnitude of the star lies in the range from $3.46$ to $4.08$. From measurements of the Doppler shift we know that during the pulsation the photosphere of the star moves with a mean radial velocity of $12.8\\ \\frac{\\mathrm{km}}{\\mathrm{s}}$. The maxima of the star's radiation corresponding to the highest and the lowest temperature during the pulsation are at the wavelengths $531$ nm and $649$ nm.\n(a) Find the ratio of the smallest and the largest radius of the star. (18 points)\n(b) Calculate the values of these radii in metres. (6 points)\n(c) Calculate the flux of the star when the radius of the star is largest. (2 points)\n(d) What is the distance to this star? (4 points)",
+     "paper_label": "Regional round",
+     "problem_orig": "Звезда $\\beta$ из сазвежђа Златна риба ($\\beta$ Doradus) је цефеида чији је период пулсирања $9{,}84$ дана. Претпоставићемо да је сјај звезде највећи када звезда има радијус $R_1$ и најслабији када звезда има радијус $R_2$. Претпоставимо такође да је звезда потпуно сферног облика и да зрачи као апсолутно црно тело током целог циклуса. Болометријска привидна величина (магнитуда) звезде се налази у опсегу од $3{,}46$ до $4{,}08$. Из мерења Доплеровог помака знамо да се фотосфера звезде током пулсирања креће средњом радијалном брзином од $12{,}8\\ \\frac{\\mathrm{km}}{\\mathrm{s}}$. Максимуми зрачења звезде који одговарају највећој и најмањој температури током пулсирања, су на таласним дужинама $531$ nm и $649$ nm.\n(а) Пронађи однос најмањег и највећег радијуса звезде. (18 поена)\n(б) Израчунати вредности ових радијуса у метрима. (6 поена)\n(в) Израчунати флукс звезде када је радијус звезде највећи. (2 поена)\n(г) Колика је удаљеност до ове звезде? (4 поена)",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "A transit of a planet across the disc of the star HD 209458 lasting $180$ minutes was observed. The orbital period of the planet around the star is $84$ hours. The Doppler shift of the absorption lines formed when radiation passes through the planet's atmosphere was also measured. The Doppler shift corresponds to a difference of $30\\ \\frac{\\mathrm{km}}{\\mathrm{s}}$ in the radial velocity of the planet (with respect to the Earth) at the beginning and at the end of the transit. If the orbit is circular and the line of sight lies in the plane of the orbit, find approximately the radius and the mass of the star and the radius of the planet's orbit.",
+     "paper_label": "Regional round",
+     "problem_orig": "Посматран је прелаз планете преко диска звезде HD 209458 у трајању од $180$ минута. Период обиласка планете око звезде је $84$ часа. Мерен је и Доплеров помак апсорпционих линија које настају при проласку зрачења кроз атмосферу планете. Доплеров помак одговара разлици од $30\\ \\frac{\\mathrm{km}}{\\mathrm{s}}$ у радијалној брзини планете (у односу на Земљу) на почетку прелаза и на крају. Ако је орбита кружна и визура лежи у равни орбите, нађи приближно полупречник и масу звезде и полупречник орбите планете.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Explain the difference between the horizontal and the celestial equatorial coordinate system. State the basic planes, the basic directions and the coordinates of these two systems.",
+     "paper_label": "Municipal round",
+     "problem_orig": "Објаснити разлику између хоризонтског и небеског екваторског координатног система. Навести основне равни, основне правце и координате ова два система.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "What is the difference between a meteoroid, a meteor and a meteorite?",
+     "paper_label": "Municipal round",
+     "problem_orig": "Која је разлика између метеороида, метеора и метеорита?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "For a person who lives in Vlasotince, which lies at the northern geographical latitude $42^\\circ 58'$ and the eastern geographical longitude $22^\\circ 07'$, calculate the altitude of the Sun above the horizon at noon on the day of the winter solstice.\n\n[Editorial note, not printed in this question: The sheet of constants of the paper gives the inclination of the ecliptic to the equator as 23° 26′.]",
+     "paper_label": "Municipal round",
+     "problem_orig": "За особу која живи у Власотинцу, које се налази на северној географској ширини од $42^\\circ 58'$ и источној географској дужини од $22^\\circ 07'$ израчунати колика је висина Сунца над хоризонтом у подне на дан зимског солстиција.\n\n[Напомена редакције, не стоји у задатку: Списак константи уз тест даје нагиб еклиптике према екватору 23° 26′.]",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "If we know that Encke's comet visits us every $3.3$ years, and if we know that its distance from the Sun at perihelion is $0.34$ au, what is the eccentricity ($e$) of its path and what is its distance at aphelion?",
+     "paper_label": "Municipal round",
+     "problem_orig": "Ако знамо да нас Енкеова комета посећује на сваке $3{,}3$ године и ако знамо да је њено растојање од Сунца у перихелу $0{,}34$ AJ колики је ексцентрицитет ($e$) њене путање и колико је њено растојање у афелу?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Jupiter's satellite Callisto moves at a distance of $1.88 \\cdot 10^6$ km from Jupiter. Its orbital period is $16.7$ Earth days. Calculate the mass of Jupiter and express it in Earth masses. Assume that the mass of Callisto is negligible in comparison with the mass of Jupiter.\n\n[Editorial note, not printed in this question: From the sheet of constants of the paper: gravitational constant $6.67 \\times 10^{-11}$ N m$^2$ kg$^{-2}$, mass of the Earth $5.97 \\times 10^{24}$ kg.]",
+     "paper_label": "Municipal round",
+     "problem_orig": "Јупитеров сателит Калисто креће се на растојању $1{,}88 \\cdot 10^6$ km од Јупитера. Његов орбитални период износи $16{,}7$ земаљских дана. Израчунати масу Јупитера и изразити је у масама Земље. Претпоставити да је маса Калиста занемарљива у односу на масу Јупитера.\n\n[Напомена редакције, не стоји у задатку: Из списка константи уз тест: гравитациона константа $6{,}67 \\times 10^{-11}$ N m$^2$ kg$^{-2}$, маса Земље $5{,}97 \\times 10^{24}$ kg.]",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "It is the moment of true noon, and the sidereal time is $s = 21^\\mathrm{h}\\,20^\\mathrm{m}\\,14^\\mathrm{s}$. If the place is in the Earth's northern hemisphere, in which cardinal direction is the Sun? What is the right ascension of the Sun? Determine approximately the month of the year.",
+     "paper_label": "Municipal round",
+     "problem_orig": "Тренутак је право подне, звездано време је $s = 21^\\mathrm{h}\\,20^\\mathrm{m}\\,14^\\mathrm{s}$. Ако се место налази на северној Земљиној хемисфери, на којој страни света је Сунце? Колика је ректасцензија Сунца? Одредити приближно месец у години?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "The opposition of an outer planet takes place when the Earth is between that planet and the Sun. For Mars the so-called great opposition occurs from time to time, when it is $56.7$ million kilometres away from the Earth. Mars takes $1.88$ times longer than the Earth to go around the Sun. What is the greatest distance of this planet from the Earth? Assume that the orbits of the Earth and Mars lie in the same plane and that the Earth is always at the same distance from the Sun, equal to $149.5$ million kilometres.",
+     "paper_label": "Municipal round",
+     "problem_orig": "Опозиција за спољашње планете се догађа онда када се Земља нађе између неке од њих и Сунца. За Марс се догађа с времена на време тзв. велика опозиција када је он удаљен $56{,}7$ милиона километара од Земље. Марс обилази око Сунца $1{,}88$ пута дуже него Земља. Колико је највеће растојање ове планете од Земље? Сматрати да се орбите Земље и Марса налазе у истој равни и да је Земља увек на истом растојању од Сунца једнаком $149{,}5$ милиона километара.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "*The Little Prince* lives on the asteroid *B-612*, which is spherical. Its diameter is $d = 1000$ m, and the density of the asteroid is $\\rho = 2500$ kg/m$^3$. With what maximum speed could the Little Prince walk without leaving the gravitational field of his asteroid?",
+     "paper_label": "Municipal round",
+     "problem_orig": "*Мали Принц* живи на астероиду *Б-612*, који је сферног облика. Његов пречник је $d = 1000$ m, а густина астероида је $\\rho = 2500$ kg/m$^3$. Коликом максималном брзином би Мали Принц смео да хода, а да не напусти гравитационо поље свог астероида?",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "In a distant galaxy, the planet *Tatooine* circles a binary star system. The mass of the first star is $M_1 = 1.2\\,M_\\odot$, $M_2 = 0.6\\,M_\\odot$, and the planet Tatooine is at a distance of $r = 1.5$ au from the centre of mass of the binary system.\na) Determine the period of revolution of the planet around the binary system. (9 points)\nb) The Empire plans to place the \"Death Star\" station in a stable geosynchronous orbit around Tatooine. At what height above the surface should the station be, if the diameter of the planet is $10\\,000$ km, its average density is equal to the density of the Earth, and its rotation period is equal to the rotation period of the Earth? (9 points)\nc) What is the minimum speed needed for the starship Millennium Falcon to escape from the gravitational field of Tatooine? (7 points)",
+     "paper_label": "Municipal round",
+     "problem_orig": "У далекој галаксији, планета *Татуин* кружи око бинарног система звезда. Маса прве звезде је $M_1 = 1{,}2\\,M_\\odot$, $M_2 = 0{,}6\\,M_\\odot$, а планета Татуин се налази на растојању од $r = 1{,}5$ AJ од центра масе бинарног система.\nа) Одредити период обиласка планете око бинарног система. (9 поена)\nб) Империја планира да постави станицу \"Звезда смрти\" у стабилну геосинхрону орбиту око Татуина. На којој висини изнад површине би требало да се налази станица, ако је пречник планете $10\\,000$ km, а њена просечна густина једнака густини Земље и ротациони период једнак ротационом периоду Земље? (9 поена)\nц) Колика је минимална брзина потребна да звездани брод Миленијумски соко побегне из гравитационог поља Татуина? (7 поена)",
+     "orig_lang": "sr"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The masses of five stars are given at the moment when several of them arrive on the main sequence of the Hertzsprung–Russell diagram. Which of the stars will become a neutron star in the final stage of its evolution, and which a white dwarf? Write the answers on the lines.\na) $8 \\cdot 10^{-3}\\,M_\\odot$\nb) $50\\,M_\\odot$\nc) $6\\,M_\\odot$\nd) $16\\,M_\\odot$\ne) $36.42\\,M_\\odot$\nNeutron star: ______ White dwarf: ______",
+     "paper_label": "Regional round",
+     "problem_orig": "Дате су масе пет звезда у тренутку када неколико њих доспева на главни низ Херцшпрунг-Раселовог дијаграма. Која од звезда ће у крајњем стадијуму еволуције постати неутронска звезда, а која бели патуљак? Одговоре упиши на линијама.\nа) $8 \\cdot 10^{-3}\\,M_\\odot$\nб) $50\\,M_\\odot$\nв) $6\\,M_\\odot$\nг) $16\\,M_\\odot$\nд) $36{,}42\\,M_\\odot$\nНеутронска звезда: ______ Бели патуљак: ______",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The Hertzsprung–Russell diagram, which relates the temperature and the luminosity of the stars in our galaxy, is one of the most common visual representations of the evolution of stars. Certain groups of stars can be distinguished on this diagram. Where on the H–R diagram are the stars of high temperature and small radius located? What common name do we give to this group of stars? You may write the answer, legibly, on the given graph.\n\n[Editorial note, not printed in this question: The graph is not reproduced in the published file.]",
+     "paper_label": "Regional round",
+     "problem_orig": "Херцшпрунг-Раселов дијаграм који повезује температуру и луминозност звезда у нашој галаксији је један од најчешћих визуелних репрезентација еволуције звезда. На овом дијаграму се могу издвојити одређене групе звезда. Где се на Х-Р дијаграму налазе звезде високе температуре и малог радијуса? Како заједничким именом називамо ову групацију звезда? Одговор можеш, читко, уписати на датом графику.\n\n[Напомена редакције, не стоји у задатку: График није дат у објављеном документу.]",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Determine the intersection of the diurnal parallel of a celestial body and the celestial equator. Give reasons for your answer.",
+     "paper_label": "Regional round",
+     "problem_orig": "Одреди пресек дневног паралела небеског тела и небеског екватора? Образложи одговор.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "Astronomers plan simultaneous observations of the star Altair ($\\delta = 8^\\circ 52'$) from two locations in Serbia: from the Astronomical Observatory at Zvezdara, in Belgrade ($\\varphi = 44^\\circ 48'$, $\\lambda = 20^\\circ 30'$), and from the Astronomical Station Vidojevica ($\\varphi = 43^\\circ 08'$, $\\lambda = 21^\\circ 33'$). Calculate the time difference between the moments of rising of this star at the two places. Neglect atmospheric refraction and the height of the observer above sea level.",
+     "paper_label": "Regional round",
+     "problem_orig": "Астрономи планирају истовремена посматрања звезде Алтаир ($\\delta = 8^\\circ 52'$) са две локације у Србији: са Астрономске опсерваторије на Звездари, у Београду ($\\varphi = 44^\\circ 48'$, $\\lambda = 20^\\circ 30'$) и са Астрономске станице Видојевица ($\\varphi = 43^\\circ 08'$, $\\lambda = 21^\\circ 33'$). Израчунајте временску разлику између момената изласка ове звезде у ова два места. Занемарити атмосферску рефракцију и висину посматрача изнад нивоа мора.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "During a cycle of $100\\,000$ years the eccentricity of the Earth's orbit reaches its maximum value of $e = 0.06$. Calculate by how many per cent the intensity of the solar radiation at perihelion ($S_p$) is greater than at aphelion ($S_a$) in this case. Solve the problem without using approximate formulas.",
+     "paper_label": "Regional round",
+     "problem_orig": "Током циклуса од $100\\,000$ година, ексцентричност Земљине орбите достиже своју максималну вредност од $e = 0{,}06$. Израчунајте за колико је процената интензитет Сунчевог зрачења у перихелу ($S_p$) већи него у афелу ($S_a$) у овом случају. Задатак решите без примена приближних формула.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "a) Calculate the surface temperature of the Sun and then, assuming that the radiation flux of a sunspot is $20\\%$ of the flux of the photosphere, calculate the temperature of the spot.\nb) At the end of its evolution the Sun will begin to expand and will become a red giant. Its temperature will be $2$ times lower and its luminosity about $400$ times greater. Will the volume of the Sun then include any of the present paths of the planets? Give reasons for your answer.\nc) In the situation described in b) the apparent angular diameter of the Sun ($\\theta_\\odot$) seen from the Earth will change. Calculate the apparent angular diameter of the Sun when it is in the red giant phase.\n(Help: the value of Wien's constant may be approximated by $b = \\frac{hc}{k_B x_0}$, where $x_0 = 4.965$. The periods of revolution of Mercury and Venus are $87.97$ and $224.70$ days, respectively.)",
+     "paper_label": "Regional round",
+     "problem_orig": "а) Израчунати површинску температуру Сунца, а затим, уз претпоставку да флукс зрачења Сунчеве пеге износи $20\\%$ флукса фотосфере, израчунати температуру пеге.\nб) На крају своје еволуције Сунце ће почети да се шири и постаће црвени џин. Температура ће му бити $2$ пута мања, а луминозност око $400$ пута већа. Да ли ће тада Сунчева запремина обухватати неке од садашњих путања планета? Образложити одговор.\nц) У ситуацији наведеној под б) привидни угаони пречник Сунца ($\\theta_\\odot$) ће се променити гледано са Земље. Израчунати привидни угаони пречник Сунца када буде у фази црвеног џина.\n(Помоћ: Вредност Винове константе можете апроксимирати преко $b = \\frac{hc}{k_B x_0}$, где је $x_0 = 4{,}965$. Периоди револуције за Меркур и Венеру су $87{,}97$ и $224{,}70$ дана, респективно.)",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Observing the spectrum of a galaxy, an astronomer noticed that the characteristic hydrogen line $H_\\alpha$, whose laboratory wavelength is $\\lambda_0 = 656.28$ nm, is shifted to the wavelength $\\lambda = 656.78$ nm. Calculate the velocity of the galaxy and determine whether it is receding from the Earth or approaching it. If we assume that this galaxy is similar to our own galaxy, so that it has an absolute visual magnitude $M_\\mathrm{v} = -20.6$, and that its apparent visual magnitude is $m_\\mathrm{v} = 6.9$, determine the distance to this galaxy. The interstellar extinction in the direction of the galaxy is $A_\\mathrm{v} = 0.17$.",
+     "paper_label": "Regional round",
+     "problem_orig": "Посматрањем спектра галаксије астроном је уочио да је карактеристична линија водоника $H_\\alpha$, чија је лабораторијска таласна дужина $\\lambda_0 = 656{,}28$ nm, померена на таласну дужину $\\lambda = 656{,}78$ nm. Израчунајте брзину галаксије и одредите да ли се она удаљава од Земље или се приближава. Ако претпоставимо да је ова галаксија слична нашој галаксији, те да има апсолутну визуелну магнитуду од $M_\\mathrm{v} = -20{,}6$, а привидна визуелна магнитуда јој је $m_\\mathrm{v} = 6{,}9$, одреди удаљеност до ове галаксије. Међузвездана екстинкција у правцу галаксије је $A_\\mathrm{v} = 0{,}17$.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Seven days after an eclipse of the Sun, the Moon is in:\n(a) Orion\n(b) Scorpius\n(c) Aquila\n(d) Hercules",
+     "paper_label": "Municipal round",
+     "problem_orig": "Седам дана после помрачења Сунца, Месец се налази у:\n(а) Ориону\n(б) Шкорпији\n(в) Орлу\n(г) Херкулу",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Galileo did not discover:\n(a) Europa\n(b) Titan\n(c) Callisto\n(d) Ganymede",
+     "paper_label": "Municipal round",
+     "problem_orig": "Галилео није открио:\n(а) Европу\n(б) Титан\n(в) Калисто\n(г) Ганимед",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "As seen from the Earth, in what phase is Venus when it is at greatest elongation?\n(a) New\n(b) In opposition\n(c) Quarter\n(d) Full",
+     "paper_label": "Municipal round",
+     "problem_orig": "Када се гледа са Земље, у којој је фази Венера када је у највећој елонгацији?\n(а) Млад\n(б) У опозицији\n(в) Четвртина\n(г) Пуна",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "Which of the following types of extrasolar planets were the first to be discovered around stars of solar type?\n(a) Earth-like planets\n(b) Super-Earths\n(c) Mini-Neptunes\n(d) Hot Jupiters",
+     "paper_label": "Municipal round",
+     "problem_orig": "Који од следећих типова вансоларних планета су први откривани око звезда Сунчевог типа?\n(а) планете сличне Земљи\n(б) Супер-Земље\n(в) Мини-Нептуни\n(г) Врући Јупитери",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Estimate the mean orbital speed of the Earth around the Sun, assuming a circular orbit. Then, for the eccentricity of the Earth's orbit $e = 0.0167$, estimate the difference of the speeds at perihelion and aphelion.\n(a) $30$ km/s; $1.017$\n(b) $29.8$ km/s; $3\\%$\n(c) $29.8$ km/s; $0.967$\n(d) $300$ m/s; $1.033$\n(e) $42$ km/s; $1.033$",
+     "paper_label": "Municipal round",
+     "problem_orig": "Проценити средњу орбиталну брзину Земље око Сунца претпостављајући кружну орбиту. Затим, за ексцентричност Земљине орбите $e = 0.0167$, проценити разлику брзина у перихелу и афелу.\n(а) $30$ km/s; $1.017$\n(б) $29.8$ km/s; $3\\%$\n(в) $29.8$ km/s; $0.967$\n(г) $300$ m/s; $1.033$\n(д) $42$ km/s; $1.033$",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "Determine for which geographical latitudes the star Antares ($\\alpha$ Scorpii, $\\delta = -26^\\circ 19'$) never rises.\n(a) $26^\\circ 19'$\n(b) $63^\\circ 41'$\n(c) $56^\\circ 19'$\n(d) It never happens\n(e) $53^\\circ 41'$",
+     "paper_label": "Municipal round",
+     "problem_orig": "Одредите за које географске ширине звезда Антарес ($\\alpha$ Scorpii, $\\delta = -26^\\circ 19'$) никад не излази.\n(а) $26^\\circ 19'$\n(б) $63^\\circ 41'$\n(в) $56^\\circ 19'$\n(г) Никад се не дешава\n(д) $53^\\circ 41'$",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Assign the corresponding name to each of the imaginary lines in the sky:\n(a) 1 - ecliptic, 2 - celestial equator, 3 - local meridian\n(b) 1 - local meridian, 2 - ecliptic, 3 - galactic equator\n(c) 1 - galactic equator, 2 - celestial equator, 3 - ecliptic\n(d) 1 - local meridian, 2 - ecliptic, 3 - celestial equator\n(e) 1 - local meridian, 2 - celestial equator, 3 - ecliptic\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rs2-2026-2-7-1.png",
+     "paper_label": "Municipal round",
+     "problem_orig": "Додели свакој од замишљених линија на небу одговарајући назив:\n(а) 1 - еклиптика, 2 - небески екватор, 3 - локални меридијан\n(б) 1 - локални меридијан, 2 - еклиптика, 3 - галактички екватор\n(в) 1 - галактички екватор, 2 - небески екватор, 3 - еклиптика\n(г) 1 - локални меридијан, 2 - еклиптика, 3 - небески екватор\n(д) 1 - локални меридијан, 2 - небески екватор, 3 - еклиптика\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/rs2-2026-2-7-1.png",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "Astronomers have discovered an asteroid whose mean distance from the Sun is $a = 4$ au. Calculate its synodic period.\n(a) $2$ years\n(b) $4$ years\n(c) $8$ years\n(d) $1.14$ years\n(e) $0.89$ years",
+     "paper_label": "Municipal round",
+     "problem_orig": "Астрономи су открили астероид чија је средња удаљеност од Сунца $a = 4$ AJ. Израчунајте његов синодички период.\n(а) $2$ године\n(б) $4$ године\n(в) $8$ година\n(г) $1{,}14$ година\n(д) $0{,}89$ година",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "You are on an expedition led by Dr Liet Kynes on the planet Arrakis. Your aim is to study the spice and the movement of water in the Deep Desert. Together with you there is a group of natives, the Fremen, who acquaint you with their culture and help you not to summon Shai-Hulud.\nAt one moment, when the Sun suddenly begins to darken, the inhabitants interpret this as a sign of fate and believe that something bad will happen. However, as an astronomer you conclude that it is a total eclipse of the Sun, caused by the natural motion of celestial bodies. You begin to measure the duration of the eclipse and find that it lasts $3.2$ minutes.\nIf we assume that the rotation of Arrakis is equal to that of the Earth, that the planet has only one natural satellite and that the orbits are circular, which of the following statements is correct?\n(a) The eclipse happens because the Moon is in the full Moon phase, and during $3.2$ minutes the planet turns through $3.2^\\circ$.\n(b) The eclipse happens because the Moon is in the new Moon phase, and during $3.2$ minutes the planet turns through approximately $0.8^\\circ$ owing to its rotation about its axis.\n(c) The eclipse happens because the planet is between the Sun and the Moon, and during $3.2$ minutes the planet turns through $0.25^\\circ$.\n(d) The eclipse happens because the Moon rotates about its axis, and during $3.2$ minutes the planet does not turn noticeably.",
+     "paper_label": "Municipal round",
+     "problem_orig": "Ти се налазиш на експедицији коју води др Лијет Каинс на планети Аракис. Ваш циљ је проучавање зачина и кретања воде у Дубокој пустињи. Заједно са вама налази се и група староседелаца, Фремена, који вас упознају са својом културом и помажу вам да не призовете Шаи-Хулуда.\nУ једном тренутку, када Сунце изненада почиње да се замрачује, становници то тумаче као знак судбине и верују да ће се нешто лоше догодити. Међутим, ти као астроном/киња закључујеш да је у питању потпуно помрачење Сунца, изазвано природним кретањем небеских тела. Почињеш да мериш трајање помрачења и добијаш да оно траје $3{,}2$ минута.\nУколико претпоставимо да је ротација Аракиса једнака Земљиној, да планета има само један природни сателит и да су орбите кружне, која од следећих изјава је тачна?\n(а) Помрачење се дешава јер је Месец у фази пуног Месеца, а током $3{,}2$ минута планета се окрене за $3{,}2^\\circ$.\n(б) Помрачење се дешава јер је Месец у фази младог Месеца, а током $3{,}2$ минута планета се окрене за приближно $0{,}8^\\circ$ услед ротације око своје осе.\n(в) Помрачење се дешава јер је планета између Сунца и Месеца, а током $3{,}2$ минута планета се окрене за $0{,}25^\\circ$.\n(г) Помрачење се дешава јер се Месец окреће око своје осе, а планета се током $3{,}2$ минута не окрене приметно.",
+     "orig_lang": "sr"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "During the preparations for the astronomy competition in the school year 2015/2016, pupils of a secondary school in Belgrade observed the comet named \"96P\". They decided to attach a camera to the school telescope, and on a clear night, 2 October 2015, they managed to photograph the comet. The pupils who are competing in astronomy today plan to observe this same comet. They know that its semi-major axis is $a = 3.031$ au and its eccentricity $e = 0.962$. When will the pupils of this competition next be able to observe the comet \"96P\"?\n(a) in June 2025\n(b) in April 2026\n(c) in May 2026\n(d) in May 2028\n(e) in October 2030\n\n[Editorial note, not printed in this question: The elements given are those of the paper. The competition took place on 21 February 2026.]",
+     "paper_label": "Municipal round",
+     "problem_orig": "Током припрема за такмичење из астрономије у школској години 2015/2016, ученици средње школе из Београда су посматрали комету са именом \"96Р\". Одлучили су да на школски телескоп накаче фотоапарат и једне ведре ноћи, 02. октобра 2015. године успели су да сниме комету. Ученици који се данас такмиче из астрономије, планирају да посматрају ову исту комету. Они знају да је њена велика полуоса $a = 3.031$ AJ док је њена ексцентричност $e = 0.962$. Када ће следећи пут, ученици са овог такмичења, моћи да посматрају комету \"96Р\"?\n(а) у јуну 2025. године\n(б) у априлу 2026. године\n(в) у мају 2026. године\n(г) у мају 2028. године\n(д) у октобру 2030. године\n\n[Напомена редакције, не стоји у задатку: Дати елементи су они из теста. Такмичење је одржано 21. фебруара 2026.]",
+     "orig_lang": "sr"
+    }
+   ]
+  }
+ ]
+}
