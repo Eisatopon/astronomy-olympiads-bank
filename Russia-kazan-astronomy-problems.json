@@ -1,0 +1,1350 @@
+{
+ "competition": "Kazan Federal University Interregional Subject Olympiad (МПО КФУ), Russia — astronomy, final and selection rounds, grades 8–11",
+ "years": [
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "SpaceX plans to launch N = 30000 Starlink satellites. The satellites will be placed in orbits with heights h = 550 km, practically uniformly in near-Earth space, and will provide the whole world with broadband internet. However, the good aim has a high price: it will become harder to carry out astronomical observations, since the sky will fill with moving bright sources. Estimate within what limits the angular distance between two neighbouring satellites will change when observed from the Earth.\n[Reference data: radius of the Earth 6371 km.]",
+     "paper_label": "Final round (grade 11)",
+     "problem_orig": "Компания SpaceX планирует запустить N = 30000 спутников Starlink. Спутники будут располагаться на орбитах с высотами h = 550 км практически равномерно в околоземном пространстве и обеспечат весь мир широкополосным интернетом. Однако благая цель имеет высокую цену – проводить астрономические наблюдения станет сложнее, так как небо заполнится перемещающимися яркими источниками. Оцените, в каких пределах будет изменяться угловое расстояние между двумя соседними спутниками при наблюдении с Земли.\n[Справочные данные: радиус Земли 6371 км.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "The parallax of a star of magnitude $8^m$ is 0.015\" ± 0.005\". What is the distance to the star, and with what accuracy is it determined?",
+     "paper_label": "Final round (grade 11)",
+     "problem_orig": "Параллакс звезды $8^m$ составляет 0.015\" ± 0.005\". Каково расстояние до звезды и с какой точностью оно определено?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "The most widespread mistake in answering the question \"why do the seasons change?\" is this: \"in winter we are farther from the Sun, and in summer closer\". Leaving aside the obvious absurdity of this statement (in that case the change of seasons would happen on the whole Earth at the same time, including the equator and the Southern Hemisphere), we ask you to calculate the eccentricity of the Earth's orbit for which the summer and winter temperatures at the latitude of Kazan (56°) would differ approximately as in reality (and would be +25 °C and -20 °C, respectively). Assume here that the Earth's axis of rotation is perpendicular to the plane of the ecliptic, and that the semi-major axis of the orbit keeps the value of 1 au.\n[Reference data: the temperature of absolute zero is -273.15 °C.]",
+     "paper_label": "Final round (grade 11)",
+     "problem_orig": "Наиболее распространённая ошибка при ответе на вопрос «почему происходит смена времён года?» такова – «зимой мы дальше от Солнца, а летом ближе». Оставив за скобками очевидную нелепость этого утверждения (в таком случае смена времён года происходила бы на всей Земле одновременно – в т.ч. и на экваторе, и в Южном полушарии), предлагаем рассчитать эксцентриситет земной орбиты, при котором на широте Казани (56°) летняя и зимняя температуры отличались бы примерно так, как в реальности (и составляли +25 °C и -20 °C, соответственно). При этом предполагаем, что ось вращения Земли перпендикулярна плоскости эклиптики, а большая полуось орбиты сохраняет значение в 1 а.е.\n[Справочные данные: температура абсолютного нуля -273.15 °C.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "What is the smallest amount by which the speed of a geostationary satellite (this is the name of a satellite that hangs motionless above a certain point of the Earth's equator) has to be changed so that the satellite falls onto the Earth's surface on that same revolution? Take the vector of the change of velocity to be parallel to the satellite's velocity vector itself; neglect friction in the Earth's atmosphere.\n[Reference data: mass of the Earth $6\\cdot 10^{27}$ g, radius of the Earth 6371 km, $G = 6.67\\cdot 10^{-11}$ m$^3$/(kg·s$^2$).]",
+     "paper_label": "Final round (grade 11)",
+     "problem_orig": "На какую минимальную величину надо изменить скорость геостационарного спутника (так называют неподвижно висящий над определенной точкой экватора Земли спутник), чтобы в тот же виток спутник упал на поверхность Земли? Вектор изменения скорости считать параллельным самому вектору скорости спутника, трением в атмосфере Земли пренебречь.\n[Справочные данные: масса Земли $6\\cdot 10^{27}$ г, радиус Земли 6371 км, $G = 6.67\\cdot 10^{-11}$ м$^3$/(кг·с$^2$).]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "You are given a Hertzsprung–Russell diagram (also called a temperature–luminosity diagram). The temperature of the star (in kelvins) is plotted along the abscissa, and the luminosity (in luminosities of the Sun) along the ordinate. In the lower part of the diagram there is the region of white dwarfs (White Dwarfs). The red point marks the position of the Sun. With the help of calculations made using this diagram, explain why they are called so.\n[Reference data: temperature of the Sun 5800 K, radius of the Sun $6.96\\cdot 10^5$ km, radius of the Earth 6371 km.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2021-1-5-1.png",
+     "paper_label": "Final round (grade 11)",
+     "problem_orig": "Вам предложена диаграмма Герцшпрунга-Рассела (она же диаграмма температура-светимость). По оси абсцисс отложена температура звезды (в градусах Кельвина), по оси ординат – светимость (в светимостях Солнца). В нижней части диаграммы находится область белых карликов (White Dwarfs). Красной точкой обозначено положение Солнца. С помощью расчетов, выполненных с использованием этой диаграммы, объясните, почему они так называются.\n[Справочные данные: температура Солнца 5800 К, радиус Солнца $6.96\\cdot 10^5$ км, радиус Земли 6371 км.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2021-1-5-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "An astronomical calendar states that in Moscow on 20.03.2015 at $10^h19^m$ UT the maximum phase of a partial solar eclipse will be observed, and on 28 September at $2^h47^m$ UT that of a lunar eclipse. It is planned to observe the first in Saint Petersburg, and the second in Kazan. At what local mean solar time of these places will these phenomena be observed? (Coordinates of Moscow: φ = 56°, λ = 38°; of Kazan: φ = 56°, λ = 49°; of Saint Petersburg: φ = 60°, λ = 30°.)",
+     "paper_label": "Final round (grade 10)",
+     "problem_orig": "В астрономическом календаре указано, что в Москве 20.03.2015 в $10^h19^m$ UT будет наблюдаться максимальная фаза частного Солнечного затмения, а 28 сентября в $2^h47^m$ UT – Лунного. Первое планируется наблюдать в Санкт-Петербурге, а второе – в Казани. Во сколько по местному среднему солнечному времени этих населенных пунктов будут наблюдаться эти явления? (Координаты Москвы: φ = 56°, λ = 38°; Казани: φ = 56°, λ = 49°; Санкт-Петербурга: φ = 60°, λ = 30°.)",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "On 22 June two schoolchildren simultaneously observe the Sun at upper culmination, in both cases at an altitude of 75° above the horizon. Determine the latitudes of the observers and the distance between them.\n[Reference data: inclination of the Earth's equator to the plane of the ecliptic ε = 23°26', radius of the Earth 6371 km.]",
+     "paper_label": "Final round (grade 9)",
+     "problem_orig": "22 июня два школьника одновременно наблюдают Солнце в верхней кульминации, в обоих случаях на высоте 75° над горизонтом. Определите широты наблюдателей и расстояние между ними.\n[Справочные данные: наклонение экватора Земли к плоскости эклиптики ε = 23°26', радиус Земли 6371 км.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "At what distance should the star of problem 2 be for its magnitude to be $3^m$? [Problem 2: a star of magnitude $8^m$ has a parallax of 0.015\" ± 0.005\".]",
+     "paper_label": "Final round (grade 9)",
+     "problem_orig": "На каком расстоянии должна быть звезда из задачи 2, чтобы ее блеск составил $3^m$? [Задача 2: параллакс звезды $8^m$ составляет 0.015\" ± 0.005\".]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "Which circle of the celestial sphere always passes through the zenith?\n1) a vertical circle\n2) the celestial equator\n3) an almucantar\n4) the ecliptic",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Какой круг небесной сферы всегда проходит через точку зенита?\n1) Вертикал\n2) небесный экватор\n3) Альмукантарат\n4) Эклиптика",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "Imagine that you find yourself at the North Pole at the beginning of January around midnight and decide to find the North Star. In which direction should you look for it?\n1) north\n2) south\n3) the zenith\n4) the nadir",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Представьте, что вы оказались на северном полюсе в начале января в районе полуночи и решили найти полярную звезду. В каком направлении вам следует ее искать?\n1) севера\n2) юга\n3) зенита\n4) надира",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "The Moon in the first quarter can be observed close to:\n1) Venus at elongation\n2) Jupiter at opposition\n3) Mars at quadrature\n4) Saturn at conjunction",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Луна в первой четверти может наблюдаться вблизи с:\n1) Венерой в элонгации\n2) Юпитером в противостоянии\n3) Марсом в квадратуре\n4) Сатурном в соединении",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "Which of these phenomena can be observed on Mars?\n1) an elongation of the Earth\n2) an opposition of Venus\n3) a total solar eclipse\n4) an aurora",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Какое из явлений можно наблюдать на Марсе?\n1) Элонгацию Земли\n2) Противостояние Венеры\n3) Полное солнечное затмение\n4) Полярное сияние",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "problem": "The age of the Sun is approximately:\n1) 20 million years\n2) 1000 million years\n3) 4500 million years\n4) 14 billion years",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Возраст Солнца составляет примерно:\n1) 20 миллионов лет\n2) 1000 миллионов лет\n3) 4500 миллионов лет\n4) 14 миллиардов лет",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "problem": "A sundial (without additional instruments) cannot be used for:\n1) determining the true local solar time\n2) determining the mean local solar time\n3) determining the latitude\n4) determining the calendar date",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Солнечные часы (без дополнительных приборов) нельзя использовать для:\n1) определения истинного местного солнечного времени\n2) определения среднего местного солнечного времени\n3) определения широты\n4) определения календарной даты",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "problem": "Horizontal parallax is a special case of the parallax called:\n1) diurnal\n2) annual\n3) equatorial\n4) azimuthal",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Горизонтальный параллакс это частный случай параллакса:\n1) Суточного\n2) Годичного\n3) Экваториального\n4) Азимутального",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "problem": "The Sun's corona radiates mainly:\n1) in the optical range of the spectrum\n2) in the infrared range of the spectrum\n3) in the microwave range of the spectrum\n4) in the ultraviolet range and at shorter wavelengths",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Корона Солнца излучает преимущественно:\n1) в оптическом диапазоне спектра\n2) в инфракрасном диапазоне спектра\n3) в микроволновом диапазоне спектра\n4) в ультрафиолетовом диапазоне и на более коротких длинах волн",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "problem": "All the stars seen separately in the sky with the naked eye belong to:\n1) the Solar System\n2) the Orion Arm\n3) the Sagittarius Arm\n4) the Milky Way Galaxy",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Все звёзды, видимые на небе раздельно невооруженным глазом, принадлежат:\n1) Солнечной системе\n2) Рукаву Ориона\n3) Рукаву Стрельца\n4) Галактике Млечный Путь",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 10,
+     "problem": "Which phenomenon does not happen on the Earth every year?\n1) a solar eclipse\n2) a lunar eclipse\n3) a transit of Venus across the Sun's disc\n4) the fall of a meteorite",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Какое явление не происходит на Земле ежегодно?\n1) Солнечное затмение\n2) Лунное затмение\n3) прохождение Венеры по диску Солнца\n4) падение метеорита",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 11,
+     "problem": "Arrange the objects in the chronological order of their discovery. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) Jupiter\nB) Neptune\nC) Makemake\nD) the radio source Sagittarius A",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Расположите объекты по хронологии их открытия. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) Юпитер\nБ) Нептун\nВ) Макемаке\nГ) радиоисточник Стрелец А",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 12,
+     "problem": "Arrange the objects in order of increasing minimum possible distance from the observer. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) a meteoroid\nB) a meteorite\nC) a meteor\nD) the Moon",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Расположите объекты в порядке увеличения минимально возможного расстояния от наблюдателя. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) метеороид\nБ) метеорит\nВ) метеор\nГ) Луна",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 13,
+     "problem": "The parallax of a star is one tenth of an arcsecond. Calculate the distance to it in astronomical units. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Параллакс звезды равен одной десятой угловой секунды. Вычислите расстояние до нее в астрономических единицах. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 14,
+     "problem": "On the day of the autumnal equinox there was a total lunar eclipse. What is the declination of the Moon in degrees at that moment? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "В день осеннего равноденствия произошло полное лунное затмение. Какова градусная мера склонения Луны в этот момент? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 15,
+     "problem": "How many times would a person have to be reduced proportionally in size so that with the naked eye the person would see (at the limit of detection) stars 5 magnitudes brighter than in the normal state, when the diameter of the pupil is 6 mm? Give the answer in integers without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Во сколько раз требуется пропорционально уменьшить человека, чтобы невооруженным глазом он видел (на пределе обнаружения) звёзды на 5 величин более яркие, чем в нормальном состоянии, когда диаметр его зрачка – 6 мм? Ответ дать в целых числах без указания единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 16,
+     "problem": "A comet moves on an orbit with a semi-major axis of 9 au and an eccentricity of 0.9. Calculate the period of revolution of the comet around the Sun in Earth years. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Комета движется по орбите с большой полуосью 9 а.е. и эксцентриситетом 0.9. Вычислите период обращения кометы вокруг Солнца в земных годах. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 17,
+     "problem": "A galaxy is receding from the Milky Way with a speed of 1440 km/s. What is the distance to it, expressed in megaparsecs? Take the Hubble constant to be 72 km/s/Mpc. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Галактика удаляется от Млечного Пути со скоростью 1440 км/с. Чему равно расстояние до неё, выраженное в мегапарсеках? Постоянную Хаббла принять равной 72 км/с/Мпк. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 18,
+     "problem": "One star has a radius 10 times larger than another, and their temperatures are equal. By how many magnitudes is it brighter? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Одна звезда имеет в 10 раз больший радиус, чем другая, а их температуры равны. На сколько звёздных величин она ярче? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 19,
+     "problem": "The latitude of Kazan is approximately 56 degrees. Taking the angle of inclination of the ecliptic to the equator to be 23 degrees, calculate the maximum noon altitude of the Sun in Kazan. Give the answer in degrees, as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Широта Казани приблизительно равна 56 градусам. Считая, что угол наклона эклиптики к экватору равен 23 градусам, вычислите максимальную полуденную высоту Солнца в Казани. Ответ дать в градусах, в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 20,
+     "problem": "Match the object of study with the spacecraft that studied it. Write the answer as a sequence of capital letters, without spaces or commas.\n1) Mars\n2) Pluto\n3) Comet Churyumov–Gerasimenko\n4) the planet Venus\nA) Curiosity\nB) Philae + Rosetta\nC) New Horizons\nD) Vega",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 1",
+     "problem_orig": "Соотнесите объект исследования с аппаратом, его исследовавшим. Ответ запишите в виде последовательности заглавных букв, без пробелов или запятых.\n1) Марс\n2) Плутон\n3) Комета Чурюмова-Герасименко\n4) Планета Венера\nА) Кьюриосити\nБ) Филы+Розетта\nВ) Новые Горизонты\nГ) Вега",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "Which line on the celestial sphere always passes through the zenith at the Earth's equator?\n1) the celestial equator\n2) the ecliptic\n3) the mathematical horizon\n4) an almucantar",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Какая линия на небесной сфере всегда проходит через зенит на экваторе Земли?\n1) небесный экватор\n2) эклиптика\n3) математический горизонт\n4) альмукантарат",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "At the equator the North Star (taking refraction into account):\n1) does not rise\n2) does not set\n3) does not culminate\n4) rises and sets",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "На экваторе полярная звезда (с учетом рефракции):\n1) не восходит\n2) не заходит\n3) не кульминирует\n4) восходит и заходит",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "During a lunar eclipse one can observe close to the Moon:\n1) Mercury at elongation\n2) Venus at conjunction\n3) Mars at opposition\n4) Jupiter at quadrature",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Во время лунного затмения можно наблюдать вблизи Луны:\n1) Меркурий в элонгации\n2) Венеру в соединении\n3) Марс в противостоянии\n4) Юпитер в квадратуре",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "Which of these phenomena can be observed on Mercury?\n1) an elongation of the Earth\n2) an opposition of Venus\n3) a total solar eclipse\n4) an aurora",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Какое из явлений можно наблюдать на Меркурии?\n1) Элонгацию Земли\n2) Противостояние Венеры\n3) Полное солнечное затмение\n4) Полярное сияние",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "The age of our Galaxy is approximately:\n1) 20 million years\n2) 4500 million years\n3) not less than 10 billion years\n4) more than 14 billion years",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Возраст нашей Галактики составляет примерно:\n1) 20 миллионов лет\n2) 4500 миллионов лет\n3) не менее 10 миллиардов лет\n4) более 14 миллиардов лет",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "The length of the calendar year cannot be determined with the help of:\n1) a sundial\n2) observations of the azimuth of sunrise\n3) observations of the noon altitude of the Sun\n4) observations of the change of the lunar phases",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Продолжительность календарного года нельзя определить с помощью:\n1) солнечных часов\n2) наблюдения азимута восхода Солнца\n3) наблюдения полуденной высоты Солнца\n4) наблюдения смены лунных фаз",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": "The annual parallax is smaller than the horizontal parallax approximately:\n1) 23 500 times\n2) 47 000 times\n3) 94 000 times\n4) they cannot be compared, since they are used for studying different objects",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Годичный параллакс меньше горизонтального примерно:\n1) в 23 500 раз\n2) в 47 000 раз\n3) в 94 000 раз\n4) их нельзя сравнивать, поскольку применяются для изучения разных объектов",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "The Sun's photosphere radiates mainly\n1) in the optical range of the spectrum\n2) in the infrared range of the spectrum\n3) in the microwave range of the spectrum\n4) in the ultraviolet range and at shorter wavelengths",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Фотосфера Солнца излучает преимущественно\n1) в оптическом диапазоне спектра\n2) в инфракрасном диапазоне спектра\n3) в микроволновом диапазоне спектра\n4) в ультрафиолетовом диапазоне и на более коротких длинах волн",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "Choose the correct statement:\n1) All the stars seen separately in the sky with the naked eye belong to our Galaxy.\n2) All the planets of the Solar System are visible with the naked eye.\n3) With the naked eye (in good conditions and with normal eyesight) it is impossible to see any other galaxy except the Milky Way.\n4) All the planets revolve around the centre of the Sun.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Выберете верное утверждение:\n1) Все звёзды, видимые на небе раздельно невооруженным глазом принадлежат нашей Галактике.\n2) Все планеты Солнечной системы видны невооруженным глазом.\n3) Невооруженным глазом (в хороших условиях и при нормальном зрении) нельзя увидеть ни одну другую галактику, кроме Млечного пути.\n4) Все планеты вращаются вокруг центра Солнца.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "problem": "Which phenomenon cannot help to determine the distance to the Sun?\n1) a solar eclipse\n2) a lunar eclipse\n3) a transit of Venus across the Sun's disc\n4) a transit of the satellite Io across Jupiter's disc",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Какое явление не может помочь определить расстояние до Солнца?\n1) Солнечное затмение\n2) Лунное затмение\n3) прохождение Венеры по диску Солнца\n4) прохождение спутника Ио по диску Юпитера",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 11,
+     "problem": "Arrange the objects in order of distance from the Sun. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) Jupiter\nB) the Andromeda Nebula\nC) the radio source Sagittarius A\nD) Proxima Centauri",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Расположите объекты по мере удаления от Солнца. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) Юпитер\nБ) Туманность Андромеды\nВ) радиоисточник Стрелец А\nГ) Проксима Центавра",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 12,
+     "problem": "Arrange the objects in order of increasing minimum possible distance from the Earth. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) a minor planet of the Solar System\nB) a dwarf planet of the Solar System\nC) a major planet of the Solar System\nD) the Moon",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Расположите объекты в порядке увеличения минимально возможного расстояния от Земли. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) малая планета Солнечной системы\nБ) карликовая планета Солнечной системы\nВ) большая планета Солнечной системы\nГ) Луна",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 13,
+     "problem": "The distance to a star is 206265 astronomical units. Calculate the annual parallax of the star in arcseconds. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Расстояние до звезды равно 206265 астрономических единиц. Вычислите годичный параллакс звезды в угловых секундах. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 14,
+     "problem": "On the day of the vernal equinox there was a total solar eclipse. What is the declination of the Moon in degrees at that moment? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "В день весеннего равноденствия произошло полное солнечное затмение. Какова градусная мера склонения Луны в этот момент? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 15,
+     "problem": "Suppose a person was reduced proportionally in size 10 times. By how many magnitudes will the penetrating power of the eye change, i.e. the magnitude of the stars seen at the limit of detection? Give the answer in integers without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Предположим, человека уменьшили пропорционально в 10 раз. На сколько звездных величин изменится проницание глаза, т.е. блеск видимых на пределе обнаружения звёзд? Ответ дать в целых числах без указания единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 16,
+     "problem": "A comet moves on an orbit with a period of 27 years and an eccentricity of 0.9. Calculate the mean distance from the comet to the Sun in astronomical units. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Комета движется по орбите с периодом в 27 лет и эксцентриситетом 0.9. Вычислите среднее расстояние от кометы до Солнца в астрономических единицах. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 17,
+     "problem": "A galaxy is at a distance of 20 Mpc from the Milky Way. What is the speed of its recession, expressed in km/s? Take the Hubble constant to be 72 km/s/Mpc. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Галактика находится на расстоянии 20 Мпк от Млечного Пути. Чему равно скорость её удаления, выраженная в км/с? Постоянную Хаббла принять равной 72 км/с/Мпк. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 18,
+     "problem": "One star is brighter than another by 5 magnitudes, and their temperatures are equal. By how many times do their radii differ? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Одна звезда ярче другой на 5 звездных величин, причём их температуры равны. Во сколько раз отличаются их радиусы? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 19,
+     "problem": "The latitude of Kazan is approximately 56 degrees. Taking the angle of inclination of the ecliptic to the equator to be 23 degrees, calculate the minimum noon altitude of the Sun in Kazan. Give the answer in degrees, as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Широта Казани приблизительно равна 56 градусам. Считая, что угол наклона эклиптики к экватору равен 23 градусам, вычислите минимальную полуденную высоту Солнца в Казани. Ответ дать в градусах, в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 20,
+     "problem": "Match the object of study with the spacecraft that studied it. Write the answer as a sequence of capital letters, without spaces or commas.\n1) Mars\n2) Saturn\n3) the Moon\n4) Halley's Comet\nA) Opportunity\nB) Chang'e\nC) Cassini\nD) Vega",
+     "paper_label": "Selection round, autumn 2020 (grades 10–11), variant 2",
+     "problem_orig": "Соотнесите объект исследования с аппаратом, его исследовавшим. Ответ запишите в виде последовательности заглавных букв, без пробелов или запятых.\n1) Марс\n2) Сатурн\n3) Луна\n4) Комета Галлея\nА) Оппортьюнити\nБ) Чанъэ\nВ) Кассини\nГ) Вега",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "Which is the brightest star in the night sky?\n1) Vega\n2) the North Star\n3) Pollux\n4) Sirius",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Какая самая яркая звезда на ночном небе?\n1) Вега\n2) Полярная\n3) Поллукс\n4) Сириус",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "In which constellation is the North Star?\n1) Ursa Major\n2) Ursa Minor\n3) Orion\n4) Crux",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "В каком созвездии находится Полярная звезда?\n1) Большая Медведица\n2) Малая Медведица\n3) Орион\n4) Южный Крест",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "Which planet is not a dwarf planet?\n1) Eris\n2) Pluto\n3) Mercury\n4) Ceres",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Какая планета не является карликовой?\n1) Эрида\n2) Плутон\n3) Меркурий\n4) Церера",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "Which constellation is not zodiacal?\n1) Ophiuchus\n2) Orion\n3) Libra\n4) Taurus",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Какое созвездие не является зодиакальным?\n1) Змееносец\n2) Орион\n3) Весы\n4) Телец",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "Which star is cooler?\n1) a red one\n2) a yellow one\n3) a blue one\n4) a white one",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Какая звезда холоднее?\n1) Красная\n2) Жёлтая\n3) Голубая\n4) Белая",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "problem": "Which line on the celestial sphere passes through the zenith in Kazan (latitude 56 degrees)?\n1) the celestial equator\n2) the celestial meridian\n3) the ecliptic\n4) an almucantar",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Какая линия на небесной сфере проходит через зенит в Казани (широта 56 градусов)?\n1) небесный экватор\n2) небесный меридиан\n3) эклиптика\n4) альмукантарат",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 7,
+     "problem": "Arrange the objects in the chronological order of their discovery. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) Jupiter\nB) Neptune\nC) Makemake\nD) Pluto",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Расположите объекты по хронологии их открытия. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) Юпитер\nБ) Нептун\nВ) Макемаке\nГ) Плутон",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 8,
+     "problem": "Arrange the objects of the Solar System in order of increasing size. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) Venus\nB) Mercury\nC) Ganymede\nD) the Moon",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Расположите в порядке увеличения размеров объекты Солнечной системы. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) Венера\nБ) Меркурий\nВ) Ганимед\nГ) Луна",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 9,
+     "problem": "The parallax of a star is one hundredth of an arcsecond. Calculate the distance to it in astronomical units. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Параллакс звезды равен одной сотой угловой секунды. Вычислите расстояние до нее в астрономических единицах. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 10,
+     "problem": "There are 10000 stars of equal brightness in a star cluster. By how many magnitudes will the cluster be brighter than one star? Give the answer in integers without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "В звездном скоплении 10000 звезд одинаковой яркости. На сколько звездных величин скопление будет ярче одной звезды? Ответ дать в целых числах без указания единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 11,
+     "problem": "A comet moves on an orbit with a semi-major axis of 9 au and an eccentricity of 0.9. Calculate the minimum distance of the comet from the Sun in astronomical units. Give the answer as a decimal fraction to one digit after the decimal point, without units of measurement. Use a comma as the decimal separator.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Комета движется по орбите с большой полуосью 9 а.е. и эксцентриситетом 0.9. Вычислите минимальное удаление кометы от Солнца в астрономических единицах. Ответ дать в виде десятичной дроби с точностью до одного знака после запятой без единиц измерения. В качестве разделительного знака используйте запятую.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 12,
+     "problem": "How much time passes between two sunrises on the Moon? Give the answer in one word in capital letters in the nominative case.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Сколько времени проходит между двумя восходами Солнца на Луне? Ответ дать одним словом заглавными буквами в именительном падеже.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 13,
+     "problem": "One star has a radius 10 times larger than another at the same temperature. How many times brighter is it? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Одна звезда имеет в 10 раз больший радиус, чем другая, при той же температуре. Во сколько раз она ярче? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 14,
+     "problem": "The latitude of Kazan is approximately 56 degrees, and the declination of the Sun on the day of the summer solstice is approximately 23 degrees. Calculate the noon altitude of the Sun in Kazan on that day. Give the answer in degrees, as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Широта Казани приблизительно равна 56 градусам, а склонение Солнца в день летнего солнцестояния примерно 23 градуса. Вычислите полуденную высоту Солнца в Казани в этот день. Ответ дать в градусах, в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 15,
+     "problem": "Match the object of study with the spacecraft that studied it. Write the answer as a sequence of capital letters, without spaces or commas.\n1) Jupiter\n2) Pluto\n3) the Moon\n4) the planet Venus\nA) Galileo\nB) Apollo\nC) New Horizons\nD) Vega",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 1",
+     "problem_orig": "Соотнесите объект исследования с аппаратом, его исследовавшим. Ответ запишите в виде последовательности заглавных букв, без пробелов или запятых.\n1) Юпитер\n2) Плутон\n3) Луна\n4) Планета Венера\nА) Галилео\nБ) Аполлон\nВ) Новые Горизонты\nГ) Вега",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "Which sea does not exist on the Moon?\n1) the Sea of Tranquillity\n2) the Sea of Nectar\n3) the Bering Sea\n4) the Sea of Moscow",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Какое море отсутствует на Луне?\n1) Море Спокойствия\n2) Море Нектара\n3) Море Беринга\n4) Море Москвы",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "Which constellation cannot be observed in the northern hemisphere?\n1) Lynx\n2) Orion\n3) Octans\n4) Auriga",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Какое созвездие нельзя наблюдать в северном полушарии?\n1) Рысь\n2) Орион\n3) Октант\n4) Возничий",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "What is the name of the largest satellite of a planet of the Solar System?\n1) the Moon\n2) Titan\n3) Ganymede\n4) Europa",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Как называется самый большой спутник планеты Солнечной системы?\n1) Луна\n2) Титан\n3) Ганимед\n4) Европа",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "In which constellation can the Moon not be?\n1) Ophiuchus\n2) Cetus\n3) Orion\n4) Canis Major",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "В каком созвездии не может находиться Луна?\n1) Змееносец\n2) Кит\n3) Орион\n4) Большой Пёс",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "A red giant star shines brighter than the Sun because:\n1) it is much larger than the Sun in size\n2) it is much hotter than the Sun\n3) it is larger and hotter than the Sun\n4) it just happened so",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Звезда – красный гигант светит ярче Солнца потому что:\n1) она по размерам намного больше Солнца\n2) она намного горячее Солнца\n3) она больше и горячее Солнца\n4) так сложилось",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "Which point on the celestial sphere always coincides with the zenith at the Earth's South Pole?\n1) the south celestial pole;\n2) the nadir;\n3) the vernal equinox point;\n4) the autumnal equinox point.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Какая точка на небесной сфере всегда совпадает с зенитом на южном полюсе Земли?\n1) южный полюс мира;\n2) надир;\n3) точка весеннего равноденствия;\n4) точка осеннего равноденствия.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "problem": "Arrange the objects in order of distance from the Sun. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) Jupiter\nB) the Andromeda Nebula\nC) the Moon\nD) Proxima Centauri",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Расположите объекты по мере удаления от Солнца. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) Юпитер\nБ) Туманность Андромеды\nВ) Луна\nГ) Проксима Центавра",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "problem": "Arrange the objects of the Solar System in order of increasing size. In the answer write the resulting sequence of capital letters, without spaces and commas.\nA) the Moon\nB) Mercury\nC) Titan\nD) Mars",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Расположите в порядке увеличения размеров объекты Солнечной системы. В ответ запишите получившуюся последовательность заглавных букв, без пробелов и запятых.\nА) Луна\nБ) Меркурий\nВ) Титан\nГ) Марс",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "problem": "The distance to a star is 20626500 astronomical units. Calculate the annual parallax of the star in arcseconds. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Расстояние до звезды равно 20626500 астрономических единиц. Вычислите годичный параллакс звезды в угловых секундах. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 10,
+     "problem": "A star cluster consisting of identical stars is brighter than each of them by 10 magnitudes. How many stars are there in the cluster? Give the answer in integers without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Звёздное скопление, состоящее из одинаковых звёзд, ярче каждой из них на 10 звёздных величин. Сколько звёзд в скоплении? Ответ дать в целых числах без указания единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 11,
+     "problem": "A comet moves on an orbit with a semi-major axis of 9 au and an eccentricity of 0.9. Calculate the maximum distance of the comet from the Sun in astronomical units. Give the answer as a decimal fraction to one digit after the decimal point, without units of measurement. Use a comma as the decimal separator.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Комета движется по орбите с большой полуосью 9 а.е. и эксцентриситетом 0.9. Вычислите максимальное удаление кометы от Солнца в астрономических единицах. Ответ дать в виде десятичной дроби с точностью до одного знака после запятой без единиц измерения. В качестве разделительного знака используйте запятую.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 12,
+     "problem": "What is the minimum possible interval of time between two successive lunar eclipses? Give the answer in one word in capital letters in the nominative case.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Каков минимальный интервал времени возможен между двумя последовательными лунными затмениями? Ответ дать одним словом заглавными буквами в именительном падеже.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 13,
+     "problem": "One star is 100 times brighter than another, and their temperatures are equal. By how many times do their radii differ? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Одна звезда ярче другой в 100 раз, причём их температуры равны. Во сколько раз отличаются их радиусы? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 14,
+     "problem": "The latitude of Kazan is approximately 56 degrees, and the declination of the Sun on the day of the winter solstice is approximately minus 23 degrees. Calculate the noon altitude of the Sun in Kazan on that day. Give the answer in degrees, as an integer without units of measurement.",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Широта Казани приблизительно равна 56 градусам, а склонение Солнца в день зимнего солнцестояния примерно минус 23 градуса. Вычислите полуденную высоту Солнца в Казани в этот день. Ответ дать в градусах, в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 15,
+     "problem": "Match the object of study with the spacecraft that studied it. Write the answer as a sequence of capital letters, without spaces or commas.\n1) Jupiter\n2) Saturn\n3) the Moon\n4) Halley's Comet\nA) Juno\nB) Chang'e\nC) Cassini\nD) Vega",
+     "paper_label": "Selection round, autumn 2020 (grade 9), variant 2",
+     "problem_orig": "Соотнесите объект исследования с аппаратом, его исследовавшим. Ответ запишите в виде последовательности заглавных букв, без пробелов или запятых.\n1) Юпитер\n2) Сатурн\n3) Луна\n4) Комета Галлея\nА) Юнона\nБ) Чанъэ\nВ) Кассини\nГ) Вега",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The most effective way of producing energy in the Universe is the transformation of the gravitational energy of a body falling onto a compact relativistic object (for example, a black hole (BH)) into other kinds of energy (thermal, kinetic, energy of radiation, etc.). The release of energy leads to a decrease of the rest mass of the body falling onto the BH, in accordance with the formula of the equivalence of mass and energy. The matter falling along a spiral forms an accretion disc, whose inner radius is equal to the radius of the last stable orbit. Calculations show that it is equal to $3R_s$, where $R_s$ is the Schwarzschild radius (the event horizon of the BH).\nWhat maximum energy (in fractions of the initial rest mass of the falling body) can be obtained in this process? Neglect relativistic effects during the fall of the matter onto the BH. Take the fall of the matter to begin from an infinitely large distance.",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Самый эффективный способ выработки энергии во Вселенной – трансформация гравитационной энергии падающего на компактный релятивистский объект (например, чёрную дыру (ЧД)) тела в другие виды энергии (тепловую, кинетическую, энергию излучения и т. п.). При этом высвобождение энергии приводит к уменьшению массы покоя падающего на ЧД тела, в соответствии с формулой эквивалентности массы и энергии. А падающее по спирали вещество образует аккреционный диск, внутренний радиус которого равен радиусу последней устойчивой орбиты. Расчёты показывают, что он равен $3R_s$, где $R_s$ – радиус Шварцшильда (горизонт событий ЧД).\nКакую максимальную энергию (в долях исходной массы покоя падающего тела) можно получить в этом процессе? Релятивистскими эффектами при падении вещества на ЧД пренебречь. Падение вещества считать начинающимся с бесконечно большого расстояния.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Within what range can the angular distance of Mercury from the Sun at the moment of greatest elongation vary, when observed from the Earth? Take the Earth's orbit to be circular.\n[Reference data: semi-major axis of Mercury's orbit 0.38 au, eccentricity of Mercury's orbit 0.21.]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "В каком диапазоне может изменяться угловое удаление от Солнца для Меркурия в момент наибольшей элонгации при наблюдении с Земли? Орбиту Земли считать круговой.\n[Справочные данные: большая полуось орбиты Меркурия 0.38 а.е., эксцентриситет орбиты Меркурия 0.21.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Two images of the Moon near the horizon were taken on one frame. The picture was taken on 22 September. Calculate the latitude of the place of observation and the time interval between the moments when the Moon was photographed.\n[Reference data: the synodic period of revolution of the Moon is 29.5 days, the sidereal period 27.3 days; radius of the Moon 1737 km, semi-major axis of the Moon's orbit 385 000 km.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-3-1.png",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "На один кадр снято два изображения Луны вблизи горизонта. Снимок сделан 22 сентября. Вычислите широту места наблюдения и интервал времени между моментами съёмки Луны.\n[Справочные данные: длительность синодического периода обращения Луны 29.5 дня, сидерического – 27.3 дня; радиус Луны 1737 км, большая полуось орбиты Луны 385 000 км.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "A certain star has a parallax of 0.01\", and a hydrogen line in its spectrum, whose laboratory wavelength is 4861.3 Å, is observed at a wavelength of 4861.8 Å. The star has no visible displacement in the plane of the sky (i.e. perpendicular to the line of sight). In how many years will the brightness of the star for an observer on the Earth increase by $5^m$? 1 angstrom (1 Å) = $10^{-10}$ m.\n[Reference data: speed of light in vacuum c = 299792 km/s; 1 au = $1.496\\cdot 10^8$ km; 1 pc = 206265 au.]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Некая звезда имеет параллакс 0.01\", а линия водорода в её спектре, имеющая лабораторную длину волны 4861.3 Å, наблюдается с длиной волны 4861.8 Å. При этом видимое перемещение звезды в картинной плоскости (т. е. перпендикулярно лучу зрения) отсутствует. Через сколько лет блеск звезды для наблюдателя на Земле возрастёт на $5^m$? 1 Ангстрем (1 Å) = $10^{-10}$ м.\n[Справочные данные: скорость света в вакууме c = 299792 км/с; 1 а.е. = $1.496\\cdot 10^8$ км; 1 пк = 206265 а.е.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The photograph, taken in December 2022 at the Turkish National Observatory TÜBİTAK (latitude φ = 37°), where the RTT-150 telescope of Kazan Federal University with a mirror 1.5 metres in diameter is located, shows the winter sky and its reflection in a glass surface placed at an angle α to the horizon. The picture is taken with an ultra-wide-angle lens with a field of view of 170° (\"fisheye\"). The optical axis of the camera is parallel to the plane of the reflecting surface. The perpendicular to the plane of the mirror lies in the plane of the celestial meridian. Determine α, the angle of inclination of the reflecting mirror surface to the horizon.\n(First picture: photograph for the problem, negative. Second picture: identification chart, negative; Марс = Mars, Уран = Uranus.)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-5-2.png",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "На фото, сделанном в декабре 2022 года в Турецкой национальной обсерватории ТЮБИТАК (широта φ = 37°), где расположен телескоп КФУ РТТ-150 с диаметром зеркала 1.5 метра, снято зимнее небо и его отражение в стеклянной поверхности, расположенной под углом α к горизонту. Съёмка ведётся на сверхширокоугольный объектив с полем зрения 170° («фишай»). Оптическая ось камеры параллельна плоскости отражающей поверхности. Перпендикуляр к плоскости зеркала лежит в плоскости небесного меридиана. Определите α – угол наклона зеркальной отражающей поверхности к горизонту.\n(Первый рисунок: фото для задачи, негатив. Второй рисунок: карта отождествления, негатив.)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-5-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-5-2.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "With what period do the configurations of the asteroid Vesta repeat?\n[Reference data: semi-major axis of Vesta's orbit 2.36 au, eccentricity of Vesta's orbit 0.09.]",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "С каким периодом повторяются конфигурации астероида Веста?\n[Справочные данные: большая полуось орбиты Весты 2.36 а.е., эксцентриситет орбиты Весты 0.09.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "Two images of the Moon near the horizon were taken on one frame. Determine whether the picture was taken in the evening or in the morning. Which of the images is the first?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-3-1.png",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "На один кадр снято два изображения Луны вблизи горизонта. Определите, вечером или утром был получен снимок? Какое из изображений – первое?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-3-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "A certain star has a parallax of 0.01\" and is approaching the Sun with a speed of 30.7 km/s. The star has no visible displacement in the plane of the sky (i.e. perpendicular to the line of sight). In how many years will the brightness of the star for an observer on the Earth increase by $5^m$?\n[Reference data: 1 au = $1.496\\cdot 10^8$ km; 1 pc = 206265 au.]",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "Некая звезда имеет параллакс 0.01\" и приближается к Солнцу со скоростью 30.7 км/с. При этом видимое перемещение звезды в картинной плоскости (т. е. перпендикулярно лучу зрения) отсутствует. Через сколько лет блеск звезды для наблюдателя на Земле возрастёт на $5^m$?\n[Справочные данные: 1 а.е. = $1.496\\cdot 10^8$ км; 1 пк = 206265 а.е.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "problem": "The photograph, taken in December 2022 at the Turkish National Observatory TÜBİTAK (latitude φ = 37°), where the RTT-150 telescope of Kazan Federal University with a mirror 1.5 metres in diameter is located, shows the night sky and its reflection in a glass surface placed at an angle α to the horizon. The picture was taken with an ultra-wide-angle lens with a field of view of 170° (\"fisheye\"). Identify the main constellations and the brightest stars in them that are visible in the photograph. Which celestial object of non-stellar nature is in the frame?\n[The published file for this problem has the constellations already marked. The picture shown here is the same photograph (negative) as printed in the paper for grades 10–11, where only a few stars are marked.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-5-1.png",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "На фото, сделанном в декабре 2022 года в Турецкой национальной обсерватории ТЮБИТАК (широта φ = 37°), где расположен телескоп КФУ РТТ-150 с диаметром зеркала 1.5 метра, снято ночное небо и его отражение в стеклянной поверхности, расположенной под углом α к горизонту. Съёмка производилась на сверхширокоугольный объектив с полем зрения 170° («фишай»). Отождествите основные созвездия и ярчайшие звёзды в них, видимые на фото. Какой небесный объект не звёздной природы есть на кадре?\n[В опубликованном файле на рисунке к этой задаче созвездия уже подписаны. Здесь показана та же фотография (негатив) из задания для 10–11 классов, где отмечены лишь несколько звёзд.]\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2023-1-5-1.png",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Inhabitants of the middle latitudes of the Northern Hemisphere are used to seeing the crescent of the young Moon as the arc of the letter \"P\". Near the equator the crescent becomes almost horizontal, in the form of a \"boat\". Beginning from which latitude in the Earth's Northern Hemisphere can one observe the Moon's \"boat\" (a thin crescent at the age of 24 hours after new moon) turned \"the other way\" with respect to the direction we are used to, i.e. closer to the letter \"C\"?\n[Reference data: inclination of the Earth's equator to the plane of the ecliptic ε = 23°26'; inclination of the Moon's orbit to the plane of the ecliptic 5°09'; the synodic period of revolution of the Moon is 29.5 days, the sidereal period 27.3 days.]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Жители средних широт Северного полушария привыкли видеть серп молодой Луны в виде дуги от буквы \"Р\". Близ экватора серп становится почти горизонтальным, в виде \"лодочки\". Начиная с какой широты в Северном полушарии Земли можно наблюдать \"лодочку\" Луны (тонкий серп в возрасте 24 часа после новолуния), повернутую \"наоборот\" относительно привычного нам направления, т.е. ближе к букве \"С\"?\n[Справочные данные: наклонение экватора Земли к плоскости эклиптики ε = 23°26'; наклонение орбиты Луны к плоскости эклиптики 5°09'; длительность синодического периода обращения Луны 29.5 дня, сидерического – 27.3 дня.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "On the day of the vernal equinox a cosmonaut is at a point with the equatorial coordinates $α = 18^h37^m$, δ = +38°47', and for the cosmonaut the Sun and Vega have the same brightness. To what distance from the Sun has the cosmonaut travelled?\n[Reference data: apparent magnitude of the Sun $-26.7^m$; for the star Vega the equatorial coordinates are $α = 18^h37^m$, δ = +38°47', the parallax 0.0128\", the apparent magnitude $0^m$.]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "В день весеннего равноденствия космонавт находится в точке с экваториальными координатами $α = 18^h37^m$, δ = +38°47', при этом для него Солнце и Вега имеют одинаковую яркость. На какое расстояние от Солнца он удалился?\n[Справочные данные: видимая яркость Солнца $-26.7^m$; для звезды Вега экваториальные координаты $α = 18^h37^m$, δ = +38°47', параллакс 0.0128\", видимая яркость $0^m$.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Determine the temperatures of a small perfectly black ball with high thermal conductivity and of a disc of the same dimensions, revolving around the Sun on a circular orbit with a radius of 1 au. Make the calculation for the case when the plane of the disc is perpendicular to the direction of incidence of the solar rays.\n[Reference data: solar constant 1366 J/(m$^2$·s).]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Определите температуры небольшого абсолютно чёрного шарика с высокой теплопроводностью и такого же по размерам диска, обращающихся по круговой орбите с радиусом 1 а.е. вокруг Солнца. Расчёт провести для случая, когда плоскость диска перпендикулярна направлению падения солнечных лучей.\n[Справочные данные: солнечная постоянная 1366 Дж/(м$^2$·с).]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "A satellite revolves around the Earth on a circular orbit with a speed of 3 km/s. At a certain moment the engines gave a braking impulse, so that the magnitude of the satellite's velocity decreased by 1.5 km/s, while the direction of the velocity vector did not change. Determine the parameters of the satellite's orbit (semi-major axis, period of revolution and eccentricity) after this manoeuvre.\n[Reference data: mass of the Earth $6\\cdot 10^{27}$ g, radius of the Earth 6371 km, $G = 6.67\\cdot 10^{-11}$ m$^3$/(kg·s$^2$).]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Спутник обращается вокруг Земли по круговой орбите со скоростью 3 км/с. В какой-то момент времени двигатели дали тормозной импульс, так, что модуль скорости спутника уменьшился на 1.5 км/с, а направление вектора скорости не изменилось. Определите параметры орбиты спутника (большую полуось, период обращения и эксцентриситет) после этого манёвра.\n[Справочные данные: масса Земли $6\\cdot 10^{27}$ г, радиус Земли 6371 км, $G = 6.67\\cdot 10^{-11}$ м$^3$/(кг·с$^2$).]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "The height of the Söyembikä Tower of the Kazan Kremlin is 58 m. Determine from the photograph at what distance the picture was taken.\n[Reference data: radius of the Moon 1737 km, semi-major axis of the Moon's orbit 385 000 km.]\n[The photograph is not reproduced here (its author holds the rights). It shows the full Moon directly behind the top of the tower, with the whole tower in the frame. It is on the last page of the official paper: https://malun.kpfu.ru/sites/default/files/2024_tur2_KFU_astro_1011_zadan.doc]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Высота башни Сююмбике Казанского кремля – 58 м. Определите по фотографии, с какого расстояния велась съёмка.\n[Справочные данные: радиус Луны 1737 км, большая полуось орбиты Луны 385 000 км.]\n[Фотография здесь не воспроизводится (права принадлежат её автору). На ней полная Луна видна прямо за верхушкой башни, башня целиком в кадре. Она на последней странице официального задания: https://malun.kpfu.ru/sites/default/files/2024_tur2_KFU_astro_1011_zadan.doc]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "At what minimum latitude can the Moon be above the horizon for more than 24 hours?\n[Reference data: inclination of the Earth's equator to the plane of the ecliptic ε = 23°26'; inclination of the Moon's orbit to the plane of the ecliptic 5°09'.]",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "На какой минимальной широте Луна может находиться над горизонтом более 24 часов?\n[Справочные данные: наклонение экватора Земли к плоскости эклиптики ε = 23°26'; наклонение орбиты Луны к плоскости эклиптики 5°09'.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "There are only four stars in the sky (except for the Sun) with a visual magnitude brighter than $0^m$: Sirius (α Canis Majoris), Canopus (α Carinae), Toliman (α Centauri) and Arcturus (α Boötis). Their total magnitude is about $-2^m$. How many stars of magnitude $6^m$ would be needed for their combined brightness to equal the total brightness of the four brightest stars named?",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "На небе всего четыре звезды (кроме Солнца), имеющие визуальную величину ярче $0^m$ – это Сириус (α Большого Пса), Канопус (α Киля), Толиман (α Центавра) и Арктур (α Волопаса). Их суммарный блеск около $-2^m$. Сколько звезд $6^m$ потребуется, чтобы по совокупной яркости они сравнялись с суммарным блеском указанных четырех ярчайших звезд?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "The annual parallaxes of two stars are equal. But the parallax of the first star is observed by cosmonauts who are on a satellite of Jupiter, and that of the other by astronomers on the Earth. How many times farther is the first star than the second?",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "Годичные параллаксы двух звёзд равны. Но у первой звезды параллакс наблюдается космонавтами, находящимися на спутнике Юпитера, а у другой – астрономами на Земле. Во сколько раз первая звезда дальше, чем вторая?",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "An observer is on the equator on the day of the vernal equinox. The observer noticed that the gnomon of a horizontal sundial (i.e. one with a horizontally placed dial) casts a shadow of the same length as the gnomon itself. Determine the local mean solar time when this event happened.",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Наблюдатель находится на экваторе в день весеннего равноденствия. Он заметил, что гномон горизонтальных солнечных часов (т.е. имеющих горизонтально расположенный циферблат) отбрасывает тень такой же длины, что и сам гномон. Определите местное среднее солнечное время, когда произошло это событие.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "On 16 January 2025 there was an opposition of Mars, which was near the aphelion of its orbit and had an apparent magnitude of $-1.5^m$. What magnitude will the full Moon (the Earth's satellite) have for an observer who is on Mars at that time?\n[Reference data: apparent magnitude of the full Moon $-12.7^m$, of the Sun $-26.7^m$; semi-major axis of the Moon's orbit 385 000 km; semi-major axis of Mars's orbit 1.52 au; eccentricity of Mars's orbit 0.09; 1 au = $1.496\\cdot 10^8$ km.]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "16 января 2025 года произошло противостояние Марса, который находился вблизи афелия своей орбиты и имел видимый блеск $-1.5^m$. Какую звёздную величину для наблюдателя, находящегося в это время на Марсе, будет иметь полная Луна (спутник Земли)?\n[Справочные данные: видимая звёздная величина полной Луны $-12.7^m$, Солнца $-26.7^m$; большая полуось орбиты Луны 385 000 км; большая полуось орбиты Марса 1.52 а.е.; эксцентриситет орбиты Марса 0.09; 1 а.е. = $1.496\\cdot 10^8$ км.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "In December 2013 the Potsdam astrophysicist R.-D. Scholz announced the discovery of a faint red dwarf star in the constellation Monoceros, with a magnitude of $18.3^m$, a parallax π = 0.166\", a radial velocity $V_r$ = 83 km/s and a proper motion μ = 0.0001\" per year. Calculate the moment of the closest approach of the star and the Sun, and the distance between them at that time. Comment on the result obtained.\n[Reference data: 1 au = $1.496\\cdot 10^8$ km; 1 pc = 206265 au.]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "В декабре 2013 года потсдамский астрофизик Р.-Д. Шольц сообщил об открытии слабой звезды-красного карлика в созвездии Единорога, имеющей величину $18.3^m$, параллакс π = 0.166\", лучевую скорость $V_r$ = 83 км/с и собственное движение μ = 0.0001\" в год. Вычислите момент наибольшего сближения звезды и Солнца и расстояние между ними в это время. Прокомментируйте полученный результат.\n[Справочные данные: 1 а.е. = $1.496\\cdot 10^8$ км; 1 пк = 206265 а.е.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "You are given a blank map of the starry sky visible in Kazan at $20^h30^m$ on 20 January 2025 (the day of the olympiad). Objects down to $4^m$ visible with the naked eye are marked on it. The outer arc is part of the line of the mathematical horizon. Label the bright stars and mark the outlines of the constellations you know, and also four objects that are marked on the map and are not stars. Determine the approximate altitude of the upper culmination of the object marked with an arrow.\n[The blank map is not in the published file: only the map with the constellations, bright stars and planets already labelled was published, on the last page of the official paper: https://malun.kpfu.ru/sites/default/files/2025_tur2_KFU_astro_1011_resh4_0.pdf]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Вам предложена слепая карта звёздного неба, видимого в Казани в $20^h30^m$ 20 января 2025 года (день проведения олимпиады). На ней обозначены видимые невооружённым глазом объекты до $4^m$. Внешняя дуга – часть линии математического горизонта. Подпишите яркие звёзды и обозначьте контуры известных вам созвездий, а также четыре объекта, обозначенных на карте и не являющихся звёздами. Определите примерную высоту верхней кульминации объекта, обозначенного стрелкой.\n[Слепой карты в опубликованном файле нет: опубликована только карта, где созвездия, яркие звёзды и планеты уже подписаны, на последней странице официального задания: https://malun.kpfu.ru/sites/default/files/2025_tur2_KFU_astro_1011_resh4_0.pdf]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "Zodiacal light is a cone-shaped glow in the twilight sector, visible before dawn or after sunset. It arises because of the scattering of sunlight by interplanetary dust, which lies mainly along the plane of the ecliptic (or in the plane of the zodiacal constellations, hence the name). Is it more convenient to observe it at high latitudes or at tropical ones? And if we want to observe it at the end of winter and the beginning of spring at temperate latitudes (for example, in Kazan), should morning or evening observations be preferred?",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "Зодиакальный свет – это видимое перед рассветом или после заката конусообразное свечение в зоревом секторе. Оно возникает из-за рассеяния солнечного света на межпланетной пыли, расположенной, преимущественно, вдоль плоскости эклиптики (или в плоскости зодиакальных созвездий – отсюда и название). Скажите, на высоких или в тропических широтах его удобнее наблюдать? И если мы хотим наблюдать его в конце зимы и начале весны в умеренных широтах (например, в Казани) – утренние или вечерние наблюдения стоит предпочесть?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 1,
+     "problem": "What is the name of the brightest star in the sky observed from the Earth?\na) Sirius\nb) the Sun\nc) Arcturus\nd) Canopus",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Как называется самая яркая звезда на небе, наблюдаемая с Земли?\na) Сириус\nb) Солнце\nc) Арктур\nd) Канопус",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 2,
+     "problem": "What always happens when a comet approaches the Sun?\na) it becomes so bright that it is visible by day\nb) it heats up, breaks apart and evaporates completely\nc) it becomes an asteroid because of \"capture\" by the Sun\nd) a gas and dust tail forms because of the sublimation of ice",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Что всегда происходит, когда комета приближается к Солнцу?\na) становится настолько яркой, что видна днем\nb) нагревается, разрушается и полностью испаряется\nc) становится астероидом из-за “захвата” Солнцем\nd) образуется газопылевой хвост из-за возгонки льда",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 3,
+     "problem": "Which cosmic body is named after the ancient Greek goddess Athena?\na) the planet Venus\nb) the planet Mercury\nc) the asteroid Pallas\nd) the asteroid Victoria",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Какое космическое тело названо в честь древнегреческой богини Афины?\na) планета Венера\nb) планета Меркурий\nc) астероид Паллада\nd) астероид Виктория",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 4,
+     "problem": "Which star is separated from Altair by the Milky Way in the legend of Tanabata?\na) Vega\nb) Betelgeuse\nc) Capella\nd) Spica",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Какая звезда разделена Млечным Путем с Альтаиром по легенде о Танабате?\na) Вега\nb) Бетельгейзе\nc) Капелла\nd) Спика",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 5,
+     "problem": "Which atmospheric phenomenon, a glow of the upper layers, is observed at Jupiter's poles?\na) an aurora\nb) the solar wind\nc) a magnetic storm\nd) a meteor shower",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Какое атмосферное явление, свечение верхних слоев, наблюдается на полюсах Юпитера?\na) аврора\nb) солнечный ветер\nc) магнитная буря\nd) метеорный поток",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 6,
+     "problem": "On which of the planets of the Solar System do the strongest winds rage?\na) Jupiter\nb) Saturn\nc) Uranus\nd) Neptune",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "На какой из планет Солнечной системы бушуют самые сильные ветра?\na) Юпитер\nb) Сатурн\nc) Уран\nd) Нептун",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 7,
+     "problem": ". . . is an astronomical phenomenon during which a celestial body passes in front of another celestial object, covering part of it.\na) A solar eclipse\nb) A lunar eclipse\nc) A transit\nd) An opposition",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": ". . . – астрономическое явление, во время которого небесное тело проходит перед другим небесным объектом, заслоняя его часть.\na) солнечное затмение\nb) лунное затмение\nc) транзит\nd) противостояние",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 8,
+     "problem": "When does the centre of the true disc of the Sun rise at the Earth's North Pole?\na) on the day of the vernal equinox\nb) on the day of the summer solstice\nc) several days before the day of the vernal equinox\nd) several days before the day of the summer solstice",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Когда на Северном полюсе Земли восходит центр истинного диска Солнца?\na) в день весеннего равноденствия\nb) в день летнего солнцестояния\nc) за несколько дней до дня весеннего равноденствия\nd) за несколько дней до дня летнего солнцестояния",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 9,
+     "problem": "Two stars have the same altitude. They are on the same\na) vertical circle\nb) azimuth\nc) almucantar\nd) meridian",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Две звезды имеют одинаковую высоту. Они расположены на одном\na) вертикале\nb) азимуте\nc) альмукантарате\nd) меридиане",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 10,
+     "problem": "The North Star at the Earth's North Pole\na) has an altitude of 90°\nb) has an altitude of 89°16'\nc) has an altitude that changes during the day\nd) is not visible",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Полярная звезда на Северном полюсе Земли\na) имеет высоту 90°\nb) имеет высоту 89°16'\nc) имеет высоту, которая изменяется в течение суток\nd) не видна",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 11,
+     "problem": "Match the asterisms with the constellations in which they are. In the answer write the resulting sequence of capital letters of the corresponding constellations in the order of the names of the asterisms given, without spaces and commas.\n1) the Sickle\n2) the Butterfly\n3) the She-Camel\n4) the Teapot\nA) Draco\nB) Orion\nC) Leo\nD) Sagittarius",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Соотнесите астеризмы с созвездиями, в которых они находятся. В ответ запишите получившуюся последовательность заглавных букв соответствующих созвездий в порядке следования приведенных названий астеризмов, без пробелов и запятых.\n1) Серп\n2) Бабочка\n3) Верблюдица\n4) Чайник\nА) Дракон\nБ) Орион\nВ) Лев\nГ) Стрелец",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 12,
+     "problem": "Match the spacecraft with the cosmic objects that they studied in the course of their missions. In the answer write the resulting sequence of capital letters of the corresponding cosmic bodies in the order of the names of the spacecraft given, without spaces and commas.\n1) Dawn\n2) Giotto\n3) Vega 2\n4) Voyager 2\nA) Halley's Comet\nB) Uranus\nC) Venus\nD) Ceres",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Сопоставьте космические аппараты с космическими объектами, которыми изучали в ходе миссий. В ответ запишите получившуюся последовательность заглавных букв, соответствующих космических тел, в порядке следования приведенных названий космических аппаратов, без пробелов и запятых.\n1) Давн (Dawn)\n2) Джотто (Giotto)\n3) Вега-2\n4) Вояджер-2 (Voyager-2)\nА) комета Галлея\nБ) Уран\nВ) Венера\nГ) Церера",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 13,
+     "problem": "There are two galaxies A and B that are next to each other on the celestial sphere. The redshift of galaxy A is 0.1, and of galaxy B 0.2. The distance between the centres of the galaxies is 1 billion light-years. Calculate the distance to the nearer of these two galaxies. Give the answer as an integer number of billions of light-years.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Есть две галактики А и Б, которые на небесной сфере находятся рядом друг с другом. Красное смещение для галактики А составляет 0.1, а для галактики В равно 0.2. Расстояние между центрами галактик равно 1 миллиарду световых лет. Вычислите расстояние до ближайшей из этих двух галактик. Ответ дать в виде целого числа млрд световых лет.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 14,
+     "problem": "What is the angle between the directions to the Sun and to Mars for an observer on the Earth when Mars is at quadrature? Give the answer in degrees, rounded to an integer.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Чему равен угол между направлениями на Солнце и Марс для наблюдателя на Земле, когда Марс находится в квадратуре? Ответ дать в градусах, округлив до целых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 15,
+     "problem": "Two stars with the same declination, equal to 60°, rose at a certain place with an interval of 60 minutes. By how much do their right ascensions differ? Write the answer in hours, as an integer, without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Две звезды, имеющие одинаковое склонение, равное 60°, взошли в некой точке с интервалом в 60 минут. На сколько отличаются их прямые восхождения? Ответ записать в часах, в виде целого числа, без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 16,
+     "problem": "The declination of the North Star is 89°16'. To what maximum altitude does it rise for an observer at the Earth's equator? Take the angle of refraction at the horizon to be 35'. Write the answer in arcminutes, as an integer.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Склонение Полярной звезды 89°16'. На какую максимальную высоту она поднимается для наблюдателя на экваторе Земли? Угол рефракции у горизонта принять равным 35'. Ответ записать в минутах дуги, в виде целого числа.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 17,
+     "problem": "What aperture of a telescope will provide a gain of $5^m$ in comparison with observation with the naked eye (diameter of the pupil 6 mm)? Write the answer as an integer, without units of measurement, expressed in mm.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Какая апертура телескопа обеспечит выигрыш в $5^m$ по сравнению с наблюдением невооруженным глазом (диаметр зрачка – 6 мм). Ответ записать в виде целого числа, без единиц измерения и выразить в мм.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 18,
+     "problem": "A comet moves on an orbit with a semi-major axis of 50 au and an eccentricity of 0.2. Calculate the maximum distance of the comet from the Sun in astronomical units. Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Комета движется по орбите с большой полуосью 50 а.е. и эксцентриситетом 0.2. Вычислите максимальное удаление кометы от Солнца в астрономических единицах. Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 19,
+     "problem": "The distance to a star is 2062650 times larger than the mean distance from the Earth to the Sun. Calculate its annual parallax in arcseconds. Give the answer as a decimal fraction to tenths without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Расстояние до звезды в 2062650 раз больше среднего расстояния от Земли до Солнца. Вычислите ее годичный параллакс в секундах дуги. Ответ дать в виде десятичной дроби с точностью до десятых долей без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 4,
+     "number": 20,
+     "problem": "One star has a radius 10 times larger than another, and their temperatures are equal. By how many magnitudes is it brighter? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 1",
+     "problem_orig": "Одна звезда имеет в 10 раз больший радиус, чем другая, а их температуры равны. На сколько звёздных величин она ярче? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 1,
+     "problem": "What is the name of the brightest star in the constellation Auriga?\na) Sirius\nb) Canopus\nc) Arcturus\nd) Capella",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Как называется самая яркая звезда в созвездии Возничий?\na) Сириус\nb) Канопус\nc) Арктур\nd) Капелла",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 2,
+     "problem": "What cannot happen when a comet approaches the Sun?\na) the comet becomes so bright that it is visible by day\nb) the comet heats up, breaks apart and evaporates completely\nc) the comet becomes an asteroid because of \"capture\" by the Sun\nd) the comet forms a gas and dust tail because of the sublimation of ice",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Чего не может произойти, когда комета приближается к Солнцу?\na) комета становится настолько яркой, что видна днем\nb) комета нагревается, разрушается и полностью испаряется\nc) комета становится астероидом из-за “захвата” Солнцем\nd) у кометы образуется газопылевой хвост из-за возгонки льда",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 3,
+     "problem": "Which cosmic body is named after the ancient Roman goddess of victory?\na) the planet Venus\nb) the planet Mercury\nc) the asteroid Pallas\nd) the asteroid Victoria",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Какое космическое тело названо в честь древнеримской богини победы?\na) планета Венера\nb) планета Меркурий\nc) астероид Паллада\nd) астероид Виктория",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 4,
+     "problem": "Which of the stars, being in one constellation, nevertheless belongs to an asterism of another constellation?\na) Vega\nb) Alderamin\nc) Alpheratz\nd) Spica",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Какая из звезд, находясь в одном созвездии, относится, тем не менее, к астеризму другого созвездия?\na) Вега\nb) Альдерамин\nc) Альферац\nd) Спика",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 5,
+     "problem": "Which atmospheric optical phenomenon, a glow of the upper layers, is observed mainly at high latitudes of the Earth?\na) the solar wind\nb) an aurora\nc) a magnetic storm\nd) a meteor shower",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Какое атмосферное оптическое явление, свечение верхних слоев, наблюдается, преимущественно, в высоких широтах Земли?\na) солнечный ветер\nb) аврора\nc) магнитная буря\nd) метеорный поток",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 6,
+     "problem": "On which of the planets of the Solar System can there be acid rain?\na) Jupiter\nb) Venus\nc) Saturn\nd) Mercury",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "На какой из планет Солнечной системы могут идти кислотные дожди?\na) Юпитер\nb) Венера\nc) Сатурн\nd) Меркурий",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 7,
+     "problem": ". . . is a configuration characteristic of both the inner and the outer planets.\na) Quadrature\nb) Superior conjunction\nc) Elongation\nd) Opposition",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": ". . . – конфигурация, характерная для внутренних и внешних планет.\na) квадратура\nb) верхнее соединение\nc) элонгация\nd) противостояние",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 8,
+     "problem": "When does the upper edge of the visible disc of the Sun rise at the Earth's North Pole?\na) on the day of the vernal equinox\nb) on the day of the summer solstice\nc) several days before the day of the vernal equinox\nd) several days before the day of the summer solstice",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Когда на Северном полюсе Земли восходит верхний край видимого диска Солнца?\na) в день весеннего равноденствия\nb) в день летнего солнцестояния\nc) за несколько дней до дня весеннего равноденствия\nd) за несколько дней до дня летнего солнцестояния",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 9,
+     "problem": "Two stars are on the same side of the zenith, strictly one above the other. They are on the same\na) vertical circle\nb) declination\nc) almucantar\nd) right ascension",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Две звезды расположены по одну сторону от зенита, строго одна над другой. Они расположены на одном\na) вертикале\nb) склонении\nc) альмукантарате\nd) прямом восхождении",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 10,
+     "problem": "The North Star at the Earth's equator\na) has an altitude of 0°\nb) has an altitude of 89°16'\nc) has an altitude that changes during the day\nd) is not visible",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Полярная звезда на экваторе Земли\na) имеет высоту 0°\nb) имеет высоту 89°16'\nc) имеет высоту, которая изменяется в течение суток\nd) не видна",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 11,
+     "problem": "Match the asterisms with the constellations in which they are. In the answer write the resulting sequence of capital letters of the corresponding constellations in the order of the names of the asterisms given, without spaces and commas.\n1) the Coathanger\n2) the Big Dipper\n3) the Cat's Eyes\n4) the Water Jar\nA) Ursa Major\nB) Scorpius\nC) Aquarius\nD) Vulpecula",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Соотнесите астеризмы с созвездиями, в которых они находятся. В ответ запишите получившуюся последовательность заглавных букв, соответствующих созвездий, в порядке следования приведенных названий астеризмов, без пробелов и запятых.\n1) Вешалка\n2) Большой Ковш\n3) Кошачьи Глаза\n4) Кувшин\nА) Большая Медведица\nБ) Скорпион\nВ) Водолей\nГ) Лисичка",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 12,
+     "problem": "Match the spacecraft with the cosmic objects or phenomena that were the main ones to study in the course of their missions. In the answer write the resulting sequence of capital letters of the corresponding cosmic bodies or phenomena in the order of the names of the spacecraft given, without spaces and commas.\n1) Cassini\n2) the spacecraft of the Apollo series\n3) Mariner 10\n4) the spacecraft of the Pioneer series\nA) the Moon\nB) Jupiter\nC) the solar wind\nD) Mercury",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Сопоставьте космические аппараты с космическими объектами/явлениями, которыми являлись главными для изучения в ходе миссий. В ответ запишите получившуюся последовательность заглавных букв соответствующих космических тел/явлений в порядке следования приведенных названий космических аппаратов, без пробелов и запятых.\n1) Кассини (Cassini)\n2) космические аппараты серии Аполлон (Apollo)\n3) Маринер-10 (Mariner-10)\n4) космические аппараты серии Пионер\nА) Луна\nБ) Юпитер\nВ) Солнечный ветер\nГ) Меркурий",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 13,
+     "problem": "There are two galaxies A and B that are next to each other on the celestial sphere. The redshift of galaxy A is 0.1, and of galaxy B 0.2. The distance between the centres of the galaxies is 1 billion light-years. Calculate the distance to the more distant of these two galaxies. Give the answer as an integer number of billions of light-years.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Есть две галактики А и Б, которые на небесной сфере находятся рядом друг с другом. Красное смещение для галактики А составляет 0.1, а для галактики В равно 0.2. Расстояние между центрами галактик равно 1 миллиарду световых лет. Вычислите расстояние до наиболее удалённой из этих двух галактик. Ответ дать в виде целого числа млрд световых лет.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 14,
+     "problem": "What is the angle between the directions to the Sun and to the Moon for an observer on the Earth when the Moon is in the phase of the first quarter? Give the answer in degrees, rounded to an integer.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Чему равен угол между направлениями на Солнце и Луну для наблюдателя на Земле, когда Луна находится в фазе первой четверти? Ответ дать в градусах, округлив до целых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 15,
+     "problem": "Two stars that have the same declination and are on the celestial equator rose at a certain place with an interval of 30 minutes. By how much do their right ascensions differ? Write the answer in hours, as a decimal fraction, to tenths, without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Две звезды, имеющие одинаковое склонение и находящиеся на небесном экваторе, взошли в некой точке с интервалом в 30 минут. На сколько отличаются их прямые восхождения? Ответ записать в часах, в виде десятичной дроби, с точностью до десятых, без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 16,
+     "problem": "The declination of the Sun is 0°. To what maximum altitude does it rise for an observer at the Earth's equator? Take the angle of refraction at the horizon to be 35'. Write the answer in degrees, as an integer.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Склонение Солнца равно 0°. На какую максимальную высоту она поднимается для наблюдателя на экваторе Земли? Угол рефракции у горизонта принять равным 35'. Ответ записать в градусах, в виде целого числа.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 17,
+     "problem": "What limiting magnitude can be seen in a telescope with an aperture of 60 cm? Take the diameter of the pupil to be 6 mm and the limiting magnitude distinguishable with the naked eye to be $6^m$; neglect the influence of the atmosphere. Write the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Какую предельную звёздную величину можно увидеть в телескоп с апертурой 60см? Диаметр зрачка принять равным 6мм, предельную звёздную величину, различимую невооружённым глазом – $6^m$, влиянием атмосферы пренебречь. Ответ записать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 18,
+     "problem": "A comet moves on an orbit with an eccentricity of 0.2 and goes away to a maximum distance from the Sun of 120 au. What is the semi-major axis of its orbit, expressed in astronomical units? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Комета движется по орбите с эксцентриситетом 0.2 и отдаляется на максимальное расстояние от Солнца в 120 а.е. Какова большая полуось её орбиты, выраженная в астрономических единицах? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 19,
+     "problem": "The parallax of a star is 0.02\". How many times is the distance to this star larger than the mean distance from the Earth to the Sun? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Параллакс звезды равен 0.02\". Во сколько раз расстояние до этой звезды больше среднего расстояния от Земли до Солнца? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 5,
+     "number": 20,
+     "problem": "One star is brighter than another by $5^m$, and their temperatures are equal. By how many times do their radii differ? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 10–11), set 2",
+     "problem_orig": "Одна звезда ярче другой на $5^m$, причём их температуры равны. Во сколько раз отличаются их радиусы? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 1,
+     "problem": "What is the name of the brightest star in the night sky observed from the Earth?\na) Sirius\nb) the Sun\nc) Arcturus\nd) Canopus",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "Как называется самая яркая звезда на ночном небе, наблюдаемая с Земли?\na) Сириус\nb) Солнце\nc) Арктур\nd) Канопус",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 2,
+     "problem": "The motion of the planets in the Solar System obeys\na) Hooke's law\nb) Newton's law\nc) Coulomb's law\nd) the Law of God",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "Движение планет в Солнечной системе подчиняется\na) закону Гука\nb) закону Ньютона\nc) закону Кулона\nd) закону Божьему",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 3,
+     "problem": "Choose the correct statement.\na) The North Star is the brightest star in the sky\nb) The North Star always shows the direction strictly to the north\nc) The North Star is always at the zenith\nd) None of these statements is correct.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "Выберете верное утверждение.\na) Полярная звезда – самая яркая звезда на небе\nb) Полярная звезда всегда указывает направление строго на север\nc) Полярная звезда всегда находится в зените\nd) Ни одно из этих утверждений не верно.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 4,
+     "problem": "Choose the correct statement:\na) Between the northern and southern tropics the Sun never sets at all latitudes\nb) Between the northern and southern tropics the Sun never rises at all latitudes\nc) Between the northern and southern tropics the Sun culminates at the zenith at least once a year at all latitudes\nd) None of these statements is correct.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "Выберете верное утверждение:\na) Между Северным и Южным тропиками Солнце на всех широтах никогда не заходит\nb) Между Северным и Южным тропиками Солнце на всех широтах никогда не восходит\nc) Между Северным и Южным тропиками Солнце на всех широтах хотя бы раз в год кульминирует в зените\nd) Ни одно из этих утверждений не верно.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 5,
+     "problem": "Match the brightest stars with the constellations in which they are. In the answer write the resulting sequence of capital letters corresponding to the constellations, in the order of the names of the stars given, without spaces and commas.\n1) Vega\n2) Aldebaran\n3) Deneb\n4) Altair\nA) Aquila\nB) Cygnus\nC) Taurus\nD) Lyra",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "Соотнесите самые яркие звезды с созвездиями, в которых они находятся. В ответ запишите получившуюся последовательность заглавных букв, соответствующих созвездиям, в порядке следования приведенных названий звезд, без пробелов и запятых.\n1) Вега\n2) Альдебаран\n3) Денеб\n4) Альтаир\nА) Орел\nБ) Лебедь\nВ) Телец\nГ) Лира",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 6,
+     "problem": "In a certain galaxy there are 10 billion stars of equal brightness. By how many magnitudes will the whole galaxy be brighter than one star that belongs to it? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "В некой галактике 10 миллиардов звезд одинаковой яркости. На сколько звездных величин вся галактика будет ярче одной звезды, входящей в её состав? Ответ дать целым числом без указания единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 7,
+     "problem": "On 20 March there was a lunar eclipse. What is the Moon's declination on that day? Give the answer in degrees, rounded to an integer.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "20 марта произошло лунное затмение. Чему равно в этот день склонение Луны? Ответ дать в градусной мере, округлив до целых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 8,
+     "problem": "How many hours (on average) pass between two successive risings of the Moon for an observer on the Earth? Round the answer to an integer.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "Сколько часов (в среднем) проходит между двумя последовательными восходами Луны для наблюдателя на Земле? Ответ округлить до целого числа.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 6,
+     "number": 9,
+     "problem": "One star is 100 times farther away than another. Their radii and temperatures are equal. By how many magnitudes is it brighter? Give the answer as an integer without units of measurement. [Wording of the original paper.]",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 1",
+     "problem_orig": "Одна звезда находится в 100 раз дальше, чем другая. При этом их радиусы и температуры равны. На сколько звёздных величин она ярче? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 1,
+     "problem": "What is the name of the brightest star in the constellation Piscis Austrinus?\na) Sirius\nb) Fomalhaut\nc) Arcturus\nd) Capella",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Как называется самая яркая звезда в созвездии Южная Рыба?\na) Сириус\nb) Фомальгаут\nc) Арктур\nd) Капелла",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 2,
+     "problem": "Most of the asteroids in the Solar System move\na) on parabolic orbits\nb) on elliptical orbits\nc) on circular orbits\nd) on hyperbolic orbits",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Большинство астероидов в Солнечной системе движется\na) по параболическим орбитам\nb) по эллиптическим орбитам\nc) по круговым орбитам\nd) по гиперболическим орбитам",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 3,
+     "problem": "Choose the correct statement.\na) A comet always has an observable gas and dust tail\nb) All stars explode as supernovae\nc) The Sun is a yellow giant star\nd) None of these statements is correct.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Выберете верное утверждение.\na) У кометы всегда наблюдается газопылевой хвост\nb) Все звёзды взрываются как сверхновые\nc) Солнце это звезда- жёлтый гигант\nd) Ни одно из этих утверждений не верно.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 4,
+     "problem": "Choose the correct statement:\na) Between the North Pole and the Arctic Circle the Sun never sets at all latitudes\nb) Between the North Pole and the Arctic Circle the Sun never rises at all latitudes\nc) Between the North Pole and the Arctic Circle there is polar day at least once a year at all latitudes\nd) None of these statements is correct.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Выберете верное утверждение:\na) Между Северным полюсом и Северным полярным кругом на всех широтах Солнце никогда не заходит\nb) Между Северным полюсом и Северным полярным кругом на всех широтах Солнце никогда не восходит\nc) Между Северным полюсом и Северным полярным кругом на всех широтах хотя бы раз в год бывает полярный день\nd) Ни одно из этих утверждений не верно.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 5,
+     "problem": "Match the brightest stars with the constellations in which they are. In the answer write the resulting sequence of capital letters corresponding to the constellations, in the order of the names of the stars given, without spaces and commas.\n1) Capella\n2) Arcturus\n3) Regulus\n4) Spica\nA) Auriga\nB) Virgo\nC) Leo\nD) Boötes",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Соотнесите самые яркие звезды с созвездиями, в которых они находятся. В ответ запишите получившуюся последовательность заглавных букв, соответствующих созвездий, в порядке следования приведенных названий звезд, без пробелов и запятых.\n1) Капелла\n2) Арктур\n3) Регул\n4) Спика\nА) Возничий\nБ) Дева\nВ) Лев\nГ) Волопас",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 6,
+     "problem": "A certain galaxy, consisting of stars of equal luminosity, is $20^m$ brighter than each of the stars that make it up. How many millions of stars are there in this galaxy? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Некая галактика, состоящая из звёзд одинаковой светимости, на $20^m$ ярче чем каждая из составляющих её звёзд. Сколько миллионов звёзд в этой галактике? Ответ дать целым числом без указания единиц измерения.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 7,
+     "problem": "On 22 September there was a solar eclipse. What is the Moon's declination on that day? Give the answer in degrees, rounded to an integer.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "22 сентября произошло солнечное затмение. Чему равно в этот день склонение Луны? Ответ дать в градусной мере, округлив до целых.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 8,
+     "problem": "How many hours (on average) pass between two successive risings of Sirius for an observer on the Earth? Round the answer to an integer.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Сколько часов (в среднем) проходит между двумя последовательными восходами Сириуса для наблюдателя на Земле? Ответ округлить до целого числа.",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 7,
+     "number": 9,
+     "problem": "One star is brighter than another by $5^m$, and their temperatures and radii are equal. By how many times do the distances to these stars differ? Give the answer as an integer without units of measurement.",
+     "paper_label": "Selection round, November 2024 (grades 8–9), set 2",
+     "problem_orig": "Одна звезда ярче другой на $5^m$, причём их температуры и радиусы равны. Во сколько раз отличаются расстояния до этих звёзд? Ответ дать в виде целого числа без единиц измерения.",
+     "orig_lang": "ru"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "The launch of the interstellar mission \"Alaraph\" took place on 21 June 2126, on the day of the summer solstice. The probe was sent in the direction of the star β Virginis (Alaraph) with the equatorial coordinates $α = 11^h52^m$ and δ = +01°46'. To overcome the Earth's gravity, the geocentric speed of the probe was 11.2 km/s (the escape velocity of the Earth). Assuming that, after being put into orbit and reaching parabolic velocity, the probe moved with its engines switched off in the direction of its destination, describe its further trajectory and determine the parameters of its heliocentric orbit. In a drawing show schematically the Earth, the Sun and the orbit of the probe.\n[Reference data: length of the Earth's sidereal year T = 365.2564 mean solar days; 1 au = $1.496\\cdot 10^8$ km; mass of the Sun $2\\cdot 10^{30}$ kg; radius of the Sun $6.96\\cdot 10^5$ km; ε = 23°26'; $G = 6.67\\cdot 10^{-11}$ m$^3$/(kg·s$^2$).]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Запуск межзвёздной миссии «Алараф» состоялся 21 июня 2126 года, в день летнего солнцестояния. Зонд был отправлен в направлении звезды β Девы (Алараф) с экваториальными координатами $α = 11^h52^m$ и δ = +01°46'. Чтобы преодолеть гравитацию Земли, геоцентрическая скорость зонда составляла 11.2 км/с (вторая космическая для Земли). Считая, что после вывода на орбиту и достижения параболической скорости зонд двигался с выключенными двигателями в направлении точки назначения, опишите его дальнейшую траекторию и определите параметры гелиоцентрической орбиты. На рисунке схематически изобразите Землю, Солнце и орбиту зонда.\n[Справочные данные: продолжительность земного сидерического года T = 365.2564 средних солнечных суток; 1 а.е. = $1.496\\cdot 10^8$ км; масса Солнца $2\\cdot 10^{30}$ кг; радиус Солнца $6.96\\cdot 10^5$ км; ε = 23°26'; $G = 6.67\\cdot 10^{-11}$ м$^3$/(кг·с$^2$).]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "When Betelgeuse flares up as a supernova, the brightness of this star at peak will be comparable to the brightness of the full Moon. What is the diameter of a telescope that, in a visual observation of Betelgeuse at that moment (with a magnification that makes the exit pupil equal to the pupil of the eye), would give the same brightness of the star's \"disc\" as the surface brightness of the Sun when observed with the naked eye?\n[Reference data: apparent magnitude of the Sun $-26.7^m$, of the Moon at full moon $-12.7^m$; diameter of the pupil of the human eye 6 mm; radius of the Sun $6.96\\cdot 10^5$ km; 1 au = $1.496\\cdot 10^8$ km.]",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Когда Бетельгейзе вспыхнет как сверхновая, блеск этой звезды на пике яркости будет сравним с блеском полной Луны. Каков диаметр телескопа, который при визуальном наблюдении Бетельгейзе в этот момент (и равнозрачковом увеличении) давал бы такую же яркость «диска» звезды, как и поверхностная яркость Солнца при наблюдении невооружённым глазом?\n[Справочные данные: видимая звёздная величина Солнца $-26.7^m$, Луны в полнолуние $-12.7^m$; диаметр зрачка человеческого глаза 6 мм; радиус Солнца $6.96\\cdot 10^5$ км; 1 а.е. = $1.496\\cdot 10^8$ км.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "A telescope intended for observing stars, whose drive has a systematic error of -10\" per minute of time (i.e. it lags 10\" per minute behind the rotation of the stars), was used to observe the Sun (naturally, with a filter!). After the telescope had been pointed at the Sun at $11^h30^m$, the Sun was hidden by clouds, but the telescope continued its clock motion. The clouds went away only at $15^h30^m$. Taking into account that the diameter of the field of view is 30', and that at $11^h30^m$ the centre of the Sun was set exactly at the centre of the field of view, will at least part of the solar disc, which has a radius of 16', be visible in the eyepiece at $15^h30^m$?",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "В телескоп, предназначенный для наблюдения звёзд и имеющий систематическую погрешность хода -10\" за минуту времени (т.е. отстающий на 10\" за минуту от звёздного вращения) решили наблюдать Солнце (естественно, используя фильтр!). После того, как на Солнце навелись в $11^h30^m$, его скрыли облака, но телескоп продолжал часовое движение. Облака ушли лишь в $15^h30^m$. Учтя, что диаметр поля зрения 30', а в $11^h30^m$ центр Солнца был выставлен точно в центр поля зрения, скажите, будет ли в $15^h30^m$ в окуляр видна хотя бы часть солнечного диска, имеющего радиус 16'?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "You are given a picture of the circumpolar region of the sky, taken with a fixed camera from the slopes of Mount Elbrus. The dimensions of the camera's sensor are 23.5 × 15.6 mm. The picture was not cropped in width. Determine the latitude at which Elbrus is located. The height of the Eastern summit of Elbrus is 5621 m, and of the Western 5642 m above sea level. The photographer was at a height of 4100 m above sea level during the exposure. The horizontal distance from the place of the exposure to the Eastern summit was 3500 m. The line of the horizon is parallel to the lower edge of the frame.\n(Labels: Бенетнаш = Benetnasch (Alkaid, η Ursae Majoris), Западная вершина = Western summit, Восточная вершина = Eastern summit.)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2026-1-4-1.png",
+     "paper_label": "Final round (grades 10–11)",
+     "problem_orig": "Вам предложен снимок околополярной области неба, выполненный неподвижным фотоаппаратом со склонов Эльбруса. Размеры матрицы фотоаппарата 23.5 × 15.6 мм. По ширине снимок не кадрировался. Определите широту, на которой располагается Эльбрус. Высота Восточной вершины Эльбруса 5621 м, Западной – 5642 м над уровнем моря. Фотограф во время съёмки располагался на высоте 4100 м над уровнем моря. Расстояние по горизонтали от точки съёмки до Восточной вершины составляло 3500 м. Линия горизонта параллельна нижнему краю кадра.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/kfu-2026-1-4-1.png",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "problem": "On 10 June 2017 comet 47P passed closest to the Sun. When did this comet last pass through perihelion in the 20th century, if the semi-major axis of its orbit is 4.11 au?",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "10 июня 2017 года комета 47P прошла ближе всего к Солнцу. Когда эта комета последний раз в ХХ веке проходила перигелий, если большая полуось её орбиты составляет 4.11 а.е.?",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "problem": "At one and the same moment the planet Venus was at greatest eastern elongation for observers on the Earth and at greatest western elongation for observers on Mars. Find the distance between the Earth and Mars at that moment. Take the orbits of all three planets to be circular and lying in one plane. Make the drawing approximately to scale and show the direction of the orbital motion of the planets.\n[Reference data: semi-major axis of Venus's orbit 0.72 au, of Mars's 1.52 au.]",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "В один и тот же момент времени планета Венера оказалась в наибольшей восточной элонгации для наблюдателей на Земле и в наибольшей западной элонгации для наблюдателей на Марсе. Найти расстояние между Землей и Марсом в этот момент. Орбиты всех трех планет считать круговыми и лежащими в одной плоскости. Рисунок выполните, соблюдая примерный масштаб и указав направление орбитального обращения планет.\n[Справочные данные: большая полуось орбиты Венеры 0.72 а.е., Марса 1.52 а.е.]",
+     "orig_lang": "ru"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "problem": "On 3 March 2026 there will be a total lunar eclipse. In Irkutsk, which has the longitude $λ_1$ = 104°18', the maximum phase of the eclipse will come at $18^h30^m$ local mean solar time. At what local time will this event happen in Kazan, which has the longitude $λ_2$ = 49°07'? Will it be visible in Kazan?",
+     "paper_label": "Final round (grades 8–9)",
+     "problem_orig": "3 марта 2026 года произойдёт полное лунное затмение. В Иркутске, имеющем долготу $λ_1$ = 104°18', максимальная фаза затмения наступит в $18^h30^m$ местного среднего солнечного времени. Во сколько по местному времени это событие произойдёт в Казани, имеющей долготу $λ_2$ = 49°07'? Будет ли оно видно в Казани?",
+     "orig_lang": "ru"
+    }
+   ]
+  }
+ ]
+}
