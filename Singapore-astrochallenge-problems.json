@@ -601,6 +601,575 @@
    ]
   },
   {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Identify which of the following types of Supernovae is fictitious.\n\nA. Type 1 Supernova\nB. Type 2 Supernova\nC. Pair-instability Supernova\nD. Meganova\nE. All of the above are real categories of Supernovae",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "One night at an unknown location, the Moon was observed to be rising over the horizon. An observer reads off her broken watch and found that the time on her watch right then was 22:50. The phase of the Moon is a...\n\nA. Waxing crescent\nB. Waxing gibbous\nC. Waning crescent\nD. Waning gibbous\nE. Insufficient information to answer the question",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "Several statements are given about the Trojan Asteroid:\nI. Jupiter’s Trojan Asteroids are located approximately at the same distance from the Jupiter as compared to its distance to the Sun\nII. There are 3 different major classes of asteroid: metallic, carbonaceous and silicaceous; M-type, C-type and S-type respectively.\nIII. Trojan Asteroids can orbit in the L4 and L5 of any planet because a small mass orbiting in L4 or L5 of two astronomical objects are always stable (L stands for Lagrangian point)\nWhich of the above statement(s) is/are true?\n\nA. Option I only\nB. Option II only\nC. Options I and II\nD. Options I, II and III\nE. None of the above statements is true",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "A planet orbits an unknown star with 2 times the mass of Sun. When it is at periapsis, it receives a flux of two times greater than the flux it receives at apoapsis. The orbit has semi minor axis of the length 1.3 AU. An asteroid with half the mass of the planet hits the planet when it is at the apoapsis and sticks to it. What is the minimum velocity of the asteroid so that the planet will escape the gravitational field of the star in sufficiently long time after the collision?\n\nA. 58 km/s\nB. 64 km/s\nC. 70 km/s\nD. 76 km/s\nE. 82 km/s",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "Moon whose angular diameter is 30 arc minutes has its image captured by a telescope with focal length equals to 5400 mm. If a CCD (Charged Couple Device) camera with dimension 512x512 pixels (12 microns/pixel) is used to do this imaging, what is the percentage of moon image can be covered by CCD’s field of view, given that its illumination is 50%? The equation to calculate pixel size is given as follows:\n$$\\text{focal\\_length (mm)}=\\frac{\\text{object\\_size [pixels]}\\times\\text{pixel\\_size [microns]}\\times206.3}{\\text{object\\_size [arcsecs]}}$$\n\nA. 0.69 %\nB. 1.09 %\nC. 1.38 %\nD. 2.17 %\nE. 3.51 %",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "A visual binary star system is known to have orbital period of 2 years with both stars separated for 4 AU.\nBased on the graph above, what is mass of each star?\n\nA. $M_a=9.6\\,M_\\odot$, $M_b=6.4\\,M_\\odot$\nB. $M_a=10.7\\,M_\\odot$, $M_b=5.3\\,M_\\odot$\nC. $M_a=12.0\\,M_\\odot$, $M_b=4.0\\,M_\\odot$\nD. $M_a=12.8\\,M_\\odot$, $M_b=3.2\\,M_\\odot$\nE. Insufficient information for calculations\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2017-d1-q6-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "In main sequence evolution phase, a Sun-like star has dominant energy source originating from proton-proton (pp) chain nuclear reaction. Below is the complete reaction for pp-chain reaction:\nHow long will the star shine for each kilogram of hydrogen mass conversion?\n\nA. 1.70 nanoseconds\nB. 3.38 nanoseconds\nC. 6.76 nanoseconds\nD. 115.70 nanoseconds\nE. 174.52 nanoseconds\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2017-d1-q7-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "You want to observe a galaxy with apparent magnitude +7.86 and an apparent size of 40.85 arcmin. Your telescope has a focal length of 950mm. Which eyepiece should you use?\n\nA. 5mm, 80° AFOV eyepiece\nB. 12mm, 70° AFOV eyepiece\nC. 25mm, 80° AFOV eyepiece\nD. 32mm, 70° AFOV eyepiece\nE. 40mm, 80° AFOV eyepiece",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "What is the minimum aperture of a telescope required to resolve Albireo into its two component stars?\nGiven:\nAngular separation: 0.4 arcsec\nWavelength of blue light: 475 nm\nWavelength of red light: 720 nm\n\nA. 450 mm\nB. 400 mm\nC. 350 mm\nD. 300 mm\nE. 250 mm",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "There are many methods currently in use to detect exoplanets as well as their associated limitations. The radial velocity method attempts to detect planets around a host star by measuring “wobbles” around the host star.\nWhich of the statements below correctly describe the limitations of the radial velocity method?\nI. False signals may be caused by stellar activities\nII. It typically cannot determine the exact mass of any planets found.\nIII. High sensitivity is required, limiting the effective range of the method\nIV. The radial velocity method is not able to provide any other information other than the presence of an exoplanet.\n\nA. Options I and II\nB. Options II, III and IV\nC. Options I, II and III\nD. Options I, II and IV\nE. Options I, II, III and IV",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "During which time period after the Big Bang was the Cosmic Microwave Background Radiation emitted?\n\nA. Photon epoch\nB. Matter-Dominated era\nC. Dark Age\nD. Recombination\nE. Re-ionisation",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Nearly the same face of the moon points towards the Earth all the time. The period of time between successive full moons are 29.53 days. Hence, according to an inertial reference frame, the moon as seen from the northern celestial pole is\n\nA. Rotating clockwise with a period of 27.32 days\nB. Rotating counter-clockwise with a period of 27.32 days\nC. Rotating clockwise with a period of 29.53 days\nD. Rotating counter-clockwise with a period of 29.53 days\nE. Not rotating",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "In the early 2018, the phases of the moon will be as follows:\n25 January First Quarter\n31 January Full Moon\n7 February Last Quarter\n16 February New Moon\nSuppose that an astronaut landed on the moon on 11 February, the phase of Earth as seen by him is a\n\nA. Waxing crescent\nB. Waning crescent\nC. Waxing gibbous\nD. Waning gibbous\nE. Cannot be determined",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "The ISS orbits at a relatively low orbit around the Earth. According to Newton’s law, gravity at orbital altitudes should be nearly identical to that on the ground. However, astronauts on board float in a microgravity (effectively zero-g) environment. How is this so? Why aren’t aeroplanes, which are also circling the Earth, not subject to the same effect?\n\nA. At high velocities, Einstein’s theory of relativity show that the effects of gravity can be cancelled. However, planes do not travel fast enough to cancel the gravitational force\nB. The ISS is essentially in freefall as it orbits the Earth; effectively creating a local microgravity environment. Planes do not experience zero-g environments as they do not travel at orbital velocities\nC. The effects of gravity decrease exponentially with altitude, eventually reaching negligible levels at the orbital altitude of space stations\nD. Gravitational fields require a medium for transfer, and the vacuum of space prevents astronauts from feeling the effects of gravity\nE. At the position where the ISS orbits the Earth, gravity from the Earth is counterbalanced by the moon’s gravitational force, creating zero resultant forces",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "On the night of 3-4 November 1971, the Moon, about one and a half days after full phase, passed through the Pleiades cluster. The right ascension of the Sun was 14h 30m at that time. Hence, the right ascension of the Pleiades cluster is approximately\n\nA. 1h 15m\nB. 3h 45m\nC. 5h 45m\nD. 8h 15m\nE. 15h 45m",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "Quasars must be small because they\n\nA. Have larger redshift\nB. Are very luminous\nC. Often emit radio waves\nD. Possess quasar fuzz\nE. Fluctuate in brightness rapidly",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "Which property of the cosmic microwave background (CMB) radiation suggest most strongly that it has cosmic origin?\n\nA. it has a blackbody spectrum\nB. its present temperature is small\nC. its intensity is nearly the same from all directions\nD. its peak intensity is in the millimetre part of the spectrum\nE. it has a very large redshift",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "The limiting magnitude of human eye having 7-mm eye pupil aperture is +6.00 mag. If a telescope has limiting magnitude of +16.16 mag because 20% of incident radiation is blocked, what is the real diameter of the telescope? Hint: limiting magnitude defines the faintest star that is still observable by an instrument.\n\nA. 602.8 mm\nB. 674.0 mm\nC. 769.3 mm\nD. 842.5 mm\nE. 941.9 mm",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "An asteroid has an elliptical orbit. The length of its semi-major axis is 2.52 AU. On January 2007, the asteroid was at its perihelion. When will it be at its aphelion?\n\nA. July 2010\nB. January 2011\nC. January 2008\nD. July 2009\nE. January 2009",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "Suppose C is a galaxy that is visible from a planet in a circular orbit around the star X. Galaxy C travels at a constant speed away from star X and the distance between galaxy C and X is very large. Given that the redshift of the galaxy C observed when the planet is at point A is 0.01 and the redshift of C observed when the planet is at point B is 0.02, determine the orbital speed of the planet orbiting star X. Note: the redshift referred to here is the z-value, and that points A and B are points where the velocities are along the line of sight.\n\nA. $1.48 \\times 10^{6} m\\,s^{-1}$\nB. $1.51 \\times 10^{6} m\\,s^{-1}$\nC. $3.00 \\times 10^{6} m\\,s^{-1}$\nD. $4.46 \\times 10^{6} m\\,s^{-1}$\nE. $4.55 \\times 10^{6} m\\,s^{-1}$",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "(Situation of the previous question.) Suppose C is a galaxy that is visible from a planet in a circular orbit around the star X. Galaxy C travels at a constant speed away from star X and the distance between galaxy C and X is very large. The redshift of the galaxy C observed when the planet is at point A is 0.01 and the redshift of C observed when the planet is at point B is 0.02. Note: the redshift referred to here is the z-value, and that points A and B are points where the velocities are along the line of sight.\n\nSuppose instead that there are two observers, who are stationary with respect to star X, at point A and point B respectively. What would be the redshifts, $z'_A$ and $z'_B$, observed by them?\n\nA. $z'_A<z_A$, $z'_B>z_B$\nB. $z_A<z'_A<z_B$, $z_A<z'_B<z_B$\nC. $z'_A>z_B$, $z'_B<z_A$\nD. $z'_A=z_A$, $z'_B=z_B$\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "Which of the following statements about the fate of the universe is false?\n\nA. If the universe has density more than that of the critical density, it will eventually collapse on itself.\nB. According to the Second law of thermodynamics (Entropy is always increasing), the Universe will experience heat death, where the eventual temperature of the universe would be extremely great.\nC. If the geometry of our universe is perfectly flat, our universe would not collapse on itself.\nD. The Big Rip is a theoretical model where expansion of the universe is so great that everything would be ripped apart because forces can no longer interact.\nE. The Big Crunch refers to a model where the universe would eventually collapse on itself.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "Why can’t we usually see green stars?\n\nA. There are green stars, but light from them have not reached us yet\nB. Green stars only appear when they are nearing the end of their life cycles\nC. A star which has a peak emission wavelength in green light also emits relatively similar amounts of red and blue light, causing it to appear nearly white\nD. The luminosity of green stars is usually too low for us to be able to even detect them\nE. Light from other stars drowns out the green light",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "If the temperature of the Sun was doubled, and its radius kept constant, by what (additive) factor will its absolute bolometric magnitude change?\n\nA. -16.0\nB. -3.0\nC. -2.0\nD. -0.3\nE. 3.0",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "Four statements about stars are written as follows.\nI. A yellow star (spectral type G) is, with 100% certainty, older than a blue star (Spectral type O & B).\nII. Blue main sequence stars (Spectral type O & B) burn out much faster than yellow stars (spectral type G).\nIII. Betelgeuse is definitely older than our sun.\nIV. The more massive a star is, the longer its lifespan on the main sequence.\n\nWhich of the above statements is/are true?\n\nA. Statements II, III and IV\nB. Statement II only\nC. Statements II and III\nD. Statements I and II\nE. All of the statements are true",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "problem": "Which of the following statements regarding Population III stars is correct?\n\nA. Population III stars are very metal-poor due to their creation in the halo of galaxies, where heavy metals are rarely found\nB. Population III stars are very metal-poor due to their creation soon after the Big Bang, when heavy metals were extremely rare.\nC. Population III stars can be observed readily in the Universe today\nD. Population III stars formed late in the universe after population I and II stars\nE. Population III stars is a fictional concept",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "problem": "One fateful winter evening, Orion the Hunter was found to have just crossed the local meridian. Given that Anilam, the middle star of the 3 along the \"Belt of Orion\" has RA/DEC: 5h 36min/−1° 12′ 1″, what is the local sidereal time at that instance?\n\nA. 23h 56min\nB. 13h 36min\nC. 12h 36min\nD. 5h 36min\nE. 0h 00min",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "problem": "On a different day at local midnight, Orion the Hunter was found to have just crossed the local meridian too. Which constellation is the Sun approximately found in? Hint: at local midnight, the hour angle of the sun is defined to be 12h if we were to set 0h to be at noon.\n\nA. Taurus the Bull\nB. Sirius the Dog\nC. Aquila the Eagle\nD. Virgo the Maiden\nE. Scorpius the Scorpion",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "problem": "It is the autumnal equinox on September 21st in Ecuador (1.8312° S, 78.1834° W, GMT -5h). At what local time would Ptolemy Cluster, M7, with RA/DEC: 17h 53min/ −34° 47′ 34″, rise from the east?\n\nA. 22h 53min\nB. 17h 53min\nC. 11h 53min\nD. 7h 53min\nE. 2h 53min",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "problem": "Where can we see the two brightest stars, Sirius (Right Ascension = 06h 45m 08.92s, Declination = −16° 42′ 58.02″) and Canopus (Right Ascension = 06h 23m 57.11s, Declination = −52° 41′ 44.38″), approximately rise at the same time? (assume they are visible in all the cities below)\n\nA. Bandar Seri Begawan, Brunei Darussalam (4°53′N, 114°57′E)\nB. Washington DC, United States (38°54′N, 77°02′W)\nC. Jakarta, Indonesia (6°12′S, 106°48′E)\nD. Rio de Janeiro, Brazil (22°55′S, 43°12′W)\nE. Kathmandu, Nepal (27°42′N, 85°20′E)",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "problem": "Which of the following best describes why heavy-element production in the core of a massive star stops at Fe?\n\nA. When reaching certain temperature, the Fe atoms in the core will undergo a fission reaction to produce lighter elements.\nB. Fe has the lowest mass per nucleon among all the elements, and fusion of iron into heavier elements will require rather than release energy.\nC. The neutron degeneracy pressure in the core halts the fusion of Fe atom with other elements in the core to produce heavier elements.\nD. Heavier elements can only be produced during supernovae after the massive star collapses.\nE. The star is not massive enough to start the fusion reaction of Fe.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "problem": "Given that the sun has been in existence for 10 billion years ($10^{10}$ years) and that energy produced from the p-p chain ($4\\mathrm p\\to\\mathrm{He}+2\\mathrm e+2\\nu_{\\mathrm e}$) is approximately 26.73 MeV how much Helium is produced from this process in the sun, given that mass of Helium is approximately 4.00u?\n\nA. $1.21 \\times 10^{26}$ kg\nB. $4.83 \\times 10^{26}$ kg\nC. $1.89 \\times 10^{29}$ kg\nD. $4.83 \\times 10^{29}$ kg\nE. $1.93 \\times 10^{30}$ kg",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "problem": "The Lagoon Nebula, M8 is relatively bright summer object that is visible to the naked eye under dark skies. It is found that it has a local hour-angle (HA) of 18h 27min on the evening of 15th June 2017 at 2000H (SGT). The local hour-angle is defined hours since crossing the local meridian (00h 00min).\n\nUnderstanding that the light pollution in Singapore is bad, Ivan wishes to image this object while it is higher up in the night sky (HA: 20h 00min). At approximately what time would you recommend that he begin imaging M8 on 24th June 2017 (9 days from 15th June 2017) to get the most exposure duration before it reaches the local meridian. The following times listed are all in the Singapore time (SGT).\n\nA. 1930H\nB. 2000H\nC. 2030H\nD. 2100H\nE. 2130H",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "problem": "The Lagoon Nebula, M8 is relatively bright summer object that is visible to the naked eye under dark skies. It is found that it has a local hour-angle (HA) of 18h 27min on the evening of 15th June 2017 at 2000H (SGT). The local hour-angle is defined hours since crossing the local meridian (00h 00min).\n\nIf Ivan were to begin imaging M8 at 2200H on 24th June 2017, approximately how much time would he have before the object reaches local meridian? Find the maximum time he would have.\n\nA. 1h 30min\nB. 2h 00min\nC. 2h 30min\nD. 3h 00min\nE. 3h 30min",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "problem": "In preparation for 24th June 2017, Ivan was deciding between the Lagoon Nebula and the Ring Nebula, M57 to image. Some of the considerations include the surface brightness and the size of the object. Some parameters of these objects are given below:\n\n$$\\begin{array}{|l|c|c|c|}\\hline\n\\text{Object}&\\text{RA/DEC}&\\text{Magnitude (m)}&\\text{Size (A)}\\\\\\hline\n\\text{Lagoon Nebula}&\\text{18h 03m / −24° 22′}&\\text{6.00}&\\text{1° 30′ 00″ × 40′ 00″}\\\\\n\\text{Ring Nebula in Lyra (M57)}&\\text{18h 54m / 33° 01′}&\\text{8.80}&\\text{4′ 00″ × 2′ 00″}\\\\\\hline\n\\end{array}$$\n\nSurface brightness, $S=m+2.5\\log_{10}$(Area of object in square arc-minutes)\n\nCalculate the surface brightness of both the Lagoon Nebula as well as the Ring Nebula respectively. You may assume the surface area of the objects to be rectangular.\n\nA. 14.89; 11.06\nB. 14.89; 21.06\nC. 15.29; 11.06\nD. 15.29; 21.06\nE. 25.29: 21.06",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "problem": "In preparation for 24th June 2017, Ivan was deciding between the Lagoon Nebula and the Ring Nebula, M57 to image. Some of the considerations include the surface brightness and the size of the object. Some parameters of these objects are given below:\n\n$$\\begin{array}{|l|c|c|c|}\\hline\n\\text{Object}&\\text{RA/DEC}&\\text{Magnitude (m)}&\\text{Size (A)}\\\\\\hline\n\\text{Lagoon Nebula}&\\text{18h 03m / −24° 22′}&\\text{6.00}&\\text{1° 30′ 00″ × 40′ 00″}\\\\\n\\text{Ring Nebula in Lyra (M57)}&\\text{18h 54m / 33° 01′}&\\text{8.80}&\\text{4′ 00″ × 2′ 00″}\\\\\\hline\n\\end{array}$$\n\nSurface brightness, $S=m+2.5\\log_{10}$(Area of object in square arc-minutes)\n\nHowever, Ivan chose to image the Lagoon Nebula instead, suggest which of the following is the best possible reason why he made this choice.\n\nA. The Lagoon Nebula would fill up his image frame better as compared to the Ring Nebula which is much too small.\nB. He would be able to fit M42, the Orion Nebula within the frame of view should he decide to image the Lagoon Nebula.\nC. The Ring Nebula would be setting and hidden behind the HDB buildings while the Lagoon Nebula would have just cleared the buildings.\nD. The magnitude of an object is a better indication of its suitability to be imaged/viewed as compared to the surface brightness.\nE. He made a wrong choice; the Ring Nebula is the better choice given that it has a larger surface brightness value.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "problem": "Five statements about eclipses are given as follows:\nI. Globally, lunar eclipses (in all its phases) occur approximately as frequently as solar eclipses (in all its phases).\nII. It is highly likely for an eclipse to occur on 8th March 2035, 19 years from 8th March 2016 according to the Metonic Cycle. Recall that there was a solar eclipse on 8th March 2016.\nIII. Lunar eclipses can occur during a full moon and new moon.\nIV. Total lunar eclipses are expected to increase in frequency over the years.\nV. Total solar eclipses are expected to increase in frequency over the years.\n\nWhich of the above statements are incorrect?\n\nA. Statements I, II, V\nB. Statements I, III, V\nC. Statements I, IV, V\nD. Statements II, III, IV\nE. Statements III, IV, V",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "problem": "Bella is a Jupiter size (mass) planet that orbits around the main sequence star, Bella A with a luminosity double that of the Sun ($L=2L_\\odot$). It was found to have an orbital semi-major axis equivalent to Jupiter around the Sun.\n\nAssuming Bella to be the only planet orbiting around Bella A, calculate the gravitational force of attraction that Bella A exerts on Bella. You may assume circular orbits.\n\nA. $3.68 \\times 10^{22}$ N\nB. $4.16 \\times 10^{23}$ N\nC. $5.07 \\times 10^{23}$ N\nD. $8.32 \\times 10^{23}$ N\nE. $4.71 \\times 10^{24}$ N",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "problem": "Bella is a Jupiter size (mass) planet that orbits around the main sequence star, Bella A with a luminosity double that of the Sun ($L=2L_\\odot$). It was found to have an orbital semi-major axis equivalent to Jupiter around the Sun.\n\nWould you expect the period of orbit to be larger or smaller for Bella as compared to the orbital period of Jupiter (around the Sun)? Would you expect the period to increase or decrease if the orbit is found to have an eccentricity of 0.8?\n\nA. Smaller; the same\nB. Smaller; decrease\nC. Smaller; increase\nD. Larger; increase\nE. Larger; decrease",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "problem": "A photograph of the Andromeda galaxy (diffuse object) was taken with the following two optical instruments (assume 100% reflectivity and transmissivity where applicable):\nI. Refracting telescope: 100mm aperture, focal ratio f/8\nII. Newtonian Reflector: 200mm aperture, focal ratio f/4, Diameter of Central Obstruction: 60mm\nIn order to generate the signal-to-noise ratio (SNR) of a 5-minute exposure on system I, what is the required exposure length on system II, assuming all other factors are constant?\n\nA. 1.4 minutes\nB. 2.8 minutes\nC. 3.5 minutes\nD. 5.0 minutes\nE. 10.0 minutes",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 41,
+     "problem": "The largest known galaxy in the Universe is IC 1101, which lies at a distance of some 1.04 billion light years from the Earth. Estimate the wavelength of the Hydrogen Alpha line emitted from the Earth as observed from this galaxy.\n(Given: $\\lambda_{\\mathrm{em}}=656.281$ nm)\n\nA. 642.1nm\nB. 662.5nm\nC. 684.3nm\nD. 696.2mm\nE. 703.5nm",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 42,
+     "problem": "The Kennedy Space Center is located in Florida, USA and has the geographical coordinates of 28.5729° N, 80.6490° W. In 2050, Singapore decided to begin its own space program and created a launch site at Changi Airport (1.3644° N, 103.9915° E). Calculate the difference in energy required to launch a mass of 10,000 kg into Low Earth Orbit at 300km above sea level into the direction of Earth’s rotation.\nTake radius of Earth to be 6,380km. Pick the option closest to your answer.\n\nA. $1.5\\times10^{7}$ J\nB. $3.6\\times10^{7}$ J\nC. $6.2\\times10^{7}$ J\nD. $1.2\\times10^{8}$ J\nE. $2.5\\times10^{8}$ J",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 43,
+     "problem": "Which of the following is not a method of reducing the visibility of chromatic aberration in refracting telescopes?\n\nA. Increasing the focal length of the telescope\nB. Viewing the object at higher magnification\nC. Using low dispersion glass\nD. Upgrading to an apochromatic set-up\nE. Use of violet fringing filters",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "problem": "The figure below (Mather et al., 1990) shows the radiation spectrum of a certain body plotted together with its best-fit blackbody spectrum (the smooth curve). The y-axis is the brightness (in $10^{-7}$ W m⁻² steradian⁻¹ cm⁻¹ converted to SI units) while the x-axis is the frequency (in number of cycles per cm). What does this tell us about the blackbody and the significance of this result?\n\nA. This body is the Sun. It shows that the Sun can be modeled very well as a blackbody and this gives a very good estimation of the intensity of the Sun on the Earth’s surface.\nB. This shows the Stefan-Boltzman radiation law, which produced the best-fit curve, matches very well with experimental results, showing the beauty of physics.\nC. This body is the cosmic microwave background radiation (CMBR) of the universe. The detection and measurement of the CMBR has cemented the Big Bang theory’s place as the leading model for cosmology.\nD. This figure was found in the Nobel Prize winning paper for physics in 1964 \"for fundamental work in the field of quantum electronics, which has led to the construction of oscillators and amplifiers based on the maser-laser principle\".\nE. The above is an attempt to plot the absorption spectrum of a star. The presence of a curve that can fit the data smoothly shows that the absorption lines are few and far in between. More precise measurements are needed to obtain the absorption spectrum.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2017-d1-q44-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 45,
+     "problem": "The Roche limit states that a body will disintegrate due to tidal forces, yet many earth-orbiting satellites still come within the Roche limit. Which of the following adequately explains this discrepancy?\n\nA. The Roche limit only applies for large bodies\nB. The Roche limit only applies to objects whose integrity primarily relies on gravitational equilibrium\nC. The Roche limit only applies to objects with a fluid core\nD. The Roche limit applies to bodies with primarily rocky mass\nE. The Roche limit applies to completely fluid objects",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 46,
+     "problem": "Which of these is a consequence of the postulates of Special Relativity?\n\nA. Observers would observe a different speed of light in different inertial frames\nB. The observer in the stationary frame would notice that time is moving slower in his/her frame\nC. The observer in the moving frame would notice that he/she can move faster than the speed of light\nD. Observers in different inertial frames may observe a different order of events\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 47,
+     "problem": "An astronomer is observing 5 different galaxies to determine its angular velocities which will then be plotted. On which of the following type of galaxies can we use the Tully-Fisher relation?\n\nA. Elliptical galaxies\nB. Lenticular galaxies\nC. Spiral galaxies\nD. Irregular galaxies\nE. All of the above may be plotted",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 48,
+     "problem": "The following diagram shows all observed instances of a specific type of event (up to an apparent magnitude of 10.0), plotted onto the celestial sphere. The horizontal and vertical axes refer to RA and DE respectively, in units of degrees.\nNB: In this map, 0 degrees in right ascension would correspond to 0h, and so on. Note that the map is in reverse order\n\nGiven the spatial distribution of events, the diagram most likely captures:\n\nA. Observed supernovae at peak brightness\nB. Position of bright comets at perihelion (at a specific observing location)\nC. Position of bright novae at peak brightness\nD. Position of Uranus at opposition (at a specific observing location)\nE. Apparent radiants of bright meteors over the course of a month\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2017-d1-q48-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "problem": "After looking at this star map of the Messier Catalogue, a Japanese astronomer comments that spring is his favourite season. Which of the following rationales could plausibly justify this choice?\nHint: The Right Ascension axis is plotted in reverse order (decreasing from left to right). 0h is on the right edge of this map.\n\nA. During spring, the galactic center culminates near midnight, allowing spectacular views of the Milky Way bulge all night\nB. With right ascensions of 10h-13h, treasures like Omega Centauri, the Carina Nebula and the Coalsack Nebula are visible nearly all night in Japan during this period.\nC. With right ascensions near 0h, spring is a good opportunity to observe objects in the Perseus-Cassiopeia region of the Milky Way. Plus, the famous Andromeda Galaxy is visible all night.\nD. The rewarding sight of spying Markarian’s Chain and the challenge of finding the Sombrero Galaxy amidst the crowded field of the Virgo Cluster.\nE. Sweet spring memories with a special someone, watching the rising Pleiades fade into twilight while waiting for sunrise.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2017-d1-q49-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "problem": "Procyon (RA 7h 39m, DE +05° 13′) is known to culminate at local midnight on January 14th for an observer in Moscow (55°45′N, 37°37′E). On which date will Procyon culminate at local midnight for an observer located in Singapore (1° 17′ N, 103° 51′ E)?\n\nA. January 1st\nB. January 14th\nC. January 27th\nD. March 20th\nE. November 8th",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Travelling from the core of the Sun to the Earth, some percentage of electron neutrinos are converted into other types of neutrinos, which we shall refer to as X neutrinos. The efficiency of a detector for detecting X neutrinos is one fourth of its efficiency for detecting electron neutrinos. If there is no neutrino conversion, we expect to detect an average of 100 neutrinos in a period of time. However, due to the conversion, an average of 70 neutrinos are actually detected in the same period of time. How many percent of electron neutrinos are converted to X neutrinos?\n\nA. 10%\nB. 20%\nC. 30%\nD. 40%\nE. 50%",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "An astronomer observes a very small moon orbiting a planet and measures the moon’s minimum and maximum distances from the planet’s centre, as well as the moon’s maximum orbital speed. Which of the following cannot be calculated from these measurements?\n\nA. The mass of the moon\nB. The mass of the planet\nC. The minimum orbital speed of the moon\nD. The period of the orbit\nE. The length of the semi major axis of the orbit",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "A 10-inch refracting telescope with f-ratio (defined as the ratio of the focal length and aperture) of f/10 is used with a 25 mm focal length eyepiece. What is the magnifying power of the telescope? (1 inch = 2.54 cm)\n\nA. 10x\nB. 20x\nC. 50x\nD. 100x\nE. 200x",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "In which of the following events is Mars best observed from the Earth?\n\nA. Western or eastern quadrature\nB. Conjunction\nC. Opposition\nD. Aphelion\nE. Perihelion",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Two stars are visibly located very close to each other on celestial sphere. It then reveals that both stars have the same apparent brightness magnitude of +6.5. If both stars are considered as a single point object in the night sky, what is its combined apparent magnitude?\n\nA. +1.50\nB. +3.75\nC. +5.75\nD. +7.25\nE. +13.0",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "Sirius, the brightest star in the night sky, is a visual binary. Sirius A is 10 magnitudes brighter than Sirius B, but Sirius A’s surface temperature is about half that of Sirius B. What is the ratio of Sirius A’s radius to that of Sirius B?\n\nA. 2.5\nB. 12.6\nC. 25\nD. 200\nE. 400",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Sirius is located some 8.60 light years away. The average distance between both stars in the binary system is 19.80 AU. If we are to observe the Sirius binary at visible wavelengths (~550 nm), determine the minimum aperture needed to resolve the binary\n(Given: 1 rad = 206265″)\n\nA. 25 cm\nB. 23 cm\nC. 30 cm\nD. 1.8 cm\nE. 2.0 cm",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "Before the 19th-century, astronomers once assumed that the Sun is the centre of the Milky Way galaxy as stars appeared evenly distributed along the galactic plane. One possible reason for this misconception about the Sun’s location could be explained by\n\nA. The fact that the Milky Way galaxy is a spiral galaxy\nB. The presence of dust obscures distant regions of the galactic disk\nC. There is a supermassive black hole at the centre of Milky Way galaxy which creates an apparent void where the concentration of stars is the largest\nD. It is surrounded by massive dark halo\nE. The extent of the Milky Way is so great that we can’t comprehend its full extent just by observing the stars",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "An extrasolar planet has a diameter 7 times smaller than its parent star, which is located 7 parsecs away and has a luminosity equal to that of the Sun. If this planet has an edge-on orbit, what is the largest variation in the apparent magnitude of the parent star as observed from earth?\n\nA. 0.022 mag\nB. 0.167 mag\nC. 1.145 mag\nD. 2.113 mag\nE. 4.225 mag",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "A new star is born when\n\nA. Electron degeneracy pressure is reached\nB. Its surface temperature reaches 3000K\nC. Continued gravitational contraction stops due to the start of hydrogen fusion\nD. Interstellar clouds rapidly contract and collapse\nE. The core starts to fuse He nuclei",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "In 1967, Halton Arp proposed the idea of galaxies having intrinsic redshifts. He suggested that the redshift we observe in galaxies are not solely based upon their relative motion alone.\nIf his suggestion is correct, which physical law may not hold true anymore?\n\nA. Relativistic Doppler Effect\nB. Hubble’s Law\nC. Time Dilation and/or Length Contraction\nD. Schwarzschild Radius\nE. Newtonian Gravity",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "You see Venus in rising in the East at sunset. It is at\n\nA. Superior conjunction\nB. Inferior conjunction\nC. Opposition\nD. Conjunction\nE. Not possible",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "What is the difference between visual doubles & visual binary stars?\n\nA. Binary stars orbit each other while doubles only appear to be side-by-side from our point of view\nB. Doubles have a larger orbital radius while binary stars have a much smaller radius\nC. Doubles are 4 stars in orbit around each other while binary stars only consists of 2 stars\nD. Binary stars can be resolved much more easily, whereas doubles are harder to resolve and hence we term them as being grouped together\nE. Doubles are birthed only in pairs while binaries can be created one after the other",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "What is the escape velocity of a spacecraft of mass 500 kg from the edge of Jupiter’s atmosphere?\n\nA. 40 km/s\nB. 50 km/s\nC. 60 km/s\nD. 70 km/s\nE. 80 km/s",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "The following statements are proposed advantages of using achromatic refractors.\nI. They have low maintenance requirements\nII. They are generally cheaper than Newtonian reflectors of the same aperture\nIII. They can be feasibly and reliably made into very large apertures\nWhich of the above statements are true?\n\nA. Statement I only\nB. Statements I and II\nC. Statements I and III\nD. Statements II and III\nE. Statements I, II and III",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "Since a solar eclipse occurs whenever the moon passes between the Earth and Sun, why do eclipses not occur every new moon?\n\nA. Earth's gravitational forces distort the orbital path into a wavelike pattern\nB. Earth's rotation drags the moon’s orbit\nC. The moon does not orbit the Earth in the same plane as the Earth’s orbit around the sun.\nD. The moon does not intersect the path of the sun.\nE. None of the above statements are reasonable explanations.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "problem": "Panspermia is a hypothesis which suggests a possible mechanism for which life could have been spread throughout the Universe. Among the proposed mechanisms, radio-panspermia proposes that single spores could have been spread due to radiation pressure from stars. Which of the following statements best explains why radio-panspermia is not likely?\n\nA. This mechanism is only viable for macroscopic forms of life with considerable surface area for radiation pressure to act on\nB. Radiation pressure does not provide enough energy for any form of life, both macroscopic and microscopic, to move across the Universe\nC. Shielding against harmful ultraviolet and X-ray radiation is necessary in order to prevent destruction of genetic information\nD. There is no evidence that life tends to originate within the vicinity of stars\nE. Radio-panspermia is a viable mechanism",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "problem": "Which of the following statements incorrectly describe sunspots?\n\nA. Sunspots are regions where magnetic fields are particularly concentrated\nB. Sunspots are regions where temperatures are slightly warmer than their surroundings\nC. The number of sunspots increases and decreases in a cycle with a period of approximately 11 years.\nD. Higher number of sunspots observed during solar maximum will coincide with greater frequency of aurora display on Earth\nE. Most solar flares and coronal mass ejections originate in magnetically active regions around visible sunspot groupings.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "problem": "You are using a refractor type telescope on a clear moonless night. You decide to look at Jupiter. Despite your best effort, you notice that there is a reddish hue on one side of Jupiter’s disc and a violet hue on the other. What could be the possible reason?\n\nA. Turbulence in high altitude air.\nB. A portion of the front objective lens is obstructed.\nC. The telescope is not properly collimated.\nD. The telescope is suffering from chromatic aberration.\nE. All of the statements are possible causes.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "problem": "Which of the following statements regarding comet tails are false?\n\nA. Plasma tail are usually straight\nB. Dust tails are usually more curved and smudgy.\nC. Comet tails always point away from the Sun.\nD. A comet cannot have both a plasma tail and dust tail simultaneously.\nE. The plasma tails of comets are evidence of the solar wind.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "problem": "What is the main reason why there no planets located within the asteroid belt?\n\nA. There was not enough material in this part of solar nebula to form a planet.\nB. A planet once formed here, but it was broken apart by a catastrophic collision.\nC. Gravitational tugs from Jupiter prevented material from coalescing into a planet\nD. There was too much rocky material to form a terrestrial planet, but not enough gaseous material to form a Jovian planet.\nE. The temperature in this portion of the solar nebula was just right to prevent the formation of a planet.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "problem": "Why will Pluto never collide with Neptune?\n\nA. Pluto's orbit is completely outside Neptune's orbit.\nB. Pluto's orbit is completely inside Neptune's orbit.\nC. Pluto's orbit never comes anywhere close to Neptune's orbit.\nD. The two planets have an orbital resonance that prevents them from colliding.\nE. A collision is predicted to happen some 2 billion years later, far beyond the timespan of human lives.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "problem": "If we are about to observe a very distant star with a telescope ($D = 10$ cm), what is the apparent magnitude of the dimmest star observable by the telescope? It is known that the diameter of our pupil is 6 mm and the apparent magnitude of the dimmest star that a naked eye can observe is +6.\n\nA. +10.75\nB. +10.63\nC. +11.67\nD. +12.11\nE. +12.67",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "problem": "Which of the following statements about the equinoxes is incorrect?\n\nA. The Sun crosses the celestial equator twice in a year; once during the vernal equinox and the following during the autumnal equinox.\nB. The equinoxes mark the days when the length of day differs by the smallest amount across all locations on Earth.\nC. The position of the autumnal equinox (in Virgo) is independent of the gyroscopic precession of the earth.\nD. The vernal equinox is defined from a point on the celestial sphere where the Sun passes through.\nE. The equinoxes and solstices are spaced approximately 3 months between each other.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "problem": "Which of the following statements about the seasons is incorrect?\n\nA. The Winter Triangle and Hexagon is recognised as the indication that winter is coming in various cultures around the globe.\nB. Seasonal changes are marked by equinoxes.\nC. Seasonal variations in weather are ultimately due to the position of the Sun relative to the celestial equator.\nD. Summer occurs at different times for the two hemispheres.\nE. During summer months in the northern hemisphere, the Sun’s northern declination causes it to appear higher in the sky.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "problem": "Which of the following objects cannot be found within the Milky Way?\n\nA. Lagoon Nebula, M8\nB. Ptolemy Cluster, M7\nC. Omega Centauri, NGC 5139\nD. North American Nebula, NGC 7000\nE. None of the above.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "problem": "In which of the following constellations (as viewed from Earth) does the Milky Way’s galactic plane not pass through?\n\nA. Orion\nB. Canis Major\nC. Scorpius\nD. Crux\nE. Leo",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "problem": "It’s the vernal equinox at the north pole. which of the following stars can be seen?\n\nA. Polaris\nB. Sigma Octantis\nC. Canopus\nD. Vega\nE. None of the above.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "problem": "Which of the following statements on the endpoints of stellar evolution is incorrect?\n\nA. Type 1a Supernovae (SNe) are useful in determining vast distances to and between galaxies.\nB. Supernovae will occur if the mass of the star is less than the supposed Chandrasekhar limit.\nC. White Dwarves do not undergo further thermonuclear fusion and will cool gradually over billions of years, as such the resultant (Type 1a) supernova is useful as a standard candle.\nD. Sufficiently massive stars do not undergo a red giant phase: rather they smoothly commence helium fusion.\nE. There exists a theoretical maximum mass limit (the Tolman–Oppenheimer–Volkoff limit) for the neutron star, analogous to the Chandrasekhar limit, for beyond which the gravitational pull is too strong such that a black hole forms.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "problem": "On 14 November, 2016, we observed a perigee full moon at its closest point to Earth in over 68 years at a distance of 356,500 km, a distance of 27,900 km closer than its usual orbital distance. Find the percentage increase in apparent brightness compared to the moon at its average orbital distance (find the closest value).\n\nA. 1%\nB. 2%\nC. 8%\nD. 16%\nE. 32%",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "problem": "We know that giant stars are larger in diameter than the Sun because\n\nA. They are more luminous but have about the same surface temperature\nB. They are less luminous but have about the same surface temperature\nC. They are hotter but have about the same luminosity\nD. They are cooler but have about the same luminosity\nE. They have a larger absolute magnitude than the Sun",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "problem": "The Helix Nebula (NGC 7293) has an apparent magnitude of +7.6, while the Ring Nebula (M57) has an apparent magnitude of +8.8. The ring nebula generally appears brighter when viewed through a telescope. Which of the following statements explain this observation?\n\nA. The apparent magnitude of an object tells us how bright an object appears to be. Since a magnitude of +8.8 is greater than that of +7.6, the ring nebula would be brighter.\nB. The apparent magnitude of an object tells us how bright an object appears to be. An object of magnitude of +7.6 means that it is brighter than an object with a magnitude of +8.8. The statement is therefore false.\nC. Apparent magnitude values assume a point source. Since the Helix nebula has a much larger angular extent in the night sky, its brightness is spread out over a larger area, resulting in a lower surface brightness compared to the ring nebula.\nD. Apparent magnitude values ignore the effects of atmospheric extinction. Since the ring nebula emits wavelengths that tend to be absorbed by Earth’s atmosphere, the resulting light we see is greatly diminished.\nE. Apparent magnitude is an averaged reading. The Helix Nebula is a class of object that pulsates in brightness. Although it is generally dim, it occasionally produces large bursts of light that skews its magnitude values when averaged.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "problem": "Cepheid variables are the most well-known variable stars. Which of the following is not a characteristic of said stars?\n\nA. They are reliable distance candles\nB. They are modelled by the kappa mechanism\nC. They are typically young stars which have not entered the main sequence\nD. They are some of the most important stars used to understand the structure of the universe\nE. They lack flat, constant sections in their light curves",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "problem": "Below is a list of some stars\nI. Eta Carinae (Wolf-Rayet Star)\nII. Sun\nIII. Vela Pulsar\nIV. Rigel (Blue Supergiant)\nRank the above stars in order of ascending mass\n\nA. II, III, IV, I\nB. III, II, IV, I\nC. I, II, III, IV\nD. I, III, II, IV\nE. II, III, I, IV",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "problem": "Which of the following correctly matches the type of telescope to the minimum altitude in which they can be operated from?\n\nA. Space Based: Gamma Ray, X-Ray; Ground Based: Visible, Infrared, Radio; Airborne: Ultraviolet\nB. Space Based: Gamma Ray, X-Ray; Ground Based: Ultraviolet, Visible; Airborne: Radio, Infrared\nC. Space Based: Gamma Ray, X-Ray, Ultraviolet; Ground Based: Visible, Radio; Airborne: Infrared\nD. Space Based: Gamma Ray; Ground Based: Visible, Radio, Infrared; Airborne: X-Ray, Ultraviolet\nE. Space Based: Visible, Radio, Infrared; Ground Based: X-Ray; Airborne: Gamma Ray, Ultraviolet",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "problem": "Joel looks through a telescope of aperture 20 cm and focal length 300 cm aimed at the binary star system with an angular separation of 22′. Can the two stars be resolved?\n\nA. Yes because the angular separation of the stars is smaller than the angle calculated from Rayleigh’s criterion.\nB. Yes because the angular separation of the stars is larger than the angle calculated from Rayleigh’s criterion.\nC. No because the angular separation of the stars is smaller than the angle calculated from Rayleigh’s criterion.\nD. No because the angular separation of the stars is larger than the angle calculated from Rayleigh’s criterion.\nE. There is insufficient information to determine the answer.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "problem": "How much mass in the Sun is being converted into energy every second?\n\nA. $2.54 \\times 10^{9}$ kg\nB. $5.08 \\times 10^{9}$ kg\nC. $4.27 \\times 10^{9}$ kg\nD. $2.13 \\times 10^{9}$ kg\nE. $3.65 \\times 10^{9}$ kg",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 38,
+     "problem": "The following set of nuclear reaction equations show the CNO cycle that occurs in stars.\n$$\\begin{array}{rcl}\n\\,^{12}\\mathrm{C}+\\,^{1}\\mathrm{H}&\\to&\\,^{13}\\mathrm{N}+\\gamma\\\\\n\\,^{13}\\mathrm{N}&\\to&\\,^{13}\\mathrm{C}+e^{+}+\\nu_e\\\\\n\\,^{13}\\mathrm{C}+\\,^{1}\\mathrm{H}&\\to&\\,^{14}\\mathrm{N}+\\gamma\\\\\n\\,^{14}\\mathrm{N}+\\,^{1}\\mathrm{H}&\\to&\\,^{15}\\mathrm{O}+\\gamma\\\\\n\\,^{15}\\mathrm{O}&\\to&\\,^{15}\\mathrm{N}+e^{+}+\\nu_e\\\\\n\\,^{15}\\mathrm{N}+\\,^{1}\\mathrm{H}&\\to&\\,^{12}\\mathrm{C}+\\,^{4}\\mathrm{He}\n\\end{array}$$\nWhich of the following statements is true?\n\nA. This process is the primary means in which the Sun generates energy\nB. This process does not occur in the Sun\nC. Overall, this cycle generates more energy than the proton-proton chain, which is why it is dominant in hot, blue stars\nD. This cycle is the primary means in which heavier elements such as Nitrogen and Oxygen are produced from Carbon\nE. This can be seen as a catalytic reaction with the net effect of fusing hydrogen into helium",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 39,
+     "problem": "Prof Liu is a Professor of Physics in the National University of Astronomy. When he is not writing research papers, he enjoys imaging objects from his rooftop observatory in Singapore. The following table lists the RA and DEC of some deep sky objects that he could possibly image, as well as their rise time and set time on 29/30th May in Singapore (Coordinates: 1° 17′ 22.81″ N, 103° 51′ 0.24″ E).\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA}&\\text{DEC}&\\text{Rise Time}&\\text{Set Time}\\\\\\hline\n\\text{Eta Carina Nebula (NGC 3372)}&\\text{10h44m19.01s}&\\text{−59° 53′ 21.1″}&\\text{1:31 pm}&\\text{1:11 am}\\\\\n\\text{Omega Nebula (M17)}&\\text{18h20m47.05s}&\\text{−16° 09′ 38.2″}&\\text{8:59 pm}&\\text{8:59 am}\\\\\n\\text{Crescent Nebula (NGC 6888)}&\\text{20h12m06.96s}&\\text{+38° 21′ 18.0″}&\\text{10:44 pm}&\\text{10:50 am}\\\\\n\\text{Iris Nebula (NGC 7023)}&\\text{21h01m36.89s}&\\text{+68° 09′ 47.9″}&\\text{?}&\\text{?}\\\\\n\\text{Sagittarius Star Cloud (M24)}&\\text{18h16m48.01s}&\\text{−18° 33′ 00.0″}&\\text{?}&\\text{?}\\\\\\hline\n\\end{array}$$\n\nA massive power trip resulted in a blackout across Singapore, temporarily making Singapore a dark sky site over the evening. Taking advantage of this opportunity, Prof Liu decided to image the Iris Nebula (NGC 7023) and Sagittarius Star Cloud (M24). The Sun sets at 7:08 pm.\n\nNGC 3372, M17 and NGC 6888 are emission nebulae, while NGC 7023 is a reflection nebula and M24 is a star cloud. Prof Liu thought that it would be a special opportunity to photograph these two objects. What is a possible reason why he thinks this is the case?\n\nA. Emission nebulae are amongst the brightest deep sky objects, making them easy to photograph even when there is no blackout.\nB. Narrowband filters can be used to increase contrast on emission nebulae even from highly light polluted cities, but these filters generally are less effective on reflection nebulae and star clouds.\nC. Both the Iris Nebula and Sagittarius Star Cloud do not rise very high in Singapore (less than 30 degrees of elevation), causing them to be perpetually shrouded in city light otherwise\nD. Geographically, Singapore is one of the few places in the world where these two objects are visible, but they usually can’t be seen due to light pollution\nE. These two objects are thought to contain a special type of black hole known as a Kugelblitz, and perhaps Prof Liu is interested to gather data on them",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 40,
+     "problem": "Prof Liu is a Professor of Physics in the National University of Astronomy. When he is not writing research papers, he enjoys imaging objects from his rooftop observatory in Singapore. The following table lists the RA and DEC of some deep sky objects that he could possibly image, as well as their rise time and set time on 29/30th May in Singapore (Coordinates: 1° 17′ 22.81″ N, 103° 51′ 0.24″ E).\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA}&\\text{DEC}&\\text{Rise Time}&\\text{Set Time}\\\\\\hline\n\\text{Eta Carina Nebula (NGC 3372)}&\\text{10h44m19.01s}&\\text{−59° 53′ 21.1″}&\\text{1:31 pm}&\\text{1:11 am}\\\\\n\\text{Omega Nebula (M17)}&\\text{18h20m47.05s}&\\text{−16° 09′ 38.2″}&\\text{8:59 pm}&\\text{8:59 am}\\\\\n\\text{Crescent Nebula (NGC 6888)}&\\text{20h12m06.96s}&\\text{+38° 21′ 18.0″}&\\text{10:44 pm}&\\text{10:50 am}\\\\\n\\text{Iris Nebula (NGC 7023)}&\\text{21h01m36.89s}&\\text{+68° 09′ 47.9″}&\\text{?}&\\text{?}\\\\\n\\text{Sagittarius Star Cloud (M24)}&\\text{18h16m48.01s}&\\text{−18° 33′ 00.0″}&\\text{?}&\\text{?}\\\\\\hline\n\\end{array}$$\n\nA massive power trip resulted in a blackout across Singapore, temporarily making Singapore a dark sky site over the evening. Taking advantage of this opportunity, Prof Liu decided to image the Iris Nebula (NGC 7023) and Sagittarius Star Cloud (M24). The Sun sets at 7:08 pm.\n\nSuppose that Prof Liu can only begin imaging an object 2 hours after it has rose above the horizon. At what time can he begin imaging NGC 7023?\n\nA. 9:32 pm\nB. 11:17 pm\nC. 1:24 am\nD. 3:43 am\nE. 5:15 am",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 41,
+     "problem": "Prof Liu is a Professor of Physics in the National University of Astronomy. When he is not writing research papers, he enjoys imaging objects from his rooftop observatory in Singapore. The following table lists the RA and DEC of some deep sky objects that he could possibly image, as well as their rise time and set time on 29/30th May in Singapore (Coordinates: 1° 17′ 22.81″ N, 103° 51′ 0.24″ E).\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA}&\\text{DEC}&\\text{Rise Time}&\\text{Set Time}\\\\\\hline\n\\text{Eta Carina Nebula (NGC 3372)}&\\text{10h44m19.01s}&\\text{−59° 53′ 21.1″}&\\text{1:31 pm}&\\text{1:11 am}\\\\\n\\text{Omega Nebula (M17)}&\\text{18h20m47.05s}&\\text{−16° 09′ 38.2″}&\\text{8:59 pm}&\\text{8:59 am}\\\\\n\\text{Crescent Nebula (NGC 6888)}&\\text{20h12m06.96s}&\\text{+38° 21′ 18.0″}&\\text{10:44 pm}&\\text{10:50 am}\\\\\n\\text{Iris Nebula (NGC 7023)}&\\text{21h01m36.89s}&\\text{+68° 09′ 47.9″}&\\text{?}&\\text{?}\\\\\n\\text{Sagittarius Star Cloud (M24)}&\\text{18h16m48.01s}&\\text{−18° 33′ 00.0″}&\\text{?}&\\text{?}\\\\\\hline\n\\end{array}$$\n\nA massive power trip resulted in a blackout across Singapore, temporarily making Singapore a dark sky site over the evening. Taking advantage of this opportunity, Prof Liu decided to image the Iris Nebula (NGC 7023) and Sagittarius Star Cloud (M24). The Sun sets at 7:08 pm.\n\nAt what time can he begin imaging M24?\n\nA. 6:30 pm\nB. 7:08 pm\nC. 7:58 pm\nD. 9:28 pm\nE. 10:55 pm",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 42,
+     "problem": "Prof Liu is a Professor of Physics in the National University of Astronomy. When he is not writing research papers, he enjoys imaging objects from his rooftop observatory in Singapore. The following table lists the RA and DEC of some deep sky objects that he could possibly image, as well as their rise time and set time on 29/30th May in Singapore (Coordinates: 1° 17′ 22.81″ N, 103° 51′ 0.24″ E).\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA}&\\text{DEC}&\\text{Rise Time}&\\text{Set Time}\\\\\\hline\n\\text{Eta Carina Nebula (NGC 3372)}&\\text{10h44m19.01s}&\\text{−59° 53′ 21.1″}&\\text{1:31 pm}&\\text{1:11 am}\\\\\n\\text{Omega Nebula (M17)}&\\text{18h20m47.05s}&\\text{−16° 09′ 38.2″}&\\text{8:59 pm}&\\text{8:59 am}\\\\\n\\text{Crescent Nebula (NGC 6888)}&\\text{20h12m06.96s}&\\text{+38° 21′ 18.0″}&\\text{10:44 pm}&\\text{10:50 am}\\\\\n\\text{Iris Nebula (NGC 7023)}&\\text{21h01m36.89s}&\\text{+68° 09′ 47.9″}&\\text{?}&\\text{?}\\\\\n\\text{Sagittarius Star Cloud (M24)}&\\text{18h16m48.01s}&\\text{−18° 33′ 00.0″}&\\text{?}&\\text{?}\\\\\\hline\n\\end{array}$$\n\nA massive power trip resulted in a blackout across Singapore, temporarily making Singapore a dark sky site over the evening. Taking advantage of this opportunity, Prof Liu decided to image the Iris Nebula (NGC 7023) and Sagittarius Star Cloud (M24). The Sun sets at 7:08 pm.\n\nAt which of these points will M24 be best seen in the sky? (Assuming weather conditions are perfect and neglecting the effect of the moon)\n\nA. When it passes through the meridian\nB. When it passes through the zenith\nC. When it passes through the celestial equator\nD. When it enters inferior conjunction\nE. When it enters opposition",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 43,
+     "problem": "Prof Liu is a Professor of Physics in the National University of Astronomy. When he is not writing research papers, he enjoys imaging objects from his rooftop observatory in Singapore. The following table lists the RA and DEC of some deep sky objects that he could possibly image, as well as their rise time and set time on 29/30th May in Singapore (Coordinates: 1° 17′ 22.81″ N, 103° 51′ 0.24″ E).\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA}&\\text{DEC}&\\text{Rise Time}&\\text{Set Time}\\\\\\hline\n\\text{Eta Carina Nebula (NGC 3372)}&\\text{10h44m19.01s}&\\text{−59° 53′ 21.1″}&\\text{1:31 pm}&\\text{1:11 am}\\\\\n\\text{Omega Nebula (M17)}&\\text{18h20m47.05s}&\\text{−16° 09′ 38.2″}&\\text{8:59 pm}&\\text{8:59 am}\\\\\n\\text{Crescent Nebula (NGC 6888)}&\\text{20h12m06.96s}&\\text{+38° 21′ 18.0″}&\\text{10:44 pm}&\\text{10:50 am}\\\\\n\\text{Iris Nebula (NGC 7023)}&\\text{21h01m36.89s}&\\text{+68° 09′ 47.9″}&\\text{?}&\\text{?}\\\\\n\\text{Sagittarius Star Cloud (M24)}&\\text{18h16m48.01s}&\\text{−18° 33′ 00.0″}&\\text{?}&\\text{?}\\\\\\hline\n\\end{array}$$\n\nA massive power trip resulted in a blackout across Singapore, temporarily making Singapore a dark sky site over the evening. Taking advantage of this opportunity, Prof Liu decided to image the Iris Nebula (NGC 7023) and Sagittarius Star Cloud (M24). The Sun sets at 7:08 pm.\n\nProf Liu was awarded the Nobel prize for his discovery of the graviton, and decided to use his prize money to buy over the Siding Springs observatory in Australia (Coordinates: 31°16′24″S 149°03′52″E). Which of these objects never rise above the horizon in Siding Springs?\n\nA. Eta Carina Nebula\nB. Omega Nebula\nC. Crescent Nebula\nD. Iris Nebula\nE. Sagittarius Star Cloud",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 44,
+     "problem": "I have a 12 x 60 binoculars. This means that it has ...\n\nA. A magnification of 12 times and a focal length of 60mm\nB. A focal length of 12 mm and a magnification of 60 times\nC. An aperture of 12 mm and a magnification of 60 times\nD. An aperture of 12 mm and a focal length of 60mm\nE. A magnification of 12 times and an aperture of 60 mm",
+     "paper_label": "Senior MCQ round"
+    }
+   ]
+  },
+  {
    "year": 2018,
    "problems": [
     {
@@ -1183,6 +1752,1024 @@
      "day": 2,
      "number": 47,
      "problem": "Which of the following shows an astronomically correct crescent moon in context of Singapore, i.e from an observer from Singapore viewing the moon as it is seen just above the west horizon?\nFigure 4: Visual representation of observer and horizon.\n\nA. Upright Singapore Flag (second picture)\nB. Laterally Inverted Singapore Flag (third picture)\nC. Upright Singapore Coat of Arms (fourth picture)\nD. Inverted Singapore Coat of Arms (fifth picture)\nE. None of the above.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2018-d2-q47-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2018-d2-q47-2.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2018-d2-q47-3.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2018-d2-q47-4.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2018-d2-q47-5.png",
+     "paper_label": "Senior MCQ round"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which of the following stellar spectral classes have the highest surface temperature?\n\nA. A\nB. B\nC. F\nD. G\nE. K",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "For a stargazer who is interested in looking at celestial objects other than the Moon, the best time to stargaze is during New Moon compared to the Full Moon. Why?\n\nA. The glare of the moon washes out the fainter objects in the sky\nB. The Moon will pass in front of several objects in the sky\nC. The objects only align in place with star charts during New Moon\nD. Telescopes can only function during New Moon but not Full Moon\nE. All celestial objects are only visible in the sky during New Moon",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "During an astronomy outreach event, a member of the public asked “How do you visually tell a star apart from a planet?” What could be an accurate response?\n\nA. Planets always appear brighter than stars\nB. Stars “twinkle” but not planets\nC. Planets appear significantly bigger than stars to the naked eye\nD. Stars are of a different colour from the planets\nE. Planets are only visible through a telescope",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "What is the ratio of a man’s weight on Earth to his weight on Saturn?\n\nA. 1:1\nB. 2:1\nC. 3:1\nD. 5:1\nE. 6:1",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "How much brighter is a magnitude 1 star than a magnitude 3 star?\n\nA. 6.31 times brighter\nB. 4 times brighter\nC. 2 times brighter\nD. 0.50 times brighter\nE. 0.16 times brighter",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "In 1838, Friedrich Bessel first measured the distance between Earth and 61 Cygni using its parallax, which was 0.31″. The actual distance between Earth and it is approximately:\n\nA. 1 ly\nB. 3 ly\nC. 10 ly\nD. 32 ly\nE. 100 ly",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "What is the Roche limit?\n\nA. The minimum radius for a body to be classified as a star.\nB. The maximum mass of a stable white dwarf star\nC. The minimum distance an orbiting satellite can be from a primary body and yet remain intact due to self-gravity.\nD. The distance from the centre of a black hole at which the strong gravity allows photons to orbit it circularly.\nE. The minimum mass for a main sequence star to evolve into a red giant",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "Which of these celestial objects could possibly serve as a stable anchor point for modern measurement of magnitudes?\n\nA. Algol\nB. Vega\nC. Saturn\nD. Jupiter\nE. Mars",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "Saturn is famously known for its stunning ring system. Which of the following setups will allow one to easily discern its rings?\n\nA. 7 x 50 binoculars\nB. Naked eye\nC. 3 inch telescope of 50x\nD. A and C only\nE. A, B and C",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "What is the solar wind?\n\nA. The stream of electromagnetic radiation emitted from the surface of the Sun\nB. Areas of magnetic activity on the surface of the Sun\nC. Kinetic energy possessed by the Sun\nD. A stream of charged particles released from the atmosphere of the Sun\nE. Dark spots on the Sun",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "The following chart is a hypothetical light curve for a star and associated bodies.\nWhich of the following statements are plausible explanations for this observation?\nI. The star is part of a binary-star system, and this curve is a result of eclipses.\nII. The star is likely a small red dwarf with at least two massive exoplanets.\nIII. The star is a classical Cepheid variable.\nIV. The star is a RR Lyrae variable.\n\nA. I. and II.\nB. II. only.\nC. III. and IV.\nD. III. only.\nE. I., II., III., and IV. (All of the above)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d1-q11-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "Contrary to what one might expect, the latest sunrise of the year does not occur during the respective hemisphere’s winter solstice. Why is this so? You may assume this location does not lie within equatorial latitudes without loss of generality.\n\nA. The Earth is significantly oblate and this leads to variations in the time of sunrise due to horizon effects.\nB. The Sun is significantly oblate, and this leads to variations in the time of sunrise as our perspective of the Sun’s shape changes across time\nC. As Earth’s orbit is elliptical, the Sun appears to drift across the night sky at different rates across the year.\nD. Milankovitch cycles affect the Earth’s axial tilt, causing a large constant drift in sunrise timing.\nE. The question statement is false.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "One fine day, Brian noticed two satellites that are passing directly overhead in opposite directions. He decided to label the satellite moving from west to east A, and the satellite moving from east to west C.\nTurns out, he noticed the same two satellites passing directly over his head again exactly 8 hours later!\n\nSuppose the satellites are in circular orbit and assume that Brian is on the equator (well, close enough since he stays in Singapore). What is the ratio of the orbital radius of satellite A to that of satellite B?\n\nA. 0.481\nB. 0.630\nC. 1\nD. 1.587\nE. 2.080",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "While Clarence was reading a book on telescopes, he came across an equation which seems interesting. The equation suggested that for a night sky object with a declination of $\\delta$, if we want an object to stay within the field of view (FOV) for a certain amount of time $t$, the required FOV would be given by the equation:\n$$FOV=k\\,t\\cos\\delta$$\nThis is provided that we position the object to one side of the eyepiece (along the edge of the field of view) and turn off the telescope drive.\nWhich of the following could be a possible value of the constant $k$?\n\nA. $1.04 \\times 10^{-3}$\nB. $2.09 \\times 10^{-3}$\nC. $4.18 \\times 10^{-3}$\nD. $6.25 \\times 10^{-3}$\nE. $8.33 \\times 10^{-3}$",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "$$\\begin{array}{|l|c|c|c|}\\hline\n\\text{Star}&\\text{Vega}&\\text{Aldebaran}&\\text{10 Lacertae}\\\\\\hline\n\\text{Spectral type}&\\text{A0V}&\\text{K5III}&\\text{O9V}\\\\\n\\text{Declination}&\\text{−38° 47′ 01″}&\\text{+16° 30′ 33″}&\\text{−39° 03′ 00″}\\\\\n\\text{Apparent magnitude}&\\text{+0.026}&\\text{+0.86}&\\text{+4.88}\\\\\n\\text{Distance from Earth}&\\text{25.04 ly}&\\text{65.3 ly}&\\text{2,330.9 ly}\\\\\n\\text{Colour index (B–V)}&\\text{+0.00}&\\text{+1.44}&\\text{−0.21}\\\\\\hline\n\\end{array}$$\n\nGiven the information above, which of the following statement is incorrect?\n\nA. 10 Lacertae is the hottest star\nB. All three stars are in the Milky Way\nC. Only two of the three stars are in their main sequence stage\nD. Aldebaran cannot be seen in the southern hemisphere\nE. Vega is the dimmest in terms of absolute magnitude",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "What does it mean for an object to have a redshift of $z=1.2$?\n\nA. The object has a luminosity distance of 1.2 megaparsecs\nB. The object has a co-moving distance of 1.2 megaparsecs\nC. The object emits 1.2 times more red light (600nm) as a proportion of its total emission than our reference star, the Sun\nD. The wavelengths of the object’s emitted light are all increased by 1.2 times compared to the original wavelength\nE. The object’s observed velocity is 1.2 times greater than the velocity generated by the Hubble Flow at that distance",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "The following is a list of solar system objects and their respective deity according to an ancient Vedic (Indian) astrology text dated ~700 BCE\n\n$$\\begin{array}{|l|c|}\\hline\n\\text{Object}&\\text{Deity}\\\\\\hline\n\\text{Sun}&\\text{Surya}\\\\\n\\text{Mercury}&\\text{Budha}\\\\\n\\text{Mars}&\\text{Mangala}\\\\\n\\text{Saturn}&\\text{Shani}\\\\\n\\text{Neptune}&\\text{Rahu}\\\\\\hline\n\\end{array}$$\n\nWhich of the five pairs is wrong?\n\nA. Neptune-Rahu\nB. Saturn-Shani\nC. Mars-Mangala\nD. Mercury-Budha\nE. Sun-Surya",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "2015 TG387 is a recently discovered Sednoid, nicknamed ‘The Goblin’. At Perihelion it is 65.082 AU away from the sun, but at Aphelion it is 1955.69 AU away from the Sun. Which of these statements about it is true:\nI. It has an Eccentricity of 0.064.\nII. It has an Eccentricity of 0.936.\nIII. It has an Eccentricity of 1.936.\nIV. It has a Semi-major axis of about 101 AU.\nV. It has a Semi-major axis of about 1010 AU.\n\nA. I. and IV.\nB. I. and V.\nC. II. and IV.\nD. III. and V.\nE. None of the above.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "The discovery of ‘The Goblin’ led to plenty of excitement in the scientific community. This is because:\n\nA. The strange, highly perturbed orbit is potential evidence for a massive, unobserved ‘Planet Nine’.\nB. It is the first-ever interstellar body that does not orbit the sun, given its huge Aphelion.\nC. It is the smallest dwarf planet ever discovered, measuring only 300 km in diameter.\nD. It has an albedo of 0.15, making it the first object in the Solar System with a greenish hue.\nE. The name is controversial as it was named after a TV show, thus making several people upset.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "The helium flash is a phenomenon where large amounts of helium in the core of a solar-mass star suddenly fuses into carbon through the triple-alpha process. This releases a large amount of energy (0.3% the energy of a Type 1a supernova). However, the star does not expand significantly, and the phenomenon is not optically visible. This is because\n\nA. The released energy is used to fuse the hydrogen layer above.\nB. The released energy is used to overcome degeneracy pressure\nC. The released energy is used to sustain ongoing helium fusion\nD. The energy results in pair-production, reducing the energy available to support the star.\nE. The energy produced is consumed to produce heavy elements like iron and silicon.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "A school astronomy club held a discussion on whether to purchase a reflector or a refractor 10″ telescope. Which of the following 5 comments recorded is accurate?\n\nA. A refractor uses convex lens while a reflector uses parabolic mirrors.\nB. A sealed tube on refractors means little maintenance is required\nC. Images seen in reflectors do not suffer from astigmatism while refractors do\nD. Chromatic aberrations found in reflectors require expensive apochromatic modifications.\nE. All of the statements above are accurate.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "During the summer months, polar regions may experience “white night”, which is the phenomenon where twilight persists even during local midnight, when the night is supposedly at its darkest.\nWhat is approximately the southernmost latitude in the Northern hemisphere in which the phenomenon of “white night” can be observed? (Note: twilight here refers to civil twilight where the Sun is less than 6 degrees below the horizon)\n\nA. 23 degrees N\nB. 29 degrees N\nC. 61 degrees N\nD. 67 degrees N\nE. 90 degrees N",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "Which pair of stars are most likely to have the same radius?\n\nA. A\nB. B\nC. C\nD. D\nE. It is impossible to compare stellar radius via a HR diagram\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d1-q23-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "An Earth-like planet is orbiting its star at 1 AU. If the star is determined to have a mass double that of the Sun. What is the orbital period of the planet in Earth years?\n\nA. 1.6\nB. 1.2\nC. 0.7\nD. 0.5\nE. 0.3",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "Imagine that the Earth’s spin was reversed, so that the planet rotated about its axis from East to West, at the same rate at which it now rotates from West to East. If Earth’s orbital motion about the Sun were unchanged, which of these statements is true?\n\nA. The duration of the sidereal day would not change\nB. The sidereal day would be 8 minutes longer than it is now.\nC. The duration of the Solar Day would not change.\nD. The Solar Day would be 4 minutes longer than it is now.\nE. The Solar Day would be 8 minutes longer than it is now.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "problem": "Which of the following cannot be a standard candle?\n\nA. Type Ia supernovae\nB. Quasars\nC. Cepheid variables\nD. RR Lyrae variables\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "problem": "Procyon is one of the brightest stars in the night sky and the brightest star in the constellation Canis Minor. It has an absolute magnitude 2.6. What is the distance of a similar star with apparent magnitude 13 from Earth?\n\nA. 600 parsec\nB. 1000 parsec\nC. 5000 parsec\nD. 10000 parsec\nE. 20000 parsec",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "problem": "More than half of the Messier objects charted are:\n\nA. star clusters\nB. galaxies\nC. supernova remnants\nD. nebulae\nE. double stars",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "problem": "Suppose the crew of Apollo 11 were to observe Earth from Mare Tranquillitatis for an extended period of time. What is the frequency of Earthrise in Earth time units? The approximate location is shown in the figure below.\n\nA. Every 12 hours\nB. Every 24 hours\nC. Every sidereal month\nD. Every synodic month\nE. Undefined: Earth does not set.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d1-q29-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "problem": "It is local midnight and here are some objects I can see when looking due North.\n- Vega\n- Scutum\nFurther, the constellation Corona Australis lies near the Zenith.\nWhat is the current season at my location?\n\nA. Summer\nB. Spring\nC. Winter\nD. Fall\nE. Not enough Information",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "problem": "Which of the following processes in stars do not release a net amount of energy to their surroundings?\n\nA. CNO cycle\nB. Proton-proton chain\nC. Triple alpha process\nD. R-process\nE. B and C only",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "problem": "The sun has an apparent magnitude of -26.7, and the associated solar flux is approximately 1,368 W/m² (watts per square meter). Given that the apparent magnitude of Vega is 0, how much flux does Vega gives to earth (in W/m²)?\n\nA. $5.38\\times10^{-10}$\nB. $5.38\\times10^{-9}$\nC. $2.69\\times10^{-9}$\nD. $5.38\\times10^{-9}$\nE. $2.69\\times10^{-8}$",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "problem": "Argo Navis was a large southern sky constellation that in modern times have been split up into multiple smaller constellations. From the following list of constellations;\nI. Pyxis\nII. Carina\nIII. Vela\nIV. Triangulum\nV. Puppis\nWhich of the following are true?\n\nA. Only II and III are part of Argo Navis\nB. Only I and IV are not part of Argo Navis\nC. Only I and V are part of Argo Navis\nD. None of the five are part of Argo Navis\nE. All the five are part of Argo Navis",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "problem": "M40 is a double star in Ursa Major. The following observational data was collected of the 2 stars.\n\n$$\\begin{array}{|l|c|c|}\\hline\n&\\text{A}&\\text{B}\\\\\\hline\n\\text{RA}&\\text{12h 22m 12.5s}&\\text{12h 22m 19s}\\\\\n\\text{Dec.}&\\text{+58° 4′ 58.5″}&\\text{+58° 5′ 10.4″}\\\\\n\\text{Spectral type}&\\text{K0 III}&\\text{G0 V}\\\\\n\\text{Abs Magnitude}&\\text{0.88}&\\text{4.0}\\\\\n\\text{Distance}&\\text{350 pc}&\\text{140 pc}\\\\\n\\text{Mass (solar masses)}&\\text{1.1}&\\text{1.2}\\\\\\hline\n\\end{array}$$\n\nWhat type of binary is this star system?\n\nA. Astrometric\nB. Eclipsing\nC. X-Ray\nD. Optical\nE. Spectroscopic",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "problem": "The following summarises the data of two different stars:\n\n$$\\begin{array}{|l|c|c|}\\hline\n&\\text{Star A}&\\text{Star B}\\\\\\hline\n\\text{Effective Temperature}&T_A&T_B\\\\\n\\text{Radius}&R_A&R_B\\\\\n\\text{Absolute Bolometric Magnitude}&M_A&M_B\\\\\\hline\n\\end{array}$$\n\nWhich of the following represents the correct relationship between the physical quantities above?\n\nA. $\\dfrac{R_A}{R_B}=\\left(\\dfrac{T_B}{T_A}\\right)^2\\times10^{\\frac{M_B-M_A}{5}}$\nB. $\\dfrac{R_A}{R_B}=\\left(\\dfrac{T_B}{T_A}\\right)^2\\times10^{\\frac{M_B-M_A}{2.5}}$\nC. $\\dfrac{R_A}{R_B}=\\left(\\dfrac{T_A}{T_B}\\right)^2\\times10^{\\frac{M_A-M_B}{2.5}}$\nD. $\\dfrac{R_A}{R_B}=\\left(\\dfrac{T_A}{T_B}\\right)^2\\times10^{\\frac{M_B-M_A}{5}}$\nE. $\\dfrac{R_A}{R_B}=\\left(\\dfrac{T_B}{T_A}\\right)^2\\times10^{\\frac{M_A-M_B}{2.5}}$",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "problem": "During the 4th century BC, Aristotle developed his geocentric model of the universe involving transparent and unchanging solid spheres which planets are attached to, that rotate at different speeds in order to explain the motion of the planets across the night sky. Which of the following explanations would not have proven his model wrong?\n\nA. Tycho, a prominent Danish Astronomer, observed the formation of a bright new star around Cassiopeia in 1572.\nB. Tycho also observed a comet passing through the ecliptic between planets in 1577.\nC. Kepler highlighted the lack of parallax of a new star formed in the “starry sphere” in 1604\nD. Galileo observed 4 “stars” revolving around Jupiter.\nE. Ptolemy observed the retrograde motion of Mars, which is the apparent backward motion of Mars’ orbit.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "problem": "Suppose I have data on a star cluster. If I plot the following pairs of variables on the x & y axis respectively, which pair will NOT yield a typical HR diagram plot?\n\nA. Spectral class and Luminosity\nB. Temperature and Absolute magnitude\nC. Spectral class and Absolute magnitude\nD. Temperature and Luminosity\nE. All of the above are valid axes",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "problem": "With respect to a hypothetical observer on the Sun, the phases of the Moon as seen by the observer repeat once and only once approximately every ....? (Exclude eclipses/occultations from consideration)\n\nA. 24 hours\nB. 27.3 days\nC. 29.5 days\nD. 365.25 days\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "problem": "Julius Caesar was traitorously stabbed by his trusted advisor, Brutus, on 15 March 44 BCE. Which constellation was likely to be seen (closest to the zenith) at local midnight on that fateful day? You are given that Athens has a latitude of 37.98 degrees North, and at a longitude of 23.73 East.\n\nA. Orion\nB. Coma Berenices\nC. Canis Major\nD. Cassiopeia\nE. Perseus",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "problem": "Oslo, the capital of Norway, is one of the northern-most capital cities in the world, with coordinates: 59.9139° N, 10.7522° E. Which of the following constellations will never appear in Oslo’s night sky across 2019?\n\nA. Cygnus\nB. Cassiopeia\nC. Carina\nD. Canis Major\nE. Canis Minor",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 41,
+     "problem": "Which of the following famous stars is incorrectly matched to its approximate average surface temperature?\n\nA. Aldebaran – 3900 K\nB. Regulus – 5100 K\nC. Vega – 9 600 K\nD. Rigel – 12100 K\nE. Spica – 20900 K",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 42,
+     "problem": "The figure shows the relationship between distance from the sun and asteroid population. It is noted that conspicuous gaps exist, most notably at 2.5 and 3.3 AU. The cause for these gaps can be used to explain what other phenomenon(s)?\nI. Gaps in Saturn rings\nII. Instability strip in the HR diagram\nIII. Eccentricities of Ganymede and Io orbit varying with a common period\nIV. Sudden end of the Kuiper Belt at around 50 AU (the Kuiper Cliff)\n\nA. I and III only\nB. I and IV only\nC. II and III only\nD. II and IV only\nE. I, II and III only\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d1-q42-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 43,
+     "problem": "Consider the following statements about comets.\nI. A comet usually has two main tails, known as coma tail and dust tail.\nII. The two tails of a comet never point towards the sun.\nIII. Short period comets all originate from the Asteroid belt between Mars and Jupiter.\nIV. Long period comets are believed to originate from the Oort Cloud.\nV. The coma is the cloud of gas surrounding the comet’s nucleus.\nWhich of the statements above are correct?\n\nA. I, II, III\nB. I, III, IV\nC. II, III, IV\nD. II, IV, V\nE. III, IV, V",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "problem": "Kiayee attempted to observe the following objects recorded in his cheatsheet at local midnight December 22.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA (J2000)}&\\text{Declination (J2000)}&\\text{Apparent Mag}&\\text{Surface Brightness, Mag/arcmin}\\\\\\hline\n\\text{Betelgeuse}&\\text{5h55m}&\\text{+7°24′}&\\text{0.50}&\\text{N.A.}\\\\\n\\text{M 41}&\\text{6h46m}&\\text{−20°45′}&\\text{4.5}&\\text{12.19}\\\\\n\\text{Double Cluster}&\\text{2h19m}&\\text{+57°07′}&\\text{3.7, 3.8}&\\text{10.92}\\\\\n\\text{M 78}&\\text{5h46m}&\\text{+0°00′}&\\text{8.3}&\\text{12.24}\\\\\n\\text{North America Nebula}&\\text{20h58m}&\\text{+44°19′}&\\text{4.0}&\\text{13.94}\\\\\n\\text{Spirograph Nebula}&\\text{5h27m}&\\text{−12°41′}&\\text{9.6}&\\text{N.A.}\\\\\n\\text{Eskimo Nebula}&\\text{7h29m}&\\text{+20°54′}&\\text{9.7}&\\text{8.86}\\\\\\hline\n\\end{array}$$\n\nGiven that he observed the object Betelgeuse at the zenith, what is the latitude of his current location?\n\nA. +7°24′\nB. −7°24′\nC. +82°35′\nD. −82°35′\nE. 0°00′",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 45,
+     "problem": "Kiayee attempted to observe the following objects recorded in his cheatsheet at local midnight December 22.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA (J2000)}&\\text{Declination (J2000)}&\\text{Apparent Mag}&\\text{Surface Brightness, Mag/arcmin}\\\\\\hline\n\\text{Betelgeuse}&\\text{5h55m}&\\text{+7°24′}&\\text{0.50}&\\text{N.A.}\\\\\n\\text{M 41}&\\text{6h46m}&\\text{−20°45′}&\\text{4.5}&\\text{12.19}\\\\\n\\text{Double Cluster}&\\text{2h19m}&\\text{+57°07′}&\\text{3.7, 3.8}&\\text{10.92}\\\\\n\\text{M 78}&\\text{5h46m}&\\text{+0°00′}&\\text{8.3}&\\text{12.24}\\\\\n\\text{North America Nebula}&\\text{20h58m}&\\text{+44°19′}&\\text{4.0}&\\text{13.94}\\\\\n\\text{Spirograph Nebula}&\\text{5h27m}&\\text{−12°41′}&\\text{9.6}&\\text{N.A.}\\\\\n\\text{Eskimo Nebula}&\\text{7h29m}&\\text{+20°54′}&\\text{9.7}&\\text{8.86}\\\\\\hline\n\\end{array}$$\n\nKiayee observed the object Betelgeuse at the zenith. Which of the following objects could he not have seen at that point in time?\n\nA. Double Cluster\nB. M 41\nC. North America Nebula\nD. Spirograph Nebula\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 46,
+     "problem": "Kiayee attempted to observe the following objects recorded in his cheatsheet at local midnight December 22.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline\n\\text{Object}&\\text{RA (J2000)}&\\text{Declination (J2000)}&\\text{Apparent Mag}&\\text{Surface Brightness, Mag/arcmin}\\\\\\hline\n\\text{Betelgeuse}&\\text{5h55m}&\\text{+7°24′}&\\text{0.50}&\\text{N.A.}\\\\\n\\text{M 41}&\\text{6h46m}&\\text{−20°45′}&\\text{4.5}&\\text{12.19}\\\\\n\\text{Double Cluster}&\\text{2h19m}&\\text{+57°07′}&\\text{3.7, 3.8}&\\text{10.92}\\\\\n\\text{M 78}&\\text{5h46m}&\\text{+0°00′}&\\text{8.3}&\\text{12.24}\\\\\n\\text{North America Nebula}&\\text{20h58m}&\\text{+44°19′}&\\text{4.0}&\\text{13.94}\\\\\n\\text{Spirograph Nebula}&\\text{5h27m}&\\text{−12°41′}&\\text{9.6}&\\text{N.A.}\\\\\n\\text{Eskimo Nebula}&\\text{7h29m}&\\text{+20°54′}&\\text{9.7}&\\text{8.86}\\\\\\hline\n\\end{array}$$\n\nIn the previous question Kiayee observed the object Betelgeuse at the zenith. Suppose now that M78 is setting. Which of the following objects would be the first one to next cross the local meridian?\n\nA. Betelgeuse\nB. Spirograph Nebula\nC. $\\lambda$ Cen (RA: 11h36m, Dec: −63°01′)\nD. Jewel Box Cluster (RA: 12h54m, Dec: −60°21′)\nE. North America Nebula",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 47,
+     "problem": "Which flag contains stars/objects/constellations that lie strictly within the southern sky?\n\nA. Flag A\nB. Flag B\nC. Flag C\nD. Flag D\nE. All 4 flags contain stars/objects/constellations that lie strictly within the southern sky\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d1-q47-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d1-q47-2.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Which of these sentences about the celestial sphere is false?\n\nA. The angle between the ecliptic and the celestial equator is the axial tilt of the Earth\nB. An observer stationed at a location would observe the exact same night sky every year at the same date and time\nC. The rotational axis of the Earth always points at the celestial North and South poles.\nD. Most of the planets of the solar system lie close to the ecliptic plane\nE. The equatorial coordinate system uses declination and right ascension, the latter being the “longitude” of the object from the March equinox.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "Ceres has an eccentricity of 0.0758. What is the ratio of angular velocity at perihelion to aphelion? (recall linear velocity = angular velocity × distance from focus)\n\nA. 0.28\nB. 1\nC. 1.16\nD. 1.35\nE. 3.63",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "The graph shows an empirically derived relationship between mass and radius for a particular subset of stars, given a certain surface temperature. Which of the following stars fall in this subset?\n\nA. Sirius B, A1 white dwarf\nB. Beta Tauri, B7 giant\nC. Rigel, B8 supergiant\nD. Alpha Herculis, M5 red giant\nE. Sigma Orionis, O9 main sequence\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d2-q3-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "A region of the Eagle Nebula has a thickness of 50 pc. From Earth, the closer edge of the nebula has a distance of 6900 light years. An A1 subgiant was observed along the line of sight of the nebula, and spectroscopic analysis shows that the star has an absolute magnitude of −0.01. What is the difference in apparent magnitude if the star was behind the nebula compared to in front of it? You may assume a fixed interstellar extinction of 0.8 magnitudes due to the nebula.\n\nA. 0.77\nB. 0.80\nC. 0.83\nD. 0.85\nE. 0.87",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "The van Allen belts are zones of energetically charged particles that originate from the Sun that have been trapped in a planet’s magnetic field. Jupiter’s van Allen belts are particularly intense, posing a major radiation hazard to any orbiting spacecraft or human. Which of the following is the most ineffective method of reducing radiation damage caused by charged particles?\n\nA. Orbiting the planet in an highly elliptical polar orbit.\nB. Storing food and water in the walls of the spacecraft.\nC. Build a Faraday cage of metal wire mesh around the essential parts of the spacecraft\nD. Build a lead box around essential parts of the spacecraft.\nE. All of the above methods are feasible.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "Which of the following statements about large telescopes are correct?\nI. For large observatory-class telescopes, perfectly spherical optical elements are recommended to minimize aberrations.\nII. Space telescopes all follow a Cassegrain-Nasmyth design\nIII. In recent decades, refractors are generally not seen among large telescopes. Instead, reflectors are more popular.\n\nA. I only\nB. I and II\nC. II only\nD. III only\nE. I, II and III",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Bob is trying to measure the distance of the Large Magellanic Cloud using both a Type Ia supernova and Cepheid Variables. He discovered that the result he got using Cepheid Variables is much further than the result from using a Type Ia supernova. Which of the following is not a possible reason for the discrepancy in his results?\n\nA. He misidentified Type 1b/1c Supernova as a Type 1a Supernova\nB. He underestimated the interstellar extinction when measuring the brightness of Cepheids.\nC. He misidentified RR Lyrae variables as classical Cepheids\nD. He failed to account for the atmospheric disturbances on the days of his observation.\nE. All of the above are possible reasons for the observed discrepancy in results.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "‘Oumuamua was discovered using the Pan-STARRS telescope at Haleakala Observatory, Hawaii, on 19 October 2017, 40 days after it passed its closest point to the Sun. At this point, ‘Oumuamua was 0.22 AU away from Earth. The focal length of the Pan-STARRS telescope at 6.11 m with the diameter of the image sensor at 32 cm. It also has an aperture diameter of 1.8 m.\n\nDetermine the size of an object that the telescope can resolve at the distance between the Earth and ‘Oumuamua on 19 October 2017 through a red filter (623 nm), and the actual field of view (TFOV) of the telescope.\n\nA. Resolvable diameter: $1.4\\times10^4$ m; TFOV: 3.0°\nB. Resolvable diameter: $2.8\\times10^4$ m; TFOV: 1.5°\nC. Resolvable diameter: $1.4\\times10^4$ m; TFOV: 1.5°\nD. Resolvable diameter: $2.8\\times10^4$ m; TFOV: 6.0°\nE. Resolvable diameter: $5.6\\times10^4$ m; TFOV: 3.0°",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "Which of the following are major factors contributing to the equation of time?\nI. Diameter of the Earth\nII. Orbital eccentricity of Earth’s orbit\nIII. Axial tilt of the Earth’s rotation\nIV. Sidereal rotation period of Earth\n\nA. I and II\nB. I and III\nC. II and III\nD. III and IV\nE. II, III, IV",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "Which of the following statements are TRUE?\nI. The complete analemma may be photographed anywhere on Earth.\nII. If the analemma is photographed exactly at local apparent noon, the long axis of the analemma is perpendicular to the local horizon.\nIII. The Sun spends equal fractions of the year tracing out each lobe of the analemma.\nIV. The analemma as photographed at two different locations with the same longitude but differing latitudes $\\theta$ and $-\\theta$ are mirror reflections of each other along the x-axis.\n\nA. I only\nB. I and II\nC. II and III\nD. II and IV\nE. None of the above options are correct.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "The hyperbolic excess velocity, $v_\\infty$, is defined by the velocity attained by the spacecraft as the spacecraft reaches infinity.\n\nThe velocity at a given distance from the gravitating body is given by $v$ and the escape velocity from the gravitating body is given by $v_e$.\n\nWhich of the following expressions used to calculate the escape velocity of a gravitating body $v_e$ is correct?\n\nA. $v_\\infty=v+v_e$\nB. $v_\\infty^2=v^2+v_e^2$\nC. $v_\\infty=\\sqrt{(v-v_e)(v+v_e)}$\nD. $v_\\infty^2=v^2+\\dfrac{v_e^2}{4}$\nE. $v_\\infty=\\sqrt{\\left(v-\\dfrac{v_e}{2}\\right)\\left(v+\\dfrac{v_e}{2}\\right)}$",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "The HR diagram shows the stellar evolution of a low-mass main sequence star such as our Sun. Which of the following best describes the dominant source of energy production during Event A?\n\nA. Nuclear fusion of 3 helium-4 nuclei into carbon-12\nB. Nuclear fusion of 2 hydrogen-1 nuclei into hydrogen-2 (deuterium)\nC. Nuclear fusion of 4 hydrogen-1 nuclei into helium-4\nD. Nuclear fusion of 1 carbon-12 and 1 hydrogen-1 nuclei into nitrogen-13\nE. Nuclear fusion of 1 nitrogen-15 and 1 hydrogen-1 nuclei into oxygen-16\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d2-q12-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "Manhattanhenge is an event during which the setting sun or the rising sun is aligned with the main street grid of Manhattan, New York City. It is known that Manhattanhenge sunsets occur in pairs. Given that a Manhattanhenge sunset occured on 30 May 2019. On what date does the other Manhattanhenge sunset occur in 2019?\n\nA. 11 June\nB. 12 July\nC. 30 August\nD. 30 September\nE. 11 October",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "Being an inquisitive astronomer, Keven wants to know how to go about determining the speed of a star that is moving away from Earth, with respect to an observer from the Earth (i.e. himself).\n\nThe following information is provided to him:\n- The spectral line of iron from the star at $\\lambda_{rest}$ (wavelength recorded with respect to the frame of the star) is redshifted by a magnitude given by the quantity $\\Delta\\lambda$. We can assume that $\\Delta\\lambda\\ll\\lambda_{rest}$. The wavelengths are all recorded in metres.\n- The proper motion is given by $\\mu$, recorded in arc seconds per year.\n- The parallax of the star is given by $p$, recorded in arc seconds. We can assume that $p$ is small enough such that $\\sin p\\approx p$.\n\nWhich of the following expressions best represents the expression that Keven should use to determine the speed of the star relative to him, in km/s?\n\nHint: To ease your calculation, note that $\\dfrac{1\\ \\text{AU}}{1\\ \\text{year}}$ is approximately $4.74\\ \\dfrac{\\text{km}}{\\text{s}}$.\n\nA. $\\sqrt{\\left(\\dfrac{c\\Delta\\lambda}{\\lambda_{rest}+\\Delta\\lambda}\\right)^2+\\left(\\dfrac{4740\\,p}{\\mu}\\right)^2}$\nB. $\\sqrt{\\left(\\dfrac{c\\Delta\\lambda}{1000\\,\\lambda_{rest}}\\right)^2+\\left(\\dfrac{4.74\\,\\mu}{p}\\right)^2}$\nC. $\\sqrt{\\left(\\dfrac{c\\Delta\\lambda}{\\lambda_{rest}}\\right)^2+\\left(\\dfrac{4.74\\,p}{\\mu}\\right)^2}$\nD. $\\sqrt{\\left(\\dfrac{c\\Delta\\lambda}{1000\\,\\lambda_{rest}}\\right)^2+\\left(\\dfrac{4.74\\,p}{\\mu}\\right)^2}$\nE. $\\sqrt{\\left(\\dfrac{c\\Delta\\lambda}{1000(\\lambda_{rest}+\\Delta\\lambda)}\\right)^2+\\left(\\dfrac{4740\\,\\mu}{p}\\right)^2}$",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "Some astronomers suggest that the search for extra-terrestrial life should include planets and moons outside of the Habitable Zone. A possible reason is:\n\nA. Liquid water is the only possible solvent for biochemical reactions to occur in.\nB. Many other celestial bodies are well-known sources of radio emissions.\nC. Besides radiation from a star, other mechanisms could generate heat on a celestial body.\nD. All of the above.\nE. None of the above; They simply have too much free time.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "Suppose that scientists are about to put a spherical rock of a uniform mass of $5\\times10^{11}$ kg and radius 1km on a hypothetical planet with the same mass and radius as Jupiter (on the Formula Booklet), except this planet is perfectly spherical. However, they would prefer it if the rock is as close as possible to the planet’s surface. (Assume the rock is held together by only gravity)\nWhich of the following recommended distances (from planet surface to this rock) is the most ideal?\n\nA. 126,000,000 km\nB. 12,600,000 km\nC. 1,260,000 km\nD. 126,000 km\nE. It does not matter where the satellite is placed if it is not going to crash.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "problem": "One reason that intelligent life is rare or even simply an exception for humanity is because of factors that prevent its development or prematurely ends them. This is known as the Great Filter Hypothesis. Which of the following are examples of such a ‘Great Filter’?\ni. Most, if not all other planets, are missing necessary requirement(s) to support life in the first place (Rare Earth Hypothesis).\nii. It is highly improbable for inorganic molecules to develop into living cells.\niii. Rational intelligent life is unwilling to communicate or transmit signals to space that indicate its existence, over fears of elimination by a more advanced alien civilisation.\niv. Many catastrophes result in large or even full-scale extinction events before intelligent life can develop, or engineer technology to prevent its demise.\nv. Intelligent life tends to be self-destructive in nature, whether intentional (e.g. wiping itself out by nuclear warfare) or unintentional (e.g. causing irreversible ecological collapse).\n\nA. i., ii. and iii.\nB. iv. and v.\nC. iii., iv. and v.\nD. i., ii., iv. and v.\nE. All of the above.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "problem": "Which of the following statements is false?\n\nA. A Dark Nebula that consists of mostly unionised Hydrogen is likely designated as a HI Region.\nB. A Nebula with a large HII Region is highly likely to be a star-forming region.\nC. There is no such thing as a HIII region, because Hydrogen only has one valence electron.\nD. High levels of OIII is responsible for Green-cyan spectral colours in Planetary Nebulae.\nE. None of the above.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "problem": "A physics student derived the following formula from the Stefan-Boltzmann law to estimate the radius, surface temperature or luminosity of a given star, if two of the three other values are known, in comparison to the Sun:\n$$\\frac{R}{R_\\odot}\\approx\\left(\\frac{T_\\odot}{T}\\right)^2\\cdot\\sqrt{\\frac{L}{L_\\odot}}$$\nWhere R is the radius of the star, $R_\\odot$ is the radius of the sun, T is the surface temperature of the star, $T_\\odot$ is the surface temperature of the sun, L is the luminosity of the star, and $L_\\odot$ is the luminosity of the sun.\nHe then investigated two different stars, X and Y. Both stars have a surface temperature of about 8,000 K, but X is 1000 times less luminous than the sun, while Y is 100,000 times more luminous.\nSuggest identities for X and Y, given that their estimated radius is of the correct order of magnitude from this estimation formulae.\n\nA. X: White dwarf; Y: White supergiant\nB. X: White dwarf; Y: Main sequence\nC. X: Main sequence; Y: White supergiant\nD. X: Small main sequence; Y: Large main sequence\nE. None of the above",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "problem": "Which of the following claim about the solar system is false?\n\nA. Io, a moon of Jupiter, is subjected to extreme tidal heating and as such is the most volcanically active object in our Solar system, with several of its volcanoes being taller than Mount Everest on Earth.\nB. Mercury has a very thin atmosphere (approximately 1 nanopascal), but due to its extreme proximity to the sun, most of it is constantly lost from the solar wind, and it is shaped like a comet’s tail behind the planet.\nC. Uranus, due to its axial tilt of about 98°, ends up having its poles face the Sun during a solstice. Yet strangely, the temperature of its equator is higher than that of its poles.\nD. 50 km above the deadly sulfuric acid clouds of Venus, there exists a zone at 1 atmospheric pressure with an average temperature of 25°C, theoretically making it possible for humans to stay in floating cities on this otherwise inhospitable planet.\nE. Titan, a moon of Saturn, is the largest moon by radius in the Solar System. It is also the only other place in the solar system, other than Earth and Venus, to experience precipitation.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "problem": "Consider the effects of axial tilt and axial precession on the position of the celestial poles.\nEarth’s axial tilt varies from 22.1° to 24.5° over a period of 41,000 years. The current tilt is 23.44° and decreasing. Axial precession has a period of around 25,800 years. By 20350, the North Celestial Pole will be very near Thuban (14h04m; +64°22′, J2000.0)\nUsing the RA and Dec system of that date, what is the declination of the sun during the northern vernal equinox at 20350?\n\nA. 1°\nB. 25°\nC. 0°\nD. 22°\nE. 24°",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "problem": "Let us consider a bi-elliptic transfer, a more general case of the Hohmann Transfer. The diagram below illustrates this process.\n\n- Starting from an initial circular orbit of radius $r_{1}$, at position indicated “1”, a prograde burn puts the spacecraft on the first elliptical transfer.\n- Next, at the position indicated “2”, a second prograde burn puts the spacecraft on its second elliptical transfer.\n- Lastly, at the position indicated “3” when the final desired circular orbital radius of $r_{2}$ is reached, a retrograde burn circularizes the trajectory.\n\nWhich of the following expressions represents the total transfer time of the entire bi-elliptic transfer process? (NB: Total time refers to the time taken to travel from position “1” to “3”.)\n\nA. $\\dfrac{\\pi}{2\\sqrt{2GM}}\\left((r_3-r_1)^{\\frac32}+(r_3-r_2)^{\\frac32}\\right)$\nB. $\\dfrac{\\pi}{2\\sqrt{GM}}\\left((r_3-r_1)^{\\frac32}+(r_3-r_2)^{\\frac32}\\right)$\nC. $\\dfrac{\\pi}{\\sqrt{2GM}}(r_3)^{\\frac32}$\nD. $\\dfrac{\\pi}{2\\sqrt{GM}}\\left((r_1+r_2)^{\\frac32}+(r_2+r_3)^{\\frac32}\\right)$\nE. $\\dfrac{\\pi}{2\\sqrt{2GM}}\\left((r_1+r_2)^{\\frac32}+(r_2+r_3)^{\\frac32}\\right)$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d2-q22-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "problem": "Let us consider a bi-elliptic transfer, a more general case of the Hohmann Transfer. The diagram below illustrates this process.\n\n- Starting from an initial circular orbit of radius $r_{1}$, at position indicated “1”, a prograde burn puts the spacecraft on the first elliptical transfer.\n- Next, at the position indicated “2”, a second prograde burn puts the spacecraft on its second elliptical transfer.\n- Lastly, at the position indicated “3” when the final desired circular orbital radius of $r_{2}$ is reached, a retrograde burn circularizes the trajectory.\n\nTo measure the efficiency of fuel being used, it is always good to consider the quantity known as the delta-v. Simply put, it is the magnitude of the difference between the velocity before and after a burn occurs.\n\nWhich of the following expressions correctly represents the delta-v quantity associated with the second burn?\n\nA. $\\sqrt{\\dfrac{2GM(r_2-r_1)}{r_3(r_1+r_3)}}$\nB. $\\sqrt{\\dfrac{2GM(r_3-r_1)}{r_3(r_2+r_3)}}$\nC. 0\nD. $\\sqrt{\\dfrac{2GM}{r_3}}\\left(\\sqrt{\\dfrac{r_1}{r_1+r_3}}-\\sqrt{\\dfrac{r_2}{r_2+r_3}}\\right)$\nE. $\\sqrt{\\dfrac{2GM}{r_3}}\\left(\\sqrt{\\dfrac{r_2}{r_1+r_3}}-\\sqrt{\\dfrac{r_1}{r_2+r_3}}\\right)$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2019-d2-q23-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "problem": "According to the formula booklet, we realise that the formula for Jeans Length given is\n$$R_J=\\sqrt{\\frac{15k_BT}{4\\pi G\\langle m\\rangle\\langle\\rho\\rangle}}$$\nHere, the formula assumes that we are dealing with the collapse of a spherical nebula **of uniform density**. Which of the following statements about the Jeans Length, $R_J'$, is true if instead, the mass of the nebula is **concentrated on the surface of the spherical nebula** (or what we call a spherical shell nebula)?\n\n(NB: Assume that in both cases, the quantity $\\langle m\\rangle$, the average mass per atom, remains unchanged.)\n\nA. $R_J'>R_J$\nB. $R_J'=R_J$\nC. $R_J'<R_J$\nD. There is no valid expression for $R_J'$, since the quantity representing average density, $\\langle\\rho\\rangle$, is ill-defined.\nE. The expressions from options A to C are all possible, depending on the dominant element in the nebula.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "problem": "Which following celestial object is NOT fictional?\n\nA. Tachyon Ring – A stream of relativistic particles travelling faster than the speed of light due to its high-speed orbit (>0.95c) around a high velocity (>0.95c) neutron star.\nB. Tired Star – A special type of redshifted star discovered by Fritz Zwicky, its high surface gravity cause photons to lose energy over time, resulting in redshift of its emission spectra.\nC. The Blazar – An active galactic nucleus from another galaxy that is emitting a relativistic jet of ionised particles at nearly the speed of light (>0.95c), facing the Earth.\nD. Type X Supernova – A supernova resulting from a neutron star crossing the Chandrasekar Limit and exploding into a burst of high energy X-rays and gamma rays.\nE. Poison Nebula – A HII region in space consisting of ionised formaldehyde and cyanide and its derivatives, detectable by shifts in its Hydrogen emission spectra as a result.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "problem": "The upcoming James Webb Space Telescope (JWST) observes primarily in infrared (1.3 μm), while the Hubble Space Telescope (HST) observes primarily in visible light (0.5 μm). Given that JWST has the same angular resolution as HST, approximately how much larger must the surface area of the aperture of JWST be compared to HST (assume both mirrors to be perfect circles)?\n\nA. 2.6x\nB. 6.8x\nC. 3.2x\nD. 8.4x\nE. None of the Above",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "problem": "Which optical phenomenon is not caused by interplanetary dust?\n\nA. Zodiacal light\nB. Gegenschein\nC. Airglow\nD. False Dawn\nE. None of the above",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "problem": "$$\\begin{array}{|l|c|c|c|c|c|}\\hline\n\\text{Object Name}&\\text{Type}&\\text{Angular Size/′}&\\text{RA}&\\text{DEC}&\\text{Apparent magnitude}\\\\\\hline\n\\text{IC1805}&\\text{Bright Nebula}&\\text{212}&\\text{02h34m}&\\text{+61°31′}&\\text{6.50}\\\\\n\\text{IC1848}&\\text{Bright Nebula}&\\text{168}&\\text{02h52m}&\\text{+60°29′}&\\text{6.50}\\\\\n\\text{NGC7789}&\\text{Open Cluster}&\\text{16.0}&\\text{23h58m}&\\text{+56°48′}&\\text{6.70}\\\\\n\\text{NGC3918}&\\text{Planetary Nebula}&\\text{0.15}&\\text{11h51m}&\\text{−57°17′}&\\text{8.50}\\\\\n\\text{NGC362}&\\text{Globular Cluster}&\\text{12.9}&\\text{01h03m}&\\text{−70°44′}&\\text{6.58}\\\\\n\\text{B68}&\\text{Dark Nebula}&\\text{3.50}&\\text{17h23m}&\\text{−23°50′}&\\text{NA}\\\\\\hline\n\\end{array}$$\n\nThe Island of Coll in Scotland is a designated dark sky site with coordinates 56°37′N, 06°32′W. On local midnight of the Autumnal Equinox, which of the above objects can be seen? Assume that the current sky follows J2000.0 Epoch.\n\nA. IC1805, IC1848 and NGC7789 only\nB. IC1805, IC1848, NGC7789 and B68 only\nC. IC1805, IC1848, NGC362 and B68 only\nD. NGC3918 and NGC362 only\nE. NGC362, NGC3918, NGC7789 and B68 only",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "problem": "$$\\begin{array}{|l|c|c|c|c|c|}\\hline\n\\text{Object Name}&\\text{Type}&\\text{Angular Size/′}&\\text{RA}&\\text{DEC}&\\text{Apparent magnitude}\\\\\\hline\n\\text{IC1805}&\\text{Bright Nebula}&\\text{212}&\\text{02h34m}&\\text{+61°31′}&\\text{6.50}\\\\\n\\text{IC1848}&\\text{Bright Nebula}&\\text{168}&\\text{02h52m}&\\text{+60°29′}&\\text{6.50}\\\\\n\\text{NGC7789}&\\text{Open Cluster}&\\text{16.0}&\\text{23h58m}&\\text{+56°48′}&\\text{6.70}\\\\\n\\text{NGC3918}&\\text{Planetary Nebula}&\\text{0.15}&\\text{11h51m}&\\text{−57°17′}&\\text{8.50}\\\\\n\\text{NGC362}&\\text{Globular Cluster}&\\text{12.9}&\\text{01h03m}&\\text{−70°44′}&\\text{6.58}\\\\\n\\text{B68}&\\text{Dark Nebula}&\\text{3.50}&\\text{17h23m}&\\text{−23°50′}&\\text{NA}\\\\\\hline\n\\end{array}$$\n\nGreat Barrier Island in New Zealand is another such offshore island which is excellent for stargazing. Its coordinates are 36°13′50.3″ S, 175°28′30.9″ W. Given that at this location, NGC 362 is currently crossing the local meridian, which objects will NOT be seen by an observer to cross the local meridian within the next 6 hours?\n\nA. NGC 3918 and B68 only\nB. IC 1805, IC 1848 and NGC 7789 only\nC. IC 1805, IC 1848 and B68 only\nD. IC 1805, IC 1848, NGC 7789 and NGC 3918 only\nE. IC 1805, IC 1848, NGC 7789, NGC 3918 and B68 only",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "problem": "$$\\begin{array}{|l|c|c|c|c|c|}\\hline\n\\text{Object Name}&\\text{Type}&\\text{Angular Size/′}&\\text{RA}&\\text{DEC}&\\text{Apparent magnitude}\\\\\\hline\n\\text{IC1805}&\\text{Bright Nebula}&\\text{212}&\\text{02h34m}&\\text{+61°31′}&\\text{6.50}\\\\\n\\text{IC1848}&\\text{Bright Nebula}&\\text{168}&\\text{02h52m}&\\text{+60°29′}&\\text{6.50}\\\\\n\\text{NGC7789}&\\text{Open Cluster}&\\text{16.0}&\\text{23h58m}&\\text{+56°48′}&\\text{6.70}\\\\\n\\text{NGC3918}&\\text{Planetary Nebula}&\\text{0.15}&\\text{11h51m}&\\text{−57°17′}&\\text{8.50}\\\\\n\\text{NGC362}&\\text{Globular Cluster}&\\text{12.9}&\\text{01h03m}&\\text{−70°44′}&\\text{6.58}\\\\\n\\text{B68}&\\text{Dark Nebula}&\\text{3.50}&\\text{17h23m}&\\text{−23°50′}&\\text{NA}\\\\\\hline\n\\end{array}$$\n\nFrom a certain location, NGC7789 is observed to be circumpolar. On New Year’s Day, NGC7789’s altitude with the ground was measured. The object reaches its highest altitude at around 1801 hours local time at 80.4 degrees and its lowest at around 0600 hours local time at 14.1 degrees. What is the latitude of the location?\n\nA. 43°N\nB. 47°N\nC. 43°S\nD. 47°S\nE. 47°E",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "problem": "Given the equation for hydrostatic equilibrium as given in the Formula Book, which of the following statements are FALSE?\n\nA. The pressure within a star always decreases as we move outwards from the core\nB. For a body in hydrostatic equilibrium, $P=\\rho_r\\times\\dfrac{GM_r}{r}$ at all points in the star\nC. Outside of the star where $\\rho\\approx0$, $\\dfrac{dP}{dr}\\approx0$\nD. For a star to be in hydrostatic equilibrium, the local pressure gradient must equal the local gravitational acceleration multiplied by the local density at all points in the star.\nE. An object does not need to be undergoing fusion in order to be in hydrostatic equilibrium",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "problem": "While camping in a secluded island on 25th May 2019, Ryan noticed a meteor in the night sky. We thus know that the meteor is definitely associated with the...\n\nA. Eta Aquariids\nB. Orionids\nC. Geminids\nD. Antihelion Source\nE. Insufficient information to answer the question",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "problem": "Compared to the Sun, Betelgeuse has nearly no hydrogen absorption lines. Instead, Betelgeuse displays numerous oxide absorption lines like TiO. Why is this the case?\n\nA. Due to the lower surface temperature of Betelgeuse, most hydrogen atoms do not have electrons in the right energy level to absorb/re-emit photons.\nB. As Betelgeuse is a highly evolved star, its hydrogen shell has been ejected in the surrounding planetary nebula\nC. Oxide molecules preferentially absorb radiation, thus suppressing the hydrogen absorption line\nD. All hydrogen in Betelgeuse has been used up in the s-process, creating the raw elements for heavy metal oxides like TiO.\nE. Due to the high velocity of Betelgeuse, the hydrogen absorption lines are all Doppler-shifted onto oxide absorption lines",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "problem": "What can we learn by observing a light curve of the associated object?\nI. The rotation period of a comet\nII. Whether it is an intrinsic variable star or an extrinsic variable star\nIII. The age of a star\nIV. What type of supernova occurred\nWhich of the statements above are correct?\n\nA. I, II, III\nB. I, II, IV\nC. I, III, IV\nD. II, III, IV\nE. All of the above",
+     "paper_label": "Senior MCQ round"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "Which one of the following statements best explains why there is not a solar eclipse during every new moon?\n\nA. The Moon’s orbital plane is tilted by about 5° relative to the ecliptic plane\nB. The Moon takes about 27 1⁄3 days to complete an orbit relative to the position of distant stars\nC. The Moon takes about 29 1/2 days to complete a cycle of lunar phases\nD. The Moon’s diameter is about 4 times smaller than the Earth’s\nE. The Moon undergoes axial precession",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "Relative to the Sun, which of the following planets has the highest orbital speed?\n\nA. Mars\nB. Jupiter\nC. Saturn\nD. Uranus\nE. It depends on the location of the planets along their respective orbits",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "What are the lunar ‘seas’ made of?\n\nA. Saltwater over oceanic crust.\nB. Freshwater over oceanic crust.\nC. Ejecta from impactors\nD. Cooled lava.\nE. High albedo intrusive metamorphic rock.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "In the Northern Hemisphere, where must one point the polar axis of the equatorial mount towards, such that moving the telescope in Right Ascension will most precisely mimic the motion of the sky over the course of a night?\n\nA. Sirius (Alpha Canis Majoris)\nB. Polaris (Alpha Ursae Minoris)\nC. Capella (Alpha Aurigae)\nD. Alpheratz (Alpha Andromedae)\nE. Rigil Kentarus (Alpha Centauri)",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "What will be the fate of our Sun immediately after it runs out of fuel and ceases all nuclear fusion?\n\nA. Brown dwarf\nB. Red dwarf\nC. White dwarf\nD. Neutron star\nE. Black hole",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "Based on our current understanding of the history of the solar system, arrange the following statements in chronological order\ni. Planetary migration of the outer planets generates the Late Heavy Bombardment\nii. A protoplanetary disk forms, with a protostar (the future sun) in the center.\niii. Planetesimals collide to form the cores of future planets\niv. A gas cloud becomes unstable and begins gravitational collapse\nv. Orbiting dust grains collide with each other to form larger bodies (planetesimals)\nvi. The gas within the protoplanetary disk is fully dispersed by the Sun’s strong stellar wind\n\nA. ii, iv, v, iii, i, vi\nB. iv, i, ii, iii, v, vi\nC. iv, ii, v, iii, vi, i\nD. ii, iv, iii, v, vi, i\nE. ii, v, iv, vi, i, iii",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "Suppose it takes twice as many days for Earth to completely orbit the Sun, while its axis tilt and rotational velocity remain unchanged. Which of the following statements is true?\n\nA. The time taken for a star to rise and set at night would double.\nB. Days would be 48 hours long instead of 24 hours long\nC. Each of the four seasons would be twice as long as they currently are\nD. Earth would not have seasons\nE. None of the above statements are true",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "A Dyson sphere is a hypothetical megastructure that completely encompasses a star and captures a large percentage of its power output. Suppose we observe a Dyson sphere with a radius of 200 AU and temperature of 3400 K. At what wavelength of EM radiation does it emit most intensely? Assume that the sphere is a black body.\n\nA. 760 nm\nB. 820 nm\nC. 850 nm\nD. 920 nm\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "problem": "The Event Horizon telescope utilizes the concept of very long baseline interferometry to image the SMBH in M87. Assuming M87 spans 25 microarcseconds in the sky and the baseline of the telescopes spans the earth’s diameter, what is the wavelength of light that was used to image the black hole?\n\nA. 1mm\nB. 1nm\nC. 1m\nD. 1km\nE. 1pm",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "problem": "Which of the following statements is correct?\n\nA. “This telescope introduces chromatic aberration since I see red and blue on opposite edges of the moon”\nB. “This image of the deep sky has dimmer stars towards the edges due to coma”\nC. “Astigmatism causes the stars in an image to look like comets”\nD. “We should use spherical lenses or mirrors in telescopes because they reduce spherical aberration”\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "problem": "Although radio waves are commonly used to measure distance to objects within the solar system, the distance to the sun was first measured using parallax during a Venus transit. Given that two observatories at each of the poles on Earth are measuring the parallax of Venus while it is transiting the Sun, what will be the parallax? Assume Venus to be a point. Hint: calculate the distance from Venus to Earth during the transit.\n\nA. 1.11 arc minutes\nB. 1.62 arc minutes\nC. 1.06 arc minutes\nD. 0.554 arc minutes\nE. 0.843 arc minutes",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "problem": "An observer notices that star A culminates (in other words, crosses the meridian) at local midnight on January 1st. Two days later, he notices that star B (rather than star A) now culminates at local midnight. Which of the following statements are definitely true?\n\nA. Both stars share the same declination\nB. Both stars share the same right ascension\nC. Both stars are separated by around 8 minutes of declination\nD. Both stars are separated by around 8 minutes of right ascension\nE. Culmination time depends on location, and thus there is insufficient information to answer the question",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "problem": "Post processing images is an essential part of astrophotography. Which of the following isn’t a purpose of post processing?\n\nA. To remove certain wavelengths of light to reduce light pollution\nB. Adding colour and/or adjusting the colour balance of the image\nC. Crop and framing the image\nD. Adjusting exposure and contrast to bring out details\nE. Combining colour data from separate exposures to build an image",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "problem": "Three friends are arguing over the positions of sunrise and sunset at different latitudes and seasons.\nAlni Tak: The sun rises due east and sets due west. Differences in latitude only changes the angle of the sun’s path in the sky.\nAlni Lam: No, the point of sunrise and sunset can be anywhere between 0 degree and 180 degree from North on the East and West sides respectively depending on latitude and season.\nMin Taka: Both of you are wrong. While it is true the point of sunrise and sunset varies according to latitude and season, it can only vary between 30 degrees and 120 degrees from due north.\nWho is right?\n\nA. Alni Tak\nB. Alni Lam\nC. Min Taka\nD. None of them.\nE. All of them are correct according to their own unique subjective view of the universe.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "problem": "On June 21st, an observer in the Northern hemisphere notices that the maximum and minimum length of shadow of a 1.0 m pole is 16.3 m and 1.05 m respectively. What is the latitude of the observer?\n\nA. 10 degrees N\nB. 25 degrees N\nC. 40 degrees N\nD. 55 degrees N\nE. 70 degrees N",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "problem": "The vast majority of globular clusters no longer appear to produce any new stars today. This is mainly because\n\nA. Gravitational interactions over billions of years have ejected gas out of the cluster.\nB. The strong solar winds of the stars have pushed out gas.\nC. Most globular clusters formed very early in the history of the universe and have long since exhausted their gas reserves.\nD. The production of new stars is outshadowed by the light of the cluster.\nE. This is a trick question: Many new stars are still being born in most globular clusters.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "problem": "Achernar (alpha Eridani) is the brightest star in the constellation Eridanus. It is the primary component of a binary star system, with a secondary star orbiting it at a distance of 12 AU. Achernar has an oblate spheroid shape (flattened sphere) and is the least spherical star to date in the Milky Way.\nWhat is the most likely explanation for Achernar’s extreme shape?\n\nA. Achernar has a high rotational velocity.\nB. Achernar has a rapidly rotating spheroid magnetic field which confines its plasma atmosphere.\nC. Achernar experiences great tidal forces due to its companion star.\nD. Achernar is accreting gas from its companion star.\nE. Achernar is experiencing post-partum mass gain.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "problem": "Eris has an aphelion and perihelion distance of 97.5 AU and 38 AU respectively. What is its orbital period?\n\nA. 8 years\nB. 26 years\nC. 340 years\nD. 558 years\nE. 1578 years",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "problem": "For an observer in the Northern Hemisphere, how does the right ascension of the Sun change from the start to the end of Summer?\nNB: we define the start of a season by its corresponding equinox/solstice. So the summer solstice marks the start of Summer\n\nA. From 0h to 6h\nB. From 6h to 12h\nC. From 12h to 18h\nD. From 18h to 00h\nE. This is a trick question. RA of the Sun does not change with season.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "problem": "Planet X with radius $1.0\\times10^{7}$ m orbits around Star Y with the period of revolution about Star Y and the period of rotation about its own axis being equal. The average surface temperature of the hemisphere of the planet facing Star Y on a normal day is at 300K. Which of the following represents the rate at which energy is being emitted from the surface of planet X? You may assume that planet X is a blackbody, with no ocean and/or atmosphere.\n\nA. $1.44 \\times 10^{17}$ W\nB. $2.89 \\times 10^{17}$ W\nC. $5.77 \\times 10^{17}$ W\nD. $1.15 \\times 10^{18}$ W\nE. $2.31 \\times 10^{18}$ W",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "problem": "Refer to the following diagram.\n\nWhat is the name of the star labelled as A\n\nA. Aldebaran ($\\alpha$ Tauri)\nB. Arcturus ($\\alpha$ Boötis)\nC. Acrux ($\\alpha$ Crucis)\nD. Almaak ($\\gamma$ Andromedae)\nE. None of the Above\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d1-q21-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "problem": "Refer to the following diagram.\n\nThere is a circled region in the sky above. What DSO do I expect to see there?\n\nA. Double Cluster\nB. Andromeda Galaxy\nC. Triangulum Galaxy\nD. I know there is something there but it’s none of the above\nE. Trick Question, this patch of sky contains nothing of particular interest\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d1-q22-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "problem": "Refer to the following diagram.\n\nStars B, C, D and E together form an commonly known asterism. What is the name of the asterism?\n\nA. The Great Square of Pegasus\nB. The Northern Cross\nC. Keystone of Hercules\nD. Circlet of Pisces\nE. This asterism does not exist\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d1-q23-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "problem": "For any black hole, we can always define its event horizon in which as observers outside of the black hole, we would not be able to observe what is happening beyond the event horizon.\n\nIt turns out that we can associate an entropy value to the surface of the event horizon. In this case, the entropy $S$ of the event horizon of a black hole relates to the area of an event horizon $A$ by the following formula:\n$$S=\\frac{k_BAc^3}{4G\\hbar}$$\nHere, $k_B$ refers to the Boltzmann’s Constant and $\\hbar$ refers to the Reduced Planck’s Constant (which both can be found in the AC formula booklet).\n\nWhich of the following represents the entropy associated to a Schwarzschild black hole in 3 dimensions, given that it has mass equivalent to 100 solar masses?\n\nA. $5.0\\times10^{57}$ J K⁻¹\nB. $1.0\\times10^{58}$ J K⁻¹\nC. $1.5\\times10^{58}$ J K⁻¹\nD. $2.0\\times10^{58}$ J K⁻¹\nE. $2.5\\times10^{58}$ J K⁻¹",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 25,
+     "problem": "I want to take a color image of the Great Dark Spot (6600 km across), using individual 10s exposures in 3 different wavelengths. My setup enjoys clear skies in the Australian outback and uses a Schmidt-Cassegrain telescope and tracking equatorial mount only. Suppose I only can vary the aperture of my telescope. What is the minimum diameter my telescope needs to have, such that all exposures satisfy my technical requirements? You are given that Neptune will be 4.4 billion kilometres away at the time of the shot and the exposures will be taken in red (650nm), green (550nm) and blue (450 nm)\n\nA. 0.05 cm\nB. 37 cm\nC. 45 cm\nD. 53 cm\nE. Not possible given the current setup.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 26,
+     "problem": "Twilight is the illumination of the Earth’s atmosphere by the sun when it is below the horizon. The duration of twilight is typically defined by angle of the geometric center of the sun’s disk below the horizon, with astronomical twilight ending when the sun is 18 degrees below the horizon. The length of twilight is on average longer at higher latitudes. What causes the length of twilight to vary across latitudes?\n\nA. An observer at the equator moves faster than an observer at higher latitudes, thus twilight is shorter at the equator.\nB. At higher latitudes the local horizon is angled to the sun, causing the sun’s rays to scatter in the atmosphere even when the sun is more than the threshold angle below the horizon.\nC. The path of the sun cuts the horizon at a less steep angle at higher latitudes, and thus has to take a longer time travelling a longer path to reach the threshold angle below the horizon.\nD. At the equator, light pollution causes astronomical twilight to be virtually indistinguishable from nighttime, causing the duration of twilight to appear shorter.\nE. The runtime of the original theatrical release of Twilight (2008) was cut short in equatorial countries such as Singapore and Brunei due to censorship regulations.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 27,
+     "problem": "Which of these statements about stellar remnants are true?\n\nA. Black holes can result from a pair-instability supernova\nB. Neutron stars are denser and less massive than white dwarves\nC. As a neutron star grows more massive, it increases in radius\nD. A solar mass white dwarf has a smaller radius than Jupiter\nE. None of the preceding statements are true",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 28,
+     "problem": "Which of the following statements best explains why ‘hot Jupiters’ so dominated the number of exoplanets discovered, before the launch of the Kepler space probe?\n\nA. Hot Jupiters are highly diffuse and have large radii, and can be easily detected by orbital transit photometry\nB. The orbital planes of all systems with hot Jupiters are parallel to our line of sight, and may be discovered by orbital transit photometry.\nC. Hot Jupiters have high surface temperatures, and can be discovered by occluding the glare of the parent star and looking for points of thermal emission, discrete from the parent star.\nD. The orbits of hot Jupiters have very small semi-major axes; hence, they exert a large, periodic gravitational tug on their parent stars, allowing easy detection by the radial velocity method.\nE. Hot Jupiters have several moons just like Jupiter within the solar system, all of which repeatedly occlude the parent star. This makes detection by orbital transit photometry straightforward.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 29,
+     "problem": "A cosmic ray detector detected a high energy particle with a speed of 0.999 999 999 995c. Assuming the particle originated from 150 million light years away, how much time had elapsed from the particle’s reference frame?\n\nA. 47.4 billion years\nB. 4.74 million years\nC. 474 thousand years\nD. 474 years\nE. 4.74 years",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 30,
+     "problem": "Suppose that Jupiter and Earth are at the positions in their orbits shown below.\nIf you measured Io’s period (one of Jupiter’s moons) from Earth, which of the following statement about your measurement is true?\n\nA. The period measured will be exactly the same as those measured from spacecraft like Juno but the position of Io will be slightly delayed from those measured from the spacecraft due to the finite speed of light\nB. Such a measurement would be impossible in most amateur telescope as the resolution of most amateur telescope will not be able to resolve Io from Jupiter\nC. You would observe that the period measured would depend on its position in the orbits relative to earth, when it is further away from Earth, it will have a slightly longer orbit and vice versa.\nD. You could not accurately measure Io’s period because there is no reliable point of reference to indicate the start of a new orbit.\nE. None of the above\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d1-q30-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 31,
+     "problem": "A topic of recent interest is the formation of molecules in the interstellar medium. Consider the following statements about the chemistry in cold, dark interstellar clouds, in which large molecules are able to form.\nI. There is a protected reaction environment inside the clouds due to shielding from UV radiation.\nII. Large molecules form in part due to the high density of the cloud.\nIII. Grains act as nucleation sites for further reactions.\nWhich of the above statements is/are true?\n\nA. I only.\nB. II only.\nC. II and III only.\nD. I, II, and III.\nE. None of the statements are true.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 32,
+     "problem": "The figure below is a realistic rendering of a quiescent and rotating supermassive black hole, based on a paper by Kip Thorne et al. This rendering was initially meant to be used in the film Interstellar, before it was decided that it would be ‘too confusing’ for viewers, and some artistic licence was taken in the final cut\n\nThe following statements are some claims about features in the image.\nI. The accretion disc is darker on the right because of the presence of interstellar dust that blocks light emitted by the disc, on the right.\nII. The black hole appears laterally compressed (squashed on the left and right) because it is rotating, and space-time is dragged by the rotating black hole, thus bending light accordingly.\nIII. The accretion disc doesn’t merely appear curved; it actually loops above and below the black hole.\nIV. The rendering is incorrect because the black hole is missing its polar relativistic jets.\n\nThe following options denote which of the above claims might be true. Choose the correct option.\n\nA. I and II only\nB. I and III only\nC. II and IV only\nD. None of the above options are correct, nor are any of the statements true.\nE. None of the above options are correct, but one or more statements are true.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d1-q32-1.png",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 33,
+     "problem": "Suppose the September 2020 equinox is occurring right now. Which of the following events will be occurring then?\n\nA. On this day, the length of the day exactly equals the length of the night (including twilight) for all locations around the world (excluding the poles)\nB. Observers who are able to observe a sunset at this moment would agree that the Sun has an azimuth of 270° (excluding the poles)\nC. The Sun reaches the First Point of Libra during this equinox by definition, and thus the Sun lies in the constellation of Libra\nD. Under the standard J2000 equinox and epoch, the Sun will be observed to have an declination of exactly 0°.\nE. If there is a full Moon today, it will rise exactly due east and set exactly due west for all observers (excluding the poles)",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 34,
+     "problem": "The Arecibo message was a transmission to the globular cluster M13. It was a demonstration of technological achievement rather than an attempt to communicate to extraterrestrials. Why then, are globular clusters (GCs) not thought to be likely candidates to search for intelligent life?\n\nA. GCs are very old and most life would have been dead since that time.\nB. The interstellar distance between stars in GCs are relatively small, and gravitational interactions can destabilize planetary orbits.\nC. Planets in GCs experience significantly higher background radiation which potentially destabilizes molecules.\nD. A, B and C\nE. B and C only",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 35,
+     "problem": "In Celestial Mechanics, the vis-viva equation is an important equation that can give the relationship between the speed of an asteroid/comet, $v$, with its distance from the centre of the sun $r$ and the semimajor axis $a$. It can be easily derived from conservation of energy as shown\n$$\\frac12mv^2-\\frac{GMm}{r}=-\\frac{GMm}{2a}$$\n$$v^2=GM\\left(\\frac2r-\\frac1a\\right)$$\nGiven this, which of the following is a correct match between the type of orbit and the parameters observed in the solar system?\n\nA. $r=3$ AU, $v=25.4$ km/s, elliptical orbit\nB. $r=5$ AU, $v=10.8$ km/s, hyperbolic orbit\nC. $r=1$ AU, $v=42.2$ km/s, parabolic orbit\nD. $r=7$ AU, $v=12.8$ km/s, circular orbit\nE. None of the above",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 36,
+     "problem": "A tundra orbit is a highly elliptical orbit inclined 63.4 degrees from the Equator, and has an orbital period of one sidereal day. For which purpose would a tundra orbit offer the most advantage over using a geostationary orbit?\n\nA. Polar communications.\nB. Clearing space debris.\nC. Rapid scans of the entire Earth.\nD. Satellite refuel docking.\nE. Gamma wave detection.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 37,
+     "problem": "The star R136a1 has the highest luminosity of any known star at $3.33\\times10^{33}$ W. It has an estimated surface temperature of 53,000 K. Supposing R136a1 only emits photons at it wavelength, calculate the number of photons emitted each second\n\nA. $9.18\\times10^{40}$ photons\nB. $9.18\\times10^{45}$ photons\nC. $9.18\\times10^{50}$ photons\nD. $9.18\\times10^{55}$ photons\nE. $9.18\\times10^{60}$ photons",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 38,
+     "problem": "At 6pm of some day, Alice observes that Schedar ($\\alpha$ Cassiopeiae, RA: 00h 40m, DE: +56° 32′) is exactly on her zenith. Which star is closest to the zenith after exactly 127.5 sidereal days?\n\nA. Castor (Alpha Geminorum, RA: 07h 34m, DE: +31° 53′)\nB. Eltanin (Gamma Draconis, RA: 17h 56m, DE: +51° 29′)\nC. Pherkad (Gamma Ursae Minoris, RA: 15h 20m, DE: +71° 50′)\nD. Alioth (Epsilon Ursae Majoris, RA: 12h 54m, DE: +56° 57′)\nE. Capella (Alpha Aurigae, RA: 05h 16m, DE: +45° 59′)",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 39,
+     "problem": "During the Alpha Ladder Process (nuclear fusion), which one of the following elements is the heaviest element that can be formed during the process? Note: Alpha Ladder Process refers to the successive collision of even atomic number nuclei with atomic number greater than that of carbon with helium nuclei to form heavier nuclei.\n\nA. Carbon\nB. Gold\nC. Nickel\nD. Iron\nE. Hydrogen",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 40,
+     "problem": "You observe light reflected from Mercury using a large telescope. However, by the time the light from Mercury enters your telescope on Earth, Mercury has moved away from the position where you see it. How long ago was Mercury in the position where you observe it? Assume that Mercury is in inferior conjunction. (Hint: The orbits considered in this question are not circular orbits)\n\nA. 4.57 minutes\nB. 5.09 minutes\nC. 12.19 minutes\nD. 12.32 minutes\nE. It can not be determined without further information",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 41,
+     "problem": "Which of the following reasons is NOT a possible reason why a planet around a red dwarf star is inhospitable for most lifeforms on Earth?\n\nA. Extended pre-main sequence phase means future planets in the habitable zone would have been exposed to large amounts of radiation initially, stripping off much of the early atmosphere.\nB. High stellar variation experienced by planets of red dwarf stars (variation in luminosity/energy output of the star)\nC. Host star has a long main-sequence lifespan.\nD. Spectral energy distributions shifted to the infrared part of the electromagnetic spectrum\nE. All the above reasons are possible reasons for why a planet around a red dwarf is inhabitable",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 42,
+     "problem": "An astronomical object is moving away from Earth at speed which is at a significant fraction of the speed of light, i.e. $v=\\chi c$, where $0<\\chi<1$. When Grace tried to observe the spectrum emitted from this astronomical object, she measures the wavelength of the $H\\alpha$ line to be at 892.54 nm. Note that the wavelength of $H\\alpha$ is observed to be at 656.28 nm when observed in the object’s rest frame. Which of the following could be the value of $\\chi$?\n\nA. 0.149\nB. 0.298\nC. 0.447\nD. 0.596\nE. 0.745",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 43,
+     "problem": "To commemorate the inauguration of a newly formed astronomy club, the members decided to erect a tall pole in an open flat field. The monument has a special property that on the 30th of December 2012 (day of inauguration), the tip of the shadow of the pole falls on an “X” marked on the ground at noon. On 14th December 2019, the phenomenon was observed. In 2020, what will be the first time this phenomenon is observed again?\n\nA. 1st January\nB. 23rd September\nC. 14th December\nD. 30th December\nE. It will not occur in 2020.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 44,
+     "problem": "Use the table below. The latitude of the starting location is 30° N. Questions that use this table may not refer to the sky on the same day/night.\n\n$$\\begin{array}{|l|c|c|c|}\\hline\n\\text{Object/Star}&\\text{Right Ascension}&\\text{Declination}&\\text{Apparent Magnitude}\\\\\\hline\n\\text{Eta Carinae system}&\\text{10h45m04s}&\\text{−59° 41′ 04″}&\\text{4.30}\\\\\n\\text{Southern Pleiades}&\\text{10h43m56s}&\\text{−64° 30′ 23″}&\\text{1.90}\\\\\n\\text{Omicron Velorum (C85)}&\\text{8h40m47s}&\\text{−53° 08′ 21″}&\\text{2.50}\\\\\n\\text{Regulus}&\\text{10h09m27s}&\\text{+11° 52′ 04″}&\\text{1.35}\\\\\n\\text{Castor}&\\text{7h35m53s}&\\text{+31° 50′ 47″}&\\text{1.90}\\\\\n\\text{Butterfly Cluster}&\\text{17h41m25s}&\\text{−32° 13′ 34″}&\\text{4.20}\\\\\n\\text{Heart Nebula}&\\text{13h23m43s}&\\text{+61° 44′ 44″}&\\text{6.50}\\\\\n\\text{Great Cluster in Hercules}&\\text{16h42m25s}&\\text{+36° 25′ 46″}&\\text{5.90}\\\\\\hline\n\\end{array}$$\n\nWhich of the following objects/stars will be the closest to the zenith when the object/star passes the meridian?\n\nA. Heart Nebula\nB. Southern Pleiades\nC. Regulus\nD. Castor\nE. Eta Carinae",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 45,
+     "problem": "Use the table below. The latitude of the starting location is 30° N. Questions that use this table may not refer to the sky on the same day/night.\n\n$$\\begin{array}{|l|c|c|c|}\\hline\n\\text{Object/Star}&\\text{Right Ascension}&\\text{Declination}&\\text{Apparent Magnitude}\\\\\\hline\n\\text{Eta Carinae system}&\\text{10h45m04s}&\\text{−59° 41′ 04″}&\\text{4.30}\\\\\n\\text{Southern Pleiades}&\\text{10h43m56s}&\\text{−64° 30′ 23″}&\\text{1.90}\\\\\n\\text{Omicron Velorum (C85)}&\\text{8h40m47s}&\\text{−53° 08′ 21″}&\\text{2.50}\\\\\n\\text{Regulus}&\\text{10h09m27s}&\\text{+11° 52′ 04″}&\\text{1.35}\\\\\n\\text{Castor}&\\text{7h35m53s}&\\text{+31° 50′ 47″}&\\text{1.90}\\\\\n\\text{Butterfly Cluster}&\\text{17h41m25s}&\\text{−32° 13′ 34″}&\\text{4.20}\\\\\n\\text{Heart Nebula}&\\text{13h23m43s}&\\text{+61° 44′ 44″}&\\text{6.50}\\\\\n\\text{Great Cluster in Hercules}&\\text{16h42m25s}&\\text{+36° 25′ 46″}&\\text{5.90}\\\\\\hline\n\\end{array}$$\n\nAt 9p.m, Castor, Regulus and the Heart Nebula can be seen in the night sky. Which astronomical season is it currently?\n\nA. Autumn\nB. Summer\nC. Winter\nD. Spring\nE. Insufficient information to determine the answer",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 46,
+     "problem": "Use the table below. The latitude of the starting location is 30° N. Questions that use this table may not refer to the sky on the same day/night.\n\n$$\\begin{array}{|l|c|c|c|}\\hline\n\\text{Object/Star}&\\text{Right Ascension}&\\text{Declination}&\\text{Apparent Magnitude}\\\\\\hline\n\\text{Eta Carinae system}&\\text{10h45m04s}&\\text{−59° 41′ 04″}&\\text{4.30}\\\\\n\\text{Southern Pleiades}&\\text{10h43m56s}&\\text{−64° 30′ 23″}&\\text{1.90}\\\\\n\\text{Omicron Velorum (C85)}&\\text{8h40m47s}&\\text{−53° 08′ 21″}&\\text{2.50}\\\\\n\\text{Regulus}&\\text{10h09m27s}&\\text{+11° 52′ 04″}&\\text{1.35}\\\\\n\\text{Castor}&\\text{7h35m53s}&\\text{+31° 50′ 47″}&\\text{1.90}\\\\\n\\text{Butterfly Cluster}&\\text{17h41m25s}&\\text{−32° 13′ 34″}&\\text{4.20}\\\\\n\\text{Heart Nebula}&\\text{13h23m43s}&\\text{+61° 44′ 44″}&\\text{6.50}\\\\\n\\text{Great Cluster in Hercules}&\\text{16h42m25s}&\\text{+36° 25′ 46″}&\\text{5.90}\\\\\\hline\n\\end{array}$$\n\nWhat is the most important reason why Southern Pleiades can’t be seen on a particular night at this location?\n\nA. It is currently autumn while Southern Pleiades is a spring constellation\nB. It will never rise above the horizon\nC. It is behind a tree\nD. It is too dim to be visible through a 4-inch telescope\nE. The moon is right next to it",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 47,
+     "problem": "Use the table below. The latitude of the starting location is 30° N. Questions that use this table may not refer to the sky on the same day/night.\n\n$$\\begin{array}{|l|c|c|c|}\\hline\n\\text{Object/Star}&\\text{Right Ascension}&\\text{Declination}&\\text{Apparent Magnitude}\\\\\\hline\n\\text{Eta Carinae system}&\\text{10h45m04s}&\\text{−59° 41′ 04″}&\\text{4.30}\\\\\n\\text{Southern Pleiades}&\\text{10h43m56s}&\\text{−64° 30′ 23″}&\\text{1.90}\\\\\n\\text{Omicron Velorum (C85)}&\\text{8h40m47s}&\\text{−53° 08′ 21″}&\\text{2.50}\\\\\n\\text{Regulus}&\\text{10h09m27s}&\\text{+11° 52′ 04″}&\\text{1.35}\\\\\n\\text{Castor}&\\text{7h35m53s}&\\text{+31° 50′ 47″}&\\text{1.90}\\\\\n\\text{Butterfly Cluster}&\\text{17h41m25s}&\\text{−32° 13′ 34″}&\\text{4.20}\\\\\n\\text{Heart Nebula}&\\text{13h23m43s}&\\text{+61° 44′ 44″}&\\text{6.50}\\\\\n\\text{Great Cluster in Hercules}&\\text{16h42m25s}&\\text{+36° 25′ 46″}&\\text{5.90}\\\\\\hline\n\\end{array}$$\n\nNow suppose we are observing from Singapore. If the Butterfly Cluster rises above the horizon at 4p.m., approximately what time on the same day will the Great Cluster in Hercules rise above the horizon?\n\nA. 1p.m.\nB. 2 p.m.\nC. 3 p.m.\nD. 4 p.m.\nE. 5p.m.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 48,
+     "problem": "The Spring Equinox this year (2020) in the Northern Hemisphere will be at about 11:50 am on 20th March 2020. What is the probability that the Spring Equinox happens at about the same time on the same day for a randomly chosen year in the next three years (2021 –2023)?\n\nA. 0\nB. 0.33\nC. 0.67\nD. 1\nE. Not enough information to determine the probability.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 49,
+     "problem": "Currently when we observe Saturn, we see the northern plane of Saturn’s rings. Is it ever possible to view the southern plane of Saturn’s rings from Earth within a human lifetime, and why?\n\nA. No. Saturn’s rotational axis is tilted towards the earth so we can only ever see the northern side.\nB. No. However, Saturn’s rotational axis precesses over time and will face away from earth in 72,000 years, allowing us to view its southern plane then.\nC. Yes. The southern side will be visible once Saturn moves further ahead in its orbit.\nD. No. Saturn’s rings will likely dissipate before its rotational axis faces away from earth.\nE. Yes. Every 100 years the magnetic field of Saturn flips, causing its rings to flip over.",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 1,
+     "number": 50,
+     "problem": "You brought out your club’s 6” F/6 Newtonian telescope to observe M6. With a quick search you realise M6 is 25′ in angular diameter. Which eyepiece would you attach to the telescope to maximise your view of M6 while still ensuring the whole of M6 can be seen in the eyepiece? (FL = Focal length, AFOV = Apparent field of view, 1 inch = 2.54 cm)\n\nA. FL: 32mm, AFOV: 50°\nB. FL: 40mm, AFOV: 40°\nC. FL: 13mm, AFOV: 50°\nD. FL: 7mm, AFOV: 60°\nE. FL: 4mm, AFOV: 70°",
+     "paper_label": "Junior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "Which of the following planets is not expected to be visible from Singapore at local midnight?\n\nA. Venus\nB. Mars\nC. Jupiter\nD. Saturn\nE. All the above planets can be visible.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "The apparent magnitude of the Sun is known to be approximately –26 while the Full Moon is known to have an apparent magnitude of approximately –12, both rounding down to the nearest integer. According to the information given above, how many times is the Sun brighter than the Full Moon? Choose the closest answer.\n\nA. 1 million times\nB. 400 thousand times\nC. 140 thousand times\nD. 14 times\nE. 35 times",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "For a given comet, when is its gas tail the longest?\n\nA. When the comet is heading towards the Sun.\nB. When the comet is heading away from the Sun.\nC. When the comet is nearest to the Sun.\nD. When the comet is in the Oort Cloud.\nE. The colder it is, the longer the comet gas tail.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "Which of the following is TRUE about Vega and Altair?\n\nA. Vega and Altair are only visible in Autumn\nB. The distance between Vega and Altair is the closest on the 7th day of the 7th lunar month in the Chinese calendar, hence resulting in the ancient myth of Vega and Altair being star crossed lovers\nC. Vega and Altair together form a gravitationally bound binary star system\nD. Vega and Altair are part of the “Summer Triangle” asterism, together with Deneb\nE. None of the above",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "Copernicus was known for introducing the Heliocentric System which placed the Sun, rather than the Earth, at the center of the universe. What were some advantages of the Copernican model over the then prevailing Ptolemaic geocentric model?\ni. The Copernican model had removed the need for epicycles.\nii. The Copernican model provided a simpler account of retrograde motion.\niii. The Copernican model could predict eclipses.\niv. The Copernican model explains the orbit of comets.\n\nA. i, ii\nB. ii only\nC. i, ii, iii\nD. i, ii, iv\nE. i only",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "Refer to the following passage.\n\nThis Week's Planet Roundup\n\nMercury, Venus, and Mars remain deep in the glare of the Sun.\nJupiter (magnitude –2.0, in the feet of Ophiuchus) is the white dot low in the southwest as twilight fades. Can you still spot Antares, one sixteenth as bright at magnitude +1.0, 10° to Jupiter's lower right?\nSaturn (magnitude +0.5, in Sagittarius) is the steady yellow \"star\" in the south-southwest during and after dusk. It's 25° upper left of Jupiter. Below Saturn is the handle of the Sagittarius Teapot. Barely above it is the dimmer, smaller bowl of the Sagittarius Teaspoon.\nUranus (magnitude 5.7, in Aries) is well up in the east by 10 p.m. daylight saving time. It's highest in the south around 1 or 2 a.m.\nNeptune (magnitude 7.8, in Aquarius) is in the southeast after dark and highest in the south by 10 or 11.\n\nThis passage is written from the perspective of North American observers at a certain point in time. Suppose we keep the time fixed, but allow the observer’s location to change. Which of the following statements are still valid from an observer stationed ANYWHERE ELSE on Earth? Exclude the geographic North and South Poles from consideration\n\nA. Jupiter is the white dot low in the southwest as twilight fades\nB. Antares is 10° to Jupiter's lower right\nC. Saturn is in the south-southwest during and after dusk\nD. Uranus is highest in the south around 1-2 a.m\nE. None of the above",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 7,
+     "problem": "Refer to the following passage.\n\nThis Week's Planet Roundup\n\nMercury, Venus, and Mars remain deep in the glare of the Sun.\nJupiter (magnitude –2.0, in the feet of Ophiuchus) is the white dot low in the southwest as twilight fades. Can you still spot Antares, one sixteenth as bright at magnitude +1.0, 10° to Jupiter's lower right?\nSaturn (magnitude +0.5, in Sagittarius) is the steady yellow \"star\" in the south-southwest during and after dusk. It's 25° upper left of Jupiter. Below Saturn is the handle of the Sagittarius Teapot. Barely above it is the dimmer, smaller bowl of the Sagittarius Teaspoon.\nUranus (magnitude 5.7, in Aries) is well up in the east by 10 p.m. daylight saving time. It's highest in the south around 1 or 2 a.m.\nNeptune (magnitude 7.8, in Aquarius) is in the southeast after dark and highest in the south by 10 or 11.\n\nThis passage is written for the first week of a certain month. This month is most probably:\n\nA. January\nB. March\nC. July\nD. October\nE. Insufficient information to determine the answer",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 8,
+     "problem": "Benjamin is attempting to view M31, the Andromeda Galaxy through a pair of binoculars in Singapore. At the position where M31 should be, he sees a dim fuzzy elliptical blob. Unfortunately, he could not see the spiral arms of M31. What is the most likely explanation?\n\nA. The surface brightness of M31 is too low to be seen in Singapore. Benjamin is most likely looking at M110, a dwarf elliptical galaxy near M31 which has a much higher surface brightness.\nB. Binoculars do not have sufficient magnification and resolution to resolve the spiral arm structure, thus the whole galaxy appears as a fuzzy elliptical blob.\nC. No galaxies can be seen in Singapore. Benjamin is most likely hallucinating.\nD. Benjamin is only seeing the bright center core of M31, while its spiral arms are too dim to be visible.\nE. M31 does not have spiral arms as it is actually a globular cluster.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d2-q8-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 9,
+     "problem": "The crescent moon was photographed to have the “dark part” of the moon bright enough such that the lunar features are visible to the naked eye. Which of the following best explains this?\n\nA. The “dark side” of the moon is a misnomer -all areas of the moon receive about equal sunlight when averaged out throughout a year\nB. The dark area is not in total shadow and hence some light still reaches it from the Sun.\nC. This phenomenon can be observed a few days before a lunar eclipse. The “dark part” is Earth’s shadow on the moon\nD. The ‘“dark part” of the moon receives reflected light off Earth to be illuminated.\nE. This phenomenon occurs when 2 conditions are met -the moon is in syzygy with Earth and the Sun, and the moon is at its perihelion",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 10,
+     "problem": "Consider the following three pairs of binoculars.\nI. Pentax 8.5×21 U-series Papilio II\nII. Vixen 10×50 Ascot\nIII. Orion 20×80 Astronomy\nWhich of the above would NOT be recommended for astronomy via handheld binocular viewing?\n\nA. I only.\nB. I and II only.\nC. I and III only.\nD. II and III only.\nE. All of the above would not be recommended",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 11,
+     "problem": "While a superior planet is experiencing apparent retrograde motion, the planet ______.\n\nA. Rises in the west and sets in the east\nB. Rises and sets earlier than expected\nC. Moves backwards in its orbit around the Sun\nD. Appears to stop its westward motion, and then drifts eastwards relative to the stars\nE. Appears to stop its eastward motion, and then drifts westwards relative to the stars",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 12,
+     "problem": "Hindu cosmology (c 1700 to 1100 BCE) states that one cycle of existence is approximately 311 trillion years, and the life of one universe is approximately 8 billion years. The universal cycle is preceded by an infinite number of universes and is to be followed by an infinite number of universes. This concept is most similar to the concept of...\n\nA. the Big Bang\nB. steady state\nC. the Big Crunch\nD. accelerating expansion\nE. negative pressure",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 13,
+     "problem": "Refer to the following diagram.\n\nWhich of the following is the star Canopus\n\nA. A\nB. B\nC. C\nD. D\nE. None of the above\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d2-q13-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 14,
+     "problem": "Refer to the following diagram.\n\nWhich of the below Asterisms is not in the field of view\n\nA. The W of Cassiopeia\nB. Winter Triangle\nC. Winter Hexagon\nD. False Cross\nE. All of the above Asterisms are in\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d2-q14-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 15,
+     "problem": "Refer to the following diagram.\n\nCan you see the plane of the Milky Way in the above field of view? If so, state which section of the Milky Way is visible\n\nA. Yes, the section between Crux and Auriga\nB. Yes, the section between Cancer and Taurus\nC. Yes, the section between Scutum and Crux\nD. Yes, the section between Orion and Perseus\nE. No I cannot see the Milky Way in this field of view even if viewed from a dark sky site.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d2-q15-1.png",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 16,
+     "problem": "Which of the following is TRUE about an emission nebula?\n\nA. It emits hundreds to millions of stars and gravitationally binds them together tightly\nB. It appears to have spiral arms that are emitted from its center\nC. It does not appear to interact with observable electromagnetic radiation\nD. It is made up of ionized gases that emit light of various wavelengths\nE. It only emits light of a single wavelength.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 17,
+     "problem": "Suppose there is a planet beyond Neptune, moving in a orbit about 20 times larger than Neptune’s orbit on average. What would be its approximate orbital period?\n\nA. 740 years\nB. 3,300 years\nC. 14,700 years\nD. 4.5 million years\nE. 10.9 million years",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 18,
+     "problem": "What is light trespass in astronomy?\n\nA. It is when unwanted and uncontrolled light enters people’s property and affects them.\nB. It is when light pollution lights up and trespasses into the night sky.\nC. It is when light from a reflection nebula affects the emission nebula that you are trying to photograph.\nD. It is when light from a star shines through a dark nebula, causing the dark nebula to glow.\nE. It is when you trespass a private observatory, but just slightly.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 19,
+     "problem": "The Winter Hexagon is an asterism that contains 7 extremely bright stars from The Bull, The Hunter, The Great Dog, The Lesser Dog, The Charioteer and The Twins. Which of these stars is not part of the Winter Hexagon?\n\nA. Capella\nB. Procyon\nC. Sirius\nD. Castor\nE. Arcturus",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 20,
+     "problem": "The classification of stars is primarily based on their temperatures. The Harvard spectral classification scheme assigns each star a spectral type. If there are 3 stars which are blue, yellow and red in colour respectively, what can be a possible combination of their spectral types in that specific sequence (ie. Blue, yellow, red)?\n\nA. O,G,M\nB. B,M,A\nC. A,M,K\nD. M,K,G\nE. A,B,O",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 21,
+     "problem": "At 4am on 3rd August, you notice that Alpheratz, the Alpha star in Pegasus, is right on the meridian. On which date would Alpheratz rise at approximately 6pm?\n\nA. 2nd September\nB. 2nd October\nC. 2nd November\nD. 2nd December\nE. 2nd January",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 22,
+     "problem": "The luminosity of the Sun, $L_\\odot$, is $3.828\\times10^{26}$ W. Polaris has a mass of $7.5\\,M_\\odot$ and a diameter 30 times that of the Sun. The difference between their absolute magnitudes is 8.47. What is the surface temperature on Polaris?\n\nA. 7600K\nB. 7400K\nC. 7200K\nD. 7000K\nE. 6800K",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 23,
+     "problem": "Consider the following two scenarios:\nScenario A: The Earth is orbiting around the Sun in the anti-clockwise direction as viewed vertically above from its North Pole.\nScenario B: The Earth is orbiting around the Sun in the clockwise direction as viewed vertically above from its North Pole.\n\nWhich of the following corresponds to the approximately best local time in each scenario to observe as many sporadic meteors as possible? Note that in both scenarios, Earth is rotating in the anti-clockwise direction.\n\nA. Scenario A: 6 PM – 12 MN; Scenario B: 6 PM – 12 MN\nB. Scenario A: 6 PM – 12 MN; Scenario B: 12 MN – 6 AM\nC. Scenario A: 12 MN – 6 AM; Scenario B: 6 PM – 12 MN\nD. Scenario A: 12 MN – 6 AM; Scenario B: 12 MN – 6 AM\nE. The best time is season dependent",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 24,
+     "problem": "Tides are the rise and fall of sea levels caused by the combined effects of gravitational forces exerted by the moon and the sun, and the rotation of the earth. A spring tide is when the tide is at its maximum. Generally, when does a spring tide occur?\n\nA. The moon and the sun is on the same side of the earth\nB. The moon and the sun is on the opposite side of the earth\nC. Neither. It occurs during spring when the moon is closest to the earth\nD. Both a) and b)\nE. Whenever the angular distance between the Moon and Sun reaches 90 degrees, as measured from earth.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 25,
+     "problem": "Suppose we are currently at Tokyo (35° 41′ 22″ N). Which of the stars will always be seen?\nI. Alderamin (RA/DEC: 21h 19min/+62° 40′ 18″)\nII. Antares (RA/DEC: 16h 21min/−26° 28′ 29″)\nIII. Betelgeuse (RA/DEC: 5h 26min/+7° 24′ 31″)\nIV. Capella (RA/DEC: 5h 18min/+46° 00′ 57″)\nV. Shedar (RA/DEC: 0h 41min/+56° 38′ 54″)\n\nA. II only\nB. I and V only\nC. II and III only\nD. I, IV and V only\nE. I, III, IV and V only",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 26,
+     "problem": "Enceladus, a moon of Saturn, is known to possess cryovolcanoes near its south pole. These cryovolcanoes are observed to constantly eject jets of water vapour and other volatiles into space. Which of these CANNOT possibly be reasons why Enceladus exhibits cryovolcanic activity?\n\nA. Enceladus contains a subsurface water ocean under the south pole, providing a source of water for these jets.\nB. Tidal friction exerted upon Enceladus heats up the interior of Enceladus, helping to sustain these jets.\nC. Dark albedo features preferentially absorb sunlight, generating warm spots on Enceladus that create jet activity.\nD. The decay of radioactive elements within Enceladus heats the ocean and helps to power these jets.\nE. All the options above are possible reasons for cryo-volcanism on Enceladus",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 27,
+     "problem": "Read the following passage.\n\nThe circumstellar habitable zone (CHZ), commonly called the Goldilocks Zone, is the region surrounding a star where the insolation on any planet within is sufficiently high that ice melts into liquid water, but not high enough that the water boils away, given an atmospheric pressure of 1 atm.\n\nA binary measure of the ‘habitability’ of a planet is to check if it is within the CHZ or not. Contrary to popular belief, the CHZ is not the be-all, end-all of planetary habitability, as there are several other factors and nuances that need to be considered when determining how habitable a certain planet is.\n\nIn fact, the very definition of the CHZ itself is subject to much controversy, including that of our own Sun’s. Ranges for the Sun’s CHZ vary widely. The most lenient estimates place individual inner bounds at 0.38 AU and outer bounds at 3 AU. More conservative ranges are 0.725–1.24 AU and 0.95–1.37 AU, which place Venus and Mars respectively, almost within the Sun’s CHZ.\n\nThe strictest estimate barely fits Earth: 0.99–1.01 AU. This estimate has been frequently cited.\n\nThe passage mentions: ‘the CHZ is not the be-all, end-all of planetary habitability, as there are several other factors and nuances that need to be taken into account...’. Below are some statements that either corroborate or contradict the clause above.\nI. Earth sustains life even in conditions typically considered to be inhospitable to life, such as around black smokers on the ocean floors, highly corrosive lakes filled with acid around volcanoes, and in the highly radioactive walls of nuclear reactors.\nII. In each star system, the parent star is not necessarily the only source of energy able to generate liquid water, and this might mean that life could possibly be found well outside a star’s CHZ.\nIII. Even within the CHZ of a star, conditions may not be suitable for life, and hence the CHZ.\nIV. The causal relationship cited between the CHZ and likelihood of finding life, is flawed because the premise of the CHZ focuses on Earth-like biochemistry including carbon- and water-based life; there might be other forms that rely on alternate biochemical models including ammonia or silicon.\nV. The CHZ is useful in concluding that a planet is likely to host sentient and advanced multi-cellular life with technology; such planets are good candidates for SETI missions.\nWhich of the above statements are valid?\n\nA. I, II, and III only\nB. II, III, and V only\nC. II, IV, and V only\nD. I, II, III, IV only\nE. All the statements are valid.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 28,
+     "problem": "Read the following passage.\n\nThe circumstellar habitable zone (CHZ), commonly called the Goldilocks Zone, is the region surrounding a star where the insolation on any planet within is sufficiently high that ice melts into liquid water, but not high enough that the water boils away, given an atmospheric pressure of 1 atm.\n\nA binary measure of the ‘habitability’ of a planet is to check if it is within the CHZ or not. Contrary to popular belief, the CHZ is not the be-all, end-all of planetary habitability, as there are several other factors and nuances that need to be considered when determining how habitable a certain planet is.\n\nIn fact, the very definition of the CHZ itself is subject to much controversy, including that of our own Sun’s. Ranges for the Sun’s CHZ vary widely. The most lenient estimates place individual inner bounds at 0.38 AU and outer bounds at 3 AU. More conservative ranges are 0.725–1.24 AU and 0.95–1.37 AU, which place Venus and Mars respectively, almost within the Sun’s CHZ.\n\nThe strictest estimate barely fits Earth: 0.99–1.01 AU. This estimate has been frequently cited.\n\nConsider your pre-existing knowledge of Venus and Mars, including their evolution over the solar system’s lifetime, and this excerpt from the passage: ‘More conservative ranges ... place Venus and Mars almost within the Sun’s CHZ’.\nWhich of the following options best explains why these estimates place Venus and Mars almost within the Sun’s CHZ, but not quite inside it?\n\nA. The mass and diameter of Venus are like those of Earth\nB. Mars has nearly the same axial tilt as Earth.\nC. Mars has a day approximately as long as Earth’s sidereal day.\nD. Venus and Mars may once have been as habitable as Earth is today, but certain factors led to their divergence from habitability, and thence to their present appearance.\nE. Venus has a thick atmosphere just like Earth does, and Mars has polar ice caps just like Earth does.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 29,
+     "problem": "Read the following passage.\n\nThe circumstellar habitable zone (CHZ), commonly called the Goldilocks Zone, is the region surrounding a star where the insolation on any planet within is sufficiently high that ice melts into liquid water, but not high enough that the water boils away, given an atmospheric pressure of 1 atm.\n\nA binary measure of the ‘habitability’ of a planet is to check if it is within the CHZ or not. Contrary to popular belief, the CHZ is not the be-all, end-all of planetary habitability, as there are several other factors and nuances that need to be considered when determining how habitable a certain planet is.\n\nIn fact, the very definition of the CHZ itself is subject to much controversy, including that of our own Sun’s. Ranges for the Sun’s CHZ vary widely. The most lenient estimates place individual inner bounds at 0.38 AU and outer bounds at 3 AU. More conservative ranges are 0.725–1.24 AU and 0.95–1.37 AU, which place Venus and Mars respectively, almost within the Sun’s CHZ.\n\nThe strictest estimate barely fits Earth: 0.99–1.01 AU. This estimate has been frequently cited.\n\nConsider the last paragraph of the passage. Which of the following options is the most likely reason why the strictest estimate of 0.99–1.01 AU has been ‘frequently cited’?\n\nA. Articles discussing habitability typically only ever consider multi-cellular, sentient life, which has very strict conditions for habitability, like liquid water, molecular oxygen in the atmosphere, etc.\nB. Even if articles discuss microbial life or other extremophile organisms, there is only one data point to work with, i.e. Earth, and it is statistically incorrect to extrapolate from this; hence, it makes sense to be strict with estimates of the Sun’s CHZ.\nC. The strictest bounds of the CHZ make it easy to classify other exoplanets as habitable or otherwise.\nD. The looser estimates of the Sun’s CHZ were when extrasolar planets had not been discovered yet; discovery of such planets have cast these estimates in doubt as new information about habitable planets has been received.\nE. Earth’s perihelion and aphelion are at 0.99 and 1.01 AU respectively.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 30,
+     "problem": "Two days before a full moon, you wish to observe a meteor shower. At approximately what time would the moon rise? You are given that sunset occurred around 1900 and that you are in Singapore.\n\nA. 0517\nB. 0913\nC. 1654\nD. 1734\nE. 2041",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 31,
+     "problem": "You are currently on holiday in Svalbard, Norway (78° 13′N, 15° 39′E). You observe that the sun rises northeast, and sets northwest. Which direction will the sun be at local noon?\n\nA. North\nB. South\nC. East\nD. West\nE. Zenith",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 32,
+     "problem": "Which of these statements about the night sky is factually accurate? You are given that these statements are written for an observer in Singapore.\n\nA. One can easily see the Orion Nebula at midnight in May\nB. As it is circumpolar, Polaris is easily visible above the horizon for all Singaporeans.\nC. A line drawn from Sirius to Canopus points approximately due South towards the South Celestial Pole\nD. During the June holidays, Andromeda is above the horizon immediately after sunset.\nE. One can use the Big Dipper to find Polaris by following the arc of its handle.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 33,
+     "problem": "Why is the sky blue?\n\nA. The ocean reflects light to the atmosphere, causing it to appear blue\nB. Blue light scatters more than red light in sunlight due to its shorter wavelength, causing the sky to appear blue as the atmosphere scatters blue light more effectively than red light\nC. The atmosphere absorbs other colours of light more than blue due to its shorter wavelength, causing the sky to appear blue\nD. Both a) and b)\nE. The upper atmosphere of the earth emits blue light due to ionisation when solar radiation interacts with the particles in the sky.",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 34,
+     "problem": "The fastest-spinning neutron star is known as PSR J1748-2446ad. Given that its radius is 16km and it spins at a rate of 43000 revolutions per minute, find the greatest speed at which its surface is moving in terms of the speed of light.\n\nA. 0.12c\nB. 0.24c\nC. 0.36c\nD. 0.48c\nE. 0.80c",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 35,
+     "problem": "Which option correctly depicts the sequence of events detailing how a solar mass star evolves over time?\n1. A nebula collapses, forming a protostar\n2. Hydrogen runs out in the core, leading to expansion into a red giant star\n3. Hydrogen fusion begins, leading to a main sequence star\n4. Outer layers are expelled into space, leaving behind a white dwarf.\n5. Core helium fusion begins, producing carbon. Helium eventually runs out.\n6. The core of the star commences fusion of carbon and heavier elements.\n7. Core collapse leads to a supernova\n\nA. 1>2>4\nB. 1>3>2>5>4\nC. 1>3>6>7\nD. 1>5>3>2>6>7\nE. 1>5>3>4",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 36,
+     "problem": "You have recently bought a new 254mm aperture F/5 Dobsonian reflector from Astroshop Science Centre Singapore and it came with a standard 25mm 52° eyepiece. Calculate the magnification and true field of view of the set up\n\nA. 50.8 times, 1.63°\nB. 10.2 times, 5.12°\nC. 102 times, 0.512°\nD. 50.8 times, 1.02°\nE. 312 times, 0.182°",
+     "paper_label": "Senior MCQ round"
+    },
+    {
+     "day": 2,
+     "number": 37,
+     "problem": "Why do star trails appear in long exposure astrophotos?\n\nA. Stars have ‘tails’ like comets\nB. Internal camera defects/errors/miscalibration.\nC. The camera’s tripod is loose and the camera is slowly tilting.\nD. Due to the rotation of the Earth, causing the stars to move across the sky.\nE. The stars in the sky are orbiting around the Earth.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/achal-2020-d2-q37-1.png",
      "paper_label": "Senior MCQ round"
     }
    ]
