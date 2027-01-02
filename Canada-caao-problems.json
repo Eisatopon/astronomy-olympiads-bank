@@ -1,0 +1,589 @@
+{
+ "competition": "Canadian Astronomy and Astrophysics Olympiad (CAAO), senior and junior divisions",
+ "years": [
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Frequency of Perihelic Oppositions of Mars in a Modified Orbit (10 points)**\n\n\"Great\" oppositions of Mars occur every 15 to 17 years. Suppose Mars' semi-major axis is reduced by 6% while keeping its eccentricity unchanged. How often would *perihelic* oppositions occur in this new orbit?",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Sidereal Time and Azimuth of ε Geminorum at Rising and Setting (10 points)**\n\nDetermine, ignoring refraction, the local sidereal time and azimuth at the rising and setting of $\\varepsilon$ Geminorum:\n$$\\alpha=6^{\\rm h}39.7^{\\rm m},\\qquad\\delta=+25^\\circ12',\\qquad\\varphi=55^\\circ45'.$$\nMeasure azimuth from north through east.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Orbital Properties of a Comet with Given Initial Speed (10 points)**\n\nA comet at $r_0=1$ AU from the Sun moves perpendicular to its radius vector with speed $v_0=0.1v_\\oplus$, where $v_\\oplus$ is Earth's circular orbital speed. Find its semi-major axis, period, eccentricity and perihelion distance.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Maximum Asteroid Size for Human Escape by Jumping (10 points)**\n\nEstimate the maximum radius of an asteroid from which a human could escape by jumping. Make reasonable assumptions.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Total Magnitude of a Binary Star System (10 points)**\n\nA binary system has components of magnitudes $m_1=2$ and $m_2=3$. Find the total magnitude.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Linear Size of a Radio Source in an Active Galaxy (10 points)**\n\nA radio source in the nucleus of an active galaxy has angular size $\\theta=0.001''$ and redshift $z=0.5$. Estimate its linear size in parsecs. Adopt $H_0=75$ km s⁻¹ Mpc⁻¹.",
+     "paper_label": "Olympiad paper"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Repetition of Uranus Opposition and Saturn Conjunction (6 points)**\n\nOn September 17th, 2009, Uranus was in opposition and Saturn in conjunction, so the two planets were on opposite sides of the Sun. After how many years does their maximum-separation configuration repeat?",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Initial Distance of a Receding Galaxy (6 points)**\n\nDuring the time light from a distant galaxy took to reach us, the galaxy receded by 10 Mpc. Estimate its initial distance.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Orbital Distance of Two Neutron Stars (6 points)**\n\nTwo neutron stars of equal mass orbit their common centre of mass with a period of 7 hours. Each has mass $1.4\\,M_\\odot$. Find their separation. Take $M_\\odot=2\\times10^{30}$ kg.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Field of View of a Telescope (6 points)**\n\nIn a non-tracking telescope, $\\alpha$ Aurigae ($\\delta=+46^\\circ0'14.4''$) takes 2.5 minutes to cross the field *along its diameter*. For a telescope with aperture $d=400$ mm and focal length $f=4000$ mm, can the full Moon fit entirely in the field?",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Mass of an Elliptical Galaxy (6 points)**\n\nAn elliptical galaxy has apparent magnitude $m=18$ and redshift $z=0.1$. Estimate its mass, neglecting interstellar absorption.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Latitude of an Observer on June 22 (6 points)**\n\nAt *local solar noon* on June 22, an observer standing upright on level ground finds that their shadow has the same length as their height. Find the observer's latitude.",
+     "paper_label": "Olympiad paper"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Angle Between the Ecliptic and Celestial Equator 3000 Years Ago (6 points)**\n\nAbout 3000 years ago, the Sun's midday zenith distance at the summer solstice was $26^\\circ15'$, south of the zenith. At the winter solstice its midday altitude above the southern horizon was $16^\\circ03'$. Find the obliquity of the ecliptic at that time.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Time Polaris is Visible in a Non-Tracking Telescope (6 points)**\n\nA non-tracking telescope is aimed with the north celestial pole at the edge of its circular field of view. Approximately how long does Polaris take to cross the field, *if its path passes through the field centre*?",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Eccentricity of an Asteroid's Orbit (6 points)**\n\nAn asteroid is observed at successive oppositions. Its orbital period is 3.9 years, and its maximum apparent-magnitude range is 2.5 mag. Estimate its eccentricity, assuming Earth's orbit is circular.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Error in CMB Temperature Measurements Due to Solar System Motion (6 points)**\n\nThe Solar System moves at 600 km s⁻¹ relative to the cosmic microwave background (CMB). Estimate the temperature-measurement precision needed to detect the motion.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Detecting an Asteroid in the L4/L5 Lagrange Points (6 points)**\n\nA telescope detects objects as faint as apparent magnitude 23. Estimate the minimum diameter of an asteroid at the Sun–Earth $L_4$ point. What changes for $L_5$?",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Redshift and Size of a Distant Galaxy (6 points)**\n\nA galaxy's H$\\alpha$ line, with rest wavelength 6563 Å, is observed at 7350 Å. Its angular diameter is $8''$. Estimate its velocity and direction, distance, diameter in parsecs, and size relative to the Milky Way.",
+     "paper_label": "Olympiad paper"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Declination and Latitude of a Circumpolar Star (6 points)**\n\nA circumpolar star has altitude $55^\\circ$ at upper culmination and $15^\\circ$ at lower culmination. Determine its declination $\\delta$ and the observer's latitude $\\phi$.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Closest Approach of a Moving Star to the Sun (6 points)**\n\nA star has apparent magnitude $m_0=0.89$, parallax $\\pi=0.198''$, radial velocity $v_r=-26$ km s⁻¹ and proper motion $\\mu=0.658''$ yr⁻¹. Find the time, distance and apparent magnitude at closest approach to the Sun.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Smallest Detectable Object at 40 AU (6 points)**\n\nAn orbiting telescope has a limiting magnitude of 28. Estimate the minimum detectable diameter of a body at heliocentric distance 40 AU, with albedo 0.2.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Orbital Period and Eccentricity of a Binary Star System (6 points)**\n\nA binary's greatest and least star-to-star separations are 80 AU and 60 AU. Its masses are $M_1=M_\\odot$ and $M_2=3M_\\odot$. Find the eccentricity of each star's orbit and their orbital period.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Betelgeuse as a Supernova (6 points)**\n\nBetelgeuse is at $d=220$ pc with apparent magnitude $m=0.5$. Estimate its apparent magnitude at supernova maximum and the delay before the light reaches Earth.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Gravitational Redshift of Betelgeuse vs. the Sun (6 points)**\n\nBetelgeuse has mass $M_{\\rm Bet}=17M_\\odot$ and radius $R_{\\rm Bet}=1000R_\\odot$. Compare its surface gravitational redshift with the Sun's.",
+     "paper_label": "Olympiad paper"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Satellite (6 points)**\n\nPhobos has a radius of 11 km, while Mars has a radius of 3390 km. Phobos has a circular orbit around Mars which is inclined at $0^\\circ$ to Mars's equator. The period of Phobos is $7^{\\rm h}40^{\\rm m}$, while the time it takes Mars to complete a full rotation around its axis is $24^{\\rm h}37^{\\rm m}$.\n\n(a) How many times in a Martian day does Phobos rise above the horizon?\n\n(b) Where on the horizon does Phobos rise?\n\n(c) Suppose Mars were inhabited by Martians. Would it be practical for them to create a calendar using Phobos, analogous to the lunar calendars we have on Earth? There is no single correct answer, but justify your opinion with three reasons backed up with calculations.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Seasons (6 points)**\n\nA common misconception is that summer and winter are caused by the changing distance between the Earth and the Sun. In reality the seasons are caused by the Earth's tilt. For an observer at a latitude of $55^\\circ$, find the ratio of the solar irradiance at noon on the summer solstice to the irradiance at noon on the winter solstice due to the Earth's tilt (without considering the changing distance). Find the ratio of the irradiances due to the Earth's changing distance from the Sun (without considering the tilt). Compare the two ratios. What can you conclude?",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Polar Night (6 points)**\n\nA city has a latitude of $68^\\circ58'$. Find the length of the polar night in this city.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Galaxy (6 points)**\n\nThe galaxy M96 in Leo has an angular size of $11'$ by $8'$ and an apparent magnitude of 10. The wavelength of light emitted in the H and K lines is shifted by 10.3 Å. Given that the wavelengths of the lines of ionized calcium are 3968 Å (H) and 3934 Å (K), find the galaxy's (a) radial velocity, (b) distance from the Earth, (c) linear dimensions, (d) absolute magnitude and (e) luminosity.",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Telescope (6 points)**\n\nThe photo below shows a picture of the Moon taken at the prime focus of a telescope with a CCD chip of dimensions 22.2 by 14.8 mm. The ratio of the sides of the photo is the same as the ratio of the sides of the CCD chip. Find the focal length of the objective lens of the telescope.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2021-d1-q5-1.png",
+     "paper_label": "Olympiad paper"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Beginner Astronomer (10 points)**\n\nAn amateur astronomer ($\\varphi=+45^\\circ$) is observing a galaxy at upper culmination at solar midnight on June 21 (the summer solstice). They leave for a late-night snack but end up watching 3 hours of TV instead. When they come back 3 hours later, they look for the galaxy again without repositioning their telescope and of course cannot find it. Not knowing that they should reposition the telescope, they think: \"Since the Earth moves around the Sun and rotates around its axis, is it possible that an increased distance to the galaxy caused it to become too dim to see?\" Prove this astronomer wrong by calculating the change in the apparent magnitude of the galaxy during the time they were watching TV. Also calculate the actual apparent magnitude and find the ratio of the two values. Assume that the Earth's orbit is circular and that the galaxy is stationary relative to the Sun. You may use the following data about the galaxy:\n\nDistance from the Sun $d=810$ kpc; surface brightness $\\mu=23.65$ mag/arcsec²; radius $r=12$ kpc.",
+     "paper_label": "Olympiad paper"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Coordinates (8 points)**\n\n(a) Compute or estimate the ecliptic coordinates of $\\alpha$ Boötis (Arcturus). Equatorial coordinates: $\\alpha=14^{\\rm h}16^{\\rm m}=214^\\circ$, $\\delta=+19^\\circ11'=19.2^\\circ$.\n\n(b) Compute or estimate the galactic coordinates of $\\alpha$ Lyrae (Vega). Equatorial coordinates: $\\alpha=18^{\\rm h}37^{\\rm m}=280^\\circ$, $\\delta=+38^\\circ47'=38.8^\\circ$.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Binary Star (10 points)**\n\nSeveral astronomers are studying a binary star in which conservative mass transfer is taking place. Dr. Cepheid finds that mass is being transferred from a star of mass $0.86\\,M_\\odot$ to a star of mass $3.2\\,M_\\odot$. Dr. Supernova disagrees: her findings suggest that mass is being transferred from a star of mass $1.9\\,M_\\odot$ to a star of mass $1.5\\,M_\\odot$. Dr. Main-Sequence's findings suggest that mass is being transferred from a star of mass $2.2\\,M_\\odot$ to a star of the same mass. New research on the light curve of the binary shows that its orbital period is increasing. Which of the astronomers' mass estimates could be correct? Justify your answer with appropriate calculations and assume that the orbits are circular.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Galaxy (10 points)**\n\nYou have just discovered a new galaxy in the Local Group! It is an edge-on spiral galaxy with apparent magnitude $m_V=5.7$, and its disk subtends an angle $\\theta=52'$ in the sky. It has the peculiarity that it consists of identical main-sequence stars, and from the galaxy's spectrum you notice that its peak wavelength is the same as that of the Sun. You have also made detailed measurements of the spectrum near the H$\\beta$ line, shown in the figure. Assume that the broadening of the spectral line is due solely to the spread in the velocities of the stars. From the galaxy's luminosity profile you have determined that the number of stars per unit area of the galactic disk is approximately inversely proportional to the distance from the centre of the galaxy.\n\n(a) Calculate the root-mean-square (RMS) velocity of the stars of the galaxy, in km/s.\n\n(b) Estimate the galaxy's distance $d$ from the Earth, in Mpc.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2022-d1-q3-1.png",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Asteroid (8 points)**\n\nAn asteroid moves around the Sun in an orbit with semi-major axis $a=1.078$ AU and eccentricity $e=0.826$.\n\nFind its average velocity, and its velocity at three points: (1) perihelion, (2) aphelion, and (3) the point of the orbit where the true anomaly is $90^\\circ$.\n\nAlso determine the circular and escape speeds at these three points of the orbit.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Redshift (8 points)**\n\nIn two observed galaxies, the H$\\alpha$ spectral lines appear at 672.8 nm and 676.3 nm. The galaxies are $62.3^\\circ$ apart in the sky. Find the redshift of one galaxy from the perspective of the other.\n\nThe rest wavelength of H$\\alpha$ is 656.5 nm and the Hubble constant is 72 km/s/Mpc. Use non-relativistic formulas.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**JWST (8 points)**\n\nAn essential component of the James Webb Space Telescope is its sunshield, which protects the infrared telescope from the heat and radiation of the Sun. In this problem we study a simplified model of a sunshield with two sheets of emissivity $\\varepsilon$. Assume that radiation is the main means of heat transfer between the sheets and neglect radiation leaking out of the sides. The radiation from the Sun is perpendicular to the sunshield with intensity $I_0$; neglect other sources of radiation such as the CMB.\n\n(a) Imagine a light source placed between the two sheets. The source emits a ray of light towards sheet 2, perpendicular to the sheet. What fraction of the light is absorbed by sheet 2?\n\n(b) Using the result of part (a), compute the temperatures $T_1$ and $T_2$ of the sheets. Find the minimum possible value of $T_2$ and compute it numerically for a distance of 1.010 AU from the Sun. Is it low enough for the infrared telescope to function? (The telescope can only function below 40 K.)\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2022-d1-q6-1.png",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "**Constellation (8 points)**\n\nA failure in a spacecraft's control system changed the thrust directions of its three engines. The thrust of the first engine is now directed towards Cygnus and the thrust of the second towards Cancer. To which constellation is the thrust of the third engine directed if the total thrust is zero? The power of all three engines is equal.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "**Orbit Transfers (8 points)**\n\nDescribe how the speed of an artificial satellite can be changed in order to transfer it from a circular orbit to an orbit with an eccentricity of 0.4. Consider all possible options.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "**Moon (8 points)**\n\nAt what geographical latitudes can the Moon be observed at its zenith?",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "**Planet (8 points)**\n\nA planet takes $\\Delta T=390$ days to go from conjunction to opposition. Find the change in brightness $\\Delta m$ between the two events. Assume the orbits of the planet and the Earth are circular, lying in the same plane. Name the planet.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "**Transits (10 points)**\n\nTwo observers see the same object transiting a nearby star with the transit paths shown below. The first is a horizontal line, and the second passes through the centre but is inclined at $0.24^\\circ$. The angle formed by the first observer, the star and the second observer is $90^\\circ$, and the observers are inclined the same way (they stand on parallel surfaces). If the star's mass is equal to the Sun's mass, and the transit time from the second observer's perspective was 4 hours 32 minutes, find the radius of the star.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2022-d2-q5-1.png",
+     "paper_label": "Junior Division"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Moon, planets and aircraft (15 points)**\n\nThis picture captures a configuration of the Moon, Venus and Jupiter in a straight line, taken by Picabuzz on February 27, 2023, at 19:00. [The photograph is not reproduced here; see page 1 of the official paper, https://caao.ca/wp-content/uploads/2026/11/CAAO-2023-Problems.pdf . It shows, above a sunset horizon, the crescent Moon, the two planets below it along an oblique line and, lower still, the silhouette of an aircraft.] From the photograph, determine:\n\n(a) whether the Moon is in a waxing or a waning phase;\n\n(b) the approximate latitude of the place of observation;\n\n(c) the angular distance from the Moon to each of the planets at the time of the photograph;\n\n(d) the distance from the photographer to the aircraft (the aircraft's fuselage is 40 metres long);\n\n(e) the altitude of the aircraft.",
+     "paper_label": "Junior and Senior Divisions"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**In the world of stars (12 points)**\n\nA binary star consists of two stars of magnitudes 2.28 and 5.08 that are close to each other. The plane in which the stars move is oriented along the line of sight, so that the stars periodically hide each other. In this case we see the binary with three different magnitudes.\n\n(a) Determine the brightness of the binary star in these three arrangements.\n\n(b) What would be the brightness of the same double star if the plane of motion of the stars were perpendicular to the line of sight?",
+     "paper_label": "Junior and Senior Divisions"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Mars Mission (20 points)**\n\nA spacecraft begins in an orbit around the Sun very close to the Earth, and is to be placed in an orbit around the Sun very close to Mars. The spacecraft makes the transfer on an elliptical orbit, as shown in the figure. It does this with an initial change of speed of magnitude $\\Delta v_1$ close to the Earth and a second change of speed of magnitude $\\Delta v_2$ close to Mars. Assume that these changes are instantaneous and ignore the change in the spacecraft's mass due to fuel consumption. Ignore the gravity of the Earth and Mars. Assume that the Earth and Mars are in circular orbits around the Sun with radii $R_E$ and $R_M=R_E/\\alpha$, and orbital speeds $v_E$ and $v_M$.\n\n(a) Determine the eccentricity of the transfer orbit in terms of $\\alpha$.\n\n(b) How long does it take the spacecraft to reach Mars, in years, in terms of $\\alpha$?\n\n(c) Find the change of speed needed to pass from the circular orbit to the elliptical orbit, $\\Delta v_1$, in terms of $v_E$ and $\\alpha$.\n\n(d) Find the change of speed needed to pass from the elliptical orbit to the circular orbit, $\\Delta v_2$, in terms of $v_E$ and $\\alpha$.\n\n(e) Seen from the Sun, what is the angle between the Earth and Mars at the moment the spacecraft reaches Mars? Express the answer in terms of $\\alpha$.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2023-d1-q3-1.png",
+     "paper_label": "Junior and Senior Divisions"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Binary Stars (20 points)**\n\nAn astronomer sees four stars forming the vertices of a square in her telescope's field of view (Figure 1). The side of the square is $1''$, and the stars are 30.1 pc away. She is so impressed that she records the coordinates of the stars in her journal. Fifty years later her grandson finds the journal and points the same telescope at the same point in the night sky, relative to the other stars. He is surprised to find a completely different arrangement, shown in Figure 2.\n\n(a) The young astronomer suspects that the four stars are actually two binary systems, and that there appear to be only three stars in Figure 2 because one of the stars has been eclipsed by another. Assume that apart from the orbits of the binaries there is no proper motion. Explain how the stars moved from the arrangement of Figure 1 to that of Figure 2. State which two stars make up each binary and how they changed their positions. There is only one correct answer, so you should justify why the other possible pairings are impossible.\n\n(b) Suppose that in Figure 1 the distances between the stars in both binaries are at a maximum (both the physical distance and the angular distance seen from the Earth). For simplicity assume that all orbits are circular, and that the normals to the orbital planes are either parallel to the line of sight or parallel to the vertical axis. Find the possible masses of each of the four stars.\n\nNotes: the bottom two stars of Figure 1 and the bottom star of Figure 2 all lie on the same horizontal line. The vertical axis is the same in both figures. The horizontal and vertical axes bisect the sides of the square in Figure 1.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2023-d1-q4-1.png",
+     "paper_label": "Junior and Senior Divisions"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Stereographic Projection (20 points)**\n\nCreating a star chart requires projecting the celestial sphere onto a two-dimensional plane. This question focuses on the most common method, stereographic projection. The method works by setting the celestial sphere to a fixed radius and placing an imaginary plane on top of the sphere (some textbooks have the plane pass through the sphere's centre). We imagine a light source at the bottom of the celestial sphere, and notice that every light ray emitted meets the sphere and the plane once each. We project a point of the sphere by finding the light ray through it and mapping the point to the intersection of that ray with the plane. Finally, we scale the plane to the desired size, giving a star chart. Stereographic projection cannot show the entire celestial sphere, because points closer and closer to the observer's nadir are sent farther and farther away on the plane. It has the useful property that angles are preserved (it is *conformal*), as well as several other useful properties that you will show below.\n\n(a) Suppose a star has altitude $h$ and azimuth $A$, and another star has altitude $h'$ and azimuth $A'$. What is the distance between the projected positions of the two objects? For this and all later parts, take the distance between the projections of the points at $h=0^\\circ$ and $h=90^\\circ$ (the latter being the centre of the plane) to be 1 unit. Note that $h$ can be negative.\n\n(b) Suppose that in a polar coordinate system centred at the centre of the plane a star is projected onto the point $(r,\\theta)$, with $r$ non-zero. Where is the antipodal point projected?\n\n(c) Suppose a small circle of angular radius $\\gamma$ on the sphere is centred at $(h_0,A_0)$. Find the equation of the projection of this circle on the plane.\n\n(d) Most software that generates star charts uses stereographic projection. One unexpected effect is that when a circle on the sphere is projected with its centre marked, the projection of the centre does not in general lie at the centre of the projected circle. It always lies inside the projected circle, but it may be very close to the circle itself.\n\nSuppose an astronomer looks at a space probe in a face-on circular orbit of radius 245 550 km around Mars (distance from the Earth $2.4555\\times10^8$ km). He wants to play a trick on his sister, so he sets up the software in such a way that Mars appears to lie on the orbital path of the probe. He takes a screenshot of this part of the chart, zooms in until the radius of the orbit is 1 cm, and tells his sister that the probe is about to crash. Assuming that the human eye can distinguish separations down to $1'$, and that his sister is 0.5 m from the screen, what are the possible altitudes of Mars (to three decimal places)? You may use computer software to solve difficult trigonometric equations, but all steps must be shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2023-d1-q5-1.png",
+     "paper_label": "Junior and Senior Divisions"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Shall I compare thee to a Summer's Triangle? (18 points)**\n\nAstley \"Ast\" Ronomer wants to take a picture of the beautiful Summer Triangle with the smallest field of view (FOV) possible while keeping all three stars visible in the image. Astley's camera may be regarded as a single ideal thin convex lens with a CCD chip located behind the lens, centred at the focus and perpendicular to the optical axis. Assume the FOV is freely adjustable by adjusting the size of the chip. (Astley has a very wide assortment of chip sizes!) The aspect ratio of the chip is fixed at 4:3, and he wishes to take the picture in landscape mode while keeping the orientation of the triangle \"upright\" (Vega and Deneb on top, Altair at the bottom).\n\nAstley realises that, to minimise the FOV, all three stars of the Summer Triangle will end up on the edge of the image. So he orients his camera so that Vega and Deneb touch the upper edge of the image, whereas Altair lies on the lower edge (see the figure). What is the minimal FOV that can be achieved with such a configuration? Here the FOV is defined as the angle of the great-circle arc between the midpoints of the top and bottom edges of the image.\n\n$$\\begin{array}{|l|c|c|}\\hline\n\\text{Star}&\\alpha&\\delta\\\\\\hline\n\\text{Vega}&18^{\\rm h}36^{\\rm m}56.3^{\\rm s}&+38^\\circ47'01''\\\\\n\\text{Deneb}&20^{\\rm h}41^{\\rm m}25.9^{\\rm s}&+45^\\circ16'49''\\\\\n\\text{Altair}&19^{\\rm h}50^{\\rm m}47.0^{\\rm s}&+08^\\circ52'06''\\\\\\hline\n\\end{array}$$\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2023-d1-q6-1.png",
+     "paper_label": "Junior and Senior Divisions"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**Eclipsing Extrasolar Planet (25 points)**\n\nExoplanetary systems are planetary systems outside our solar system, detected by various methods of which the transit method is a prominent one. It involves observing the light curve of a star as a planet passes in front of it, causing a temporary dip in brightness that gives information on the planet's size and orbital period. By studying the light curves of many systems, astronomers gather insights into the number and size of planets, their distances from their host stars, and even the composition of their atmospheres.\n\nThe discovery of hot Jupiters challenged the theory of planet formation: planets close to a star were expected to be rocky, so gas giants close to their stars were unexpected. The current idea is that hot Jupiters formed far from their stars and migrated inwards.\n\nThe light curve below (second figure) is that of an exoplanetary system in which the planet has a circular orbit. In the schematic diagram of the transit (first figure), $b$ is the impact parameter, $R$ the radius of the star, $a$ the radius of the planet's orbit and $i$ the inclination of the orbit.\n\n(a) Prove the transit duration equation\n$$T_{\\rm Transit}\\approx\\frac{PR}{\\pi a}\\sqrt{\\left(1+\\frac rR\\right)^2-\\left(\\frac aR\\cos i\\right)^2},$$\nwhere $r$ is the radius of the planet and $P$ its orbital period.\n\nThe radial-velocity (RV) amplitude $K$ is the maximum change in the radial velocity of the star caused by the orbiting planet. Here $K=68.5$ m/s. Given the star's mass and radius, $M_{\\rm Star}=1.6\\,M_\\odot$ and $R_{\\rm Star}=1.5\\,R_\\odot$, use the light curve to determine:\n\n(b) the total duration of the transit;\n\n(c) the radius of the planet's orbit;\n\n(d) the inclination of the planet's orbit;\n\n(e) the period of the orbit;\n\n(f) the radius of the planet;\n\n(g) the planet's mass and size compared with Jupiter;\n\n(h) whether this is a rocky or a gaseous planet;\n\n(i) why the depth of the curve changes while the planet is fully in front of the star (the quantity $c$ in the schematic diagram).\n\nNormalised light curve: the horizontal axis is time; every 5 grid lines correspond to 18 minutes.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2023-d1-q7-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2023-d1-q7-2.png",
+     "paper_label": "Junior and Senior Divisions"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "**Annihilators (25 points)**\n\nUpset by the highly asymmetric distribution of matter and antimatter in our universe, you dream of living in a universe where there is an equal amount of both. The gods have been secretly listening to your wishes, and your dream comes true! They have teleported you to Annihilators', a flat universe dominated by an equal amount of annihilons and antiannihilons, in addition to radiation.\n\nAnnihilons and antiannihilons annihilate to create photons. The strength of this interaction is characterised by the coefficient $\\alpha$, defined such that the rate of annihilation (number of annihilations per unit time per unit volume) is $\\alpha\\rho_A\\rho_{\\bar A}/m_A$, where $\\rho_A$ is the density of annihilons, $\\rho_{\\bar A}$ is the density of antiannihilons, and $m_A$ is the mass of an (anti)annihilon.\n\nYour goal is to measure $\\alpha$. As a trained cosmologist, you have made measurements on 25 galaxies and calculated the redshift $z$ and time of emission $t$ for each (see the table below).\n\nSince Annihilators' is a flat universe and the dominant forms of matter and energy are radiation, annihilons and antiannihilons, the Friedmann equation for Annihilators' is\n$$H^2=\\frac83\\pi G\\,(\\rho_A+\\rho_{\\bar A}+\\rho_r),$$\nwhere $H$ is the Hubble parameter and $\\rho_A=\\rho_{\\bar A}$. Assume that annihilons and antiannihilons behave like dust, i.e. $p_A=p_{\\bar A}=0$. Radiation behaves as in our universe, i.e. $p_r=\\frac13\\rho_rc^2$. The physical constants $G$ and $c$ are the same as in our universe.\n\nTable 1: Redshift and emission time for 25 galaxies in Annihilators'. Emission times are relative to the present.\n\n$$\\begin{array}{|r|r|l|r|r|l|}\\hline\n\\text{Point}&t\\text{ (Gyr)}&z&\\text{Point}&t\\text{ (Gyr)}&z\\\\\\hline\n1&-189&7.43&14&-143&0.993\\\\\n2&-187&5.78&15&-131&0.783\\\\\n3&-187&5.78&16&-125&0.709\\\\\n4&-186&4.91&17&-113&0.583\\\\\n5&-182&3.59&18&-105&0.516\\\\\n6&-177&2.82&19&-92.1&0.374\\\\\n7&-175&2.45&20&-84.6&0.327\\\\\n8&-162&1.59&21&-57.0&0.197\\\\\n9&-161&1.42&22&-52.1&0.173\\\\\n10&-158&1.34&23&-37.6&0.109\\\\\n11&-155&1.39&24&-26.9&0.0756\\\\\n12&-152&1.07&25&-17.3&0.0459\\\\\n13&-148&1.06&&&\\\\\\hline\n\\end{array}$$",
+     "paper_label": "Junior and Senior Divisions"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Solar Eclipse (20 points)**\n\nTotal solar eclipses are a rare sight. If you miss the one on April 8 this year, then you'll have to wait 20 years before North America gets another one. Two astronomers observe a solar eclipse. The first astronomer saw a perfect annular eclipse with an impact distance $\\tau_{1,\\min}=0'$, and the second astronomer saw only a partial eclipse, in which at the maximum phase the edge of the Moon's disk passed through the centre of the Sun's disk. The angular radii of the Sun and Moon and their angular velocities during this period had the following values:\n$$\\rho_{\\rm Sun}=16'15'',\\quad\\rho_{\\rm Moon}=15'00'',\\quad\\omega_{\\rm Sun}=2.46'/\\text{hour},\\quad\\omega_{\\rm Moon}=0.54^\\circ/\\text{hour}.$$\nThe radius of the Sun is $R_{\\rm Sun}=696\\,340$ km; take $\\pi=3.142$.\n\nDetermine:\n1. the minimum value of the impact distance for the second astronomer;\n2. the maximum phases of the solar eclipse for both astronomers;\n3. the total duration of the eclipse for the second astronomer;\n4. the duration of the annular phase for the first astronomer;\n5. the area of the visible surface of the Sun not covered by the disk of the Moon at the maximum phase for the first astronomer.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Telescope (8 points)**\n\nAn astronomer observes Venus using a telescope with an objective of focal length 10.8 m. The angular diameter of Venus near its greatest elongation is $25''$ (the diameter of Venus is $D=12\\,100$ km).\n\nDetermine:\n1. the focal length of the eyepiece with which Venus appears $32'$ across;\n2. the diameter of the image of the planet on a photographic negative taken at the focus of the telescope;\n3. the angular scale of the negative;\n4. the linear scale of the negative.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Satellite X (15 points)**\n\nSuppose Satellite X, which has a mass of 5000 kg, is in a circular orbit in the direction of increasing longitude above the Earth's equator, at a height of 400 km above the Earth's surface. Suddenly, when Satellite X is at the prime meridian, it is hit by an asteroid of mass 80 kg which is travelling directly towards the Earth's centre at a speed of 5 km/s. The collision is totally inelastic, so the satellite and the asteroid form a single mass after the collision. Any thrusters or propellant that the satellite had are destroyed. Ignoring atmospheric effects, determine whether the satellite will crash into the Earth, and if so, at what latitude and longitude this will occur.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Present Delivery (20 points)**\n\nThis year, Santa Claus is feeling a bit lazy. Instead of flying around to deliver his presents, he constructs a large cannon at the North Pole and shoots the presents to their intended destinations. For this problem, ignore any effects due to air resistance or the rotation of the Earth. The mass of the present is negligible.\n\n(a) In the future, Santa is considering delivery to other planets. What is the minimum speed at which his cannon must shoot the presents for them to escape the Earth's gravitational pull?\n\nFor now, however, Santa's operations are constrained to the Earth. He constructs his cannon such that all presents are shot with $x$ times the speed derived in part (a). For his test run, Santa wants to deliver a present to Daniel, who is somewhere in Houston ($30^\\circ$ N, $95^\\circ$ W). He fires the cannon in such a way that the present lands exactly where Daniel is.\n\nSuppose $x=\\sqrt{\\dfrac{\\sqrt3-1}{2}}$.\n\n(b) What is the semi-major axis of the orbital path of the present, in terms of $R_\\oplus$?\n\nThere are actually two possible launch angles Santa can choose. For parts (c) and (d), suppose that Santa chooses the larger launch angle (the one that makes the present go higher).\n\n(c) What is the maximum height the present reaches above the surface of the Earth, in terms of $R_\\oplus$?\n\n(d) How long after Santa fires the cannon will Daniel receive his present?\n\nUnfortunately, the cannon isn't powerful enough to deliver presents to everyone on Earth.\n\n(e) What fraction of the Earth's surface will Santa be able to deliver presents to?\n\nOf course, Santa would like to deliver presents to everyone; in particular, his cannon needs to be able to shoot all the way to the South Pole. He modifies his cannon so that $x=\\sqrt6/3$.\n\n(f) At what angle above the horizontal does Santa need to fire the present so that it lands exactly at the South Pole?\n\nMass of the Earth: $M_\\oplus=5.972\\times10^{24}$ kg. Radius of the Earth: $R_\\oplus=6378$ km.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Flight Path Analysis (12 points)**\n\nAn airplane wants to fly from Vancouver ($\\phi=49.3^\\circ$ N, $l=123.1^\\circ$ W) to Paris ($\\phi=48.8^\\circ$ N, $l=2.4^\\circ$ E). The plane wants to reach Paris as soon as possible, but first it wants to visit the equator.\n\n(a) Explain the minimal path for this flight. (Your explanation must be based on mathematical derivation or precise reasoning.)\n\n(b) Find the longitude at which the plane meets the equator.\n\n(c) The speed of the plane is 900 km/h. Find the duration of the whole flight.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Epicycle Theory (20 points)**\n\nFor nearly three hundred years the prevailing model of planetary motion stood unchallenged, until around 150 AD, when the eminent Alexandrian astronomer Claudius Ptolemy observed discrepancies between this model and the most accurate astronomical observations of his time. This inconsistency led Ptolemy to refine the existing framework, an enhancement that became a cornerstone of his seminal work, the *Almagest*.\n\nIn his refined model, Ptolemy noted that the epicycle's centre did not maintain a constant velocity as it traversed the deferent. Instead, its speed varied, increasing when nearer to the Earth and decreasing when farther away. While this observation could have necessitated the abandonment of the long-held belief in uniform circular motion, Ptolemy ingeniously proposed a modification. He maintained the concept of circular and uniform motion by introducing the notion that while the epicycle's centre moved in a circular path around one point, its movement was uniform relative to a different point, termed the equant.\n\nThe equant point is positioned directly opposite the Earth across the centre of the deferent (the eccentric point), and at the same distance $E$ from the centre as the Earth. The centre of the epicycle maintains a constant distance $R$ from the eccentric point, but it is its angular velocity about the equant point that remains constant, $\\Omega=d\\beta/dt$. Here $\\alpha$ is the angle at the eccentric point, $\\beta$ the angle at the equant, and $r$ the distance from the equant to the centre of the epicycle.\n\n(a) By writing the geometric relationships between the parameters of the figure, prove that\n$$\\tan\\beta=\\frac{\\sin\\alpha}{\\cos\\alpha-\\frac ER},\\qquad E\\sin\\beta=R\\sin(\\beta-\\alpha).$$\n\n(b) Since the angular velocity about the equant is constant, the angular velocity about the centre changes with time. Prove that\n$$\\omega=\\frac{d\\alpha}{dt}=\\frac{\\dot r}{E\\sin\\beta}.$$\n\n(c) Find an equation for $\\dot r$ in terms of $r$, $E$, $\\Omega$ and $\\beta$, and use it to prove that\n$$\\omega(t)=\\left[1-\\frac{\\frac ER\\cos(\\Omega t)}{\\sqrt{1-\\left(\\frac ER\\sin(\\Omega t)\\right)^2}}\\right]\\Omega.$$\n\n(d) If $E/R=0.2$, graph $\\omega/\\Omega$ against $\\Omega t$. Draw the diagram using five equally spaced points in the range from 0 to $2\\pi$.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2024-d1-q6-1.png",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**Sun's Helium Transition (20 points)**\n\nThe Sun, at the end of its hydrogen-burning phase, reaches a point where its hydrogen-burning core ceases to produce energy. At this time, helium burning does not commence immediately. Instead, due to the loss of nuclear energy generation, the Sun gradually contracts until the core temperature reaches 100 million kelvin (the temperature required for helium burning) and the core density doubles, initiating helium burning.\n\n(a) Using dimensional analysis, determine how the gravitational pressure (the pressure of the overlying column of mass) at the centre of the star, and the gravitational potential energy, depend on $G$ (the gravitational constant), $M$ (the mass of the star) and $R$ (the radius of the star).\n\n(b) Assuming the ideal gas law applies at the Sun's core during this transition, calculate the Sun's radius at the onset of helium burning relative to its current radius.\n\n(c) If the Sun's luminosity changes linearly over this period ($L=L_\\odot+\\alpha t$), which lasts for 17 million years, calculate the coefficient $\\alpha$.\n\n(d) Derive the equation for the surface temperature as a function of time. Then calculate its numerical value at the onset of helium burning.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "**Signal Delay Astronomy (20 points)**\n\nAn asteroid moves on a circular orbit around the Sun in the plane of the ecliptic. A spaceship lands on this asteroid and sends a signal to the mission control centre on Earth, and whenever mission control receives a signal, it immediately answers with another signal to the spaceship. When the asteroid is in quadrature, the time for a signal to go from the spaceship to the Earth and back to the spaceship is $\\Delta t=775.6$ s longer than when the asteroid is in opposition. Assume that the Earth's orbit is also circular.\n\n(a) Determine the asteroid's distance from the Sun in terms of $\\Delta t$, $r_{ES}$ (the Earth–Sun distance) and $c$ (the speed of light).\n\n(b) Find this distance in AU and in km. Take $r_{ES}=1.5\\times10^{11}$ m = 1 AU.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "**Stellar Temperature (10 points)**\n\nThe angular diameter of a star is $0.01''$ and the flux received from it at the Earth is $4.5\\times10^{-8}$ W/m². What is the effective temperature of the star?",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "**Observational Astronomy (15 points)**\n\nAn observer in city A, with coordinates $\\phi_A=50^\\circ$ N and $l_A=67^\\circ$ E, observes a star with right ascension $\\alpha=63^\\circ$ exactly on the horizon at its lower culmination.\n\n(a) Determine the declination of this star.\n\n(b) What is the star's zenith distance at its upper culmination?\n\n(c) If $\\varepsilon=23.5^\\circ$, determine the ecliptic latitude and longitude of this star.\n\n(d) Find the sidereal time in city A and at Greenwich at the time of the observation.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "**Star Visibility in Toronto (20 points)**\n\nYou are standing in the middle of a street in Toronto. The street runs north–south, is 30 metres wide, and is lined with buildings that are all 20 metres high. Assume that the street extends infinitely in both directions. For how long can you observe a star with declination $\\delta=30^\\circ$ from where you are standing?",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "**Apparent Magnitudes: Earth and Venus (10 points)**\n\nAn observer on the Earth looks at Venus, and an observer on Venus looks at the Earth. The apparent magnitude of the Earth recorded by the observer on Venus is $m_E$, and the apparent magnitude of Venus recorded by the observer on the Earth is $m_V$. Determine the difference $m_E-m_V$ when the distance between the Earth and Venus is 0.5 AU.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "**The Wandering Earth (40 points)**\n\nIn the science-fiction novel *The Wandering Earth*, humans are on the brink of extinction as the Sun expands and will soon engulf the Earth. This led to the construction of thousands of fusion engines to push the planet out of its orbit, away from the Sun. In this problem, several aspects of this journey are investigated.\n\n(a) First, the Earth's rotation about its own axis must be stopped. This is done by simultaneously firing two super-dense blocks, each with mass 1/100 that of the Earth ($m=M_\\oplus/100$), from two diametrically opposite points on the equator. Assuming the Earth has uniform density, at what speed (relative to the surface) should each block be launched so that the Earth stops rotating afterwards, without changing the Earth's linear speed? Assume both blocks are launched tangent to the surface and in the plane of the equator.\n\n(b) The engines are powered by the fusion reaction below (this is also how the Sun produces energy). Assuming 0.01% of the Earth's mass is hydrogen and the energy is converted with 100% efficiency, is it enough for the Earth to escape the Sun's gravitational pull?\n$$4\\,{}^1{\\rm H}^++2\\,{\\rm e}^-\\to{}^4{\\rm He}^{2+}$$\nData: $m_{\\rm H^+}=1.007276$ u, $m_{\\rm e^-}=0.000549$ u, $m_{\\rm He^{2+}}=4.001506$ u, 1 u $=1.66\\times10^{-24}$ g.\n\n(c) To save energy, the Earth will use a gravity assist near Jupiter. To do this, the Earth's speed is first increased instantly (the direction of the velocity stays the same).\n(i) What increase in speed is needed so that, in the new orbit, the Earth just reaches Jupiter's orbit at aphelion?\n(ii) What is the angle between the Earth and Jupiter, as seen from the Sun, when the Earth's speed is first increased? Note that the Earth and Jupiter should meet when the Earth reaches the aphelion of the new orbit for the first time.\n(iii) What is the increase in the Earth's energy caused by the encounter? Assume that $M_J\\gg M_\\oplus$ and that the gravity assist is effectively an elastic collision.\n\n(d) When the Earth is near Jupiter, much farther from the Sun, its temperature will fall. Humanity has therefore built an underground city, insulated from the cold above ground.\n(i) What is the new surface temperature of the Earth?\n(ii) If the humans live 1000 km underground and the thermal conductivity of the crust is 3 W m⁻¹ K⁻¹, what heating power is needed to maintain a comfortable 20 °C? Note: normally, 1000 km underground would put you in molten rock, but all of it has turned into crust because of the cold.",
+     "paper_label": "Junior Division"
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Properties of Sirius and its Companion (20 points)**\n\nFind the physical characteristics of the star Sirius ($\\alpha$ Canis Majoris) and of its companion from the following observational data:\n- The visual magnitude of Sirius is $V_1=-1.46$ and its colour index is $(B-V)_1=0.00$.\n- The companion has apparent magnitude $V_2=+8.50$ and colour index $(B-V)_2=+0.15$.\n- The parallax of Sirius is $\\pi=0.375''$.\n- The companion revolves around Sirius with a period $P=50$ years.\n- The angular semi-major axis of the orbit is $a''=7.60''$.\n- The ratio of the distances of the two stars from their common centre of mass is $a_2:a_1=2.3:1$.\n- The absolute visual magnitude of the Sun is $M_{\\odot V}=+4.77$.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Average Density of a B0V Star (15 points)**\n\nCalculate the average density of a main-sequence star of spectral class B0V. The star has an effective temperature $T=30\\,000$ K and a mass of approximately $15\\,M_\\odot$.\n\nUse known relationships between stellar parameters to estimate its radius, and then determine the density. The average density is\n$$\\rho=\\frac{3M}{4\\pi R^3},$$\nwhere $M$ is the mass of the star and $R$ its radius.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Migration Paths of the Ruby-throated Hummingbird (25 points)**\n\nFor centuries people have watched bird migrations, using them to predict the seasons and to understand natural navigation. The Ruby-throated Hummingbird (*Archilochus colubris*) is one of the most remarkable migratory species, travelling thousands of kilometres each year between North and Central America.\n\nThe hummingbird breeds in Toronto ($43.7^\\circ$ N, $79.4^\\circ$ W) and migrates to its wintering grounds in San José, Costa Rica ($9.9^\\circ$ N, $84.1^\\circ$ W). Because of the Coriolis effect and the prevailing winds, the path taken by the birds is not a straight line but can be approximated by an **ellipse** on the Earth's surface, with one focus $F_1$ at Kansas City, USA ($39.1^\\circ$ N, $94.6^\\circ$ W). The second focus is to be determined.\n\nThe major axis of this elliptical route is $50^\\circ$.\n\n(a) Determine the coordinates of the second focus $F_2$.\n\n(b) Compute the eccentricity of the migration path, determine the coordinates of the apsis points (the points of the ellipse closest to and farthest from the foci), and find the conjugate points at the ends of the minor axis.\n\nNote: treat the Earth as a perfect sphere of radius 6371 km.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**Properties of Kuiper Belt Objects (30 points)**\n\nThe fraction of sunlight reflected by an object is called its **albedo**; the rest is absorbed and re-emitted as thermal radiation. Kuiper Belt Objects (KBOs) orbit beyond Neptune. They are so far away that most appear as point sources that reflect and emit radiation.\n\n(a) An astronomer wants to measure the reflected flux from these bodies. In which wavelength range should the astronomer observe, and why?\n\n(b) Astronomer X has measured the reflected flux $F_R$ (energy per unit area per unit time at a ground-based detector) when the object is at opposition. Derive an expression for $F_R$ in terms of the object's distance from the Sun $D$, the Sun's luminosity $L$, the object's radius $R$ (assume it is spherical) and its albedo $A$.\n\n(c) Astronomer Y has measured the thermal flux $F_E$ emitted by the object. Derive the corresponding expression for $F_E$, using the result of part (b).\n\n(d) At opposition the observed KBOs have a proper motion $\\mu=3$ arcseconds per hour relative to the distant stars. This motion is solely due to parallax. Use it to estimate $D$ in astronomical units.\n\n(e) From the results of parts (c) and (d), determine the wavelength at which astronomer Y observed the emitted radiation.\n\n(f) Suppose both astronomers know $D$. (i) Can astronomer X determine $R$ alone? (ii) Can astronomer Y determine $R$ alone?",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Gamma-Ray Bursts in Distant Galaxies (30 points)**\n\nGamma-ray bursts (GRBs) are among the most energetic explosions in the universe, originating from the collapse of massive stars (long GRBs) or the merger of compact objects such as neutron stars (short GRBs). They last from a few milliseconds to several minutes and produce photons with energies around 1 MeV.\n\nTo be observed from the Earth, a GRB must give a flux of at least 50 photons per second per square centimetre. The luminosity of these explosions is approximately $10^{49}$ erg/s. In the Euclidean model used here, the explosion is a point source emitting in a conical jet with an opening angle of $10^\\circ$. About one GRB per week is detected on the Earth.\n\n(a) What fraction of the sky can observe these GRBs?\n\n(b) Estimate the distance to the farthest GRB that can be observed from the Earth.\n\n(c) What is the approximate frequency of GRBs in a distant galaxy?\n\n(d) If the jet opening angle were $5^\\circ$ instead of $10^\\circ$, how many GRBs would be observable from the Earth per week?",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Comet Ejection from the Oort Cloud (30 points)**\n\nA star of mass $0.5\\,M_\\odot$ enters the Oort Cloud with a velocity of 30 km/s. Assume the Oort Cloud is a spherical shell of radius $10^5$ AU containing a large number of comets.\n\n(a) How close (in astronomical units) must the star pass to one of the comets for the comet to be ejected from the Oort Cloud? State any assumptions you need.\n\n(b) If the age of the Solar System is $4\\times10^9$ years, what fraction of the comets in the Oort Cloud would be ejected by this mechanism? Assume that the number density of stars in the solar neighbourhood is 0.1 per cubic parsec, that their average mass is $0.5\\,M_\\odot$ and that their average velocity is also 30 km/s.\n\n(c) If the radius of the Oort Cloud were $10^4$ AU, how would the fraction found in part (b) change?",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**Cosmological Redshift (30 points)**\n\nWhen an object moves away from us its light is shifted to longer wavelengths. This is the **redshift**\n$$z=\\frac{\\lambda_{\\rm received}-\\lambda_e}{\\lambda_e},$$\nwhere $\\lambda_{\\rm received}$ is the observed wavelength and $\\lambda_e$ the emitted one. Edwin Hubble showed that for distant galaxies $v=H_0d$, where $H_0=75$ km/s/Mpc is the Hubble constant, $d$ the distance of the galaxy and $v$ its velocity. The universe is expanding, and the wavelengths of light are stretched with it.\n\n(a) The size of the universe at time $t$ is $r(t)=a(t)\\,r(t_0)$, where $a(t)$ is the **scale factor** and $r(t_0)=r_0$ is the present size. Show that $a=\\dfrac{1}{1+z}$.\n\n(b) For a universe in which all particles move much more slowly than light, the mass density depends on $z$. Derive this dependence.\n\n(c) The **critical density** is the density for which the total energy (kinetic plus potential) of cosmic objects is zero. Write the total energy and derive an expression for the critical density.\n\n(d) Compute the critical density in kg/m³.\n\n(e) Express the critical density in solar masses per cubic parsec.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "problem": "**Satellite Motion in the ECI Frame (60 points)**\n\nThe ECI (Earth-Centred Inertial) frame is an inertial frame centred on the Earth, with the $x$-axis pointing to the vernal equinox and the $z$-axis to the north celestial pole, so that the $xy$-plane is the plane of the celestial equator. Six parameters, the orbital elements, are needed to describe an orbit completely; they are shown in the first figure.\n\nConsider a satellite with orbital elements $i=0$, $e=0.15$, $a=2.5\\,R_e$, $\\Omega=0$, $\\omega=-30^\\circ$ in the ECI frame. Its orbit lies in the plane of the celestial equator; the major axis of the ellipse is rotated clockwise by $30^\\circ$ from the $x$-axis, and the centre of the Earth is at one focus. Derive relationships in symbols unless a numerical value is explicitly requested by the verb *calculate*.\n\nWe study the motion of this satellite as seen by an observer in Toronto, $\\varphi=43.65^\\circ$ N, $l=79.5^\\circ$ W $=-5^{\\rm h}18^{\\rm m}$. It is known that the satellite is at perigee at 15:20 Pacific Time (GMT −8) on December 10. The satellite is close enough to the Earth that the observer in Toronto does not see it in the same direction as an observer at the Earth's centre. The Sun's orbit is taken to be circular with radius 1 AU; the Sun is a distant object, the satellite is not.\n\nThe *mean Sun* moves with the same period as the real Sun but along the celestial equator; both start from the vernal equinox and meet again at the autumnal equinox. Local time is $LT=H_{MS}+12^{\\rm h}$, where $H_{MS}$ is the hour angle of the mean Sun. Zone time follows from $GMT=LT-l$; for Eastern Time, $ZT=GMT-5^{\\rm h}$.\n\n(a) Calculate the declination and right ascension of the Sun on this day.\n\n(b) From now on, let $t=0$ be the moment the satellite is at perigee. Calculate how long it has been since sunset in Toronto at that moment, to the nearest minute.\n\n(c) At $t=0$, give the position vectors of the satellite and of the observer in the ECI frame, in symbols and numerically.\n\n(d) Write the observer's position vector in the ECI frame as a function of time.\n\n(e) Write the satellite's position vector in the ECI frame as a function of time, using Kepler's equation.\n\nSince the eccentricity is small, we may work to first order in $e$: $f(e)\\approx f(0)+f'(0)\\,e$.\n\n(f) Show that to first order the eccentric anomaly is $E=\\Omega t-e\\sin\\Omega t$, where $\\Omega=2\\pi/T$ and $T$ is the period.\n\n(g) Show that to first order the true anomaly is $\\theta=E+2e\\sin E$, and write it as $\\theta=p(t)+e\\,q(t)$. Explain why $p$ is linear in time and $q$ is periodic with period $T$, and find both.\n\n(h) Write the satellite's position vector as a function of time to first order in $e$.\n\n(i) Formulate the condition for the rising and setting of the satellite in terms of the two position vectors.\n\n(j) Calculate the date and time of the satellite's first rise and set as seen from Toronto, in Eastern Time.\n\n(k) Calculate the satellite's hour angle $H'$ at its first rise and set (second figure). (It is not the same as the hour angle $H$ seen from the centre of the Earth.)\n\n(l) At rise and set, the satellite's tangential velocity relative to the observer makes an angle with the horizon. Report this angle for the first rise and set.\n\n(m) Find the Doppler shift of the satellite's signal as a function of time between rise and set. Is there a moment when it is zero? If so, give the date and time in Eastern Time.\n\n(n) Derive the azimuth of the satellite as a function of time. Is there a moment when the rate of change of azimuth becomes zero and reverses (like the retrograde motion of planets)? If so, give the date and time.\n\n(o) Derive the altitude of the satellite as a function of time. At what azimuth does the satellite reach its maximum altitude? Should it not be $180^\\circ$? What is the maximum altitude?\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2025-d1-q8-1.png\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2025-d1-q8-2.png",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "**Exoplanetary System Analysis (20 points)**\n\nThe table below gives data for seven planets of an exoplanetary system. However, information for one of the planets is missing. Use the patterns and relationships in the data for the known planets.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline\n\\text{Planet }n&\\text{Semi-major axis (AU)}&\\text{Period (years)}&\\text{Eccentricity}&\\text{Mass }(M_\\oplus)\\\\\\hline\n1&1.10&1.63&0.215&0.165\\\\\n2&1.90&3.70&0.027&0.815\\\\\n3&3.50&9.26&0.017&1.500\\\\\n4&6.70&24.53&0.095&0.207\\\\\n5&25.80&185.67&0.050&419.00\\\\\n6&51.50&522.67&0.077&95.20\\\\\n7&102.70&1471.87&0.065&14.50\\\\\\hline\n\\end{array}$$\n\n(a) Find a relation that gives the semi-major axis $a_n$ of a planet from its number $n$.\n\n(b) Which planet is missing? Determine its semi-major axis and period.\n\n(c) Determine the mass of the central star of this planetary system.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "**Circumpolar Stars (25 points)**\n\nCircumpolar stars are stars that appear to move around the celestial pole in a complete circle without ever setting below the horizon. Their apparent motion is caused by the rotation of the Earth on its axis. The term \"circumpolar\" refers to the fact that these stars are always above the horizon for an observer within the corresponding range of latitudes.\n\nIn this problem we consider circumpolar stars observed at latitude $\\phi=30^\\circ$ N. While the stars rotate around the north celestial pole, certain stars reach a *maximum azimuth* before their azimuth starts to decrease again. This raises the question of what limits the azimuth of circumpolar stars at this latitude, and why.\n\n(a) At latitude $30^\\circ$ N, what determines whether a star is circumpolar? Is it the star's azimuth or its declination? Clearly state the condition for a star to be circumpolar at this latitude.\n\n(b) Determine the maximum azimuth of a star with declination $\\delta=+85^\\circ$.\n\n(c) Give the range of declinations of the stars that are circumpolar at this latitude, and the corresponding limits on their azimuths during their apparent motion.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "**Binary Star System (20 points)**\n\nA binary star system consists of two stars, A and B, both at the same distance from the Earth. Star A has an angular diameter of $0.008''$ and its flux at the Earth is $3.0\\times10^{-8}$ W/m². Star B appears half as large in angular diameter but is twice as luminous as star A.\n\n(a) Determine the angular diameter of star B.\n\n(b) Assuming both stars radiate as blackbodies, calculate the ratio of their effective temperatures $T_B/T_A$.\n\n(c) If the two stars cannot be resolved, what is the total apparent magnitude of the binary system?\n\n(d) If star A has the same luminosity as the Sun, determine its distance from the Earth.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "**Observational Astronomy (25 points)**\n\nAn observer in Toronto, at latitude $\\phi_T=43^\\circ39'$ N and longitude $\\lambda_T=79^\\circ23'$ W, observes a star exactly overhead.\n\n(a) Determine the declination of this star.\n\n(b) What is the star's zenith distance at its lower culmination?\n\n(c) For how long does this star stay above the horizon in Toronto?",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "**Apparent Magnitudes: Earth and Asteroid (30 points)**\n\nAn asteroid moves on an elliptical orbit around the Sun with semi-major axis $a=10$ AU and eccentricity $e=0.5$. What is the difference between its maximum and minimum apparent magnitudes for an observer on the Earth?",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "**System of Uranus (50 points)**\n\n*Express your answers in the units asked for. Some questions can be answered independently of the others.* Throughout the problem, assume that **all celestial bodies move on circular orbits**. Use the following values of the constants:\nGravitational constant $G=6.67\\times10^{-11}$ N m² kg⁻²\nAstronomical unit 1 AU = 150 million km\nSolar mass $M_\\odot=1.989\\times10^{30}$ kg\nRadian 1 rad $=206\\,265''$\n\nUranus, the seventh planet of the Solar System, was discovered by William Herschel in 1781 from his garden with a telescope he built himself. It was soon determined that the synodic period of Uranus (the time between consecutive oppositions) is $S_U=369.66$ days.\n\n**Part I. Orbit and size**\n\nA. The length of the Earth's year is $E=365.25$ days. Determine the orbital period $T_U$ of Uranus, in Earth years.\n\nB. What would be the error $\\Delta T_U$ in the orbital period of Uranus if the synodic period were determined with an error of $\\Delta S_U=0.1$ days? Express the answer in Earth years.\n\nIn the following questions, take the orbital period of Uranus to be 84 years. This may differ from the value found above or from the real value.\n\nC. Determine the semi-major axis $a_U$ of the orbit of Uranus in AU, and its orbital speed $v_U$ in km/s. The orbital speed of the Earth is 29.8 km/s.\n\nD. At opposition, the apparent diameter of Uranus is $4.0''$. Determine the diameter of Uranus in kilometres.\n\n**Part II. Radiation**\n\nE. The solar constant, the power of solar radiation falling on each square metre just outside the Earth's atmosphere, is $k_Z=1360$ W/m². Determine the \"solar constant\" for Uranus, that is, the solar power falling on unit area just outside the atmosphere of Uranus (W/m²).\n\nF. How much energy does Uranus receive from the Sun every second (W)? For the diameter of Uranus use 51 000 km (this may differ from the value found above or from the real value).\n\nG. What illumination (W/m²) does Uranus produce at the surface of the Earth, neglecting atmospheric absorption? Assume Uranus is at opposition and has an albedo of 40% (it scatters 40% of the solar radiation it receives back into space).\n\nH. Determine the apparent magnitude of Uranus at opposition, if a star of magnitude $0^{\\rm m}$ produces an illumination of $5\\times10^{-9}$ W/m² at the surface of the Earth. Take the illumination by Uranus to be $3\\times10^{-11}$ W/m² (this may differ from the value found above).\n\n**Part III. Satellites**\n\nThe largest satellite of Uranus, Titania, is never seen from the Earth farther than $30''$ from the centre of the planet. The orbital period of Titania is 8 d 17 h.\n\nI. Determine the semi-major axis $a_T$ of the orbit of Titania (km), assuming the orbit is circular.\n\nJ. Determine the mass $M_U$ of Uranus, in units of the Earth's mass $M_E$, by comparing the motion of Titania with the motion of the Moon. Take the orbital radius of Titania to be 436 000 km (this may differ from the value found above or from the real value). For the Moon, the semi-major axis is 384 000 km and the orbital period is 27.32 days.\n\nThe rotation axis of Uranus is almost perpendicular to its orbital plane [as printed], and the orbital planes of its largest satellites are close to its equatorial plane, that is, almost perpendicular to the orbital plane of Uranus. In the following, assume that the orbital plane of Titania is exactly perpendicular to the orbital plane of Uranus.\n\nK. Determine the number of eclipses of Titania in one year of Uranus (84 years). An eclipse of Titania is an event in which the full shadow (umbra) of Uranus falls on Titania. For the diameter of Uranus use 51 000 km, and neglect the size of Titania. The Sun as seen from Uranus has an angular diameter of $1.5'$.\n\nPicture: Uranus, as seen by the largest modern adaptive-optics telescopes. Source: NASA/JPL/Keck II telescope, Mauna Kea, Hawaii.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2025-d2-q6-1.png",
+     "paper_label": "Junior Division"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "problem": "**Visual Acuity from Deimos (15 points)**\n\nAn astronaut has landed on the Martian moon Deimos. Will they be able to see the surface of Mars with the naked eye better or worse than astronomers on Earth see it using the best telescopes?\n\n*Note: the original paper gave the necessary astronomical parameters and instrumental limits on a data sheet, which is not reproduced here; use standard values.*",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "problem": "**Binocular Penetrating Power (15 points)**\n\nCan an observer detect a star of apparent magnitude $m=10.0$ using standard $12\\times60$ binoculars? Support your conclusion with a derivation of the instrument's limiting magnitude.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "problem": "**Stellar Kinematics and Magnitude Evolution (15 points)**\n\nA star has an observed Doppler shift in its spectrum of $\\Delta\\lambda/\\lambda=-1.0\\times10^{-4}$ and an annual parallax of $\\pi=0.01''$. Assume that the proper motion and tangential velocity of the star are negligible.\n\nAssuming that the star's luminosity stays constant, calculate the expected change in its apparent magnitude over a period of 1 000 000 years.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "problem": "**White Dwarf Properties (20 points)**\n\nAssume a white dwarf has a uniform surface temperature $T=13\\,000$ K and a radius approximately equal to that of the Earth.\n\n(a) Calculate the luminosity of this white dwarf in solar luminosities.\n\n(b) Determine the maximum distance (in parsecs) at which an observer on Earth could detect this white dwarf with the naked eye. Assume bolometric corrections are negligible.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "problem": "**Lunar Maria Observation (20 points)**\n\nThe figure shows a photograph of one of the hemispheres of the Moon.\n\nEstimate the maximum angular size of the prominent lunar mare (marked with an arrow) when observed from the surface of the Earth, from the orbit of Venus and from the orbit of Mars.\n\nDetermine also whether this mare can be resolved in these configurations using a standard 150 mm optical telescope.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2026-d1-q5-1.png",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "problem": "**Sidereal Day of an Exoplanet (15 points)**\n\nA year on a distant exoplanet is equal to exactly 456.789 of its local solar days. A single solar day on this planet lasts 20 Earth hours. If the planet's axial rotation is retrograde relative to its orbital motion, calculate the exact length of its sidereal day.",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "problem": "**Comprehensive Sky Map Analysis (60 points)**\n\nThe map corresponds to the night sky on a certain day in 2025. The continuous circular boundary is the local horizon. The sky is mapped using a stereographic projection.\n\nThe observer's longitude is $116^\\circ23'$ E, and the civil time of the observation is 21:10 (UTC +8:00). Take the obliquity of the ecliptic to be $\\varepsilon=23^\\circ26'$.\n\n(a) Mark and outline as many constellations as you can identify.\n\n(b) Mark the cardinal points (N, E, S, W) and the zenith on the map.\n\n(c) Determine the observer's latitude. Show your derivation based on the map's projection.\n\n(d) Draw the celestial equator, the ecliptic and the galactic equator.\n\n(e) Plot the visible celestial pole, the ecliptic pole and the galactic centre.\n\n(f) Mark the positions of the visible equinoxes and solstice points.\n\n(g) Calculate the local sidereal time (LST) of the map.\n\n(h) Determine the calendar date to which this map corresponds.\n\n(i) Draw the precession circle of the celestial pole.\n\n(j) Indicate the primary star ($\\alpha$) of each identified constellation and write its proper name.\n\n(k) Mark the positions of M34, M45, M1, M15, Caroline's Rose (NGC 7789) and the Whirlpool Galaxy (M51). State the type of each object.\n\n(l) Estimate the galactic latitude of the stars Rigel, Alpheratz and Albireo.\n\n(m) Determine which of the marked $\\alpha$ stars will set between 05:00 and 07:00 local civil time.\n\nhttps://raw.githubusercontent.com/Eisatopon/astronomy-olympiads-bank/main/images/ca-2026-d1-q7-1.png",
+     "paper_label": "Senior Division"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "problem": "**Comet Orbit (10 points)**\n\nAt aphelion, a comet is twice as far from the Sun as Neptune, and at perihelion it comes very close to the Sun.\n\n(a) What is its orbital period? (4 points)\n\n(b) Determine the comet's eccentricity. (3 points)\n\n(c) What is the comet's speed at aphelion? (3 points)",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "problem": "**Visual Resolution of a Binary Star (10 points)**\n\nA binary system consists of two identical stars, each with a mass of $5\\,M_\\odot$, on circular orbits around their common centre of mass with a period of 316 years. Will it be possible to resolve this pair visually with a telescope with an 8 cm objective lens and 105× eyepiece magnification, if the distance to the system is 100 pc?",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "problem": "**Solar Elevation on Pluto (10 points)**\n\nPluto's equator is tilted at $172^\\circ$ to the plane of its orbit [as printed]. What are the minimum and maximum elevations of the Sun at noon at Pluto's equator?",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "problem": "**Stellar Geometry and Horizon Transit (15 points)**\n\nAn observer is located in Toronto ($\\phi=+43^\\circ42'$). They are tracking two stars with the following equatorial coordinates:\n- Star 1: $\\alpha_1=06^{\\rm h}00^{\\rm m}$, $\\delta_1=+30^\\circ00'$\n- Star 2: $\\alpha_2=08^{\\rm h}00^{\\rm m}$, $\\delta_2=+80^\\circ00'$\n\nNeglect atmospheric refraction and assume the observer is at sea level.\n\n(a) Calculate the shortest angular separation on the celestial sphere between Star 1 and Star 2, in degrees. (4 points)\n\n(b) Calculate the maximum altitude $a_{\\max}$ that Star 1 reaches above the observer's horizon. (3 points)\n\n(c) Calculate the total time, in hours and minutes, that Star 1 stays above the horizon during one diurnal circle. (4 points)\n\n(d) Determine the maximum deviation of the azimuth of Star 2 from geographic north. (4 points)",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "problem": "**Luminosity of a White Dwarf (10 points)**\n\nA typical white dwarf is about the size of the Earth and has a temperature of 13 000 K. What is the luminosity of a white dwarf, in solar luminosities?\n\nThe temperature of the Sun's photosphere is 5800 K, the radius of the Sun is 690 000 km and the radius of the Earth is 6400 km.",
+     "paper_label": "Junior Division"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "problem": "**Multi-Wavelength Stellar Parameters (15 points)**\n\nAn astronomer observes a main-sequence star, HD-884, and finds that its continuous spectrum closely approximates a blackbody. The peak of this blackbody spectrum is at $\\lambda_{\\max}=289.8$ nm. Astrometric measurements give a trigonometric parallax of $p=10.0$ mas, and photometry gives an apparent bolometric magnitude $m_{\\rm bol}=+6.00$.\n\nUse the following IAU constants:\n- Wien's displacement constant: $b=2.898\\times10^{-3}$ m K\n- Solar effective temperature: $T_\\odot=5772$ K\n- Solar absolute bolometric magnitude: $M_{\\rm bol,\\odot}=+4.74$\n- Solar radius: $1\\,R_\\odot=6.957\\times10^8$ m\n- Parsec: 1 pc $=3.086\\times10^{16}$ m\n\n(a) Calculate the effective surface temperature $T_{\\rm eff}$ of the star, in kelvin. (2 points)\n\n(b) Determine the distance to the star in parsecs and its absolute bolometric magnitude $M_{\\rm bol}$. (4 points)\n\n(c) Assuming the star is a perfect sphere, determine its radius in solar radii. (4 points)\n\n(d) The star has a bolometric correction $BC=-0.30$. Calculate its apparent visual magnitude $V$. (2 points)\n\n(e) Calculate the angular diameter of the star as seen from the Earth, in milliarcseconds. (3 points)",
+     "paper_label": "Junior Division"
+    }
+   ]
+  }
+ ]
+}
